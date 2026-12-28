@@ -38,6 +38,33 @@ Evidence is a set of input rows with the indices that were kept. It must come fr
 - `py.flow/1` and `python_duplicate_filter` have no admission check. Their readings are stored as `unresolved` with the reason `no_admission_step` and never support a decision.
 - Kinship and A3 readings get no such record and behave as before.
 
+## Withdrawal by origin
+
+A plain record is withdrawn by its name. If the same receipt was stored a second time under another name, the copy stays, and so does every rule that rests on it. [world.py](../../core/orchestration/world.py) can now bind a record to the origins it rests on:
+
+| Record | Bound with | Falls when |
+|---|---|---|
+| Original observation | `root`, one canonical origin named by trusted local provenance | It is withdrawn, or its root is revoked |
+| Copy or other derivative | `upstream`, the records it was made from, in the same scope | One of the roots it inherits is revoked |
+| Lesson | `clauses`, complete sets of roots, each at least as large as `quorum` | No complete set is left |
+
+- `admit_evidence` stores a record with its origins. `bind` adds them to an older record once. A binding never changes.
+- `withdraw` on an original observation revokes its root for good in that scope. A bound copy that arrives later gets the outcome `revoked` and supports nothing. `remove_alias` deletes one name and leaves the source. `revoke_root` also works before anything has arrived. `evidence` lists active, disputed, revoked and unbound records.
+- A record that names an unknown source waits in quarantine and is admitted when the source arrives. Two different payloads of one root are disputed and support nothing.
+
+**File format.** A journal without bindings keeps schema `novoxpert.world.v1` and projects as before. The first binding or root revocation makes it `novoxpert.world.v2`. Older code refuses that file, because it would ignore the revocations.
+
+**Limits.**
+
+- Protection is opt-in. Plain `admit` binds nothing, and the `confirm`, `teach` and `withdraw` commands do not bind yet. For them a renamed copy still keeps a rule alive.
+- The store cannot detect a source that claims to be two origins, or a copy that hides where it came from.
+- A bound observation counts as evidence whether its state is `proposed` or `supported`. The caller decides what to bind.
+- Withdrawing a name before its first arrival blocks that name only. Use `revoke_root` for the origin.
+
+```sh
+python -B -m unittest discover -s tests/integration -p test_world_roots.py -v
+```
+
 ## Verdict of a lesson
 
 | Verdict | Meaning |
