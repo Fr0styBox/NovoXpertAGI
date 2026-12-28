@@ -134,7 +134,7 @@ To try a deliberate exchange, [follow the two-peer exercise](research/experiment
 | Human agency and public access | [Vision](VISION.md) · [Governance](GOVERNANCE.md) · [Privacy](PRIVACY.md) | Demonstrate that a user can leave with a usable copy |
 | Reader, world model and learning | [Components](docs/architecture/README.md) · [Reader contract](docs/specifications/reader-port.md) | Turn a contested claim into a narrower, testable one |
 | Peer exchange | [Exchange design](docs/specifications/README.md) · [Security](SECURITY.md) | Reproduce evidence without sharing either project |
-| Evaluation | [Research](RESEARCH.md) · [Roadmap](ROADMAP.md) | Measure negative transfer on a new workload |
+| Evaluation | [Research](RESEARCH.md) · [What we learned](research/FINDINGS.md) · [Experiment records](research/records/README.md) · [Roadmap](ROADMAP.md) | Measure negative transfer on a new workload |
 | Parallel development | [Collaboration guide](docs/COLLABORATION.md) · [Twelve worktrees](docs/worktrees.md) | Choose a scoped task and its acceptance test |
 
 ## An open invitation to humanity
@@ -148,3 +148,5 @@ We invite programmers to build interoperable nodes, researchers to test the hypo
 *Every question can contribute to knowledge. Every experiment can contribute to understanding. Every computer can contribute to intelligence. Every human should benefit.*
 
 [MIT license](LICENSE) · [Position paper (PDF)](research/papers/global-brain-preprint.pdf) · [Cite this project](CITATION.cff)
+
+The folder `research/data`, where present, is not under MIT and has its own licence, CC BY-NC 4.0.
