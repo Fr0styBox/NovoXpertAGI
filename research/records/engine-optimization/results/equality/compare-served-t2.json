@@ -1,0 +1,69 @@
+{
+ "threads": 2,
+ "weights": "served",
+ "rule": "bitwise",
+ "arms": {
+  "study": {
+   "gated": false,
+   "problems": 56,
+   "equal": 56,
+   "output_fields": 10024,
+   "not_comparable": {
+    "nt3": "the study core has no kinship reader",
+    "refusals": "input checks belong to the pinned reader shell in this arm"
+   }
+  },
+  "research": {
+   "gated": false,
+   "problems": 68,
+   "equal": 68,
+   "output_fields": 10552,
+   "not_comparable": {
+    "refusals": "the research code has no input check of this kind"
+   }
+  },
+  "reference": {
+   "gated": true,
+   "problems": 77,
+   "equal": 77,
+   "output_fields": 10552
+  },
+  "optimized": {
+   "gated": true,
+   "problems": 77,
+   "equal": 77,
+   "output_fields": 10552
+  },
+  "tiling": {
+   "gated": true,
+   "problems": 77,
+   "equal": 77,
+   "output_fields": 10552
+  },
+  "tiling_optimized": {
+   "gated": true,
+   "problems": 77,
+   "equal": 77,
+   "output_fields": 10552
+  }
+ },
+ "pieces": [
+  "a3-4",
+  "a3-8",
+  "a3-16-1",
+  "a3-16-2",
+  "a3-32-1",
+  "a3-32-2",
+  "a3-32-3",
+  "a3-32-4",
+  "edits",
+  "edits-long",
+  "nt3",
+  "refusals"
+ ],
+ "pinned_one_against_two_threads": {
+  "equal": 0,
+  "different": 0
+ },
+ "gate": "passed"
+}
