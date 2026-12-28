@@ -1,0 +1,24 @@
+{"what": "rehearsal: make", "seconds": 66.2, "cpu": 64.4, "failed": true}
+{"what": "rehearsal: make, stopped by its time limit", "seconds": 110.0, "cpu": null, "failed": true}
+{"what": "rehearsal: timing of the search", "seconds": 45.3, "cpu": 44.8, "failed": false}
+{"what": "rehearsal: make", "seconds": 71.8, "cpu": 69.6, "failed": false}
+{"what": "rehearsal: read", "seconds": 35.2, "cpu": 42.3, "failed": false}
+{"what": "rehearsal: plan", "seconds": 4.4, "cpu": 4.4, "failed": false}
+{"what": "rehearsal: lock", "seconds": 3.9, "cpu": 3.9, "failed": false}
+{"what": "rehearsal: store", "seconds": 48.6, "cpu": 0.3, "failed": false}
+{"what": "rehearsal: score", "seconds": 5.6, "cpu": 4.2, "failed": false}
+{"what": "rehearsal: lock", "seconds": 15.3, "cpu": 14.5, "failed": false}
+{"what": "rehearsal: score", "seconds": 5.5, "cpu": 5.4, "failed": false}
+{"what": "make the panel", "seconds": 228.8, "cpu": 222.8, "failed": true}
+{"what": "make the panel: pools kept, timing of the search", "seconds": 105.3, "cpu": 100.6, "failed": false}
+{"what": "make the panel: old and new search compared", "seconds": 11.9, "cpu": 10.6, "failed": false}
+{"what": "make the panel", "seconds": 122.2, "cpu": 115.1, "failed": false}
+{"what": "read", "seconds": 76.8, "cpu": 111.4, "failed": false}
+{"what": "plans", "seconds": 10.4, "cpu": 8.3, "failed": false}
+{"what": "lock snapshots, probes and routes", "seconds": 45.1, "cpu": 44.1, "failed": false}
+{"what": "store, restart and quarantine", "seconds": 82.3, "cpu": 1.0, "failed": false}
+{"what": "score", "seconds": 16.5, "cpu": 14.6, "failed": false}
+{"what": "exploratory: probes by slot, other endpoints", "seconds": 26.5, "cpu": 24.4, "failed": false}
+{"what": "frozen panel builder without its stop, full comparison", "seconds": 309.8, "cpu": 288.7, "failed": false}
+{"what": "recount by a second agent", "seconds": 53.0, "cpu": 53.0, "failed": false}
+{"what": "corrected lock and scores, old-story cache", "seconds": 58.3, "cpu": 55.8, "failed": false}

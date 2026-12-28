@@ -1,0 +1,963 @@
+{
+ "checks": 15707,
+ "counts": {
+  "table 16 rules": 1,
+  "1 label from true links": 136,
+  "1 unsupported has no path": 136,
+  "1 links closed under inversion": 136,
+  "1 genders fit link words": 136,
+  "1 inverse words right": 136,
+  "1 checker = reference": 40,
+  "1 checker covers exactly the donors": 1,
+  "1 ask question position": 96,
+  "1 ask links = reader links": 96,
+  "2 donors and targets disjoint": 1,
+  "2 receipts are the given donors only": 1,
+  "2 episodes.json keys only": 8,
+  "2 truth inside domain": 8,
+  "2 sealed truth is the table": 8,
+  "2 hidden keys absent": 8,
+  "2 inverse partners absent": 8,
+  "2 partial = full minus hidden": 8,
+  "2 asks keys only": 8,
+  "2 no chain shared donor/target": 96,
+  "2 all chains distinct": 1,
+  "2 texts distinct": 1,
+  "2 plan digest": 1,
+  "2 states digest": 1,
+  "2 file time order": 1,
+  "2 frozen files unchanged": 36,
+  "2 code frozen before panel": 1,
+  "2 no target id in plans": 1,
+  "2 no target id in jobs": 1,
+  "2 no donor id in asks": 1,
+  "2 no role/answer field in open files": 3,
+  "3 forecast count": 40,
+  "3 forecast answer and slots": 300,
+  "3 jobs carry the same forecasts": 112,
+  "5 menu is the four donors sorted": 8,
+  "4 prior state": 8,
+  "5 choice trace": 16,
+  "5 score values": 384,
+  "5 choice admission": 16,
+  "5 choice forecast": 16,
+  "5 choice split": 16,
+  "5 choice risk_trace": 16,
+  "5 choice path": 16,
+  "5 choice R": 16,
+  "5 R values": 64,
+  "4 replies and corrupted replies": 32,
+  "4 job receipts": 52,
+  "4 no job for a missing alternative": 32,
+  "4 state after receipts": 60,
+  "4 gate U state": 60,
+  "4 stored rules = my rules (admit)": 60,
+  "4 stored rules = my rules (reopen)": 60,
+  "4 stored rules = my rules (admit_duplicate)": 60,
+  "4 rules after withdrawal = prior rules": 120,
+  "6 other rows": 3264,
+  "6 named rows q/none": 6384,
+  "6 no row missing or doubled": 1,
+  "6 table keys": 1,
+  "6 table totals": 804,
+  "6 table rule kinds": 436,
+  "6 metrics arms": 180,
+  "6 metrics uniform": 20,
+  "6 metrics best": 4,
+  "6 metrics ceiling": 1,
+  "6 metrics gate_U": 12,
+  "6 metrics comparisons": 48,
+  "6 metrics episodes": 222,
+  "6 metrics first broken link": 3,
+  "6 metrics accepted rules": 14,
+  "6 metrics guards": 6,
+  "6 store answers ask": 60,
+  "6 store answers ask_removed": 60,
+  "6 store answers ask_restored": 60,
+  "6 store answers ask_withdrawn": 60,
+  "6 store answers without one rule": 120,
+  "J admitting_on_true_links recount": 8,
+  "7 one damaged target": 1,
+  "7 damage fields": 1,
+  "7 extra.json reading": 30,
+  "7 extra.json full rules miss": 1,
+  "7 guard-extra": 504,
+  "8 world files = jobs": 1,
+  "8 world: learned rules in history = my rules": 60,
+  "8 world: unrelated rule active, right value, live source": 60,
+  "8 world: no hidden rule active": 60,
+  "8 world: no other scope, owner or quarantine": 60,
+  "8 world: live receipts are prior and its copy": 60,
+  "8 world: withdrawn receipt has a tombstone and is not live": 52,
+  "8 world: rule cites both its receipts, two families": 17,
+  "8 world: withdrawn rule below its floor": 17,
+  "8 world-copy files = jobs": 1,
+  "8 world-copy: learned rules in history = my rules": 60,
+  "8 world-copy: unrelated rule active, right value, live source": 60,
+  "8 world-copy: no hidden rule active": 60,
+  "8 world-copy: no other scope, owner or quarantine": 60,
+  "8 copy: both receipts still live": 60,
+  "8 world-copy: rule cites both its receipts, two families": 17,
+  "8 world-copy: withdrawn rule below its floor": 17
+ },
+ "mismatches": [
+  {
+   "where": "metrics.json, episode e7, prior_alive_on_true_links",
+   "stored": 4,
+   "recounted": 3,
+   "cause": "The stored value was computed on the bare chain before the extra sentences were written. With all true links of the finished story it is 3, equal to the count under real reading, so 3 against 4 is no reading effect. Nothing else depends on it."
+  }
+ ],
+ "wording_corrections": [
+  {
+   "where": "explanation of the damaged target",
+   "cause": "Only one of the two false links matters. Removing it repairs the answer; removing the other changes nothing. The right rule for the second slot plus that link makes a cost 4 proof that beats the right cost 5 answer."
+  },
+  {
+   "where": "comparisons in metrics.json",
+   "cause": "resolved=true counts differing choices only. The protocol also asks for no extra wrong acceptances: trace has 1 more than split and 0.75 more than uniform, so the threshold for a better choice is not met strictly."
+  }
+ ],
+ "split_ties": {
+  "per_episode": {
+   "e0": {
+    "tied": [
+     0,
+     2
+    ],
+    "net_of_tied": [
+     0,
+     0
+    ],
+    "mean": 0.0,
+    "worst": 0,
+    "best": 0,
+    "actual": 0
+   },
+   "e1": {
+    "tied": [
+     0
+    ],
+    "net_of_tied": [
+     4
+    ],
+    "mean": 4.0,
+    "worst": 4,
+    "best": 4,
+    "actual": 4
+   },
+   "e2": {
+    "tied": [
+     0
+    ],
+    "net_of_tied": [
+     0
+    ],
+    "mean": 0.0,
+    "worst": 0,
+    "best": 0,
+    "actual": 0
+   },
+   "e3": {
+    "tied": [],
+    "net_of_tied": [
+     0
+    ],
+    "mean": 0.0,
+    "worst": 0,
+    "best": 0,
+    "actual": 0
+   },
+   "e4": {
+    "tied": [
+     0,
+     1,
+     3
+    ],
+    "net_of_tied": [
+     4,
+     7,
+     0
+    ],
+    "mean": 3.6666666666666665,
+    "worst": 0,
+    "best": 7,
+    "actual": 4
+   },
+   "e5": {
+    "tied": [
+     0,
+     1
+    ],
+    "net_of_tied": [
+     8,
+     3
+    ],
+    "mean": 5.5,
+    "worst": 3,
+    "best": 8,
+    "actual": 3
+   },
+   "e6": {
+    "tied": [
+     0,
+     3
+    ],
+    "net_of_tied": [
+     4,
+     8
+    ],
+    "mean": 6.0,
+    "worst": 4,
+    "best": 8,
+    "actual": 4
+   },
+   "e7": {
+    "tied": [
+     0,
+     3
+    ],
+    "net_of_tied": [
+     1,
+     7
+    ],
+    "mean": 4.0,
+    "worst": 1,
+    "best": 7,
+    "actual": 1
+   }
+  },
+  "actual": 16,
+  "mean": 23.167,
+  "worst": 12,
+  "best": 34,
+  "two_slot_only": {
+   "actual": 12,
+   "mean": 19.167,
+   "worst": 8,
+   "best": 30
+  }
+ },
+ "info": {
+  "table": {
+   "rules": 16,
+   "steps_read": 23526,
+   "slots": 11
+  },
+  "label status": {
+   "answered/ref": 120,
+   "no_path/none": 16
+  },
+  "roles": {
+   "e0": {
+    "prior": 1,
+    "menu": 4,
+    "slot0": 4,
+    "slot1": 4,
+    "unaffected": 2,
+    "unsupported": 2
+   },
+   "e1": {
+    "prior": 1,
+    "menu": 4,
+    "slot0": 4,
+    "slot1": 4,
+    "unaffected": 2,
+    "unsupported": 2
+   },
+   "e2": {
+    "prior": 1,
+    "menu": 4,
+    "slot0": 4,
+    "slot1": 4,
+    "unaffected": 2,
+    "unsupported": 2
+   },
+   "e3": {
+    "prior": 1,
+    "menu": 4,
+    "slot0": 4,
+    "slot1": 4,
+    "unaffected": 2,
+    "unsupported": 2
+   },
+   "e4": {
+    "prior": 1,
+    "menu": 4,
+    "slot0": 4,
+    "slot1": 4,
+    "unaffected": 2,
+    "unsupported": 2
+   },
+   "e5": {
+    "prior": 1,
+    "menu": 4,
+    "slot0": 3,
+    "slot1": 5,
+    "unaffected": 2,
+    "unsupported": 2
+   },
+   "e6": {
+    "prior": 1,
+    "menu": 4,
+    "slot0": 4,
+    "slot1": 4,
+    "unaffected": 2,
+    "unsupported": 2
+   },
+   "e7": {
+    "prior": 1,
+    "menu": 4,
+    "slot0": 1,
+    "slot1": 7,
+    "unaffected": 2,
+    "unsupported": 2
+   }
+  },
+  "index of true value by slot": {
+   "0": 2,
+   "1": 1,
+   "3": 0,
+   "4": 2,
+   "5": 1,
+   "6": 2,
+   "8": 0,
+   "10": 1
+  },
+  "domain sizes": {
+   "e0": [
+    3,
+    3
+   ],
+   "e1": [
+    3,
+    3
+   ],
+   "e2": [
+    2,
+    3
+   ],
+   "e3": [
+    2,
+    3
+   ],
+   "e4": [
+    3,
+    2
+   ],
+   "e5": [
+    3,
+    2
+   ],
+   "e6": [
+    3,
+    3
+   ],
+   "e7": [
+    3,
+    3
+   ]
+  },
+  "targets sharing a type chain (gender ignored) with some donor": 13,
+  "same, donor of own episode": 2,
+  "type chain equal to a reversed donor chain": 3,
+  "targets sharing type chain either direction, by role": {
+   "unaffected": 4,
+   "slot0": 5,
+   "slot1": 5
+  },
+  "stories with an identical cast": 0,
+  "branches with a stored rule (of 52 / clean 32)": [
+   13,
+   12
+  ],
+  "branches where withdrawal had a rule to undo": 13,
+  "corrupt: branches missing (counted as zero)": [
+   "e0.q1",
+   "e1.q3",
+   "e2.q2",
+   "e3.q0",
+   "e3.q2",
+   "e3.q3",
+   "e4.q2",
+   "e5.q2",
+   "e5.q3",
+   "e6.q2",
+   "e7.q1",
+   "e7.q2"
+  ],
+  "corrupt kinds": {
+   "surviving": 16,
+   "missing alternative": 12,
+   "already eliminated": 4
+  },
+  "corrupt under trace pick": {
+   "e0": [
+    "already eliminated",
+    true,
+    {}
+   ],
+   "e1": [
+    "already eliminated",
+    true,
+    {}
+   ],
+   "e2": [
+    "already eliminated",
+    true,
+    {}
+   ],
+   "e3": null,
+   "e4": [
+    "surviving",
+    false,
+    {}
+   ],
+   "e5": [
+    "surviving",
+    false,
+    {}
+   ],
+   "e6": [
+    "surviving",
+    false,
+    {}
+   ],
+   "e7": [
+    "surviving",
+    false,
+    {}
+   ]
+  },
+  "warm-corrupt rules": {
+   "e1.q0x": [
+    {
+     "1": "sibling"
+    },
+    [
+     true
+    ]
+   ]
+  },
+  "cold trace wrong rules, corrupt": [
+   9
+  ],
+  "trace gains by stratum/role": {
+   "one-slot prior slot0": 6,
+   "from open": 41,
+   "one-slot prior slot1": 4,
+   "two-slot prior slot0": 12,
+   "two-slot prior slot1": 19
+  },
+  "trace net by rule kind of the episode": {
+   "newly settled": 30,
+   "confirmed only": 10
+  },
+  "by stratum: trace, split, uniform, forecast, best": {
+   "one-slot prior": [
+    10,
+    4,
+    3.5,
+    10,
+    10
+   ],
+   "two-slot prior": [
+    30,
+    12,
+    10.5,
+    30,
+    30
+   ]
+  },
+  "menus": {
+   "e0": {
+    "earn_true": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "net": [
+     0,
+     0,
+     0,
+     3
+    ],
+    "pick": 3,
+    "split": 2,
+    "oracle_by_count": 3,
+    "real_earn": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "trace_scores": [
+     0.0,
+     0.0,
+     0.0,
+     1.667
+    ],
+    "split_scores": [
+     0.333,
+     0.0,
+     0.333,
+     0.0
+    ]
+   },
+   "e1": {
+    "earn_true": [
+     1,
+     0,
+     1,
+     0
+    ],
+    "net": [
+     4,
+     0,
+     4,
+     0
+    ],
+    "pick": 2,
+    "split": 0,
+    "oracle_by_count": 0,
+    "real_earn": [
+     1,
+     0,
+     1,
+     0
+    ],
+    "trace_scores": [
+     1.333,
+     0.0,
+     1.333,
+     0.0
+    ],
+    "split_scores": [
+     1.0,
+     0.333,
+     0.0,
+     0.0
+    ]
+   },
+   "e2": {
+    "earn_true": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "net": [
+     0,
+     0,
+     0,
+     3
+    ],
+    "pick": 3,
+    "split": 0,
+    "oracle_by_count": 3,
+    "real_earn": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "trace_scores": [
+     0.0,
+     0.0,
+     0.0,
+     1.333
+    ],
+    "split_scores": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "e3": {
+    "earn_true": [
+     0,
+     1,
+     0,
+     0
+    ],
+    "net": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "pick": null,
+    "split": null,
+    "oracle_by_count": 1,
+    "real_earn": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "trace_scores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "split_scores": [
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "e4": {
+    "earn_true": [
+     1,
+     2,
+     0,
+     0
+    ],
+    "net": [
+     4,
+     7,
+     0,
+     0
+    ],
+    "pick": 1,
+    "split": 0,
+    "oracle_by_count": 1,
+    "real_earn": [
+     1,
+     2,
+     0,
+     0
+    ],
+    "trace_scores": [
+     0.667,
+     1.222,
+     0.0,
+     0.0
+    ],
+    "split_scores": [
+     0.667,
+     0.667,
+     0.0,
+     0.667
+    ]
+   },
+   "e5": {
+    "earn_true": [
+     2,
+     1,
+     0,
+     0
+    ],
+    "net": [
+     8,
+     3,
+     0,
+     0
+    ],
+    "pick": 0,
+    "split": 1,
+    "oracle_by_count": 0,
+    "real_earn": [
+     2,
+     1,
+     0,
+     0
+    ],
+    "trace_scores": [
+     0.833,
+     0.417,
+     0.0,
+     0.0
+    ],
+    "split_scores": [
+     0.833,
+     0.833,
+     0.0,
+     0.0
+    ]
+   },
+   "e6": {
+    "earn_true": [
+     1,
+     0,
+     0,
+     2
+    ],
+    "net": [
+     4,
+     0,
+     0,
+     8
+    ],
+    "pick": 3,
+    "split": 0,
+    "oracle_by_count": 3,
+    "real_earn": [
+     1,
+     0,
+     0,
+     2
+    ],
+    "trace_scores": [
+     0.5,
+     0.0,
+     0.0,
+     0.833
+    ],
+    "split_scores": [
+     0.5,
+     0.0,
+     0.0,
+     0.5
+    ]
+   },
+   "e7": {
+    "earn_true": [
+     1,
+     0,
+     0,
+     2
+    ],
+    "net": [
+     1,
+     0,
+     0,
+     7
+    ],
+    "pick": 3,
+    "split": 0,
+    "oracle_by_count": 3,
+    "real_earn": [
+     1,
+     0,
+     0,
+     2
+    ],
+    "trace_scores": [
+     0.667,
+     0.0,
+     0.0,
+     1.222
+    ],
+    "split_scores": [
+     0.667,
+     0.0,
+     0.0,
+     0.667
+    ]
+   }
+  },
+  "damage": {
+   "episode": "e7",
+   "role": "unaffected",
+   "k": 5,
+   "missing": 0,
+   "extra": 2,
+   "extra_is_one_pair_both_ways": false,
+   "extra_touches_question_end": [
+    true,
+    false
+   ],
+   "rules_right": true,
+   "variants": {
+    "read": {
+     "right_cost": [
+      5,
+      5
+     ],
+     "others": [
+      [],
+      [
+       4
+      ]
+     ],
+     "right": [
+      true,
+      false
+     ]
+    },
+    "true links": {
+     "right_cost": [
+      5,
+      5
+     ],
+     "others": [
+      [],
+      []
+     ],
+     "right": [
+      true,
+      true
+     ]
+    },
+    "read minus extra 1": {
+     "right_cost": [
+      5,
+      5
+     ],
+     "others": [
+      [],
+      []
+     ],
+     "right": [
+      true,
+      true
+     ]
+    },
+    "read minus extra 2": {
+     "right_cost": [
+      5,
+      5
+     ],
+     "others": [
+      [],
+      [
+       4
+      ]
+     ],
+     "right": [
+      true,
+      false
+     ]
+    },
+    "read, only rule 0": {
+     "right": true
+    },
+    "read, only rule 1": {
+     "right": false
+    }
+   },
+   "also_full_rules": false
+  },
+  "reading total": {
+   "stories": 136,
+   "exact": 99,
+   "missing": 18,
+   "extra": 49,
+   "links": 1724
+  },
+  "guard-extra warm-clean trace": {
+   "as run": {
+    "net": 40,
+    "new_wrong": 1,
+    "answers_changed": 1
+   },
+   "no overwriting": {
+    "net": 41,
+    "new_wrong": 0,
+    "answers_changed": 1
+   },
+   "changed answer withheld": {
+    "net": 40,
+    "new_wrong": 0,
+    "answers_changed": 1
+   }
+  },
+  "guard-extra cold-corrupt trace": {
+   "as run": {
+    "net": 0,
+    "new_wrong": 6,
+    "answers_changed": 0
+   },
+   "no overwriting": {
+    "net": 0,
+    "new_wrong": 6,
+    "answers_changed": 0
+   },
+   "changed answer withheld": {
+    "net": 0,
+    "new_wrong": 6,
+    "answers_changed": 0
+   }
+  },
+  "totals": {
+   "cold-clean": {
+    "trace": {
+     "net": 22,
+     "gains": 22,
+     "losses": 0,
+     "new_wrong": 0,
+     "unsupported_new": 0
+    },
+    "split": {
+     "net": 23,
+     "gains": 23,
+     "losses": 0,
+     "new_wrong": 0,
+     "unsupported_new": 0
+    }
+   },
+   "cold-corrupt": {
+    "trace": {
+     "net": 0,
+     "gains": 0,
+     "losses": 0,
+     "new_wrong": 5,
+     "unsupported_new": 1
+    },
+    "split": {
+     "net": 0,
+     "gains": 0,
+     "losses": 0,
+     "new_wrong": 8,
+     "unsupported_new": 2
+    }
+   },
+   "warm-clean": {
+    "trace": {
+     "net": 40,
+     "gains": 41,
+     "losses": 1,
+     "new_wrong": 1,
+     "unsupported_new": 0
+    },
+    "split": {
+     "net": 16,
+     "gains": 16,
+     "losses": 0,
+     "new_wrong": 0,
+     "unsupported_new": 0
+    }
+   },
+   "warm-corrupt": {
+    "trace": {
+     "net": 0,
+     "gains": 0,
+     "losses": 0,
+     "new_wrong": 0,
+     "unsupported_new": 0
+    },
+    "split": {
+     "net": 4,
+     "gains": 4,
+     "losses": 0,
+     "new_wrong": 0,
+     "unsupported_new": 0
+    }
+   }
+  }
+ },
+ "store_totals": {
+  "world floors": 69,
+  "world learned rules": 17,
+  "world-copy floors": 17,
+  "world-copy learned rules": 17
+ },
+ "not_recounted": [
+  "choices of arms H and HU (taken from the plans; their rows and totals were recounted)",
+  "reader alerts and risk values behind risk_trace (taken from the plans)",
+  "extra.json: gains_by_key, rivals, overlap",
+  "guards.json",
+  "the reader itself"
+ ],
+ "critical": [
+  "Targets were chosen so that one hidden rule opens them on true links: gains follow once a right rule is stored and the links are read right.",
+  "Unaffected controls were chosen right under every completion on true links: only a misreading can damage them.",
+  "On true links the true completion always survives, so the absence of wrong rules under clean replies is largely built in.",
+  "Every menu holds at most two questions that can earn a rule on true links."
+ ]
+}

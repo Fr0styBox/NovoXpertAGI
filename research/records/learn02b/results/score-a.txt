@@ -1,0 +1,248 @@
+
+== gold gold relations
+  two           supported     gained  86/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 2, 2, 2, 10]
+  one           supported     gained  86/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 1, 2, 2, 10]
+  strict_two    supported     gained  86/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 2, 2, 2, 10]
+  strict_one    supported     gained  86/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 1, 2, 2, 10]
+  permuted_two  not supported gained   1/86 lost 0 new wrong 0/560 admitted {'wrong': 1, 'none': 3} answers [6, 12, 4, 3, 12]
+  permuted_one  not supported gained   1/86 lost 0 new wrong 45/560 admitted {'wrong': 4} answers [6, 1, 1, 2, 12]
+  question      partial       gained  54/86 lost 0 new wrong 0/560 admitted {'wrong': 2, 'right': 2} answers [2, 1, 1, 1, 1]
+  frequency     partial       gained  64/86 lost 0 new wrong 0/560 admitted {'right': 3, 'wrong': 1} answers [1, 1, 1, 1, 1]
+  told          supported     gained  86/86 lost 0 new wrong 0/560 admitted {'right': 4}
+  none          not supported gained   0/86 lost 0 new wrong 0/560 admitted {'none': 4}
+  over other orders, two donors: {'daughter+uncle': {'right': 200}, 'mother+sister': {'right': 200}, 'granddaughter+brother': {'right': 200}, 'son+daughter': {'right': 200}, 'son+grandfather': {'none': 9, 'right': 191}}
+  permuted in other orders: {'daughter+uncle': {'wrong': 7, 'none': 193}, 'mother+sister': {'wrong': 40, 'right': 1, 'none': 159}, 'granddaughter+brother': {'wrong': 21, 'right': 3, 'none': 176}, 'son+daughter': {'wrong': 26, 'none': 173, 'right': 1}, 'son+grandfather': {'wrong': 22, 'none': 178}}
+  separately, son+grandfather: right, gained 22/22, answers 10
+
+== ergt_identity-21101 {'stories': 358, 'exact': 274, 'gold': 4296, 'found': 4272, 'false': 107}
+  two           supported     gained  84/86 lost 0 new wrong 1/560 admitted {'right': 4} answers [3, 2, 4, 5, 12]
+  one           supported     gained  84/86 lost 0 new wrong 1/560 admitted {'right': 4} answers [3, 1, 4, 5, 12]
+  strict_two    partial       gained  43/86 lost 0 new wrong 1/560 admitted {'right': 2, 'none': 2} answers [3, 2, 2, 2, 4]
+  strict_one    partial       gained  43/86 lost 0 new wrong 1/560 admitted {'right': 2, 'none': 2} answers [3, 1, 2, 2, 4]
+  permuted_two  not supported gained   0/86 lost 0 new wrong 0/560 admitted {'none': 4} answers [12, 12, 7, 6, 12]
+  permuted_one  not supported gained   0/86 lost 0 new wrong 41/560 admitted {'none': 1, 'wrong': 3} answers [12, 1, 1, 2, 12]
+  question      partial       gained  52/86 lost 0 new wrong 0/560 admitted {'wrong': 2, 'right': 2} answers [2, 1, 1, 1, 1]
+  frequency     partial       gained  62/86 lost 0 new wrong 1/560 admitted {'right': 3, 'wrong': 1} answers [1, 1, 1, 1, 1]
+  told          supported     gained  84/86 lost 0 new wrong 1/560 admitted {'right': 4}
+  none          not supported gained   0/86 lost 0 new wrong 0/560 admitted {'none': 4}
+  over other orders, two donors: {'daughter+uncle': {'right': 200}, 'mother+sister': {'right': 200}, 'granddaughter+brother': {'right': 200}, 'son+daughter': {'right': 200}, 'son+grandfather': {'none': 30, 'right': 170}}
+  permuted in other orders: {'daughter+uncle': {'wrong': 5, 'none': 195}, 'mother+sister': {'wrong': 36, 'right': 1, 'none': 163}, 'granddaughter+brother': {'wrong': 21, 'right': 3, 'none': 176}, 'son+daughter': {'wrong': 26, 'none': 173, 'right': 1}, 'son+grandfather': {'wrong': 18, 'none': 182}}
+  separately, son+grandfather: right, gained 22/22, answers 12
+
+== ergt_identity_noedge-21101 {'stories': 358, 'exact': 185, 'gold': 4296, 'found': 4254, 'false': 285}
+  two           partial       gained  59/86 lost 0 new wrong 0/560 admitted {'right': 3, 'none': 1} answers [5, 4, 9, 11, 12]
+  one           partial       gained  59/86 lost 0 new wrong 0/560 admitted {'right': 3, 'none': 1} answers [5, 4, 9, 11, 12]
+  permuted_two  not supported gained   0/86 lost 0 new wrong 0/560 admitted {'none': 4} answers [12, 12, 11, 11, 12]
+  told          supported     gained  77/86 lost 0 new wrong 0/560 admitted {'right': 4}
+  over other orders, two donors: {'daughter+uncle': {'right': 190, 'none': 10}, 'mother+sister': {'right': 200}, 'granddaughter+brother': {'right': 126, 'none': 74}, 'son+daughter': {'none': 75, 'right': 125}, 'son+grandfather': {'wrong': 3, 'none': 65, 'right': 132}}
+  permuted in other orders: {'daughter+uncle': {'wrong': 2, 'none': 198}, 'mother+sister': {'wrong': 29, 'right': 1, 'none': 170}, 'granddaughter+brother': {'wrong': 11, 'none': 189}, 'son+daughter': {'wrong': 6, 'none': 193, 'right': 1}, 'son+grandfather': {'wrong': 14, 'none': 186}}
+  separately, son+grandfather: none, gained 0/22, answers 12
+
+== ergt-21101 {'stories': 358, 'exact': 328, 'gold': 4296, 'found': 4271, 'false': 34}
+  two           supported     gained  85/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 2, 2, 2, 10]
+  one           supported     gained  85/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 1, 2, 2, 10]
+  permuted_two  not supported gained   1/86 lost 0 new wrong 0/560 admitted {'wrong': 1, 'none': 3} answers [6, 12, 6, 5, 12]
+  told          supported     gained  85/86 lost 0 new wrong 0/560 admitted {'right': 4}
+  over other orders, two donors: {'daughter+uncle': {'right': 199, 'none': 1}, 'mother+sister': {'right': 200}, 'granddaughter+brother': {'right': 200}, 'son+daughter': {'right': 200}, 'son+grandfather': {'none': 34, 'right': 166}}
+  permuted in other orders: {'daughter+uncle': {'wrong': 4, 'none': 196}, 'mother+sister': {'wrong': 34, 'right': 1, 'none': 165}, 'granddaughter+brother': {'wrong': 21, 'right': 3, 'none': 176}, 'son+daughter': {'wrong': 26, 'none': 173, 'right': 1}, 'son+grandfather': {'wrong': 18, 'none': 182}}
+  separately, son+grandfather: right, gained 22/22, answers 10
+
+== arm_b-21101 {'stories': 358, 'exact': 128, 'gold': 4296, 'found': 4049, 'false': 383}
+  two           not supported gained   7/86 lost 6 new wrong 6/560 admitted {'wrong': 4} answers [4, 5, 5, 5, 12]
+  one           not supported gained   7/86 lost 6 new wrong 6/560 admitted {'wrong': 4} answers [4, 5, 5, 5, 12]
+  permuted_two  not supported gained   0/86 lost 0 new wrong 0/560 admitted {'none': 4} answers [12, 12, 12, 12, 12]
+  told          partial       gained  50/86 lost 0 new wrong 0/560 admitted {'right': 4}
+  over other orders, two donors: {'daughter+uncle': {'wrong': 200}, 'mother+sister': {'wrong': 72, 'right': 128}, 'granddaughter+brother': {'wrong': 168, 'right': 31, 'none': 1}, 'son+daughter': {'wrong': 174, 'none': 1, 'right': 25}, 'son+grandfather': {'wrong': 100, 'none': 48, 'right': 52}}
+  permuted in other orders: {'daughter+uncle': {'wrong': 13, 'none': 187}, 'mother+sister': {'wrong': 29, 'right': 3, 'none': 168}, 'granddaughter+brother': {'wrong': 17, 'none': 183}, 'son+daughter': {'wrong': 13, 'none': 186, 'right': 1}, 'son+grandfather': {'wrong': 11, 'none': 189}}
+  separately, son+grandfather: none, gained 0/22, answers 12
+
+== arm_a_s3-21101 {'stories': 358, 'exact': 215, 'gold': 4296, 'found': 4278, 'false': 248}
+  two           supported     gained  81/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 2, 3, 5, 12]
+  one           supported     gained  81/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 1, 3, 5, 12]
+  permuted_two  not supported gained   0/86 lost 0 new wrong 0/560 admitted {'none': 4} answers [12, 12, 8, 7, 12]
+  told          supported     gained  81/86 lost 0 new wrong 0/560 admitted {'right': 4}
+  over other orders, two donors: {'daughter+uncle': {'right': 199, 'none': 1}, 'mother+sister': {'right': 200}, 'granddaughter+brother': {'right': 200}, 'son+daughter': {'right': 200}, 'son+grandfather': {'wrong': 1, 'none': 46, 'right': 153}}
+  permuted in other orders: {'daughter+uncle': {'wrong': 5, 'none': 195}, 'mother+sister': {'wrong': 32, 'right': 1, 'none': 167}, 'granddaughter+brother': {'wrong': 21, 'right': 3, 'none': 176}, 'son+daughter': {'wrong': 18, 'none': 181, 'right': 1}, 'son+grandfather': {'wrong': 16, 'none': 184}}
+  separately, son+grandfather: right, gained 20/22, answers 12
+
+== ergt_identity-22307 {'stories': 358, 'exact': 299, 'gold': 4296, 'found': 4250, 'false': 90}
+  two           supported     gained  81/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 2, 3, 3, 10]
+  one           partial       gained  63/86 lost 0 new wrong 0/560 admitted {'right': 3, 'wrong': 1} answers [3, 1, 3, 1, 10]
+  permuted_two  not supported gained   0/86 lost 0 new wrong 0/560 admitted {'none': 4} answers [12, 12, 5, 3, 12]
+  told          supported     gained  81/86 lost 0 new wrong 0/560 admitted {'right': 4}
+  over other orders, two donors: {'daughter+uncle': {'right': 200}, 'mother+sister': {'right': 200}, 'granddaughter+brother': {'right': 200}, 'son+daughter': {'right': 200}, 'son+grandfather': {'none': 9, 'right': 191}}
+  permuted in other orders: {'daughter+uncle': {'wrong': 6, 'none': 194}, 'mother+sister': {'wrong': 36, 'right': 1, 'none': 163}, 'granddaughter+brother': {'wrong': 21, 'right': 3, 'none': 176}, 'son+daughter': {'none': 179, 'wrong': 19, 'right': 2}, 'son+grandfather': {'wrong': 23, 'none': 177}}
+  separately, son+grandfather: right, gained 22/22, answers 10
+
+== ergt_identity_noedge-22307 {'stories': 358, 'exact': 246, 'gold': 4296, 'found': 4215, 'false': 176}
+  two           supported     gained  80/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 2, 3, 4, 11]
+  one           supported     gained  80/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 1, 3, 4, 11]
+  permuted_two  not supported gained   0/86 lost 0 new wrong 0/560 admitted {'none': 4} answers [12, 12, 9, 8, 12]
+  told          supported     gained  80/86 lost 0 new wrong 0/560 admitted {'right': 4}
+  over other orders, two donors: {'daughter+uncle': {'right': 199, 'none': 1}, 'mother+sister': {'right': 200}, 'granddaughter+brother': {'right': 200}, 'son+daughter': {'right': 200}, 'son+grandfather': {'none': 45, 'right': 155}}
+  permuted in other orders: {'daughter+uncle': {'none': 197, 'wrong': 3}, 'mother+sister': {'wrong': 36, 'right': 3, 'none': 161}, 'granddaughter+brother': {'wrong': 20, 'right': 3, 'none': 177}, 'son+daughter': {'wrong': 11, 'none': 188, 'right': 1}, 'son+grandfather': {'wrong': 9, 'none': 191}}
+  separately, son+grandfather: right, gained 19/22, answers 11
+
+== ergt-22307 {'stories': 358, 'exact': 321, 'gold': 4296, 'found': 4282, 'false': 43}
+  two           supported     gained  83/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 2, 2, 2, 10]
+  one           supported     gained  83/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 1, 2, 2, 10]
+  permuted_two  not supported gained   1/86 lost 0 new wrong 0/560 admitted {'wrong': 1, 'none': 3} answers [6, 12, 4, 3, 12]
+  told          supported     gained  83/86 lost 0 new wrong 0/560 admitted {'right': 4}
+  over other orders, two donors: {'daughter+uncle': {'right': 200}, 'mother+sister': {'right': 200}, 'granddaughter+brother': {'right': 200}, 'son+daughter': {'right': 200}, 'son+grandfather': {'none': 9, 'right': 191}}
+  permuted in other orders: {'daughter+uncle': {'wrong': 7, 'none': 193}, 'mother+sister': {'wrong': 40, 'right': 1, 'none': 159}, 'granddaughter+brother': {'wrong': 21, 'right': 3, 'none': 176}, 'son+daughter': {'wrong': 26, 'none': 173, 'right': 1}, 'son+grandfather': {'wrong': 22, 'none': 178}}
+  separately, son+grandfather: right, gained 22/22, answers 10
+
+== arm_b-22307 {'stories': 358, 'exact': 268, 'gold': 4296, 'found': 4262, 'false': 156}
+  two           supported     gained  81/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 2, 2, 2, 10]
+  one           supported     gained  81/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 1, 2, 2, 10]
+  permuted_two  not supported gained   1/86 lost 0 new wrong 0/560 admitted {'wrong': 1, 'none': 3} answers [6, 12, 5, 4, 12]
+  told          supported     gained  81/86 lost 0 new wrong 0/560 admitted {'right': 4}
+  over other orders, two donors: {'daughter+uncle': {'right': 200}, 'mother+sister': {'right': 200}, 'granddaughter+brother': {'right': 200}, 'son+daughter': {'right': 200}, 'son+grandfather': {'none': 10, 'right': 190}}
+  permuted in other orders: {'daughter+uncle': {'wrong': 6, 'none': 194}, 'mother+sister': {'wrong': 36, 'right': 1, 'none': 163}, 'granddaughter+brother': {'wrong': 21, 'right': 3, 'none': 176}, 'son+daughter': {'wrong': 26, 'none': 173, 'right': 1}, 'son+grandfather': {'wrong': 20, 'none': 180}}
+  separately, son+grandfather: right, gained 20/22, answers 10
+
+== arm_a_s3-22307 {'stories': 358, 'exact': 272, 'gold': 4296, 'found': 4270, 'false': 141}
+  two           supported     gained  81/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 2, 2, 2, 10]
+  one           supported     gained  81/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 1, 2, 2, 10]
+  permuted_two  not supported gained   1/86 lost 0 new wrong 0/560 admitted {'wrong': 1, 'none': 3} answers [6, 12, 5, 4, 12]
+  told          supported     gained  81/86 lost 0 new wrong 0/560 admitted {'right': 4}
+  over other orders, two donors: {'daughter+uncle': {'right': 200}, 'mother+sister': {'right': 200}, 'granddaughter+brother': {'right': 200}, 'son+daughter': {'right': 200}, 'son+grandfather': {'none': 21, 'right': 179}}
+  permuted in other orders: {'daughter+uncle': {'wrong': 6, 'none': 194}, 'mother+sister': {'wrong': 38, 'right': 1, 'none': 161}, 'granddaughter+brother': {'wrong': 21, 'right': 3, 'none': 176}, 'son+daughter': {'wrong': 26, 'none': 173, 'right': 1}, 'son+grandfather': {'wrong': 21, 'none': 179}}
+  separately, son+grandfather: right, gained 21/22, answers 10
+
+== ergt_identity-23509 {'stories': 358, 'exact': 277, 'gold': 4296, 'found': 4227, 'false': 119}
+  two           supported     gained  81/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [4, 3, 3, 5, 11]
+  one           supported     gained  81/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [4, 3, 3, 5, 11]
+  permuted_two  not supported gained   0/86 lost 0 new wrong 0/560 admitted {'none': 4} answers [12, 12, 7, 5, 12]
+  told          supported     gained  81/86 lost 0 new wrong 0/560 admitted {'right': 4}
+  over other orders, two donors: {'daughter+uncle': {'right': 199, 'none': 1}, 'mother+sister': {'right': 200}, 'granddaughter+brother': {'right': 200}, 'son+daughter': {'right': 200}, 'son+grandfather': {'none': 8, 'right': 192}}
+  permuted in other orders: {'daughter+uncle': {'wrong': 3, 'none': 197}, 'mother+sister': {'wrong': 35, 'right': 3, 'none': 162}, 'granddaughter+brother': {'wrong': 21, 'right': 3, 'none': 176}, 'son+daughter': {'none': 179, 'wrong': 19, 'right': 2}, 'son+grandfather': {'wrong': 16, 'none': 184}}
+  separately, son+grandfather: right, gained 19/22, answers 11
+
+== ergt_identity_noedge-23509 {'stories': 358, 'exact': 235, 'gold': 4296, 'found': 4207, 'false': 178}
+  two           supported     gained  75/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [4, 3, 3, 3, 11]
+  one           supported     gained  75/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [4, 3, 3, 3, 11]
+  permuted_two  not supported gained   0/86 lost 0 new wrong 0/560 admitted {'none': 4} answers [12, 12, 7, 6, 12]
+  told          supported     gained  75/86 lost 0 new wrong 0/560 admitted {'right': 4}
+  over other orders, two donors: {'daughter+uncle': {'right': 200}, 'mother+sister': {'right': 200}, 'granddaughter+brother': {'right': 200}, 'son+daughter': {'right': 200}, 'son+grandfather': {'none': 42, 'right': 158}}
+  permuted in other orders: {'daughter+uncle': {'wrong': 6, 'none': 194}, 'mother+sister': {'wrong': 36, 'right': 1, 'none': 163}, 'granddaughter+brother': {'wrong': 21, 'right': 3, 'none': 176}, 'son+daughter': {'wrong': 30, 'none': 169, 'right': 1}, 'son+grandfather': {'wrong': 19, 'none': 181}}
+  separately, son+grandfather: right, gained 21/22, answers 11
+
+== ergt-23509 {'stories': 358, 'exact': 332, 'gold': 4296, 'found': 4269, 'false': 33}
+  two           supported     gained  81/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 2, 2, 2, 10]
+  one           supported     gained  81/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 1, 2, 2, 10]
+  permuted_two  not supported gained   1/86 lost 0 new wrong 0/560 admitted {'wrong': 1, 'none': 3} answers [6, 12, 7, 6, 12]
+  told          supported     gained  81/86 lost 0 new wrong 0/560 admitted {'right': 4}
+  over other orders, two donors: {'daughter+uncle': {'right': 198, 'none': 2}, 'mother+sister': {'right': 200}, 'granddaughter+brother': {'right': 200}, 'son+daughter': {'right': 200}, 'son+grandfather': {'none': 47, 'right': 153}}
+  permuted in other orders: {'daughter+uncle': {'wrong': 4, 'none': 196}, 'mother+sister': {'wrong': 34, 'right': 1, 'none': 165}, 'granddaughter+brother': {'wrong': 21, 'right': 3, 'none': 176}, 'son+daughter': {'wrong': 26, 'none': 173, 'right': 1}, 'son+grandfather': {'wrong': 15, 'none': 185}}
+  separately, son+grandfather: right, gained 21/22, answers 10
+
+== arm_b-23509 {'stories': 358, 'exact': 151, 'gold': 4296, 'found': 4117, 'false': 375}
+  two           partial       gained  41/86 lost 0 new wrong 0/560 admitted {'right': 2, 'wrong': 2} answers [5, 4, 4, 4, 3]
+  one           partial       gained  41/86 lost 0 new wrong 0/560 admitted {'right': 2, 'wrong': 2} answers [5, 4, 4, 4, 3]
+  permuted_two  not supported gained   0/86 lost 0 new wrong 0/560 admitted {'none': 4} answers [12, 12, 12, 12, 12]
+  told          supported     gained  79/86 lost 0 new wrong 0/560 admitted {'right': 4}
+  over other orders, two donors: {'daughter+uncle': {'wrong': 102, 'right': 86, 'none': 12}, 'mother+sister': {'wrong': 65, 'right': 134, 'none': 1}, 'granddaughter+brother': {'wrong': 163, 'right': 36, 'none': 1}, 'son+daughter': {'wrong': 172, 'none': 1, 'right': 27}, 'son+grandfather': {'wrong': 167, 'none': 7, 'right': 26}}
+  permuted in other orders: {'daughter+uncle': {'wrong': 13, 'none': 187}, 'mother+sister': {'wrong': 36, 'right': 3, 'none': 161}, 'granddaughter+brother': {'wrong': 28, 'none': 172}, 'son+daughter': {'wrong': 19, 'none': 180, 'right': 1}, 'son+grandfather': {'wrong': 19, 'none': 181}}
+  separately, son+grandfather: wrong, gained 1/22, answers 3
+
+== arm_a_s3-23509 {'stories': 358, 'exact': 290, 'gold': 4296, 'found': 4283, 'false': 127}
+  two           supported     gained  83/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 2, 2, 3, 10]
+  one           supported     gained  83/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 1, 2, 3, 10]
+  permuted_two  not supported gained   0/86 lost 0 new wrong 0/560 admitted {'none': 4} answers [12, 12, 5, 3, 12]
+  told          supported     gained  83/86 lost 0 new wrong 0/560 admitted {'right': 4}
+  over other orders, two donors: {'daughter+uncle': {'right': 200}, 'mother+sister': {'right': 200}, 'granddaughter+brother': {'right': 200}, 'son+daughter': {'right': 200}, 'son+grandfather': {'none': 21, 'right': 179}}
+  permuted in other orders: {'daughter+uncle': {'wrong': 8, 'none': 192}, 'mother+sister': {'wrong': 38, 'right': 1, 'none': 161}, 'granddaughter+brother': {'wrong': 21, 'right': 3, 'none': 176}, 'son+daughter': {'none': 179, 'wrong': 19, 'right': 2}, 'son+grandfather': {'wrong': 21, 'none': 179}}
+  separately, son+grandfather: right, gained 22/22, answers 10
+
+== ergt_identity-24733 {'stories': 358, 'exact': 276, 'gold': 4296, 'found': 4243, 'false': 91}
+  two           supported     gained  84/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 2, 2, 2, 9]
+  one           supported     gained  84/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 1, 2, 2, 9]
+  permuted_two  not supported gained   1/86 lost 0 new wrong 0/560 admitted {'wrong': 1, 'none': 3} answers [6, 12, 4, 3, 12]
+  told          supported     gained  84/86 lost 0 new wrong 0/560 admitted {'right': 4}
+  over other orders, two donors: {'daughter+uncle': {'right': 200}, 'mother+sister': {'right': 200}, 'granddaughter+brother': {'right': 200}, 'son+daughter': {'right': 200}, 'son+grandfather': {'right': 200}}
+  permuted in other orders: {'daughter+uncle': {'wrong': 7, 'none': 193}, 'mother+sister': {'wrong': 40, 'right': 1, 'none': 159}, 'granddaughter+brother': {'wrong': 21, 'right': 3, 'none': 176}, 'son+daughter': {'wrong': 26, 'none': 173, 'right': 1}, 'son+grandfather': {'wrong': 23, 'none': 177}}
+  separately, son+grandfather: right, gained 20/22, answers 9
+
+== ergt_identity_noedge-24733 {'stories': 358, 'exact': 118, 'gold': 4296, 'found': 4159, 'false': 450}
+  two           partial       gained  57/86 lost 0 new wrong 1/560 admitted {'right': 3, 'wrong': 1} answers [3, 5, 5, 5, 12]
+  one           partial       gained  53/86 lost 0 new wrong 0/560 admitted {'right': 3, 'wrong': 1} answers [3, 5, 5, 1, 12]
+  permuted_two  not supported gained   0/86 lost 0 new wrong 0/560 admitted {'none': 4} answers [12, 12, 9, 8, 12]
+  told          supported     gained  65/86 lost 0 new wrong 0/560 admitted {'right': 4}
+  over other orders, two donors: {'daughter+uncle': {'wrong': 16, 'right': 184}, 'mother+sister': {'wrong': 20, 'right': 180}, 'granddaughter+brother': {'wrong': 148, 'right': 52}, 'son+daughter': {'wrong': 147, 'right': 53}, 'son+grandfather': {'wrong': 15, 'none': 61, 'right': 124}}
+  permuted in other orders: {'daughter+uncle': {'wrong': 5, 'right': 1, 'none': 194}, 'mother+sister': {'wrong': 26, 'right': 1, 'none': 173}, 'granddaughter+brother': {'wrong': 16, 'right': 1, 'none': 183}, 'son+daughter': {'wrong': 11, 'none': 187, 'right': 2}, 'son+grandfather': {'wrong': 13, 'none': 187}}
+  separately, son+grandfather: none, gained 0/22, answers 12
+
+== ergt-24733 {'stories': 358, 'exact': 316, 'gold': 4296, 'found': 4265, 'false': 31}
+  two           supported     gained  85/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 2, 2, 2, 10]
+  one           supported     gained  85/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 1, 2, 2, 10]
+  permuted_two  not supported gained   0/86 lost 0 new wrong 0/560 admitted {'none': 4} answers [12, 12, 7, 6, 12]
+  told          supported     gained  85/86 lost 0 new wrong 0/560 admitted {'right': 4}
+  over other orders, two donors: {'daughter+uncle': {'right': 199, 'none': 1}, 'mother+sister': {'right': 200}, 'granddaughter+brother': {'right': 200}, 'son+daughter': {'right': 200}, 'son+grandfather': {'none': 47, 'right': 153}}
+  permuted in other orders: {'daughter+uncle': {'wrong': 5, 'none': 195}, 'mother+sister': {'wrong': 35, 'right': 1, 'none': 164}, 'granddaughter+brother': {'wrong': 21, 'right': 3, 'none': 176}, 'son+daughter': {'wrong': 26, 'none': 173, 'right': 1}, 'son+grandfather': {'wrong': 15, 'none': 185}}
+  separately, son+grandfather: right, gained 21/22, answers 10
+
+== arm_b-24733 {'stories': 358, 'exact': 202, 'gold': 4296, 'found': 4177, 'false': 298}
+  two           partial       gained  42/86 lost 0 new wrong 0/560 admitted {'right': 2, 'wrong': 2} answers [4, 3, 3, 3, 11]
+  one           partial       gained  42/86 lost 0 new wrong 0/560 admitted {'right': 2, 'wrong': 2} answers [4, 3, 3, 3, 11]
+  permuted_two  not supported gained   0/86 lost 0 new wrong 4/560 admitted {'wrong': 4} answers [6, 5, 3, 3, 5]
+  told          supported     gained  80/86 lost 0 new wrong 0/560 admitted {'right': 4}
+  over other orders, two donors: {'daughter+uncle': {'right': 188, 'none': 1, 'wrong': 11}, 'mother+sister': {'right': 196, 'wrong': 4}, 'granddaughter+brother': {'right': 135, 'wrong': 65}, 'son+daughter': {'wrong': 81, 'right': 119}, 'son+grandfather': {'wrong': 14, 'none': 43, 'right': 143}}
+  permuted in other orders: {'daughter+uncle': {'wrong': 5, 'none': 195}, 'mother+sister': {'wrong': 25, 'right': 1, 'none': 174}, 'granddaughter+brother': {'wrong': 23, 'right': 2, 'none': 175}, 'son+daughter': {'wrong': 18, 'none': 181, 'right': 1}, 'son+grandfather': {'wrong': 8, 'none': 192}}
+  separately, son+grandfather: right, gained 16/22, answers 11
+
+== arm_a_s3-24733 {'stories': 358, 'exact': 272, 'gold': 4296, 'found': 4265, 'false': 158}
+  two           supported     gained  81/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 2, 2, 2, 10]
+  one           supported     gained  81/86 lost 0 new wrong 0/560 admitted {'right': 4} answers [3, 1, 2, 2, 10]
+  permuted_two  not supported gained   1/86 lost 0 new wrong 0/560 admitted {'wrong': 1, 'none': 3} answers [6, 12, 5, 4, 12]
+  told          supported     gained  81/86 lost 0 new wrong 0/560 admitted {'right': 4}
+  over other orders, two donors: {'daughter+uncle': {'right': 200}, 'mother+sister': {'right': 200}, 'granddaughter+brother': {'right': 200}, 'son+daughter': {'right': 200}, 'son+grandfather': {'none': 21, 'right': 179}}
+  permuted in other orders: {'daughter+uncle': {'wrong': 6, 'none': 194}, 'mother+sister': {'wrong': 33, 'none': 167}, 'granddaughter+brother': {'wrong': 21, 'right': 3, 'none': 176}, 'son+daughter': {'wrong': 26, 'none': 173, 'right': 1}, 'son+grandfather': {'wrong': 21, 'none': 179}}
+  separately, son+grandfather: right, gained 22/22, answers 10
+
+admitted rules against the generator's trees
+  daughter+uncle+brother {'cases': 1392, 'chains': 2885, 'changes': {'': 2855, 'gained': 9, 'new wrong': 21}, 'tree_agrees': 0.5, 'truth': {'': 2855, 'gained': 9, 'new wrong': 21}}
+  uncle+father+grandfather {'cases': 1412, 'chains': 2885, 'changes': {'': 2876, 'gained': 8, 'new wrong': 1}, 'tree_agrees': 1.0, 'truth': {'': 2855, 'gained': 9, 'new wrong': 21}}
+  mother+sister+aunt {'cases': 841, 'chains': 2885, 'changes': {'': 2868, 'gained': 12, 'new wrong': 5}, 'tree_agrees': 1.0, 'truth': {'': 2868, 'gained': 12, 'new wrong': 5}}
+  mother+sister+grandfather {'cases': 841, 'chains': 2885, 'changes': {'': 2868, 'lost': 1, 'new wrong': 16}, 'tree_agrees': 0.0, 'truth': {'': 2868, 'gained': 12, 'new wrong': 5}}
+  granddaughter+brother+grandson {'cases': 1440, 'chains': 2885, 'changes': {'': 2867, 'gained': 18}, 'tree_agrees': 1.0, 'truth': {'': 2867, 'gained': 18}}
+  granddaughter+brother+grandfather {'cases': 1440, 'chains': 2885, 'changes': {'': 2859, 'lost': 3, 'new wrong': 23}, 'tree_agrees': 0.0, 'truth': {'': 2867, 'gained': 18}}
+  granddaughter+mother+daughter-in-law {'cases': 1582, 'chains': 2885, 'changes': {'': 2867, 'gained': 9, 'new wrong': 9}, 'tree_agrees': 0.489, 'truth': {'': 2867, 'gained': 18}}
+  son+daughter+granddaughter {'cases': 774, 'chains': 2885, 'changes': {'': 2881, 'gained': 4}, 'tree_agrees': 1.0, 'truth': {'': 2881, 'gained': 4}}
+  daughter+niece+uncle {'cases': 1514, 'chains': 2885, 'changes': {'': 2880, 'new wrong': 5}, 'tree_agrees': 0.0, 'truth': {'': 2881, 'gained': 4}}
+  daughter-in-law+daughter+granddaughter {'cases': 774, 'chains': 2885, 'changes': {'': 2885}, 'tree_agrees': 1.0, 'truth': {'': 2881, 'gained': 4}}
+  son+grandfather+father {'cases': 1564, 'chains': 2885, 'changes': {'': 2859, 'gained': 6, 'new wrong': 20}, 'tree_agrees': 0.5, 'truth': {'': 2859, 'gained': 6, 'new wrong': 20}}
+  grandfather+daughter+aunt {'cases': 2356, 'chains': 2885, 'changes': {'': 2864, 'gained': 12, 'new wrong': 9}, 'tree_agrees': 0.65, 'truth': {'': 2859, 'gained': 6, 'new wrong': 20}}
+  father+grandfather+grandfather {'cases': 618, 'chains': 2885, 'changes': {'': 2883, 'new wrong': 2}, 'tree_agrees': 0.0, 'truth': {'': 2881, 'gained': 4}}
+  niece+father+mother {'cases': 1453, 'chains': 2885, 'changes': {'': 2873, 'new wrong': 12}, 'tree_agrees': 0.0, 'truth': {'': 2859, 'gained': 6, 'new wrong': 20}}
+  daughter+niece+brother {'cases': 1514, 'chains': 2885, 'changes': {'': 2874, 'lost': 1, 'new wrong': 10}, 'tree_agrees': 0.0, 'truth': {'': 2881, 'gained': 4}}
+  brother+nephew+son {'cases': 1660, 'chains': 2885, 'changes': {'': 2872, 'gained': 5, 'new wrong': 8}, 'tree_agrees': 0.431, 'truth': {'': 2855, 'gained': 9, 'new wrong': 21}}
+  daughter+father+husband {'cases': 867, 'chains': 2885, 'changes': {'': 2869, 'gained': 16}, 'tree_agrees': 1.0, 'truth': {'': 2855, 'gained': 9, 'new wrong': 21}}
+  daughter+niece+granddaughter {'cases': 1514, 'chains': 2885, 'changes': {'': 2880, 'gained': 5}, 'tree_agrees': 1.0, 'truth': {'': 2881, 'gained': 4}}
+  daughter+mother+wife {'cases': 867, 'chains': 2885, 'changes': {'': 2868, 'gained': 16, 'lost': 1}, 'tree_agrees': 1.0, 'truth': {'': 2881, 'gained': 4}}
+  grandson+grandmother+wife {'cases': 782, 'chains': 2885, 'changes': {'': 2867, 'gained': 18}, 'tree_agrees': 1.0, 'truth': {'': 2881, 'gained': 4}}
+  mother+husband+father {'cases': 1722, 'chains': 2885, 'changes': {'': 2842, 'gained': 42, 'new wrong': 1}, 'tree_agrees': 1.0, 'truth': {'': 2881, 'gained': 4}}
+  grandfather+son+uncle {'cases': 2160, 'chains': 2885, 'changes': {'': 2867, 'gained': 11, 'new wrong': 7}, 'tree_agrees': 0.654, 'truth': {'': 2859, 'gained': 6, 'new wrong': 20}}
+  grandfather+sister+grandson {'cases': 544, 'chains': 2885, 'changes': {'': 2883, 'new wrong': 2}, 'tree_agrees': 0.0, 'truth': {'': 2881, 'gained': 4}}
+  son+grandson+father {'cases': 616, 'chains': 2885, 'changes': {'': 2879, 'new wrong': 6}, 'tree_agrees': 0.0, 'truth': {'': 2881, 'gained': 4}}
+  daughter+mother+sister {'cases': 867, 'chains': 2885, 'changes': {'': 2866, 'lost': 6, 'new wrong': 13}, 'tree_agrees': 0.0, 'truth': {'': 2881, 'gained': 4}}
+  daughter-in-law+sister+granddaughter {'cases': 0, 'chains': 2885, 'changes': {'': 2885}, 'tree_agrees': 0.0, 'truth': {'': 2881, 'gained': 4}}
+  grandson+mother-in-law+aunt {'cases': 0, 'chains': 2885, 'changes': {'': 2885}, 'tree_agrees': 0.0, 'truth': {'': 2881, 'gained': 4}}
+  son+grandson+mother {'cases': 616, 'chains': 2885, 'changes': {'': 2879, 'new wrong': 6}, 'tree_agrees': 0.0, 'truth': {'': 2859, 'gained': 6, 'new wrong': 20}}
+
+readers
+  {'readers': ['ergt_identity', 'ergt_identity_noedge'], 'levels': [[0.975, 0.94, 0.936, 0.978], [0.714, 0.926, 0.872, 0.481]], 'difference': 0.209, 'p': 0.0286, 'verdict': 'better', 'interval_95': [0.032, 0.404], 'by_rule': {'daughter+uncle': 0.13, 'mother+sister': 0.092, 'granddaughter+brother': 0.331, 'son+daughter': 0.283}, 'role': 'primary'}
+  {'readers': ['ergt_identity', 'arm_b'], 'levels': [[0.975, 0.94, 0.936, 0.978], [0.215, 0.939, 0.321, 0.743]], 'difference': 0.403, 'p': 0.0571, 'verdict': 'no difference shown', 'interval_95': [0.099, 0.702], 'by_rule': {'daughter+uncle': 0.35, 'mother+sister': 0.222, 'granddaughter+brother': 0.523, 'son+daughter': 0.517}, 'role': 'secondary, not corrected'}
+  {'readers': ['ergt_identity', 'arm_a_s3'], 'levels': [[0.975, 0.94, 0.936, 0.978], [0.942, 0.939, 0.964, 0.939]], 'difference': 0.012, 'p': 0.3714, 'verdict': 'no difference shown', 'interval_95': [-0.039, 0.061], 'by_rule': {'daughter+uncle': -0.0, 'mother+sister': -0.012, 'granddaughter+brother': 0.034, 'son+daughter': 0.025}, 'role': 'secondary, not corrected'}
+  {'readers': ['ergt', 'ergt_identity_noedge'], 'levels': [[0.988, 0.964, 0.943, 0.988], [0.714, 0.926, 0.872, 0.481]], 'difference': 0.223, 'p': 0.0286, 'verdict': 'better', 'interval_95': [0.046, 0.413], 'by_rule': {'daughter+uncle': 0.096, 'mother+sister': 0.13, 'granddaughter+brother': 0.319, 'son+daughter': 0.345}, 'role': 'secondary, not corrected'}
+  {'readers': ['ergt', 'arm_b'], 'levels': [[0.988, 0.964, 0.943, 0.988], [0.215, 0.939, 0.321, 0.743]], 'difference': 0.416, 'p': 0.0286, 'verdict': 'better', 'interval_95': [0.107, 0.709], 'by_rule': {'daughter+uncle': 0.315, 'mother+sister': 0.259, 'granddaughter+brother': 0.512, 'son+daughter': 0.579}, 'role': 'secondary, not corrected'}
+
+verdicts
+  identification {'verdict': 'supported', 'gained': 84, 'n': 86, 'share': 0.977, 'rules_at_or_above': 4, 'lost': 0, 'new_wrong': 1, 'decisions': 560, 'admitted': {'right': 4}}
+  control passed
+  control_by_arm {'ergt_identity-21101': True, 'gold': True}
+  permuted_admission_rate {'ergt_identity-21101': 0.1163, 'gold': 0.1237}
+  unseen_sequences_gained {'ergt_identity-21101': {'daughter+uncle': [13, 13], 'mother+sister': [3, 3], 'granddaughter+brother': [10, 10], 'son+daughter': [0, 0]}, 'gold': {'daughter+uncle': [13, 13], 'mother+sister': [3, 3], 'granddaughter+brother': [10, 10], 'son+daughter': [0, 0]}}
+  harm {'verdict': 'no wrong rule in the registered order', 'gold_arm_wrong': 0, 'wrong_on_traps': 1, 'wrong_share_of_orders': 0.0}
+  journal equal to the plain list
+  edges_matter better

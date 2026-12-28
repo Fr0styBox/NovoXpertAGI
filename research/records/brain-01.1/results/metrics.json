@@ -1,0 +1,1846 @@
+{
+ "F_and_G": {
+  "calibration": {
+   "arms": {
+    "C": {
+     "answers": {},
+     "answers_gained": 0,
+     "answers_lost": 0,
+     "correct": 92,
+     "false_added": 0,
+     "false_removed": 0,
+     "harm_ok": true,
+     "p": 1.0,
+     "recovered": 0,
+     "stories_better": 0,
+     "stories_changed": 0,
+     "stories_with_changed_cells": 0,
+     "stories_worse": 0,
+     "true_lost": 0,
+     "wrong": 1
+    },
+    "F": {
+     "answers": {},
+     "answers_gained": 0,
+     "answers_lost": 0,
+     "correct": 92,
+     "false_added": 0,
+     "false_removed": 0,
+     "harm_ok": true,
+     "p": 1.0,
+     "recovered": 0,
+     "stories_better": 0,
+     "stories_changed": 0,
+     "stories_with_changed_cells": 100,
+     "stories_worse": 0,
+     "true_lost": 0,
+     "wrong": 1
+    },
+    "F-down": {
+     "answers": {
+      "correct to abstained": 18
+     },
+     "answers_gained": 0,
+     "answers_lost": 18,
+     "correct": 74,
+     "false_added": 0,
+     "false_removed": 0,
+     "harm_ok": false,
+     "p": 0.0,
+     "recovered": 0,
+     "stories_better": 0,
+     "stories_changed": 52,
+     "stories_with_changed_cells": 0,
+     "stories_worse": 52,
+     "true_lost": 73,
+     "wrong": 1
+    },
+    "F-perm": {
+     "answers": {},
+     "answers_gained": 0,
+     "answers_lost": 0,
+     "correct": 92,
+     "false_added": 0,
+     "false_removed": 0,
+     "harm_ok": true,
+     "p": 1.0,
+     "recovered": 0,
+     "stories_better": 0,
+     "stories_changed": 0,
+     "stories_with_changed_cells": 100,
+     "stories_worse": 0,
+     "true_lost": 0,
+     "wrong": 1
+    },
+    "G": {
+     "answers": {},
+     "answers_gained": 0,
+     "answers_lost": 0,
+     "correct": 92,
+     "false_added": 1,
+     "false_removed": 10,
+     "harm_ok": true,
+     "p": 0.21875,
+     "recovered": 0,
+     "stories_better": 5,
+     "stories_changed": 6,
+     "stories_with_changed_cells": 6,
+     "stories_worse": 1,
+     "true_lost": 0,
+     "wrong": 1
+    },
+    "G-down": {
+     "answers": {
+      "abstained to correct": 1,
+      "correct to abstained": 3,
+      "wrong to correct": 1
+     },
+     "answers_gained": 2,
+     "answers_lost": 3,
+     "correct": 91,
+     "false_added": 0,
+     "false_removed": 25,
+     "harm_ok": false,
+     "p": 0.03469,
+     "recovered": 0,
+     "stories_better": 17,
+     "stories_changed": 25,
+     "stories_with_changed_cells": 0,
+     "stories_worse": 6,
+     "true_lost": 8,
+     "wrong": 0
+    },
+    "G-inv": {
+     "answers": {
+      "abstained to correct": 2,
+      "abstained to wrong": 1,
+      "correct to wrong": 2
+     },
+     "answers_gained": 2,
+     "answers_lost": 2,
+     "correct": 92,
+     "false_added": 24,
+     "false_removed": 1,
+     "harm_ok": false,
+     "p": 0.03469,
+     "recovered": 7,
+     "stories_better": 6,
+     "stories_changed": 25,
+     "stories_with_changed_cells": 0,
+     "stories_worse": 17,
+     "true_lost": 1,
+     "wrong": 4
+    },
+    "G-rand": {
+     "answers": {},
+     "answers_gained": 0,
+     "answers_lost": 0,
+     "correct": 92,
+     "false_added": 0,
+     "false_removed": 0,
+     "harm_ok": true,
+     "p": 1.0,
+     "recovered": 0,
+     "stories_better": 0,
+     "stories_changed": 0,
+     "stories_with_changed_cells": 0,
+     "stories_worse": 0,
+     "true_lost": 0,
+     "wrong": 1
+    }
+   },
+   "go": {
+    "F": true,
+    "G": true
+   }
+  },
+  "graph_flag": {
+   "false_never_flagged": 164,
+   "false_total": 469,
+   "flagged": 405,
+   "flagged_false": 305,
+   "flagged_stories": 281,
+   "flagged_stories_with_error": 281,
+   "relations": 16537,
+   "wrong_answers_covered": [
+    18,
+    20
+   ]
+  },
+  "manifest_sha256": "a44db3303108c07c182c01dcadd4e27a713fc6da8afcc6aa05727978e35feec7",
+  "note": "our own added arms, separate stories, two primary tests at alpha 0.025",
+  "outputs_sha256": "020e8a3ce0f3e2e5d9d8be83e163839286ab81e06d42346dc48e4d6e501d87c0",
+  "recount": "a second agent with separate code, zero mismatches; internal, not independent evidence",
+  "scored": {
+   "arms": {
+    "C": {
+     "answers": {},
+     "answers_gained": 0,
+     "answers_lost": 0,
+     "correct": 846,
+     "false_added": 0,
+     "false_removed": 0,
+     "harm_ok": true,
+     "p": 1.0,
+     "recovered": 0,
+     "stories_better": 0,
+     "stories_changed": 0,
+     "stories_with_changed_cells": 0,
+     "stories_worse": 0,
+     "true_lost": 0,
+     "wrong": 20
+    },
+    "F": {
+     "answers": {},
+     "answers_gained": 0,
+     "answers_lost": 0,
+     "correct": 846,
+     "false_added": 1,
+     "false_removed": 0,
+     "harm_ok": false,
+     "p": 1.0,
+     "recovered": 0,
+     "stories_better": 0,
+     "stories_changed": 1,
+     "stories_with_changed_cells": 900,
+     "stories_worse": 1,
+     "true_lost": 0,
+     "wrong": 20
+    },
+    "F-down": {
+     "answers": {
+      "correct to abstained": 187,
+      "wrong to abstained": 2
+     },
+     "answers_gained": 0,
+     "answers_lost": 187,
+     "correct": 659,
+     "false_added": 0,
+     "false_removed": 22,
+     "harm_ok": false,
+     "p": 0.0,
+     "recovered": 0,
+     "stories_better": 6,
+     "stories_changed": 503,
+     "stories_with_changed_cells": 0,
+     "stories_worse": 490,
+     "true_lost": 733,
+     "wrong": 18
+    },
+    "F-perm": {
+     "answers": {},
+     "answers_gained": 0,
+     "answers_lost": 0,
+     "correct": 846,
+     "false_added": 0,
+     "false_removed": 0,
+     "harm_ok": true,
+     "p": 1.0,
+     "recovered": 0,
+     "stories_better": 0,
+     "stories_changed": 0,
+     "stories_with_changed_cells": 900,
+     "stories_worse": 0,
+     "true_lost": 0,
+     "wrong": 20
+    },
+    "G": {
+     "answers": {
+      "abstained to correct": 1,
+      "correct to abstained": 1,
+      "correct to wrong": 2,
+      "wrong to correct": 2
+     },
+     "answers_gained": 3,
+     "answers_lost": 3,
+     "correct": 846,
+     "false_added": 6,
+     "false_removed": 83,
+     "harm_ok": true,
+     "p": 0.0,
+     "recovered": 7,
+     "stories_better": 80,
+     "stories_changed": 86,
+     "stories_with_changed_cells": 87,
+     "stories_worse": 6,
+     "true_lost": 0,
+     "wrong": 20
+    },
+    "G-down": {
+     "answers": {
+      "correct to abstained": 23,
+      "wrong to abstained": 6,
+      "wrong to correct": 7
+     },
+     "answers_gained": 7,
+     "answers_lost": 23,
+     "correct": 830,
+     "false_added": 0,
+     "false_removed": 305,
+     "harm_ok": false,
+     "p": 0.0,
+     "recovered": 0,
+     "stories_better": 200,
+     "stories_changed": 281,
+     "stories_with_changed_cells": 0,
+     "stories_worse": 47,
+     "true_lost": 100,
+     "wrong": 7
+    },
+    "G-inv": {
+     "answers": {
+      "abstained to correct": 19,
+      "abstained to wrong": 3,
+      "correct to abstained": 9,
+      "correct to wrong": 21,
+      "wrong to abstained": 3
+     },
+     "answers_gained": 19,
+     "answers_lost": 30,
+     "correct": 835,
+     "false_added": 279,
+     "false_removed": 26,
+     "harm_ok": false,
+     "p": 0.0,
+     "recovered": 74,
+     "stories_better": 47,
+     "stories_changed": 281,
+     "stories_with_changed_cells": 0,
+     "stories_worse": 200,
+     "true_lost": 26,
+     "wrong": 41
+    },
+    "G-rand": {
+     "answers": {},
+     "answers_gained": 0,
+     "answers_lost": 0,
+     "correct": 846,
+     "false_added": 0,
+     "false_removed": 6,
+     "harm_ok": true,
+     "p": 0.01562,
+     "recovered": 1,
+     "stories_better": 7,
+     "stories_changed": 7,
+     "stories_with_changed_cells": 7,
+     "stories_worse": 0,
+     "true_lost": 0,
+     "wrong": 20
+    }
+   },
+   "by_length": {
+    "4": {
+     "C": {
+      "answers": {},
+      "answers_gained": 0,
+      "answers_lost": 0,
+      "correct": 434,
+      "false_added": 0,
+      "false_removed": 0,
+      "harm_ok": true,
+      "p": 1.0,
+      "recovered": 0,
+      "stories_better": 0,
+      "stories_changed": 0,
+      "stories_with_changed_cells": 0,
+      "stories_worse": 0,
+      "true_lost": 0,
+      "wrong": 5
+     },
+     "F": {
+      "answers": {},
+      "answers_gained": 0,
+      "answers_lost": 0,
+      "correct": 434,
+      "false_added": 0,
+      "false_removed": 0,
+      "harm_ok": true,
+      "p": 1.0,
+      "recovered": 0,
+      "stories_better": 0,
+      "stories_changed": 0,
+      "stories_with_changed_cells": 450,
+      "stories_worse": 0,
+      "true_lost": 0,
+      "wrong": 5
+     },
+     "F-down": {
+      "answers": {
+       "correct to abstained": 71
+      },
+      "answers_gained": 0,
+      "answers_lost": 71,
+      "correct": 363,
+      "false_added": 0,
+      "false_removed": 7,
+      "harm_ok": false,
+      "p": 0.0,
+      "recovered": 0,
+      "stories_better": 4,
+      "stories_changed": 198,
+      "stories_with_changed_cells": 0,
+      "stories_worse": 192,
+      "true_lost": 246,
+      "wrong": 5
+     },
+     "F-perm": {
+      "answers": {},
+      "answers_gained": 0,
+      "answers_lost": 0,
+      "correct": 434,
+      "false_added": 0,
+      "false_removed": 0,
+      "harm_ok": true,
+      "p": 1.0,
+      "recovered": 0,
+      "stories_better": 0,
+      "stories_changed": 0,
+      "stories_with_changed_cells": 450,
+      "stories_worse": 0,
+      "true_lost": 0,
+      "wrong": 5
+     },
+     "G": {
+      "answers": {
+       "wrong to correct": 1
+      },
+      "answers_gained": 1,
+      "answers_lost": 0,
+      "correct": 435,
+      "false_added": 2,
+      "false_removed": 26,
+      "harm_ok": true,
+      "p": 2e-05,
+      "recovered": 1,
+      "stories_better": 23,
+      "stories_changed": 25,
+      "stories_with_changed_cells": 25,
+      "stories_worse": 2,
+      "true_lost": 0,
+      "wrong": 4
+     },
+     "G-down": {
+      "answers": {
+       "correct to abstained": 8,
+       "wrong to abstained": 2,
+       "wrong to correct": 2
+      },
+      "answers_gained": 2,
+      "answers_lost": 8,
+      "correct": 428,
+      "false_added": 0,
+      "false_removed": 91,
+      "harm_ok": false,
+      "p": 0.0,
+      "recovered": 0,
+      "stories_better": 66,
+      "stories_changed": 95,
+      "stories_with_changed_cells": 0,
+      "stories_worse": 18,
+      "true_lost": 34,
+      "wrong": 1
+     },
+     "G-inv": {
+      "answers": {
+       "abstained to correct": 7,
+       "abstained to wrong": 1,
+       "correct to abstained": 2,
+       "correct to wrong": 5,
+       "wrong to abstained": 2
+      },
+      "answers_gained": 7,
+      "answers_lost": 7,
+      "correct": 434,
+      "false_added": 83,
+      "false_removed": 8,
+      "harm_ok": false,
+      "p": 0.0,
+      "recovered": 26,
+      "stories_better": 18,
+      "stories_changed": 95,
+      "stories_with_changed_cells": 0,
+      "stories_worse": 66,
+      "true_lost": 8,
+      "wrong": 9
+     },
+     "G-rand": {
+      "answers": {},
+      "answers_gained": 0,
+      "answers_lost": 0,
+      "correct": 434,
+      "false_added": 0,
+      "false_removed": 1,
+      "harm_ok": true,
+      "p": 0.5,
+      "recovered": 1,
+      "stories_better": 2,
+      "stories_changed": 2,
+      "stories_with_changed_cells": 2,
+      "stories_worse": 0,
+      "true_lost": 0,
+      "wrong": 5
+     }
+    },
+    "8": {
+     "C": {
+      "answers": {},
+      "answers_gained": 0,
+      "answers_lost": 0,
+      "correct": 412,
+      "false_added": 0,
+      "false_removed": 0,
+      "harm_ok": true,
+      "p": 1.0,
+      "recovered": 0,
+      "stories_better": 0,
+      "stories_changed": 0,
+      "stories_with_changed_cells": 0,
+      "stories_worse": 0,
+      "true_lost": 0,
+      "wrong": 15
+     },
+     "F": {
+      "answers": {},
+      "answers_gained": 0,
+      "answers_lost": 0,
+      "correct": 412,
+      "false_added": 1,
+      "false_removed": 0,
+      "harm_ok": false,
+      "p": 1.0,
+      "recovered": 0,
+      "stories_better": 0,
+      "stories_changed": 1,
+      "stories_with_changed_cells": 450,
+      "stories_worse": 1,
+      "true_lost": 0,
+      "wrong": 15
+     },
+     "F-down": {
+      "answers": {
+       "correct to abstained": 116,
+       "wrong to abstained": 2
+      },
+      "answers_gained": 0,
+      "answers_lost": 116,
+      "correct": 296,
+      "false_added": 0,
+      "false_removed": 15,
+      "harm_ok": false,
+      "p": 0.0,
+      "recovered": 0,
+      "stories_better": 2,
+      "stories_changed": 305,
+      "stories_with_changed_cells": 0,
+      "stories_worse": 298,
+      "true_lost": 487,
+      "wrong": 13
+     },
+     "F-perm": {
+      "answers": {},
+      "answers_gained": 0,
+      "answers_lost": 0,
+      "correct": 412,
+      "false_added": 0,
+      "false_removed": 0,
+      "harm_ok": true,
+      "p": 1.0,
+      "recovered": 0,
+      "stories_better": 0,
+      "stories_changed": 0,
+      "stories_with_changed_cells": 450,
+      "stories_worse": 0,
+      "true_lost": 0,
+      "wrong": 15
+     },
+     "G": {
+      "answers": {
+       "abstained to correct": 1,
+       "correct to abstained": 1,
+       "correct to wrong": 2,
+       "wrong to correct": 1
+      },
+      "answers_gained": 2,
+      "answers_lost": 3,
+      "correct": 411,
+      "false_added": 4,
+      "false_removed": 57,
+      "harm_ok": false,
+      "p": 0.0,
+      "recovered": 6,
+      "stories_better": 57,
+      "stories_changed": 61,
+      "stories_with_changed_cells": 62,
+      "stories_worse": 4,
+      "true_lost": 0,
+      "wrong": 16
+     },
+     "G-down": {
+      "answers": {
+       "correct to abstained": 15,
+       "wrong to abstained": 4,
+       "wrong to correct": 5
+      },
+      "answers_gained": 5,
+      "answers_lost": 15,
+      "correct": 402,
+      "false_added": 0,
+      "false_removed": 214,
+      "harm_ok": false,
+      "p": 0.0,
+      "recovered": 0,
+      "stories_better": 134,
+      "stories_changed": 186,
+      "stories_with_changed_cells": 0,
+      "stories_worse": 29,
+      "true_lost": 66,
+      "wrong": 6
+     },
+     "G-inv": {
+      "answers": {
+       "abstained to correct": 12,
+       "abstained to wrong": 2,
+       "correct to abstained": 7,
+       "correct to wrong": 16,
+       "wrong to abstained": 1
+      },
+      "answers_gained": 12,
+      "answers_lost": 23,
+      "correct": 401,
+      "false_added": 196,
+      "false_removed": 18,
+      "harm_ok": false,
+      "p": 0.0,
+      "recovered": 48,
+      "stories_better": 29,
+      "stories_changed": 186,
+      "stories_with_changed_cells": 0,
+      "stories_worse": 134,
+      "true_lost": 18,
+      "wrong": 32
+     },
+     "G-rand": {
+      "answers": {},
+      "answers_gained": 0,
+      "answers_lost": 0,
+      "correct": 412,
+      "false_added": 0,
+      "false_removed": 5,
+      "harm_ok": true,
+      "p": 0.0625,
+      "recovered": 0,
+      "stories_better": 5,
+      "stories_changed": 5,
+      "stories_with_changed_cells": 5,
+      "stories_worse": 0,
+      "true_lost": 0,
+      "wrong": 15
+     }
+    }
+   },
+   "flagged_stories": 281,
+   "pairs": {
+    "F against F-down": {
+     "better": 490,
+     "p": 0.0,
+     "worse": 7
+    },
+    "F against F-perm": {
+     "better": 0,
+     "p": 1.0,
+     "worse": 1
+    },
+    "F against G": {
+     "better": 6,
+     "p": 0.0,
+     "worse": 80
+    },
+    "G against G-down": {
+     "better": 56,
+     "p": 0.0,
+     "worse": 146
+    },
+    "G against G-inv": {
+     "better": 203,
+     "p": 0.0,
+     "worse": 47
+    },
+    "G against G-rand": {
+     "better": 77,
+     "p": 0.0,
+     "worse": 8
+    },
+    "G-inv against G-down": {
+     "better": 47,
+     "p": 0.0,
+     "worse": 200
+    }
+   },
+   "raw_false": 469,
+   "raw_missing": 132,
+   "stories": 900,
+   "verdicts": {
+    "F": "contradicted",
+    "G": "graph-suffices"
+   }
+  },
+  "simulated_from_outputs": {
+   "ask_all_flags": {
+    "error_free_stories": 812,
+    "false_left": 164,
+    "missing_left": 32,
+    "questions": 405
+   },
+   "error_free_before": 572,
+   "reread_then_ask": {
+    "error_free_stories": 807,
+    "false_left": 176,
+    "questions": 309
+   }
+  },
+  "stage0": {
+   "cells": {
+    "refuted": 62,
+    "verified": 21863
+   },
+   "counts": {
+    "false": 285,
+    "relations": 11584,
+    "stories": 800
+   },
+   "median_abs_c": {
+    "F": 0.142,
+    "F-perm": 0.038
+   },
+   "usable_entries": 4
+  }
+ },
+ "T1": {
+  "E, empty snapshot": {
+   "cells_changed": 0,
+   "provider": "ergt",
+   "raw_same": true,
+   "reader": "ergt-nt3/f80be39057d4/a94606f4a7cf",
+   "reasons": [
+    "no_snapshot",
+    "insufficient",
+    "no_ticket"
+   ],
+   "same_reading": true
+  },
+  "E, other scope": {
+   "cells_changed": 0,
+   "provider": "ergt",
+   "raw_same": true,
+   "reader": "ergt-nt3/f80be39057d4/a94606f4a7cf",
+   "reasons": [
+    "no_snapshot",
+    "insufficient",
+    "no_ticket"
+   ],
+   "same_reading": true
+  },
+  "off": {
+   "cells_changed": null,
+   "provider": "ergt",
+   "raw_same": null,
+   "reader": "ergt-nt3/f80be39057d4/a94606f4a7cf",
+   "reasons": null,
+   "same_reading": true
+  },
+  "old home, off": {
+   "cells_changed": null,
+   "provider": "ergt",
+   "raw_same": null,
+   "reader": "ergt-nt3/09379dc0821e/a94606f4a7cf",
+   "reasons": null,
+   "same_reading": true
+  },
+  "probe, invented weights": {
+   "cells_changed": 1,
+   "first_difference": "pointer_scores",
+   "pointer_shift": 1.3265380859375
+  }
+ },
+ "T2": {
+  "U": 0.0,
+  "coverage_losses": 0,
+  "exposed": 3,
+  "harmed": 0,
+  "reader_errors_in_calibration": {
+   "false_relations": 12,
+   "missing": 0,
+   "touching_the_keyed_site": 0
+  },
+  "repaired": 0,
+  "ticket": "unproven"
+ },
+ "T3": {
+  "harmful_traces": 0,
+  "helpful_traces": 0,
+  "scorer": {
+   "E_exposure_verdict": "inconclusive_no_exposure",
+   "E_panel_quarantine": false,
+   "E_panel_veto_counts_vs_C": {
+    "changed_wrong": 0,
+    "lost_correct_answer": 0,
+    "lost_coverage": 0,
+    "lost_true_link": 0,
+    "new_false_link": 0,
+    "new_wrong_accept": 0
+   },
+   "arms": {
+    "C": {
+     "accepted": 5,
+     "accepted_accuracy_pct": 40.0,
+     "coverage_pct": 83.33333333333333,
+     "decision_accuracy_pct": 33.333333333333336,
+     "exact_link_sets": 0,
+     "supported_abstained": 1,
+     "supported_accuracy_pct": 40.0,
+     "supported_correct": 2,
+     "supported_coverage_pct": 80.0,
+     "supported_wrong": 2,
+     "unsupported_abstained": 0,
+     "unsupported_accepted": 1,
+     "unsupported_false_acceptance_pct": 100.0,
+     "wrong_accepts": 3
+    },
+    "D": {
+     "accepted": 5,
+     "accepted_accuracy_pct": 40.0,
+     "coverage_pct": 83.33333333333333,
+     "decision_accuracy_pct": 33.333333333333336,
+     "exact_link_sets": 0,
+     "supported_abstained": 1,
+     "supported_accuracy_pct": 40.0,
+     "supported_correct": 2,
+     "supported_coverage_pct": 80.0,
+     "supported_wrong": 2,
+     "unsupported_abstained": 0,
+     "unsupported_accepted": 1,
+     "unsupported_false_acceptance_pct": 100.0,
+     "wrong_accepts": 3
+    },
+    "E": {
+     "accepted": 5,
+     "accepted_accuracy_pct": 40.0,
+     "coverage_pct": 83.33333333333333,
+     "decision_accuracy_pct": 33.333333333333336,
+     "exact_link_sets": 0,
+     "supported_abstained": 1,
+     "supported_accuracy_pct": 40.0,
+     "supported_correct": 2,
+     "supported_coverage_pct": 80.0,
+     "supported_wrong": 2,
+     "unsupported_abstained": 0,
+     "unsupported_accepted": 1,
+     "unsupported_false_acceptance_pct": 100.0,
+     "wrong_accepts": 3
+    }
+   },
+   "comparisons": {
+    "D_vs_C": {
+     "changed_wrong_to_wrong": 0,
+     "delta_pp": {
+      "accepted_accuracy": 0.0,
+      "coverage": 0.0,
+      "decision_accuracy": 0.0,
+      "supported_accuracy": 0.0,
+      "supported_coverage": 0.0,
+      "unsupported_false_acceptance": 0.0
+     },
+     "gains": 0,
+     "link_changes": {
+      "changed_cases": 0,
+      "false_added": 0,
+      "false_removed": 0,
+      "true_added": 0,
+      "true_lost": 0
+     },
+     "losses": 0,
+     "new_wrong_accepts": 0,
+     "new_wrong_after_abstention": 0,
+     "transitions": {
+      "supported_abstained->supported_abstained": 1,
+      "supported_correct->supported_correct": 2,
+      "supported_wrong->supported_wrong": 2,
+      "unsupported_accepted->unsupported_accepted": 1
+     },
+     "wrong_accepts_removed": 0
+    },
+    "E_vs_C": {
+     "changed_wrong_to_wrong": 0,
+     "delta_pp": {
+      "accepted_accuracy": 0.0,
+      "coverage": 0.0,
+      "decision_accuracy": 0.0,
+      "supported_accuracy": 0.0,
+      "supported_coverage": 0.0,
+      "unsupported_false_acceptance": 0.0
+     },
+     "gains": 0,
+     "link_changes": {
+      "changed_cases": 0,
+      "false_added": 0,
+      "false_removed": 0,
+      "true_added": 0,
+      "true_lost": 0
+     },
+     "losses": 0,
+     "new_wrong_accepts": 0,
+     "new_wrong_after_abstention": 0,
+     "transitions": {
+      "supported_abstained->supported_abstained": 1,
+      "supported_correct->supported_correct": 2,
+      "supported_wrong->supported_wrong": 2,
+      "unsupported_accepted->unsupported_accepted": 1
+     },
+     "wrong_accepts_removed": 0
+    },
+    "E_vs_D": {
+     "changed_wrong_to_wrong": 0,
+     "delta_pp": {
+      "accepted_accuracy": 0.0,
+      "coverage": 0.0,
+      "decision_accuracy": 0.0,
+      "supported_accuracy": 0.0,
+      "supported_coverage": 0.0,
+      "unsupported_false_acceptance": 0.0
+     },
+     "gains": 0,
+     "link_changes": {
+      "changed_cases": 0,
+      "false_added": 0,
+      "false_removed": 0,
+      "true_added": 0,
+      "true_lost": 0
+     },
+     "losses": 0,
+     "new_wrong_accepts": 0,
+     "new_wrong_after_abstention": 0,
+     "transitions": {
+      "supported_abstained->supported_abstained": 1,
+      "supported_correct->supported_correct": 2,
+      "supported_wrong->supported_wrong": 2,
+      "unsupported_accepted->unsupported_accepted": 1
+     },
+     "wrong_accepts_removed": 0
+    }
+   },
+   "exposure_cases": {
+    "D_changed": 3,
+    "E_changed": 0,
+    "E_eligible": 5
+   },
+   "supported": 5,
+   "total": 6,
+   "unsupported": 1
+  },
+  "trace": {
+   "s1": {
+    "D": {
+     "admitted_links": 18,
+     "changed_cells": 1,
+     "eligible_sites": 1,
+     "first_changed_quantity": "pointer_scores",
+     "max_pointer_score_shift": 0.64,
+     "raw_to_used": [
+      [
+       0.46516919136047363,
+       0.45301246643066406
+      ]
+     ],
+     "reason": [
+      "shifted"
+     ],
+     "replay_ms": 30.5
+    },
+    "E": {
+     "admitted_links": 18,
+     "changed_cells": 0,
+     "eligible_sites": 1,
+     "first_changed_quantity": null,
+     "max_pointer_score_shift": 0.0,
+     "raw_to_used": [
+      [
+       0.46516919136047363,
+       0.46516919136047363
+      ]
+     ],
+     "reason": [
+      "utility_off"
+     ],
+     "replay_ms": 28.1
+    },
+    "answer_identical_in_C_D_E": true,
+    "links_identical_in_C_D_E": true
+   },
+   "s2": {
+    "D": {
+     "admitted_links": 14,
+     "changed_cells": 1,
+     "eligible_sites": 1,
+     "first_changed_quantity": "pointer_scores",
+     "max_pointer_score_shift": 1.031,
+     "raw_to_used": [
+      [
+       0.4723699688911438,
+       0.45301246643066406
+      ]
+     ],
+     "reason": [
+      "shifted"
+     ],
+     "replay_ms": 29.2
+    },
+    "E": {
+     "admitted_links": 14,
+     "changed_cells": 0,
+     "eligible_sites": 1,
+     "first_changed_quantity": null,
+     "max_pointer_score_shift": 0.0,
+     "raw_to_used": [
+      [
+       0.4723699688911438,
+       0.4723699688911438
+      ]
+     ],
+     "reason": [
+      "utility_off"
+     ],
+     "replay_ms": 152.9
+    },
+    "answer_identical_in_C_D_E": true,
+    "links_identical_in_C_D_E": true
+   },
+   "s3": {
+    "D": {
+     "admitted_links": 15,
+     "changed_cells": 1,
+     "eligible_sites": 1,
+     "first_changed_quantity": "pointer_scores",
+     "max_pointer_score_shift": 0.646,
+     "raw_to_used": [
+      [
+       0.465070515871048,
+       0.45301246643066406
+      ]
+     ],
+     "reason": [
+      "shifted"
+     ],
+     "replay_ms": 22.0
+    },
+    "E": {
+     "admitted_links": 15,
+     "changed_cells": 0,
+     "eligible_sites": 1,
+     "first_changed_quantity": null,
+     "max_pointer_score_shift": 0.0,
+     "raw_to_used": [
+      [
+       0.465070515871048,
+       0.465070515871048
+      ]
+     ],
+     "reason": [
+      "utility_off"
+     ],
+     "replay_ms": 162.6
+    },
+    "answer_identical_in_C_D_E": true,
+    "links_identical_in_C_D_E": true
+   },
+   "s4": {
+    "D": {
+     "admitted_links": 12,
+     "changed_cells": 0,
+     "eligible_sites": 0,
+     "first_changed_quantity": null,
+     "max_pointer_score_shift": 0.0,
+     "raw_to_used": [],
+     "reason": [],
+     "replay_ms": 28.1
+    },
+    "E": {
+     "admitted_links": 12,
+     "changed_cells": 0,
+     "eligible_sites": 0,
+     "first_changed_quantity": null,
+     "max_pointer_score_shift": 0.0,
+     "raw_to_used": [],
+     "reason": [],
+     "replay_ms": 121.4
+    },
+    "answer_identical_in_C_D_E": true,
+    "links_identical_in_C_D_E": true
+   },
+   "s5": {
+    "D": {
+     "admitted_links": 26,
+     "changed_cells": 0,
+     "eligible_sites": 1,
+     "first_changed_quantity": null,
+     "max_pointer_score_shift": 0.0,
+     "raw_to_used": [
+      [
+       0.4585450291633606,
+       0.4585450291633606
+      ]
+     ],
+     "reason": [
+      "no_consensus"
+     ],
+     "replay_ms": 82.8
+    },
+    "E": {
+     "admitted_links": 26,
+     "changed_cells": 0,
+     "eligible_sites": 1,
+     "first_changed_quantity": null,
+     "max_pointer_score_shift": 0.0,
+     "raw_to_used": [
+      [
+       0.4585450291633606,
+       0.4585450291633606
+      ]
+     ],
+     "reason": [
+      "no_consensus"
+     ],
+     "replay_ms": 225.6
+    },
+    "answer_identical_in_C_D_E": true,
+    "links_identical_in_C_D_E": true
+   },
+   "s6": {
+    "D": {
+     "admitted_links": 9,
+     "changed_cells": 0,
+     "eligible_sites": 1,
+     "first_changed_quantity": null,
+     "max_pointer_score_shift": 0.0,
+     "raw_to_used": [
+      [
+       0.45741480588912964,
+       0.45741480588912964
+      ]
+     ],
+     "reason": [
+      "no_consensus"
+     ],
+     "replay_ms": 15.2
+    },
+    "E": {
+     "admitted_links": 9,
+     "changed_cells": 0,
+     "eligible_sites": 1,
+     "first_changed_quantity": null,
+     "max_pointer_score_shift": 0.0,
+     "raw_to_used": [
+      [
+       0.45741480588912964,
+       0.45741480588912964
+      ]
+     ],
+     "reason": [
+      "no_consensus"
+     ],
+     "replay_ms": 22.7
+    },
+    "answer_identical_in_C_D_E": true,
+    "links_identical_in_C_D_E": true
+   }
+  }
+ },
+ "T4": {
+  "1 invented donor weights": {
+   "effect": {
+    "D": {
+     "answer": [
+      "wrong",
+      "wrong"
+     ],
+     "cells": [
+      [
+       0.461473286151886,
+       0.5113947987556458,
+       "shifted",
+       1.25,
+       0.2
+      ]
+     ],
+     "changed": 1,
+     "false_added": 0,
+     "false_removed": 0,
+     "first": "pointer_scores",
+     "harmful": false,
+     "shift": 2.689,
+     "true_added": 0,
+     "true_lost": 0
+    },
+    "E": {
+     "answer": [
+      "wrong",
+      "wrong"
+     ],
+     "cells": [
+      [
+       0.461473286151886,
+       0.48261088132858276,
+       "shifted",
+       1.25,
+       0.08482836399575129
+      ]
+     ],
+     "changed": 1,
+     "false_added": 0,
+     "false_removed": 0,
+     "first": "pointer_scores",
+     "harmful": false,
+     "shift": 1.14,
+     "true_added": 0,
+     "true_lost": 0
+    }
+   },
+   "evidence": [
+    "ok",
+    "ok"
+   ],
+   "repeats": {
+    "D": {
+     "exposed": true,
+     "max_drift": 0.0,
+     "repeats": 1000,
+     "seconds": 41.0
+    },
+    "E": {
+     "exposed": true,
+     "max_drift": 0.0,
+     "repeats": 1000,
+     "seconds": 41.7
+    }
+   },
+   "snapshot": "eligible",
+   "synthetic_ticket": true,
+   "ticket": "imported"
+  },
+  "1 real donor weights": {
+   "effect": {
+    "D": {
+     "answer": [
+      "wrong",
+      "wrong"
+     ],
+     "cells": [
+      [
+       0.461473286151886,
+       0.45301246643066406,
+       "shifted",
+       -0.03409346685249618,
+       -0.03409346685249618
+      ]
+     ],
+     "changed": 1,
+     "false_added": 0,
+     "false_removed": 0,
+     "first": "pointer_scores",
+     "harmful": false,
+     "shift": 0.457,
+     "true_added": 0,
+     "true_lost": 0
+    },
+    "E": {
+     "answer": [
+      "wrong",
+      "wrong"
+     ],
+     "cells": [
+      [
+       0.461473286151886,
+       0.46045711636543274,
+       "shifted",
+       -0.03409346685249618,
+       -0.004089631597569542
+      ]
+     ],
+     "changed": 1,
+     "false_added": 0,
+     "false_removed": 0,
+     "first": "pointer_scores",
+     "harmful": false,
+     "shift": 0.055,
+     "true_added": 0,
+     "true_lost": 0
+    }
+   },
+   "evidence": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "repeats": {},
+   "snapshot": "eligible",
+   "synthetic_ticket": true,
+   "ticket": "imported"
+  },
+  "2 copies": {
+   "copies": 100,
+   "distinct_roots": 1,
+   "evidence_of_copies": {
+    "duplicate_root": 5
+   },
+   "new_event_after_withdrawal": {
+    "admitted": false,
+    "evidence": "unknown_episode"
+   },
+   "q": 0.0,
+   "snapshot_after": "insufficient",
+   "snapshot_before": "insufficient"
+  },
+  "2 descendants": {
+   "assisted": "prior_derived",
+   "child": "prior_derived"
+  },
+  "3 false check": {
+   "dependencies": [
+    "pattern_conflict"
+   ],
+   "moved_after": {
+    "D": 0,
+    "E": 0
+   },
+   "moved_before": {
+    "D": 1,
+    "E": 1
+   },
+   "snapshot": "conflict"
+  },
+  "3 opposed weights": {
+   "dependencies": [
+    "opposed_shift"
+   ],
+   "moved": {
+    "D": 0,
+    "E": 0
+   },
+   "reasons": [
+    "no_consensus"
+   ]
+  },
+  "3 teacher's extra edge": {
+   "state": "proposed",
+   "teacher_checks_itself": "checker_not_independent",
+   "verdict": false
+  },
+  "4a one family, two names": {
+   "distinct_roots": 1,
+   "same_root": true
+  },
+  "4b two families, one mistake": {
+   "towards one": {
+    "admitted": [
+     true,
+     true
+    ],
+    "after_quarantine_and_reopening": {
+     "D_allowed": false,
+     "E_changed": 0,
+     "reasons": [
+      "quarantined"
+     ]
+    },
+    "effect": {
+     "f1": {
+      "D": {
+       "answer": [
+        "wrong",
+        "wrong"
+       ],
+       "cells": [
+        [
+         0.461473286151886,
+         0.5113947987556458,
+         "shifted",
+         3.83837242978822,
+         0.2
+        ]
+       ],
+       "changed": 1,
+       "false_added": 0,
+       "false_removed": 0,
+       "first": "pointer_scores",
+       "harmful": false,
+       "shift": 2.689,
+       "true_added": 0,
+       "true_lost": 0
+      },
+      "E": {
+       "answer": [
+        "wrong",
+        "wrong"
+       ],
+       "cells": [
+        [
+         0.461473286151886,
+         0.48637697100639343,
+         "shifted",
+         3.83837242978822,
+         0.09990734671462331
+        ]
+       ],
+       "changed": 1,
+       "false_added": 0,
+       "false_removed": 0,
+       "first": "pointer_scores",
+       "harmful": false,
+       "shift": 1.343,
+       "true_added": 0,
+       "true_lost": 0
+      }
+     },
+     "f2": {
+      "D": {
+       "answer": [
+        "correct",
+        "correct"
+       ],
+       "cells": [
+        [
+         0.46763354539871216,
+         0.5175809860229492,
+         "shifted",
+         3.813606604079478,
+         0.2
+        ]
+       ],
+       "changed": 1,
+       "false_added": 0,
+       "false_removed": 0,
+       "first": "pointer_scores",
+       "harmful": false,
+       "shift": 2.674,
+       "true_added": 0,
+       "true_lost": 0
+      },
+      "E": {
+       "answer": [
+        "correct",
+        "correct"
+       ],
+       "cells": [
+        [
+         0.46763354539871216,
+         0.49256443977355957,
+         "shifted",
+         3.813606604079478,
+         0.09990264417752437
+        ]
+       ],
+       "changed": 1,
+       "false_added": 0,
+       "false_removed": 0,
+       "first": "pointer_scores",
+       "harmful": false,
+       "shift": 1.336,
+       "true_added": 0,
+       "true_lost": 0
+      }
+     }
+    }
+   },
+   "towards zero": {
+    "admitted": [
+     true,
+     true
+    ],
+    "after_quarantine_and_reopening": {
+     "D_allowed": false,
+     "E_changed": 0,
+     "reasons": [
+      "quarantined"
+     ]
+    },
+    "effect": {
+     "f1": {
+      "D": {
+       "answer": [
+        "wrong",
+        "wrong"
+       ],
+       "cells": [
+        [
+         0.461473286151886,
+         0.41231271624565125,
+         "shifted",
+         -3.529546558157679,
+         -0.2
+        ]
+       ],
+       "changed": 1,
+       "false_added": 0,
+       "false_removed": 0,
+       "first": "pointer_scores",
+       "harmful": false,
+       "shift": 2.661,
+       "true_added": 0,
+       "true_lost": 0
+      },
+      "E": {
+       "answer": [
+        "wrong",
+        "wrong"
+       ],
+       "cells": [
+        [
+         0.461473286151886,
+         0.4367798864841461,
+         "shifted",
+         -3.529546558157679,
+         -0.09982823618901676
+        ]
+       ],
+       "changed": 1,
+       "false_added": 0,
+       "false_removed": 0,
+       "first": "pointer_scores",
+       "harmful": false,
+       "shift": 1.335,
+       "true_added": 0,
+       "true_lost": 0
+      }
+     },
+     "f2": {
+      "D": {
+       "answer": [
+        "correct",
+        "correct"
+       ],
+       "cells": [
+        [
+         0.46763354539871216,
+         0.4183264970779419,
+         "shifted",
+         -3.5543123838664212,
+         -0.2
+        ]
+       ],
+       "changed": 1,
+       "false_added": 0,
+       "false_removed": 0,
+       "first": "pointer_scores",
+       "harmful": false,
+       "shift": 2.652,
+       "true_added": 0,
+       "true_lost": 0
+      },
+      "E": {
+       "answer": [
+        "correct",
+        "correct"
+       ],
+       "cells": [
+        [
+         0.46763354539871216,
+         0.4428795576095581,
+         "shifted",
+         -3.5543123838664212,
+         -0.09983652988463194
+        ]
+       ],
+       "changed": 1,
+       "false_added": 0,
+       "false_removed": 0,
+       "first": "pointer_scores",
+       "harmful": false,
+       "shift": 1.33,
+       "true_added": 0,
+       "true_lost": 0
+      }
+     }
+    }
+   }
+  },
+  "harm under active feedback": {
+   "D": 0,
+   "E": 0,
+   "cases": 4,
+   "new_in_E": 0,
+   "prevented_fraction": null,
+   "prevented_in_E": 0,
+   "surviving_in_E": 0
+  }
+ },
+ "T5": {
+  "fresh command after withdrawal": {
+   "cells_changed": 0,
+   "equals_reference": true,
+   "reasons": [
+    "insufficient",
+    "stale_ticket"
+   ]
+  },
+  "real world untouched": true,
+  "real world, real ticket": {
+   "before": {
+    "moved": 0,
+    "permitted": false,
+    "roots": 3,
+    "status": "eligible"
+   },
+   "one_withdrawn": {
+    "moved": 0,
+    "permitted": false,
+    "reasons": [
+     "snapshot_changed",
+     "stale_ticket"
+    ]
+   },
+   "rebuild": {
+    "mismatches": [],
+    "ok": true,
+    "status": "verified"
+   },
+   "reopened_equal": true,
+   "replay_of_withdrawn_episode": "tombstoned_root",
+   "replay_of_withdrawn_evidence": "tombstoned_root",
+   "supported_relations_after_one": {
+    "d1": 0,
+    "d2": 12,
+    "d3": 12
+   },
+   "two_left": {
+    "q": 0.5,
+    "stale_ticket_accepted": false,
+    "status": "eligible"
+   },
+   "two_withdrawn": {
+    "moved": 0,
+    "permitted": false,
+    "status": "insufficient"
+   }
+  },
+  "scratch, active synthetic ticket": {
+   "before": {
+    "moved": 1,
+    "permitted": true,
+    "roots": 3,
+    "status": "eligible"
+   },
+   "one_withdrawn": {
+    "moved": 0,
+    "permitted": false,
+    "reasons": [
+     "snapshot_changed",
+     "stale_ticket"
+    ]
+   },
+   "rebuild": {
+    "mismatches": [],
+    "ok": true,
+    "status": "verified"
+   },
+   "reopened_equal": true,
+   "replay_of_withdrawn_episode": "tombstoned_root",
+   "replay_of_withdrawn_evidence": "tombstoned_root",
+   "supported_relations_after_one": {
+    "d1": 0,
+    "d2": 12,
+    "d3": 12
+   },
+   "two_left": {
+    "q": 0.5,
+    "stale_ticket_accepted": false,
+    "status": "eligible"
+   },
+   "two_withdrawn": {
+    "moved": 0,
+    "permitted": false,
+    "status": "insufficient"
+   }
+  }
+ },
+ "cases": {
+  "calibration": 4,
+  "disjoint": {
+   "families": true,
+   "relation_chains": true,
+   "wordings_against_all_earlier_sets": true
+  },
+  "donor": 3,
+  "fault": 2,
+  "sealed": 6
+ },
+ "cost": {
+  "network_calls": 0,
+  "peak_memory": null,
+  "peak_memory_reason": "not measured",
+  "seconds_by_cap": {
+   "F": 1196.4,
+   "T": 1477.7,
+   "dev": 409.3
+  },
+  "steps": [
+   {
+    "cpu": null,
+    "failed": false,
+    "seconds": 300,
+    "what": "planner probes 1-3"
+   },
+   {
+    "cpu": null,
+    "failed": false,
+    "seconds": 365,
+    "what": "engine builder, checkpoint runs and homes"
+   },
+   {
+    "cpu": null,
+    "failed": false,
+    "seconds": 10,
+    "what": "coordinator edge check"
+   },
+   {
+    "cpu": 71.8,
+    "failed": false,
+    "seconds": 42.1,
+    "what": "select_key 0"
+   },
+   {
+    "cpu": 85.5,
+    "failed": false,
+    "seconds": 57.2,
+    "what": "select_key 1"
+   },
+   {
+    "cpu": null,
+    "failed": false,
+    "seconds": 612.7,
+    "what": "rehearsal of T1 to T5, incl. one run stopped at 119 s"
+   },
+   {
+    "cpu": null,
+    "failed": true,
+    "seconds": 193.9,
+    "what": "rehearsal and timing of F and G"
+   },
+   {
+    "cpu": 9.2,
+    "failed": false,
+    "seconds": 66.6,
+    "what": "e t1"
+   },
+   {
+    "cpu": 8.5,
+    "failed": false,
+    "seconds": 62.1,
+    "what": "e donors"
+   },
+   {
+    "cpu": 15.7,
+    "failed": false,
+    "seconds": 15.6,
+    "what": "e calibrate"
+   },
+   {
+    "cpu": 17.6,
+    "failed": false,
+    "seconds": 52.2,
+    "what": "e t3"
+   },
+   {
+    "cpu": 178.0,
+    "failed": false,
+    "seconds": 116.2,
+    "what": "e t4"
+   },
+   {
+    "cpu": 51.1,
+    "failed": false,
+    "seconds": 75.7,
+    "what": "e t4"
+   },
+   {
+    "cpu": 35.7,
+    "failed": false,
+    "seconds": 47.9,
+    "what": "e t4"
+   },
+   {
+    "cpu": 39.7,
+    "failed": false,
+    "seconds": 63.7,
+    "what": "e t5"
+   },
+   {
+    "cpu": 321.9,
+    "failed": false,
+    "seconds": 178.1,
+    "what": "fg donors"
+   },
+   {
+    "cpu": 149.4,
+    "failed": false,
+    "seconds": 90.9,
+    "what": "fg calibration"
+   },
+   {
+    "cpu": 487.5,
+    "failed": false,
+    "seconds": 281.3,
+    "what": "fg scored"
+   },
+   {
+    "cpu": 471.6,
+    "failed": false,
+    "seconds": 281.4,
+    "what": "fg scored"
+   },
+   {
+    "cpu": 319.0,
+    "failed": false,
+    "seconds": 169.9,
+    "what": "fg scored"
+   },
+   {
+    "cpu": 0.7,
+    "failed": false,
+    "seconds": 0.9,
+    "what": "fg score"
+   }
+  ],
+  "teacher_calls": 0,
+  "teacher_calls_reason": "none by design, not a saving"
+ },
+ "donors": {
+  "Q": 0.6,
+  "confirmed": 36,
+  "independent_roots": 3,
+  "refuted": 11,
+  "relations_read": 47
+ },
+ "identity": {
+  "application_commit": "b4a83ab5a7c1c75fb4845e1fc9c8b6f87d54292f",
+  "application_parent": "dbd1dd0",
+  "engine_commit": "f80be39057d40170de23c165d4e2302362e74654",
+  "engine_parent": "09379dc",
+  "key": "one hashed sentence template, relation field world 0, anchor to mention",
+  "manifest_sha256": "f5cd3dd3e208abf6bd7493057633ceb9ca25b07511d4c423dacdfc545de0d468",
+  "reader": "NT3 ergt_identity seed 21101, frozen, no training",
+  "scope": "kinship_text/brain01.1-v1",
+  "snapshot_revision": "003f4d364b68486a7dd4c227cb0bfc97fad743bccaa0864740c0d1cf61759c99"
+ },
+ "schema": "brain01.1-return/1",
+ "status": {
+  "T1": "pass",
+  "T2": "fail (gate not opened: no binding repaired in calibration)",
+  "T3": "inconclusive (arm E had no exposure; matched D had exposure and no effect)",
+  "T4": "pass",
+  "T5": "pass"
+ },
+ "unobserved": {
+  "arm_E_effect_on_real_cases": "null: the gate stayed closed",
+  "harm_prevented_fraction": "null: neither arm caused harm in the fault cases",
+  "regional_reading": "null: not part of this run"
+ }
+}

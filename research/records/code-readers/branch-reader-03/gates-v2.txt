@@ -1,0 +1,6 @@
+Generator version 2 (gen_branch3.v2.txt), quick gate run: registered panels, first 1200 training rows. Transcribed from the console.
+gap gate FAILED, limit 65, balanced accuracy none against octet:
+ gap_if       fitted on train {near 58.6, inter 59.6, extra 55.2, train 57.6}  fitted on the panel itself {near 62.9, inter 62.2, extra 66.4, train 57.6}
+ gap_cond_end fitted on train {near 59.4, inter 59.4, extra 60.4, train 57.9}  fitted on the panel itself {near 62.5, inter 61.5, extra 69.8, train 57.9}
+branch-cue gate passed, 50.0 everywhere. G1 passed. G3, G4 not run on this version.
+Fix in version 3: each none row copies the gap of an octet row of its own group and condition form.

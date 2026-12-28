@@ -10,7 +10,16 @@ English is the working language of this repository: write issues, pull requests,
 
 ## Work independently, from anywhere
 
-NovoXpertAGI is built so that contributors in any country or time zone can own one part without waiting for anyone else. Pick a `ready` task on the [task board](docs/TASKS.md), which shows what is done and what is open, or a lane in the [collaboration guide](docs/COLLABORATION.md). Change it through its contract and run its own tests offline.
+NovoXpertAGI is built so that contributors in any country or time zone can own one part without waiting for anyone else. Choose a `ready` task on the [task board](docs/TASKS.md), which shows what is done and what is open, or a lane in the [collaboration guide](docs/COLLABORATION.md). Change it through its contract and run its own tests offline.
+
+### How work is assigned and accepted
+
+1. **Ask first.** Open an issue that names the task ID. For an idea that is not on the board, describe it in an issue.
+2. **The project owner assigns the issue.** Development follows the project plan, so please start after the assignment. A pull request without an assigned issue may be closed or turned into a proposal.
+3. **Work in your own fork** and send a pull request that names the issue. You need no special access. Members with write access may use a topic branch here instead.
+4. **Only the project owner merges into `main`.** GitHub enforces this. An approval by another member is a welcome review and does not merge anything.
+
+Bug reports, reviews, replications and questions need no assignment.
 
 ## Reproduce a decision in minutes
 
@@ -32,7 +41,7 @@ Then run `python -B scripts/orchestration_demo.py --trace`. Explain why `042` ch
 
 ## Submit work others can check
 
-1. Start an issue for a question or proposal. Describe the context, expected outcome, observation, uncertainty and an example that could disprove your claim. Mark simulated results clearly.
+1. Start an issue for a task, question or proposal, and wait for the assignment before you develop. Describe the context, expected outcome, observation, uncertainty and an example that could disprove your claim. Mark simulated results clearly.
 2. For code changes, branch from a clean copy. Keep the change focused and add a test. Parallel contributors can use [the worktree guide](docs/worktrees.md).
 3. From the project root, run the applicable checks. Include the commands, software versions, results and checks you skipped.
 

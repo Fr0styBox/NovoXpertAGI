@@ -1,0 +1,135 @@
+{
+ "reading": {
+  "donor/seen": {
+   "exact": 23,
+   "false": 1,
+   "found": 168,
+   "gold": 168,
+   "no_reading": 0,
+   "stories": 24
+  },
+  "legacy/partly_unseen": {
+   "exact": 7,
+   "false": 2,
+   "found": 61,
+   "gold": 62,
+   "no_reading": 0,
+   "stories": 9
+  },
+  "legacy/seen": {
+   "exact": 32,
+   "false": 1,
+   "found": 207,
+   "gold": 208,
+   "no_reading": 0,
+   "stories": 34
+  }
+ },
+ "verdicts": {
+  "as_read": {
+   "graph_against_plain_table": {
+    "decisions_that_differ": 0
+   },
+   "irrelevant_rule": {
+    "gained_on_need": 0,
+    "lost": 0
+   },
+   "persistence": {
+    "episodes": 5,
+    "verdict": "exact",
+    "wrong_scope_changes": 0
+   },
+   "question": {
+    "decisions": 47,
+    "first_question_right": 3,
+    "graph": 21,
+    "p": 0.5966148958541453,
+    "random_expected": 20.1,
+    "rival": "journal",
+    "rival_hits": 25,
+    "rules": 4,
+    "verdict": "no difference shown"
+   },
+   "transfer": {
+    "all_decisions": 0,
+    "gained": 0,
+    "lost": 0,
+    "n": 0,
+    "new_wrong": 0,
+    "rules_at_or_above": 0,
+    "share": 0,
+    "verdict": "not applicable: no fresh stories here"
+   }
+  },
+  "gold_checked": {
+   "graph_against_plain_table": {
+    "decisions_that_differ": 0
+   },
+   "irrelevant_rule": {
+    "gained_on_need": 0,
+    "lost": 0
+   },
+   "persistence": {
+    "episodes": 5,
+    "verdict": "exact",
+    "wrong_scope_changes": 0
+   },
+   "question": {
+    "decisions": 46,
+    "first_question_right": 3,
+    "graph": 21,
+    "p": 0.5966148958541453,
+    "random_expected": 20.1,
+    "rival": "journal",
+    "rival_hits": 25,
+    "rules": 4,
+    "verdict": "no difference shown"
+   },
+   "transfer": {
+    "all_decisions": 0,
+    "gained": 0,
+    "lost": 0,
+    "n": 0,
+    "new_wrong": 0,
+    "rules_at_or_above": 0,
+    "share": 0,
+    "verdict": "not applicable: no fresh stories here"
+   }
+  },
+  "gold_graph": {
+   "graph_against_plain_table": {
+    "decisions_that_differ": 0
+   },
+   "irrelevant_rule": {
+    "gained_on_need": 0,
+    "lost": 0
+   },
+   "persistence": {
+    "episodes": 5,
+    "verdict": "exact",
+    "wrong_scope_changes": 0
+   },
+   "question": {
+    "decisions": 47,
+    "first_question_right": 3,
+    "graph": 21,
+    "p": 0.48685024166479707,
+    "random_expected": 20.4,
+    "rival": "journal",
+    "rival_hits": 26,
+    "rules": 4,
+    "verdict": "no difference shown"
+   },
+   "transfer": {
+    "all_decisions": 0,
+    "gained": 0,
+    "lost": 0,
+    "n": 0,
+    "new_wrong": 0,
+    "rules_at_or_above": 0,
+    "share": 0,
+    "verdict": "not applicable: no fresh stories here"
+   }
+  }
+ }
+}

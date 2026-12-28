@@ -1,0 +1,25 @@
+{"what": "rehearsal: panel of two episodes", "seconds": 32.5, "cpu": 30.8, "failed": false}
+{"what": "rehearsal: read 34 stories", "seconds": 32.0, "cpu": 23.7, "failed": false}
+{"what": "risk history", "seconds": 0.0, "cpu": 0.0, "failed": true}
+{"what": "rehearsal: panel of two episodes", "seconds": 24.6, "cpu": 24.3, "failed": true}
+{"what": "risk history", "seconds": 6.2, "cpu": 4.5, "failed": false}
+{"what": "rehearsal: panel of eight episodes", "seconds": 24.2, "cpu": 23.5, "failed": false}
+{"what": "rehearsal: read 34 stories", "seconds": 34.6, "cpu": 53.1, "failed": false}
+{"what": "rehearsal: plans", "seconds": 1.6, "cpu": 1.5, "failed": true}
+{"what": "rehearsal: plans", "seconds": 11.9, "cpu": 11.7, "failed": false}
+{"what": "rehearsal: panel of eight episodes", "seconds": 34.0, "cpu": 31.5, "failed": false}
+{"what": "rehearsal: panel of eight episodes", "seconds": 0.0, "cpu": 0.0, "failed": true}
+{"what": "rehearsal: panel of eight episodes", "seconds": 23.4, "cpu": 20.9, "failed": true}
+{"what": "rehearsal: panel of eight episodes", "seconds": 44.6, "cpu": 43.0, "failed": false}
+{"what": "rehearsal: read 34 stories", "seconds": 43.3, "cpu": 59.8, "failed": false}
+{"what": "rehearsal: plans", "seconds": 27.9, "cpu": 26.5, "failed": false}
+{"what": "rehearsal: store and transfer", "seconds": 85.5, "cpu": 0.5, "failed": false}
+{"what": "rehearsal: score", "seconds": 6.7, "cpu": 6.2, "failed": false}
+{"what": "make the panel", "seconds": 118.1, "cpu": 112.4, "failed": false}
+{"what": "read", "seconds": 36.9, "cpu": 52.3, "failed": false}
+{"what": "plans", "seconds": 27.1, "cpu": 25.8, "failed": false}
+{"what": "store, restart and transfer", "seconds": 63.5, "cpu": 0.4, "failed": false}
+{"what": "score", "seconds": 7.2, "cpu": 6.3, "failed": false}
+{"what": "exploratory diagnostics", "seconds": 0.6, "cpu": 0.5, "failed": false}
+{"what": "exploratory: no overwriting", "seconds": 0.2, "cpu": 0.2, "failed": false}
+{"what": "after the result: copied receipt, withdrawn original", "seconds": 4.5, "cpu": 1.4, "failed": false}

@@ -61,8 +61,8 @@ Base: `9405084`. The work happened on a separate local review branch. Nothing wa
 
 | Topic | Decision |
 |---|---|
-| ERGT | Owner decision, option A. ERGT stays private and outside this repository. The repository holds the [ReaderPort contract](specifications/reader-port.md) and an adapter that finds a local install through `NOVOX_ERGT_HOME`. A missing reader gives a precise status. A fixture reader is never labelled as V3 real. |
-| Reader scope | Existing private readers read A3 and NT3 kinship text only. For code tasks the real reader is reported as unavailable. |
+| ERGT | Owner decision of 23 December 2026, option A: ERGT stays private and outside this repository. **Changed on 28 December 2026:** the engine is public in its own [repository](https://github.com/jalaljafari2009/ERGT) under MIT. It still stays outside this one. The repository holds the [ReaderPort contract](specifications/reader-port.md) and an adapter that finds a local install through `NOVOX_ERGT_HOME`. A missing reader gives a precise status. A fixture reader is never labelled as V3 real. |
+| Reader scope | Existing ERGT readers read A3 and NT3 kinship text only. For code tasks the real reader is reported as unavailable. |
 | M0 planner and dispatcher | Retained unchanged. The V3 service calls `decide()` and `dispatch()`. The fixed planner remains the comparator. |
 | M1 journal | Retained as the record of execution attempts. A separate world journal sidecar holds V3 records. Import is read-only on the M1 file and checkpointed. |
 | M2 projection, M3 preview | Retained unchanged. The V3 rehearsal adds the receipt case beside the M3 fixture. |
@@ -103,7 +103,9 @@ Until this date the repository tracked what was built from design 3.0 but did no
 
 ### What was left out of the public edition
 
-ERGT is private by owner decision. The source design cites private experiments, records and a manuscript, mainly in sections 2, 9, 10, 12 and 17. Their numbers, results and file names are omitted. The public edition keeps the design rule each one led to and says that the evidence cannot be reproduced from this repository. Proposed budgets, sample sizes and advancement margins are kept, because they are plans and not results.
+ERGT was private by owner decision when this edition was made, and until 28 December 2026. The source design cites private experiments, records and a manuscript, mainly in sections 2, 9, 10, 12 and 17. Their numbers, results and file names are omitted. The public edition keeps the design rule each one led to and says that the evidence cannot be reproduced from this repository. Proposed budgets, sample sizes and advancement margins are kept, because they are plans and not results.
+
+The ERGT engine is now developed in the public [ERGT repository](https://github.com/jalaljafari2009/ERGT). Checkpoints and CLUTRR-derived data (CC BY-NC 4.0) are not included there. The manuscript of the ERGT article is not part of this repository or of that one. The omissions above were not filled in afterwards.
 
 ### What was deliberately left unchanged
 

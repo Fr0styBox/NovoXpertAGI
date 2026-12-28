@@ -2,13 +2,14 @@
 
 [Project](README.md) · [Contribute](CONTRIBUTING.md)
 
-**Proposed rules for the founding phase.** People with write access can merge changes to this repository. That ability gives them no authority over a person's graph, the criteria a community uses to trust evidence, or an independent release. No elected council or global voting system is assumed.
+**Proposed rules for the founding phase.** The project owner assigns development tasks from the plan and is the only person who can merge into `main`. Members with write access can push topic branches and review. The ability to merge gives no authority over a person's graph, the criteria a community uses to trust evidence, or an independent release. No elected council or global voting system is assumed.
 
 ## Who decides what?
 
 | Decision | Proposed process |
 |---|---|
 | Accept an action or a skill on a device | The owner sets permissions, chooses sources and may refuse an update. Popularity cannot grant permission. |
+| Start development work | The project owner assigns an issue that names a task from the [task board](docs/TASKS.md). Ideas outside the plan begin as a proposal. |
 | Change code or a research result | Publish a focused change and its tests. Seek review from someone other than the author. Keep negative findings available. |
 | Change an exchange format, access default or governance rule | Publish a proposal with alternatives, migration steps, privacy implications and a way to opt out. Seek two independent reviews from different groups. |
 | Release a seed, a reader or a trust default | Publish the source manifest, build recipe, evaluation summary and rollback reference. Make the defaults replaceable. Each owner chooses whether to install it. |
@@ -33,4 +34,4 @@ A publisher's signature would identify a source. It would grant no tool privileg
 
 [Design 3.0](docs/DESIGN_3.md) proposes an exit test. With founder services disconnected, two users install from an independent copy, exchange a lesson and process a withdrawal. An unaffiliated maintainer then builds a compatible successor from permitted materials and migrates an existing private journal.
 
-This test has not been run, and one dependency is open today. ERGT, the reader in the design, is private by the owner's decision. The [reader contract](docs/specifications/reader-port.md) lets anyone supply another reader without that code. Until a reader and a seed can be rebuilt by someone else, the project should not claim founder independence.
+This test has not been run. ERGT, the reader in the design, was private by the owner's decision until December 2026. Its engine is now developed in the open in the [ERGT repository](https://github.com/jalaljafari2009/ERGT) under MIT, so anyone can study, change or replace it. One dependency stays open: trained checkpoints and the CLUTRR-derived data (CC BY-NC 4.0) are not included, and no reader for code exists. The [reader contract](docs/specifications/reader-port.md) still lets anyone supply another reader. Until a reader and a seed can be rebuilt by someone else, the project should not claim founder independence.

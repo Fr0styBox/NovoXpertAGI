@@ -1,0 +1,4 @@
+Generator version 4 (gen_branch3.v4.txt), quick gate run: registered panels, first 1200 training rows. Transcribed from the console.
+Tried after v3 passed every gate but a lookup on the condition-to-update gap gave the branch at 72.9 on extra and 31.2 on inter.
+v4 draws longer path fillers in shape X than in Y. It did not help: gap_cond_end -> branch {near 64.1, inter 21.9, extra 69.8, train 74.6}.
+All registered gates passed on v4 (quick run, G3 and G4 not run). Replaced by version 5: fillers of 3 to 8 tokens, one or two fillers in closed bodies.

@@ -1,0 +1,61 @@
+2026-12-24 19:55:28Z start E-23401: 19.0 min spent, 16.8 needed
+2026-12-24 19:55:28Z 19:55:28Z start E-23401
+2026-12-24 19:57:52Z 19:57:52Z step 50 main 1.091 x 0.733 y 1.086 geometry 0.162 total 2.017 acc 0.352 138s
+2026-12-24 20:00:00Z 20:00:00Z step 100 main 1.065 x 0.629 y 1.064 geometry 0.042 total 1.916 acc 0.333 267s
+2026-12-24 20:03:09Z 20:03:09Z step 150 main 1.063 x 0.170 y 1.072 geometry 0.033 total 1.687 acc 0.370 455s
+2026-12-24 20:05:21Z 20:05:21Z step 200 main 1.055 x 0.044 y 1.040 geometry 0.017 total 1.598 acc 0.362 588s
+2026-12-24 20:05:40Z start E-23401: 29.6 min spent, 12.6 needed
+2026-12-24 20:05:40Z 20:05:40Z start E-23401
+2026-12-24 20:05:58Z 20:05:58Z resumed at step 200
+2026-12-24 20:07:49Z 20:07:49Z step 250 main 1.031 x 0.035 y 1.033 geometry 0.014 total 1.567 acc 0.383 699s
+2026-12-24 20:09:35Z 20:09:35Z step 300 main 1.015 x 0.024 y 1.018 geometry 0.013 total 1.538 acc 0.343 805s
+2026-12-24 20:11:50Z 20:11:50Z step 350 main 0.999 x 0.019 y 1.008 geometry 0.010 total 1.513 acc 0.380 940s
+2026-12-24 20:14:11Z 20:14:11Z step 400 main 1.005 x 0.016 y 1.008 geometry 0.011 total 1.518 acc 0.390 1081s
+2026-12-24 20:16:03Z 20:16:03Z step 450 main 0.902 x 0.014 y 0.943 geometry 0.009 total 1.382 acc 0.500 1193s
+2026-12-24 20:17:50Z 20:17:50Z step 500 main 1.021 x 0.019 y 1.019 geometry 0.018 total 1.542 acc 0.400 1300s
+2026-12-24 20:19:57Z 20:19:57Z step 550 main 0.991 x 0.010 y 0.994 geometry 0.010 total 1.494 acc 0.417 1427s
+2026-12-24 20:21:47Z 20:21:47Z step 600 main 0.905 x 0.010 y 0.944 geometry 0.015 total 1.383 acc 0.482 1537s
+2026-12-24 20:23:55Z 20:23:55Z step 650 main 0.881 x 0.008 y 0.936 geometry 0.044 total 1.358 acc 0.450 1665s
+2026-12-24 20:26:08Z 20:26:08Z step 700 main 0.863 x 0.017 y 0.922 geometry 0.012 total 1.334 acc 0.522 1798s
+2026-12-24 20:29:40Z 20:29:40Z done E-23401 completed steps 700 this call 1440s eval 212s
+2026-12-24 20:29:40Z end E-23401: completed, 53.6 min spent in total
+2026-12-24 20:29:40Z E-23401 accuracy {'near': 51.6, 'inter': 50.5, 'extra': 46.9}
+2026-12-24 20:29:40Z start E-sup-23401: 53.6 min spent, 33.5 needed
+2026-12-24 20:29:40Z 20:29:40Z start E-sup-23401
+2026-12-24 20:31:28Z 20:31:28Z step 50 main 1.093 x 0.727 y 1.092 geometry 0.174 pointing 2.890 total 3.465 acc 0.365 107s
+2026-12-24 20:33:11Z 20:33:11Z step 100 main 1.066 x 0.675 y 1.077 geometry 0.017 pointing 2.080 total 2.984 acc 0.357 210s
+2026-12-24 20:35:09Z 20:35:09Z step 150 main 1.061 x 0.567 y 1.078 geometry 0.015 pointing 1.964 total 2.867 acc 0.362 328s
+2026-12-24 20:37:34Z 20:37:34Z step 200 main 1.064 x 0.161 y 1.102 geometry 0.022 pointing 1.931 total 2.664 acc 0.372 473s
+2026-12-24 20:39:59Z 20:39:59Z step 250 main 1.060 x 0.036 y 1.077 geometry 0.039 pointing 1.809 total 2.525 acc 0.375 618s
+2026-12-24 20:42:34Z 20:42:34Z step 300 main 1.058 x 0.021 y 1.068 geometry 0.023 pointing 1.741 total 2.475 acc 0.383 773s
+2026-12-24 20:44:20Z 20:44:20Z step 350 main 1.056 x 0.017 y 1.062 geometry 0.019 pointing 1.753 total 2.474 acc 0.403 879s
+2026-12-24 20:46:16Z 20:46:16Z step 400 main 1.054 x 0.011 y 1.060 geometry 0.039 pointing 1.745 total 2.466 acc 0.398 994s
+2026-12-24 20:48:06Z 20:48:06Z step 450 main 1.049 x 0.011 y 1.053 geometry 0.023 pointing 1.700 total 2.433 acc 0.415 1105s
+2026-12-24 20:49:48Z 20:49:48Z step 500 main 1.046 x 0.017 y 1.047 geometry 0.016 pointing 1.732 total 2.445 acc 0.375 1207s
+2026-12-24 20:52:18Z 20:52:18Z step 550 main 1.036 x 0.016 y 1.061 geometry 0.018 pointing 1.659 total 2.406 acc 0.388 1357s
+2026-12-24 20:54:42Z 20:54:42Z step 600 main 1.005 x 0.026 y 1.055 geometry 0.039 pointing 1.654 total 2.377 acc 0.440 1501s
+2026-12-24 20:56:25Z 20:56:25Z step 650 main 0.982 x 0.018 y 1.042 geometry 0.032 pointing 1.641 total 2.335 acc 0.443 1604s
+2026-12-24 20:58:02Z 20:58:02Z step 700 main 0.987 x 0.040 y 1.035 geometry 0.042 pointing 1.704 total 2.381 acc 0.425 1701s
+2026-12-24 21:00:34Z 21:00:34Z done E-sup-23401 completed steps 700 this call 1854s eval 152s
+2026-12-24 21:00:34Z end E-sup-23401: completed, 84.6 min spent in total
+2026-12-24 21:00:34Z STOP: E near below 90: not trainable at this budget
+2026-12-24 21:00:35Z {
+ "rules": [
+  "E near below 90 after 700 steps: not trainable at this budget"
+ ],
+ "stop_section_4": [
+  "E invalid again"
+ ],
+ "provisional": "one seed per arm, every outcome is provisional",
+ "valid": false,
+ "diagnostic_E_sup": {
+  "near": 41.4,
+  "inter": 37.0,
+  "extra": 34.9,
+  "near_d3": 43.8,
+  "reading": "not learned even with pointing supervision at this budget"
+ },
+ "final": "not trainable at this budget"
+}
+
+2026-12-24 21:00:35Z ALL DONE

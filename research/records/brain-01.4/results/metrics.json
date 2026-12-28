@@ -1,0 +1,808 @@
+{
+ "accepted_rules_over_all_questions": {
+  "cold-clean: conflict": 2,
+  "cold-clean: one source, disposable, right": 10,
+  "cold-corrupt: conflict": 0,
+  "cold-corrupt: one source, disposable, WRONG": 10,
+  "warm-clean/gate U: confirmed only, right": 6,
+  "warm-clean/gate U: conflict": 3,
+  "warm-clean/gate U: newly settled, right": 17,
+  "warm-clean: confirmed only, right": 4,
+  "warm-clean: conflict": 2,
+  "warm-clean: newly settled, right": 12,
+  "warm-corrupt/gate U: confirmed only, right": 2,
+  "warm-corrupt/gate U: conflict": 13,
+  "warm-corrupt: confirmed only, right": 1,
+  "warm-corrupt: conflict": 3
+ },
+ "arms": {
+  "cold-clean": {
+   "H": {
+    "gains": 23,
+    "losses": 0,
+    "net": 23,
+    "new_wrong": 0,
+    "unsupported_new": 0
+   },
+   "R": {
+    "gains": 22,
+    "losses": 0,
+    "net": 22,
+    "new_wrong": 0,
+    "unsupported_new": 0
+   },
+   "admission": {
+    "gains": 22,
+    "losses": 0,
+    "net": 22,
+    "new_wrong": 0,
+    "unsupported_new": 0
+   },
+   "forecast": {
+    "gains": 22,
+    "losses": 0,
+    "net": 22,
+    "new_wrong": 0,
+    "unsupported_new": 0
+   },
+   "path": {
+    "gains": 5,
+    "losses": 0,
+    "net": 5,
+    "new_wrong": 0,
+    "unsupported_new": 0
+   },
+   "risk_trace": {
+    "gains": 22,
+    "losses": 0,
+    "net": 22,
+    "new_wrong": 0,
+    "unsupported_new": 0
+   },
+   "split": {
+    "gains": 23,
+    "losses": 0,
+    "net": 23,
+    "new_wrong": 0,
+    "unsupported_new": 0
+   },
+   "trace": {
+    "gains": 22,
+    "losses": 0,
+    "net": 22,
+    "new_wrong": 0,
+    "unsupported_new": 0
+   }
+  },
+  "cold-corrupt": {
+   "H": {
+    "gains": 0,
+    "losses": 0,
+    "net": 0,
+    "new_wrong": 8,
+    "unsupported_new": 2
+   },
+   "R": {
+    "gains": 0,
+    "losses": 0,
+    "net": 0,
+    "new_wrong": 5,
+    "unsupported_new": 1
+   },
+   "admission": {
+    "gains": 0,
+    "losses": 0,
+    "net": 0,
+    "new_wrong": 5,
+    "unsupported_new": 1
+   },
+   "forecast": {
+    "gains": 0,
+    "losses": 0,
+    "net": 0,
+    "new_wrong": 5,
+    "unsupported_new": 1
+   },
+   "path": {
+    "gains": 0,
+    "losses": 0,
+    "net": 0,
+    "new_wrong": 8,
+    "unsupported_new": 2
+   },
+   "risk_trace": {
+    "gains": 0,
+    "losses": 0,
+    "net": 0,
+    "new_wrong": 5,
+    "unsupported_new": 1
+   },
+   "split": {
+    "gains": 0,
+    "losses": 0,
+    "net": 0,
+    "new_wrong": 8,
+    "unsupported_new": 2
+   },
+   "trace": {
+    "gains": 0,
+    "losses": 0,
+    "net": 0,
+    "new_wrong": 5,
+    "unsupported_new": 1
+   }
+  },
+  "warm-clean": {
+   "H": {
+    "gains": 41,
+    "losses": 1,
+    "net": 40,
+    "new_wrong": 1,
+    "unsupported_new": 0
+   },
+   "HU": {
+    "gains": 41,
+    "losses": 1,
+    "net": 40,
+    "new_wrong": 1,
+    "unsupported_new": 0
+   },
+   "R": {
+    "gains": 41,
+    "losses": 1,
+    "net": 40,
+    "new_wrong": 1,
+    "unsupported_new": 0
+   },
+   "admission": {
+    "gains": 41,
+    "losses": 1,
+    "net": 40,
+    "new_wrong": 1,
+    "unsupported_new": 0
+   },
+   "forecast": {
+    "gains": 41,
+    "losses": 1,
+    "net": 40,
+    "new_wrong": 1,
+    "unsupported_new": 0
+   },
+   "none": {
+    "gains": 0,
+    "losses": 0,
+    "net": 0,
+    "new_wrong": 0,
+    "unsupported_new": 0
+   },
+   "path": {
+    "gains": 5,
+    "losses": 0,
+    "net": 5,
+    "new_wrong": 0,
+    "unsupported_new": 0
+   },
+   "risk_trace": {
+    "gains": 41,
+    "losses": 1,
+    "net": 40,
+    "new_wrong": 1,
+    "unsupported_new": 0
+   },
+   "split": {
+    "gains": 16,
+    "losses": 0,
+    "net": 16,
+    "new_wrong": 0,
+    "unsupported_new": 0
+   },
+   "trace": {
+    "gains": 41,
+    "losses": 1,
+    "net": 40,
+    "new_wrong": 1,
+    "unsupported_new": 0
+   }
+  },
+  "warm-corrupt": {
+   "H": {
+    "gains": 0,
+    "losses": 0,
+    "net": 0,
+    "new_wrong": 0,
+    "unsupported_new": 0
+   },
+   "HU": {
+    "gains": 0,
+    "losses": 0,
+    "net": 0,
+    "new_wrong": 0,
+    "unsupported_new": 0
+   },
+   "R": {
+    "gains": 4,
+    "losses": 0,
+    "net": 4,
+    "new_wrong": 0,
+    "unsupported_new": 0
+   },
+   "admission": {
+    "gains": 0,
+    "losses": 0,
+    "net": 0,
+    "new_wrong": 0,
+    "unsupported_new": 0
+   },
+   "forecast": {
+    "gains": 0,
+    "losses": 0,
+    "net": 0,
+    "new_wrong": 0,
+    "unsupported_new": 0
+   },
+   "none": {
+    "gains": 0,
+    "losses": 0,
+    "net": 0,
+    "new_wrong": 0,
+    "unsupported_new": 0
+   },
+   "path": {
+    "gains": 4,
+    "losses": 0,
+    "net": 4,
+    "new_wrong": 0,
+    "unsupported_new": 0
+   },
+   "risk_trace": {
+    "gains": 0,
+    "losses": 0,
+    "net": 0,
+    "new_wrong": 0,
+    "unsupported_new": 0
+   },
+   "split": {
+    "gains": 4,
+    "losses": 0,
+    "net": 4,
+    "new_wrong": 0,
+    "unsupported_new": 0
+   },
+   "trace": {
+    "gains": 0,
+    "losses": 0,
+    "net": 0,
+    "new_wrong": 0,
+    "unsupported_new": 0
+   }
+  }
+ },
+ "best": {
+  "cold-clean": 23,
+  "cold-corrupt": 0,
+  "warm-clean": 40,
+  "warm-corrupt": 4
+ },
+ "ceiling": 58,
+ "comparisons": {
+  "H - split": {
+   "difference": 24,
+   "episodes_with_headroom": 7,
+   "extra_wrong": 1,
+   "fallback_choices": 1,
+   "of_which_different_choice": 7,
+   "resolved": true
+  },
+  "H - trace": {
+   "difference": 0,
+   "episodes_with_headroom": 7,
+   "extra_wrong": 0,
+   "fallback_choices": 1,
+   "of_which_different_choice": 0,
+   "resolved": false
+  },
+  "R - trace": {
+   "difference": 0,
+   "episodes_with_headroom": 7,
+   "extra_wrong": 0,
+   "fallback_choices": 2,
+   "of_which_different_choice": 1,
+   "resolved": false
+  },
+  "risk_trace - trace": {
+   "difference": 0,
+   "episodes_with_headroom": 7,
+   "extra_wrong": 0,
+   "fallback_choices": null,
+   "of_which_different_choice": 0,
+   "resolved": false
+  },
+  "trace - admission": {
+   "difference": 0,
+   "episodes_with_headroom": 7,
+   "extra_wrong": 0,
+   "fallback_choices": null,
+   "of_which_different_choice": 0,
+   "resolved": false
+  },
+  "trace - forecast": {
+   "difference": 0,
+   "episodes_with_headroom": 7,
+   "extra_wrong": 0,
+   "fallback_choices": null,
+   "of_which_different_choice": 0,
+   "resolved": false
+  },
+  "trace - split": {
+   "difference": 24,
+   "episodes_with_headroom": 7,
+   "extra_wrong": 1,
+   "fallback_choices": null,
+   "of_which_different_choice": 7,
+   "resolved": true
+  },
+  "trace - uniform": {
+   "difference": 26.0,
+   "episodes_with_headroom": 7,
+   "extra_wrong": 0.75,
+   "fallback_choices": null,
+   "of_which_different_choice": 7,
+   "resolved": true
+  }
+ },
+ "episodes": {
+  "e0": {
+   "ceiling": 7,
+   "choices": {
+    "H": 3,
+    "HU": 1,
+    "R": 3,
+    "admission": 3,
+    "forecast": 3,
+    "path": 2,
+    "risk_trace": 3,
+    "split": 2,
+    "trace": 3
+   },
+   "gains_by_slot": {
+    "0": 3,
+    "1": 0
+   },
+   "menu": [
+    0,
+    0,
+    0,
+    3
+   ],
+   "net": {
+    "H": 3,
+    "HU": 3,
+    "R": 3,
+    "admission": 3,
+    "forecast": 3,
+    "path": 0,
+    "risk_trace": 3,
+    "split": 0,
+    "trace": 3
+   },
+   "prior_alive": 3,
+   "prior_alive_on_true_links": 3,
+   "stratum": "one-slot prior",
+   "trace_rules": {
+    "0": {
+     "kind": "confirmed only",
+     "value_right": true
+    }
+   }
+  },
+  "e1": {
+   "ceiling": 6,
+   "choices": {
+    "H": 2,
+    "HU": 2,
+    "R": 0,
+    "admission": 2,
+    "forecast": 2,
+    "path": 0,
+    "risk_trace": 2,
+    "split": 0,
+    "trace": 2
+   },
+   "gains_by_slot": {
+    "0": 0,
+    "1": 4
+   },
+   "menu": [
+    4,
+    0,
+    4,
+    0
+   ],
+   "net": {
+    "H": 4,
+    "HU": 4,
+    "R": 4,
+    "admission": 4,
+    "forecast": 4,
+    "path": 4,
+    "risk_trace": 4,
+    "split": 4,
+    "trace": 4
+   },
+   "prior_alive": 3,
+   "prior_alive_on_true_links": 3,
+   "stratum": "one-slot prior",
+   "trace_rules": {
+    "1": {
+     "kind": "confirmed only",
+     "value_right": true
+    }
+   }
+  },
+  "e2": {
+   "ceiling": 7,
+   "choices": {
+    "H": 3,
+    "HU": 3,
+    "R": 3,
+    "admission": 3,
+    "forecast": 3,
+    "path": 0,
+    "risk_trace": 3,
+    "split": 0,
+    "trace": 3
+   },
+   "gains_by_slot": {
+    "0": 3,
+    "1": 0
+   },
+   "menu": [
+    0,
+    0,
+    0,
+    3
+   ],
+   "net": {
+    "H": 3,
+    "HU": 3,
+    "R": 3,
+    "admission": 3,
+    "forecast": 3,
+    "path": 0,
+    "risk_trace": 3,
+    "split": 0,
+    "trace": 3
+   },
+   "prior_alive": 3,
+   "prior_alive_on_true_links": 3,
+   "stratum": "one-slot prior",
+   "trace_rules": {
+    "0": {
+     "kind": "confirmed only",
+     "value_right": true
+    }
+   }
+  },
+  "e3": {
+   "ceiling": 8,
+   "choices": {
+    "H": null,
+    "HU": 3,
+    "R": null,
+    "admission": null,
+    "forecast": null,
+    "path": 3,
+    "risk_trace": null,
+    "split": null,
+    "trace": null
+   },
+   "gains_by_slot": {
+    "0": 0,
+    "1": 0
+   },
+   "menu": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "net": {
+    "H": 0,
+    "HU": 0,
+    "R": 0,
+    "admission": 0,
+    "forecast": 0,
+    "path": 0,
+    "risk_trace": 0,
+    "split": 0,
+    "trace": 0
+   },
+   "prior_alive": 2,
+   "prior_alive_on_true_links": 2,
+   "stratum": "one-slot prior",
+   "trace_rules": {}
+  },
+  "e4": {
+   "ceiling": 7,
+   "choices": {
+    "H": 1,
+    "HU": 1,
+    "R": 1,
+    "admission": 1,
+    "forecast": 1,
+    "path": 3,
+    "risk_trace": 1,
+    "split": 0,
+    "trace": 1
+   },
+   "gains_by_slot": {
+    "0": 4,
+    "1": 3
+   },
+   "menu": [
+    4,
+    7,
+    0,
+    0
+   ],
+   "net": {
+    "H": 7,
+    "HU": 7,
+    "R": 7,
+    "admission": 7,
+    "forecast": 7,
+    "path": 0,
+    "risk_trace": 7,
+    "split": 4,
+    "trace": 7
+   },
+   "prior_alive": 3,
+   "prior_alive_on_true_links": 3,
+   "stratum": "two-slot prior",
+   "trace_rules": {
+    "0": {
+     "kind": "newly settled",
+     "value_right": true
+    },
+    "1": {
+     "kind": "newly settled",
+     "value_right": true
+    }
+   }
+  },
+  "e5": {
+   "ceiling": 8,
+   "choices": {
+    "H": 0,
+    "HU": 0,
+    "R": 0,
+    "admission": 0,
+    "forecast": 0,
+    "path": 3,
+    "risk_trace": 0,
+    "split": 1,
+    "trace": 0
+   },
+   "gains_by_slot": {
+    "0": 3,
+    "1": 5
+   },
+   "menu": [
+    8,
+    3,
+    0,
+    0
+   ],
+   "net": {
+    "H": 8,
+    "HU": 8,
+    "R": 8,
+    "admission": 8,
+    "forecast": 8,
+    "path": 0,
+    "risk_trace": 8,
+    "split": 3,
+    "trace": 8
+   },
+   "prior_alive": 4,
+   "prior_alive_on_true_links": 4,
+   "stratum": "two-slot prior",
+   "trace_rules": {
+    "0": {
+     "kind": "newly settled",
+     "value_right": true
+    },
+    "1": {
+     "kind": "newly settled",
+     "value_right": true
+    }
+   }
+  },
+  "e6": {
+   "ceiling": 8,
+   "choices": {
+    "H": 3,
+    "HU": 1,
+    "R": 3,
+    "admission": 3,
+    "forecast": 3,
+    "path": 1,
+    "risk_trace": 3,
+    "split": 0,
+    "trace": 3
+   },
+   "gains_by_slot": {
+    "0": 4,
+    "1": 4
+   },
+   "menu": [
+    4,
+    0,
+    0,
+    8
+   ],
+   "net": {
+    "H": 8,
+    "HU": 8,
+    "R": 8,
+    "admission": 8,
+    "forecast": 8,
+    "path": 0,
+    "risk_trace": 8,
+    "split": 4,
+    "trace": 8
+   },
+   "prior_alive": 4,
+   "prior_alive_on_true_links": 4,
+   "stratum": "two-slot prior",
+   "trace_rules": {
+    "0": {
+     "kind": "newly settled",
+     "value_right": true
+    },
+    "1": {
+     "kind": "newly settled",
+     "value_right": true
+    }
+   }
+  },
+  "e7": {
+   "ceiling": 7,
+   "choices": {
+    "H": 3,
+    "HU": 3,
+    "R": 3,
+    "admission": 3,
+    "forecast": 3,
+    "path": 0,
+    "risk_trace": 3,
+    "split": 0,
+    "trace": 3
+   },
+   "gains_by_slot": {
+    "0": 1,
+    "1": 7
+   },
+   "menu": [
+    1,
+    0,
+    0,
+    7
+   ],
+   "net": {
+    "H": 7,
+    "HU": 7,
+    "R": 7,
+    "admission": 7,
+    "forecast": 7,
+    "path": 1,
+    "risk_trace": 7,
+    "split": 1,
+    "trace": 7
+   },
+   "prior_alive": 3,
+   "prior_alive_on_true_links": 4,
+   "stratum": "two-slot prior",
+   "trace_rules": {
+    "0": {
+     "kind": "newly settled",
+     "value_right": true
+    },
+    "1": {
+     "kind": "newly settled",
+     "value_right": true
+    }
+   }
+  }
+ },
+ "first_broken_link_under_best_question": {
+  "reading: even the full rules miss it": 4,
+  "rule not earned": 18,
+  "solved": 58
+ },
+ "gate_U": {
+  "warm-clean": {
+   "best": 40,
+   "uniform": {
+    "gains": 20.25,
+    "losses": 0.25,
+    "net": 20.0,
+    "new_wrong": 0.25,
+    "unsupported_new": 0.0
+   }
+  },
+  "warm-corrupt": {
+   "best": 7,
+   "uniform": {
+    "gains": 1.75,
+    "losses": 0.0,
+    "net": 1.75,
+    "new_wrong": 0.0,
+    "unsupported_new": 0.0
+   }
+  }
+ },
+ "guards": {
+  "duplicate_refused": [
+   52,
+   52
+  ],
+  "plain_table_same_rules": [
+   32,
+   32
+  ],
+  "removal_undoes_every_gain": true,
+  "replay_refused": [
+   52,
+   52
+  ],
+  "restart_same": [
+   52,
+   52
+  ],
+  "restoration_brings_it_back": true,
+  "unrelated_rule_kept": [
+   52,
+   52
+  ],
+  "withdrawn_equals_prior_state": [
+   52,
+   52
+  ],
+  "wrong_scope_same_as_no_rule": [
+   52,
+   52
+  ]
+ },
+ "target_teacher_attempts": 0,
+ "uniform": {
+  "cold-clean": {
+   "gains": 8.25,
+   "losses": 0.0,
+   "net": 8.25,
+   "new_wrong": 0.0,
+   "unsupported_new": 0.0
+  },
+  "cold-corrupt": {
+   "gains": 0.0,
+   "losses": 0.0,
+   "net": 0.0,
+   "new_wrong": 3.5,
+   "unsupported_new": 0.5
+  },
+  "warm-clean": {
+   "gains": 14.25,
+   "losses": 0.25,
+   "net": 14.0,
+   "new_wrong": 0.25,
+   "unsupported_new": 0.0
+  },
+  "warm-corrupt": {
+   "gains": 1.0,
+   "losses": 0.0,
+   "net": 1.0,
+   "new_wrong": 0.0,
+   "unsupported_new": 0.0
+  }
+ }
+}

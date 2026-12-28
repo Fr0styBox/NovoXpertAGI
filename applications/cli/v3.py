@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-"""Design 3.0 rehearsal from the command line. Invented data, offline, preview first.
+"""Design 3.0 from the command line: an invented rehearsal, and a request to a real reader.
 
   python -B applications/cli/v3.py status
   python -B applications/cli/v3.py check --initial 1000 --order shop-a:27:100 --order shop-a:27:100
@@ -9,12 +9,36 @@
 
 The editor worker calls handle() with the same request, so both routes share one
 service. "fixture" mode is a rehearsal and says so in every result.
+
+"read" is not a rehearsal. It takes the owner's own text and uses the local ERGT reader or
+nothing: there is no fixture and no parser on this path, and no option that selects one.
+
+  python -B applications/cli/v3.py read kinship_text --text-file story.txt \\
+      --gender Ava=female --gender Ben=male --question Ava Ben --world /private/world.sqlite3
+  python -B applications/cli/v3.py read a3_problem_text --text-file problem.txt
+
+It exits 0 for a stored, usable reading, 1 for any other outcome and 2 for a malformed
+command. The reason is always in the output. It needs NOVOX_ERGT_HOME, and
+NOVOX_ERGT_PYTHON when the reader needs another interpreter.
+
+Four commands work on the relations that "read" stored. They start no reader:
+
+  v3.py confirm  --world W --source S --relation Ava brother Ben --by NAME
+  v3.py teach    --world W --rule brother daughter niece --story S --by NAME
+  v3.py ask      --world W --question Ava Cleo [--source S]
+  v3.py withdraw --world W --rule brother daughter --by NAME
+
+Nothing is confirmed or taught unless a person runs the command. The name given with --by
+is recorded, not verified. They exit 0 when done, 1 when refused and 2 when malformed.
 """
 from __future__ import annotations
 
 import argparse
 import json
+import os
 from pathlib import Path
+import re
+import sqlite3
 import sys
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -22,10 +46,26 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from core.orchestration import learning, service
-from core.orchestration.reader import ENV, ErgtReader
+from core.orchestration.reader import ENV, ENV_PYTHON, ErgtReader, ReadResult, Region
 from core.orchestration.rehearsal import IMPLEMENTATIONS, Message, Shop, fixture_for
+from core.orchestration.world import Key, World, WorldError, digest
 
 MAX_ORDERS = 8
+OWNER = "cli-owner"
+# Task -> reader family. A program that names itself anything else is refused, so a parser or
+# a stub placed in the reader's folder cannot pass as the learned reader under its own name.
+READ_TASKS = {"kinship_text": "ergt-nt3", "a3_problem_text": "ergt-a3"}
+READ_CONTEXT = {"kinship_text": {"genders", "question"}, "a3_problem_text": set()}
+READ_FIELDS = {"v", "op", "task", "text", "source", "scope", "context", "world", "timeout"}
+READ_TIMEOUT, MAX_READ_TIMEOUT = 180, 3600   # Seconds. A learned reader loads its model per request.
+FINGERPRINT = re.compile(r"sha256:[a-f0-9]{64}")
+GRAPH_SCOPE = "kinship_text"                 # The scope that "read kinship_text" stores under.
+TAUGHT = "novoxpert.taught-rule/1"
+_GRAPH = {"v", "op", "world", "scope"}
+_TARGET = {"by", "note", "relation", "source", "record"}
+GRAPH_FIELDS = {"confirm": _GRAPH | _TARGET, "withdraw": _GRAPH | _TARGET | {"rule"},
+                "teach": _GRAPH | {"by", "note", "rule", "story", "reference"},
+                "ask": _GRAPH | {"question", "source"}}
 
 
 def _orders(raw):
@@ -47,12 +87,348 @@ def _orders(raw):
 
 
 def status(environ=None):
+    environ = os.environ if environ is None else environ
     entry, problem = ErgtReader(environ=environ).locate()
+    if entry:
+        note = ("An ERGT reader is configured. It was located, not run. Each reading reports "
+                "its version and profile.")
+    else:
+        note = f"No ERGT reader is installed ({problem}). The read operation will refuse. Nothing replaces it."
     return {"version": service.VERSION, "modes": ["legacy", "rehearsal", "real"],
             "default_mode": "legacy", "offline": True, "external_calls": 0,
             "teacher_budget": learning.DEFAULT_TEACHER_BUDGET,
             "real_reader": "located" if entry else problem, "real_reader_env": ENV,
+            "configured_reader": {
+                "provider": "ergt" if entry else "none", "installed": bool(entry), "reason": problem,
+                "interpreter": ENV_PYTHON if environ.get(ENV_PYTHON) else "this interpreter",
+                "tasks": sorted(READ_TASKS), "verified": False, "note": note},
             "pending_judgments": []}
+
+
+def _context(task, raw):
+    raw = {} if raw is None else raw
+    if type(raw) is not dict or not set(raw) <= READ_CONTEXT[task]:
+        raise ValueError("Unknown context for this task")
+    genders, ask = raw.get("genders"), raw.get("question")
+    if genders is not None and (type(genders) is not dict or not all(
+            isinstance(x, str) and x.strip() for pair in genders.items() for x in pair)):
+        raise ValueError("Genders map each name to one word")
+    if ask is not None and (type(ask) is not list or len(ask) != 2 or not all(
+            isinstance(x, str) and x.strip() for x in ask) or ask[0] == ask[1]):
+        raise ValueError("A question names two different people")
+    return dict(raw)
+
+
+def _profile_view(result):
+    """The profile as reported, and one line that says what it amounts to."""
+    p = result.profile
+    if p is None:
+        if result.reason == "malformed_profile":
+            return "not reported", "The reader sent a malformed profile record. The reading was refused."
+        return "not reported", ("The reader did not say how it ran." if result.usable else
+                                "There is no reading to describe.")
+    if p["fallback"]:
+        cause = p["error_type"] or p["reason"]
+        return p, f"Fallback: {p['requested']} was requested, {p['used']} was used ({cause})."
+    if p["used"] != p["requested"]:
+        return p, f"{p['requested']} was requested, {p['used']} was used ({p['reason']})."
+    return p, f"{p['used']} was requested and used."
+
+
+def _composed(edges, table, ask, basis):
+    from core.orchestration.composition import answer
+    a = answer(edges, table, *ask)
+    return {"basis": basis, "status": a.status, "relation": a.relation, "used": list(a.used),
+            "missing": [list(pair) for pair in a.missing]}
+
+
+def _answers(world, scope, stored, ask):
+    """Two answers that must not be confused.
+
+    ``answer`` depends on supported records only. ``proposal`` also uses the relations that
+    this reading proposed and nobody has confirmed, so it is shown and never relied on.
+    """
+    from adapters.readers.world_bridge import relations
+    from core.orchestration.composition import rules
+    table, mine = rules(world, OWNER, scope), {k.text for k in stored.keys}
+    contested = {r["key"] for r in world.project(OWNER, scope)["records"] if r["payload"].get("contested")}
+    proposed = [e for e in relations(world, OWNER, scope, supported_only=False)
+                if e[3] in mine and e[3] not in contested]
+    return {"answer": _composed(relations(world, OWNER, scope), table, ask, "supported records"),
+            "proposal": _composed(proposed, table, ask, "unconfirmed relations of this reading")}
+
+
+def _open_world(path):
+    try:
+        return World(":memory:" if path is None else path)
+    except (WorldError, sqlite3.Error):
+        return None
+
+
+def read(request, environ=None):
+    """One text to the local ERGT reader. It has no other provider and no fallback of its own."""
+    # Imported here because the editor package ships the rehearsal without these modules.
+    from adapters.readers.world_bridge import store_reading
+    environ = os.environ if environ is None else environ
+    if set(request) - READ_FIELDS:
+        raise ValueError("Unknown field in a read request")
+    task, text = request.get("task"), request.get("text")
+    if not isinstance(task, str) or task not in READ_TASKS:
+        raise ValueError("Read one of: " + ", ".join(sorted(READ_TASKS)))
+    if not isinstance(text, str) or not text.strip():
+        raise ValueError("A text is required")
+    context = _context(task, request.get("context"))
+    timeout = request.get("timeout", READ_TIMEOUT)
+    if type(timeout) not in (int, float) or not 0 < timeout <= MAX_READ_TIMEOUT:
+        raise ValueError(f"Timeout must be above 0 and at most {MAX_READ_TIMEOUT} seconds")
+    # Same text, same source: a repeat is a replay. Another text must not share its records.
+    source = request.get("source") or "text-" + Region("text", text, task).digest[:16]
+    region = Region(source, text, task)
+    scope = request.get("scope") or task
+    if not isinstance(scope, str) or not scope.strip() or len(scope) > 200:
+        raise ValueError("Invalid scope")
+    path = request.get("world")
+    out = {"v": 1, "op": "read", "task": task, "source": source, "scope": scope}
+    if path is not None:                     # Refuse a bad journal before the slow part.
+        if not isinstance(path, str) or not Path(path).is_absolute():
+            raise ValueError("The world journal needs an absolute path")
+        if Path(path).exists():
+            world = _open_world(path)
+            usable = world is not None
+            if usable:
+                world.close()
+        else:
+            usable = Path(path).parent.is_dir()   # Created only once there is a reading to store.
+        if not usable:
+            return dict(out, provider="unavailable", reader=None, fingerprint=None,
+                        profile="not reported", profile_note="The reader was not started.",
+                        status="unavailable", reason="world_unusable", usable=False, ok=False)
+    result = ErgtReader(environ=environ, python=environ.get(ENV_PYTHON) or None,
+                        timeout=timeout).read(region, context=context)
+    if result.usable and (not (result.reader or "").startswith(READ_TASKS[task] + "/")
+                          or not isinstance(result.fingerprint, str)
+                          or not FINGERPRINT.fullmatch(result.fingerprint)):
+        result = ReadResult("unavailable", "incompatible", "reader_identity", result.reader,
+                            result.fingerprint if isinstance(result.fingerprint, str) else None,
+                            None, result.profile)
+    view, note = _profile_view(result)
+    out.update(provider=result.provider, reader=result.reader, fingerprint=result.fingerprint,
+               profile=view, profile_note=note, status=result.status, reason=result.reason,
+               usable=result.usable, ok=False)
+    if not result.usable:
+        return out
+    out["reading"] = {
+        "bindings": [{"head": b.head, "relation": b.relation, "tail": b.tail, "span": list(b.span),
+                      "score": b.score} for b in result.reading.bindings],
+        "alternatives": len(result.reading.alternatives), "unresolved": list(result.reading.unresolved)}
+    out["decision"] = result.decision
+    world = _open_world(path)
+    if world is None:
+        return dict(out, stored={"status": "failed", "reason": "world_unusable"})
+    try:
+        with world:
+            stored = store_reading(world, OWNER, scope, region, result)
+            out["stored"] = {"status": stored.status, "persisted": path is not None, "state": "proposed",
+                             **{k: stored.outcomes.count(k)
+                                for k in ("imported", "already_seen", "conflict", "withdrawn")}}
+            if task == "kinship_text" and context.get("question"):
+                out.update(_answers(world, scope, stored, context["question"]))
+    except sqlite3.Error:
+        return dict(out, stored={"status": "failed", "reason": "world_unusable"})
+    if out["stored"]["conflict"]:
+        out["stored"]["reason"] = "conflicting_record"  # Kept in quarantine, never merged.
+    out["ok"] = not out["stored"]["conflict"]
+    return out
+
+
+# Operations on the stored graph ------------------------------------------------
+def _word(value, label, limit=100):
+    if not isinstance(value, str) or not value.strip() or value != value.strip() or len(value) > limit:
+        raise ValueError("Invalid " + label)
+    return value
+
+
+def _words(value, count, label):
+    if type(value) is not list or len(value) != count:
+        raise ValueError(f"A {label} has {count} parts")
+    return [_word(v, label) for v in value]
+
+
+def _refused(reason, **more):
+    return dict(ok=False, status="refused", reason=reason, **more)
+
+
+def _relation_view(record):
+    p = record["payload"]
+    return {"relation": [p["head"], p["relation"], p["tail"]], "source": p["source"],
+            "reader": record["origin"], "record": json.loads(record["key"])[3], "state": record["state"]}
+
+
+def _find_relation(world, scope, request):
+    """(record, blocked, None) for exactly one stored relation, or (None, None, refusal)."""
+    from adapters.readers.world_bridge import graph
+    triple, source, record = request["relation"], request.get("source"), request.get("record")
+    rows = [(r, why) for r, why in graph(world, OWNER, scope)
+            if [r["payload"][k] for k in ("head", "relation", "tail")] == triple
+            and source in (None, r["payload"].get("source"))
+            and record in (None, json.loads(r["key"])[3])]
+    if len(rows) == 1:
+        return (*rows[0], None)
+    return None, None, _refused("several_records" if rows else "not_found",
+                                candidates=[_relation_view(r) for r, _ in rows])
+
+
+def _live_rule(world, scope, pair):
+    record = f"{scope}/{pair[0]}/{pair[1]}"
+    return next((r for r in world.project(OWNER, scope)["records"]
+                 if r["origin"] == "rules" and json.loads(r["key"])[3] == record), None)
+
+
+def _rule_view(records, rule):
+    """Who taught a rule and from which story, taken from the evidence that the rule cites."""
+    p = rule["payload"]
+    cited = [records[k] for k in p.get("depends_on", ()) if k in records]
+    label = next((c["payload"] for c in cited if c["payload"].get("schema") == TAUGHT), {})
+    return {"rule": [*p["compose"], p["result"]], "taught_by": label.get("taught_by"),
+            "story": label.get("story"), "reference": label.get("reference")}
+
+
+def _confirm(world, scope, request):
+    by = request["by"]
+    record, blocked, refusal = _find_relation(world, scope, request)
+    if refusal:
+        return refusal
+    if blocked:                    # A confirmation cannot settle a rival reading or replace admission.
+        return _refused(blocked, target=_relation_view(record))
+    target = Key(*json.loads(record["key"]))
+    seen = Key(OWNER, "confirmation:" + by, "novoxpert.check/1", digest(target.text)[:32], 1)
+    state = "already_confirmed"
+    if not world.latest(OWNER, seen.store, seen.store + "/" + seen.record):
+        world.admit(seen, "observation", scope,
+                    {"confirmed": target.text, "confirmed_by": by, "note": request.get("note")},
+                    {"provider": "person", "verifier": by}, "supported")
+        state = "confirmed"
+    if record["state"] != "supported":
+        world.promote(target, seen)
+    return {"ok": True, "status": state, "confirmed_by": by,
+            "target": dict(_relation_view(record), state="supported")}
+
+
+def _teach(world, scope, request):
+    from adapters.readers.world_bridge import graph
+    from core.orchestration.composition import learn_rule, rules
+    by, story, (first, second, result) = request["by"], request.get("story"), request["rule"]
+    if story is not None and story not in {r["payload"].get("source") for r, _ in graph(world, OWNER, scope)}:
+        return _refused("unknown_story")          # A misspelled story would look like a reused rule.
+    live = _live_rule(world, scope, (first, second))
+    if live is not None and live["state"] != "proposed":
+        records = {r["key"]: r for r in world.project(OWNER, scope)["records"]}
+        same = live["state"] == "supported" and live["payload"]["result"] == result
+        view = _rule_view(records, live)          # The first label stays. Withdraw to replace it.
+        return {"ok": True, "status": "already_taught", **view} if same else _refused(
+            "another_rule_is_stored", stored=view)
+    record = f"{scope}/{first}/{second}"
+    revision = 1 + max(world.latest(OWNER, store, store + "/" + record) for store in ("rules", "verifier:" + by))
+    label = {"schema": TAUGHT, "rule": [first, second, result], "taught_by": by, "story": story,
+             "reference": request.get("reference"), "note": request.get("note")}
+    key = learn_rule(world, OWNER, scope, (first, second), result, label, by, revision=revision)
+    if rules(world, OWNER, scope).get((first, second)) != {result: key.text}:
+        return _refused("conflicting_record")
+    return {"ok": True, "status": "taught", "rule": label["rule"], "taught_by": by, "story": story,
+            "reference": label["reference"]}
+
+
+def _ask(world, scope, request):
+    from adapters.readers.world_bridge import graph, relations
+    from core.orchestration.composition import rules
+    records = {r["key"]: r for r in world.project(OWNER, scope)["records"]}
+    source = request.get("source")
+    edges = [e for e in relations(world, OWNER, scope)
+             if source in (None, records[e[3]]["payload"].get("source"))]
+    out = _composed(edges, rules(world, OWNER, scope), request["question"], "supported records")
+    used = [records[k] for k in out.pop("used")]
+    facts, taught = [r for r in used if "head" in r["payload"]], [r for r in used if "compose" in r["payload"]]
+
+    def triple(r):
+        return tuple(r["payload"][k] for k in ("head", "relation", "tail"))
+
+    def use(story, reference):
+        """Reused only when nothing the answer rests on also belongs to the rule's own story."""
+        if story is None:
+            return "general_reference" if reference else "unlabelled"
+        own = {triple(r) for r, _ in graph(world, OWNER, scope) if r["payload"].get("source") == story}
+        return ("supplied_for_this_story" if any(r["payload"].get("source") == story or triple(r) in own
+                                                 for r in facts) else "reused_from_another_story")
+    out["facts"] = [dict(_relation_view(r), confirmed_by=sorted({
+        c["payload"].get("confirmed_by") or c["origin"] for c in records.values()
+        if c["kind"] == "observation" and c["payload"].get("confirmed") == r["key"]})) for r in facts]
+    out["rules"] = [dict(v, use=use(v["story"], v["reference"]))
+                    for v in (_rule_view(records, r) for r in taught)]
+    return dict(out, ok=True, question=request["question"], source=source)
+
+
+def _withdraw(world, scope, request):
+    by = request["by"]
+    if request.get("rule") is not None:
+        record = _live_rule(world, scope, request["rule"])
+        if record is None:
+            return _refused("not_found")
+        view = _rule_view({r["key"]: r for r in world.project(OWNER, scope)["records"]}, record)
+    else:
+        record, _, refusal = _find_relation(world, scope, request)
+        if refusal:
+            return refusal
+        view = _relation_view(record)
+    # The note goes first. If the process stops in between, the same command finishes the work.
+    target = Key(*json.loads(record["key"]))
+    world.admit(Key(OWNER, "withdrawal:" + by, "novoxpert.withdrawal/1", digest(target.text)[:32], 1),
+                "objection", scope, {"withdrawn": target.text, "withdrawn_by": by, "note": request.get("note")},
+                {"provider": "person", "verifier": by}, "supported")
+    world.withdraw(OWNER, target.store, target.store + "/" + target.record, target.revision)
+    return {"ok": True, "status": "withdrawn", "withdrawn_by": by, "target": view}
+
+
+def stored_graph(request):
+    """Confirm, teach, ask or withdraw on one existing world journal. No reader is started."""
+    op = request["op"]
+    if set(request) - GRAPH_FIELDS[op]:
+        raise ValueError(f"Unknown field in a {op} request")
+    request = {k: v for k, v in request.items() if v is not None}
+    scope = _word(request.get("scope", GRAPH_SCOPE), "scope", 200)
+    for name, limit in (("source", 200), ("record", 200), ("story", 200), ("reference", 500), ("note", 500)):
+        if name in request:
+            _word(request[name], name, limit)
+    if op != "ask":
+        _word(request.get("by"), "name of the person")
+    if op == "ask":
+        if len(set(_words(request.get("question"), 2, "question"))) != 2:
+            raise ValueError("A question names two different people")
+    elif op == "teach" and ("story" in request) == ("reference" in request):
+        raise ValueError("Name the story the rule comes from, or a general reference, not both")
+    elif op == "withdraw" and ("rule" in request) == ("relation" in request):
+        raise ValueError("Withdraw one rule or one relation")
+    if "rule" in request or op == "teach":
+        if any("/" in w for w in _words(request.get("rule"), 3 if op == "teach" else 2, "rule")):
+            raise ValueError("A relation name in a rule cannot hold a slash")
+    if "relation" in request or op == "confirm":
+        _words(request.get("relation"), 3, "relation")
+    elif op == "withdraw" and set(request) & {"source", "record"}:
+        raise ValueError("A source or a record selects a relation, not a rule")
+    path = request.get("world")
+    if not isinstance(path, str) or not Path(path).is_absolute():
+        raise ValueError("The world journal needs an absolute path")
+    out = {"v": 1, "op": op, "scope": scope}
+    if not Path(path).is_file():
+        return dict(out, **_refused("world_missing"))
+    world = _open_world(path)
+    if world is None:
+        return dict(out, **_refused("world_unusable"))
+    try:
+        with world:
+            return dict(out, **{"confirm": _confirm, "teach": _teach, "ask": _ask,
+                                "withdraw": _withdraw}[op](world, scope, request))
+    except (WorldError, sqlite3.Error):
+        return dict(out, **_refused("world_unusable"))
 
 
 def handle(request, environ=None):
@@ -62,6 +438,10 @@ def handle(request, environ=None):
     op = request.get("op")
     if op == "status":
         return status(environ)
+    if op == "read":
+        return read(request, environ)
+    if op in GRAPH_FIELDS:
+        return stored_graph(request)
     if op not in ("check", "handoff"):
         raise ValueError("Unknown operation")
     messages = _orders(request["orders"])
@@ -97,7 +477,100 @@ def handle(request, environ=None):
     return result
 
 
+def read_main(argv):
+    """The read command has its own parser, so no rehearsal option can reach it."""
+    parser = argparse.ArgumentParser(
+        prog="v3.py read", allow_abbrev=False,
+        description="Send one text to the local ERGT reader. There is no fixture and no fallback.")
+    parser.add_argument("task", choices=sorted(READ_TASKS))
+    text = parser.add_mutually_exclusive_group(required=True)
+    text.add_argument("--text")
+    text.add_argument("--text-file", help="A UTF-8 file, or '-' for standard input")
+    parser.add_argument("--gender", action="append", default=[], metavar="NAME=WORD",
+                        help="Kinship only. Repeat for every person")
+    parser.add_argument("--question", nargs=2, metavar=("FROM", "TO"), help="Kinship only")
+    parser.add_argument("--source", help="Name of this text. Default: derived from the text")
+    parser.add_argument("--scope", help="Scope of the stored records. Default: the task")
+    parser.add_argument("--world", help="World journal file. Without it nothing outlives the command")
+    parser.add_argument("--timeout", type=float, default=READ_TIMEOUT, help="Seconds. Default: %(default)s")
+    args = parser.parse_args(argv)
+    try:
+        if args.text is not None:
+            body = args.text
+        elif args.text_file == "-":
+            body = sys.stdin.buffer.read().decode("utf-8-sig")
+        else:
+            body = Path(args.text_file).read_text(encoding="utf-8-sig")
+    except (OSError, UnicodeError):
+        parser.error("The text could not be read as UTF-8")
+    context = {}
+    if args.gender:
+        pairs = [g.rpartition("=")[::2] for g in args.gender]
+        context["genders"] = dict(pairs)
+        if len(context["genders"]) != len(pairs):
+            parser.error("Give each person one gender")
+    if args.question:
+        context["question"] = args.question
+    request = {"v": 1, "op": "read", "task": args.task, "text": body, "context": context,
+               "timeout": args.timeout}
+    request.update({k: v for k, v in (("source", args.source), ("scope", args.scope)) if v is not None})
+    if args.world is not None:
+        request["world"] = str(Path(args.world).absolute())
+    try:
+        result = handle(request)
+    except ValueError as exc:
+        parser.error(str(exc))
+    print(json.dumps(result, indent=2, sort_keys=True))
+    if not result["ok"]:
+        why = result["reason"] if not result["usable"] else result["stored"]["reason"]
+        print(f"read: {result['status']}: {why}", file=sys.stderr)
+    return 0 if result["ok"] else 1
+
+
+def graph_main(op, argv):
+    """One command on the stored graph. Its own parser, so no rehearsal or reader option applies."""
+    about = {"confirm": "Confirm one stored relation.", "teach": "Teach one composition rule.",
+             "ask": "Ask a question of the confirmed relations and taught rules.",
+             "withdraw": "Withdraw one rule or one relation."}
+    parser = argparse.ArgumentParser(prog="v3.py " + op, allow_abbrev=False, description=about[op])
+    parser.add_argument("--world", required=True, help="Existing world journal file")
+    parser.add_argument("--scope", help=f"Scope of the records. Default: {GRAPH_SCOPE}")
+    if op != "ask":
+        parser.add_argument("--by", required=True, metavar="NAME", help="Who supplies this. Recorded, not verified")
+        parser.add_argument("--note", help="A short reason, recorded with the name")
+    if op == "ask":
+        parser.add_argument("--question", nargs=2, metavar=("FROM", "TO"), required=True)
+        parser.add_argument("--source", help="Use the relations of this one story only")
+    if op == "teach":
+        parser.add_argument("--rule", nargs=3, metavar=("FIRST", "SECOND", "RESULT"), required=True)
+        origin = parser.add_mutually_exclusive_group(required=True)
+        origin.add_argument("--story", help="The stored story (its source name) that the rule was taught on")
+        origin.add_argument("--reference", help="A general reference, when the rule comes from no story")
+    if op in ("confirm", "withdraw"):
+        target = parser.add_mutually_exclusive_group(required=True)
+        target.add_argument("--relation", nargs=3, metavar=("HEAD", "RELATION", "TAIL"))
+        if op == "withdraw":
+            target.add_argument("--rule", nargs=2, metavar=("FIRST", "SECOND"))
+        parser.add_argument("--source", help="Story of the relation, when several hold it")
+        parser.add_argument("--record", help="Record name, when several readers reported it")
+    args = vars(parser.parse_args(argv))
+    args["world"] = str(Path(args["world"]).absolute())
+    try:
+        result = handle({"v": 1, "op": op, **{k: v for k, v in args.items() if v is not None}})
+    except ValueError as exc:
+        parser.error(str(exc))
+    print(json.dumps(result, indent=2, sort_keys=True))
+    if not result["ok"]:
+        print(f"{op}: refused: {result['reason']}", file=sys.stderr)
+    return 0 if result["ok"] else 1
+
+
 def main(argv=None):
+    argv = sys.argv[1:] if argv is None else argv
+    if argv and argv[0] == "read":
+        return read_main(argv[1:])
+    if argv and argv[0] in GRAPH_FIELDS:
+        return graph_main(argv[0], argv[1:])
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("op", choices=("status", "check", "handoff"))
@@ -130,4 +603,4 @@ def main(argv=None):
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

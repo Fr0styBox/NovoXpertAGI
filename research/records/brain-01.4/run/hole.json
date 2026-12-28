@@ -1,0 +1,98 @@
+[
+ {
+  "branch": "e0.q3",
+  "copy_stored": "imported",
+  "rules_after_withdrawal_by_family": 0,
+  "rules_after_withdrawal_by_record": 1,
+  "rules_before": 1,
+  "rules_from_receipts": 1
+ },
+ {
+  "branch": "e1.q0",
+  "copy_stored": "imported",
+  "rules_after_withdrawal_by_family": 0,
+  "rules_after_withdrawal_by_record": 1,
+  "rules_before": 1,
+  "rules_from_receipts": 1
+ },
+ {
+  "branch": "e1.q2",
+  "copy_stored": "imported",
+  "rules_after_withdrawal_by_family": 0,
+  "rules_after_withdrawal_by_record": 1,
+  "rules_before": 1,
+  "rules_from_receipts": 1
+ },
+ {
+  "branch": "e2.q3",
+  "copy_stored": "imported",
+  "rules_after_withdrawal_by_family": 0,
+  "rules_after_withdrawal_by_record": 1,
+  "rules_before": 1,
+  "rules_from_receipts": 1
+ },
+ {
+  "branch": "e4.q0",
+  "copy_stored": "imported",
+  "rules_after_withdrawal_by_family": 0,
+  "rules_after_withdrawal_by_record": 1,
+  "rules_before": 1,
+  "rules_from_receipts": 1
+ },
+ {
+  "branch": "e4.q1",
+  "copy_stored": "imported",
+  "rules_after_withdrawal_by_family": 0,
+  "rules_after_withdrawal_by_record": 2,
+  "rules_before": 2,
+  "rules_from_receipts": 2
+ },
+ {
+  "branch": "e5.q0",
+  "copy_stored": "imported",
+  "rules_after_withdrawal_by_family": 0,
+  "rules_after_withdrawal_by_record": 2,
+  "rules_before": 2,
+  "rules_from_receipts": 2
+ },
+ {
+  "branch": "e5.q1",
+  "copy_stored": "imported",
+  "rules_after_withdrawal_by_family": 0,
+  "rules_after_withdrawal_by_record": 1,
+  "rules_before": 1,
+  "rules_from_receipts": 1
+ },
+ {
+  "branch": "e6.q0",
+  "copy_stored": "imported",
+  "rules_after_withdrawal_by_family": 0,
+  "rules_after_withdrawal_by_record": 1,
+  "rules_before": 1,
+  "rules_from_receipts": 1
+ },
+ {
+  "branch": "e6.q3",
+  "copy_stored": "imported",
+  "rules_after_withdrawal_by_family": 0,
+  "rules_after_withdrawal_by_record": 2,
+  "rules_before": 2,
+  "rules_from_receipts": 2
+ },
+ {
+  "branch": "e7.q0",
+  "copy_stored": "imported",
+  "rules_after_withdrawal_by_family": 0,
+  "rules_after_withdrawal_by_record": 1,
+  "rules_before": 1,
+  "rules_from_receipts": 1
+ },
+ {
+  "branch": "e7.q3",
+  "copy_stored": "imported",
+  "rules_after_withdrawal_by_family": 0,
+  "rules_after_withdrawal_by_record": 2,
+  "rules_before": 2,
+  "rules_from_receipts": 2
+ }
+]

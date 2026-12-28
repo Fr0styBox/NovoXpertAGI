@@ -1,0 +1,119 @@
+{
+  "scope": "Corrected aggregates only. No reader, planner, hidden identity or story validation.",
+  "checked": {
+    "arm_rows": 204,
+    "baseline_rows": 6,
+    "contrasts_vs_Q0": 204,
+    "between_arm_contrasts": 264,
+    "hidden_transfer_totals": 28
+  },
+  "unit": "Means at 5% simulated error over ten repetitions of the same 400 stories. Q counts per 200.",
+  "Q0_with_inverse": {
+    "q1": 374.0,
+    "wrong1": 19.0,
+    "open1": 7.0,
+    "q2": 392.0,
+    "q3": 380.0,
+    "pairs": 248.0
+  },
+  "Q10_correct": {
+    "H": 372.9,
+    "W": 382.6,
+    "T": 385.6,
+    "Mix": 381.0,
+    "T2": 381.6,
+    "D": 385.6,
+    "S": 385.7,
+    "P": 385.7
+  },
+  "Q25": {
+    "H": {
+      "q1": 378.6,
+      "wrong1": 14.3,
+      "open1": 7.1,
+      "q2": 392.8,
+      "q3": 385.5,
+      "pairs": 203.5,
+      "hidden_gains": 6.8,
+      "hidden_losses": 0.5,
+      "hidden_net_of_800": 6.3
+    },
+    "W": {
+      "q1": 388.4,
+      "wrong1": 2.3,
+      "open1": 9.3,
+      "q2": 394.1,
+      "q3": 387.8,
+      "pairs": 199.8,
+      "hidden_gains": 11.4,
+      "hidden_losses": 1.5,
+      "hidden_net_of_800": 9.9
+    },
+    "T": {
+      "q1": 387.1,
+      "wrong1": 4.8,
+      "open1": 8.1,
+      "q2": 393.3,
+      "q3": 385.2,
+      "pairs": 212.3,
+      "hidden_gains": 8.8,
+      "hidden_losses": 2.3,
+      "hidden_net_of_800": 6.5
+    },
+    "Mix": {
+      "q1": 386.3,
+      "wrong1": 4.4,
+      "open1": 9.3,
+      "q2": 393.4,
+      "q3": 385.5,
+      "pairs": 204.4,
+      "hidden_gains": 8.8,
+      "hidden_losses": 1.9,
+      "hidden_net_of_800": 6.9
+    },
+    "T2": {
+      "q1": 387.1,
+      "wrong1": 5.6,
+      "open1": 7.3,
+      "q2": 393.7,
+      "q3": 385.4,
+      "pairs": 222.6,
+      "hidden_gains": 7.7,
+      "hidden_losses": 0.6,
+      "hidden_net_of_800": 7.1
+    },
+    "D": {
+      "q1": 387.6,
+      "wrong1": 4.3,
+      "open1": 8.1,
+      "q2": 394.0,
+      "q3": 385.4,
+      "pairs": 211.3,
+      "hidden_gains": 8.3,
+      "hidden_losses": 0.9,
+      "hidden_net_of_800": 7.4
+    },
+    "S": {
+      "q1": 391.7,
+      "wrong1": 2.0,
+      "open1": 6.3,
+      "q2": 393.3,
+      "q3": 387.5,
+      "pairs": 209.8,
+      "hidden_gains": 10.3,
+      "hidden_losses": 1.5,
+      "hidden_net_of_800": 8.8
+    },
+    "P": {
+      "q1": 393.1,
+      "wrong1": 2.4,
+      "open1": 4.5,
+      "q2": 395.0,
+      "q3": 387.3,
+      "pairs": 209.3,
+      "hidden_gains": 11.8,
+      "hidden_losses": 1.5,
+      "hidden_net_of_800": 10.3
+    }
+  }
+}

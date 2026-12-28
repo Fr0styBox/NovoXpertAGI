@@ -20,11 +20,26 @@ Run `python -B scripts/orchestration_demo.py` from the repository root to inspec
 
 ## Design 3.0 rehearsal
 
-[v3.py](v3.py) follows one invented receipt case from a labelled fixture reading to one checked observation, and returns the same result as the editor route. Without `--execute` it only previews. With `--reader real` it reports that no reader is configured unless a private install exists. See [Design 3.0, section 3](../../docs/DESIGN_3.md#3-the-first-useful-session) and [what is built](../../docs/V3.md).
+[v3.py](v3.py) follows one invented receipt case from a labelled fixture reading to one checked observation, and returns the same result as the editor route. Without `--execute` it only previews. With `--reader real` it reports that no reader is configured unless a local install exists. See [Design 3.0, section 3](../../docs/DESIGN_3.md#3-the-first-useful-session) and [what is built](../../docs/V3.md).
 
 ```sh
 python -B applications/cli/v3.py status
 python -B applications/cli/v3.py check --execute --implementation none
+```
+
+## Reading a text with a local ERGT reader
+
+`v3.py read` is not a rehearsal. It sends the owner's text to the local ERGT install, stores the relations as proposals and answers a kinship question from them. Without an install it refuses, says why and exits 1. No fixture or parser can take the reader's place. Commands and output are in the [ReaderPort contract](../../docs/specifications/reader-port.md#one-request-from-the-command-line). The VS Code extension has no such command, and its package leaves out the modules this command needs.
+
+```sh
+python -B applications/cli/v3.py read a3_problem_text --text-file problem.txt
+python -B -m unittest discover -s tests/integration -p test_real_read.py -v
+```
+
+`v3.py confirm`, `teach`, `ask` and `withdraw` work on the stored relations. A person confirms a relation or teaches a rule, and the name given with `--by` is recorded. Nothing is confirmed automatically. See the [full sequence](../../docs/specifications/reader-port.md#confirm-teach-ask-and-withdraw).
+
+```sh
+python -B -m unittest discover -s tests/integration -p test_graph_commands.py -v
 ```
 
 ## Patch preview on invented deliveries (M3)

@@ -7,10 +7,11 @@ reading itself. Two providers exist:
 * ``FixtureReader`` is an explicit deterministic test double for rehearsals. Every
   result it returns carries ``provider == "fixture"``. It must never be used for
   user inputs, model scores, promotion to a user journal or release evidence.
-* ``ErgtReader`` talks to a private, separately licensed ERGT install that the
-  owner points to with the ``NOVOX_ERGT_HOME`` environment variable. The install
-  is a program that speaks the JSON contract in docs/specifications/reader-port.md.
-  No ERGT code, weights or data live in this repository.
+* ``ErgtReader`` talks to a separate, local ERGT install that the owner points to
+  with the ``NOVOX_ERGT_HOME`` environment variable. The engine is developed in
+  https://github.com/jalaljafari2009/ERGT. The install is a program that speaks
+  the JSON contract in docs/specifications/reader-port.md. No ERGT code, weights
+  or data live in this repository.
 
 ``check_response`` is the single validator of a decoded response. The non-learned
 AST baseline in adapters/readers/ast_baseline.py uses it under its own provider
@@ -25,6 +26,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from hashlib import sha256
 import json
+from math import isfinite
 import os
 from pathlib import Path
 import subprocess
@@ -33,12 +35,17 @@ import sys
 REQUEST = "novoxpert.reader.request/1"
 RESPONSE = "novoxpert.reader.response/1"
 ENV = "NOVOX_ERGT_HOME"
+ENV_PYTHON = "NOVOX_ERGT_PYTHON"  # Optional interpreter for the install. Read by the callers that use it.
 ENTRY = "ergt_reader.py"
 STATUSES = frozenset({"proposed", "unavailable", "unsupported_task", "incompatible",
                       "invalid_request"})
 MAX_TEXT = 64 * 1024
 MAX_RESPONSE = 1024 * 1024
 TIMEOUT = 30
+MAX_LABEL = 200
+PROFILE_KEYS = frozenset({"requested", "used", "reason", "fallback", "error_type", "threads",
+                          "closure_calls", "closure_function", "steps_executed"})
+DECISION_KEYS = frozenset({"answer", "candidate_costs"})
 
 
 @dataclass(frozen=True)
@@ -91,14 +98,48 @@ class ReadResult:
     reader: str | None = None  # family/version as reported, or None
     fingerprint: str | None = None
     reading: Reading | None = None
+    profile: dict | None = None   # how the reader ran, as it reported it. None: not reported
+    decision: dict | None = None  # the reader's own answer and costs. A proposal like the reading
 
     @property
     def usable(self):
         return self.status == "proposed" and self.reading is not None
 
 
-def _unavailable(reason, status="unavailable", reader=None, fingerprint=None):
-    return ReadResult("unavailable", status, reason, reader, fingerprint)
+def _unavailable(reason, status="unavailable", reader=None, fingerprint=None, profile=None):
+    return ReadResult("unavailable", status, reason, reader, fingerprint, None, profile)
+
+
+def _label(value):
+    return isinstance(value, str) and value.strip() != "" and len(value) <= MAX_LABEL
+
+
+def _count(value, low=0):
+    return type(value) is int and value >= low
+
+
+def parse_profile(raw) -> dict:
+    """Validate how a reader says it ran. Every field is required and nothing is filled in."""
+    if type(raw) is not dict or set(raw) != PROFILE_KEYS:
+        raise ValueError
+    if (not all(_label(raw[k]) for k in ("requested", "used", "reason"))
+            or type(raw["fallback"]) is not bool
+            or not all(raw[k] is None or _label(raw[k]) for k in ("error_type", "closure_function"))
+            or not _count(raw["threads"], 1) or not _count(raw["closure_calls"])
+            or not (raw["steps_executed"] is None or _count(raw["steps_executed"]))):
+        raise ValueError
+    return dict(raw)
+
+
+def parse_decision(raw) -> dict:
+    """Validate a reader's answer to a two-way question. A cost is None when no path was found."""
+    if type(raw) is not dict or set(raw) != DECISION_KEYS:
+        raise ValueError
+    costs = raw["candidate_costs"]
+    if (not _label(raw["answer"]) or type(costs) is not list or len(costs) != 2
+            or not all(c is None or (type(c) in (int, float) and isfinite(c)) for c in costs)):
+        raise ValueError
+    return {"answer": raw["answer"], "candidate_costs": list(costs)}
 
 
 def _binding(raw):
@@ -156,7 +197,7 @@ class FixtureReader:
 
 
 class ErgtReader:
-    """Locate a private ERGT install via NOVOX_ERGT_HOME and ask it for a reading."""
+    """Locate a local ERGT install via NOVOX_ERGT_HOME and ask it for a reading."""
 
     provider = "ergt"
 
@@ -178,14 +219,16 @@ class ErgtReader:
             return None, "not_installed"
         return entry, None
 
-    def read(self, region: Region, accept=None) -> ReadResult:
+    def read(self, region: Region, accept=None, context=None) -> ReadResult:
+        """context: task inputs that are not in the text, for example a question. JSON data only."""
         entry, problem = self.locate()
         if problem:
             return _unavailable(problem)
         request = {"schema": REQUEST, "task": region.task,
                    "region": {"source": region.source, "text": region.text,
                               "start": 0, "end": len(region.text)},
-                   "context": {}, "accept_readers": None if accept is None else list(accept)}
+                   "context": dict(context or {}),
+                   "accept_readers": None if accept is None else list(accept)}
         env = {k: v for k, v in os.environ.items()
                if k.upper() in {"SYSTEMROOT", "WINDIR", "TEMP", "TMP", "PATH", "LANG"}}
         try:
@@ -222,15 +265,26 @@ def check_response(answer, region: Region, accept=None, provider="ergt") -> Read
         return _unavailable("malformed_response")
     version = reader and reader["version"]
     fingerprint = reader and reader.get("fingerprint")
+    profile = decision = None
+    try:
+        if reader and reader.get("profile") is not None:
+            profile = parse_profile(reader["profile"])
+    except ValueError:
+        return _unavailable("malformed_profile", "unavailable", version, fingerprint)
     if status != "proposed":
-        return _unavailable(reason, status, version, fingerprint)
+        return _unavailable(reason, status, version, fingerprint, profile)
     if accept is not None and version not in accept:
-        return _unavailable("reader_version", "incompatible", version, fingerprint)
+        return _unavailable("reader_version", "incompatible", version, fingerprint, profile)
+    try:
+        if reader and reader.get("decision") is not None:
+            decision = parse_decision(reader["decision"])
+    except (ValueError, OverflowError):
+        return _unavailable("malformed_decision", "unavailable", version, fingerprint, profile)
     try:
         reading = parse_reading(answer.get("reading"), region)
     except (ValueError, KeyError, TypeError):
-        return _unavailable("malformed_reading", "unavailable", version, fingerprint)
-    return ReadResult(provider, "proposed", reason, version, fingerprint, reading)
+        return _unavailable("malformed_reading", "unavailable", version, fingerprint, profile)
+    return ReadResult(provider, "proposed", reason, version, fingerprint, reading, profile, decision)
 
 
 def reader_for(mode, *, fixture=None, environ=None):

@@ -1,0 +1,124 @@
+{
+ "before_gate_serves_nothing": 238,
+ "cells": {
+  "ask answers": 32784,
+  "ask arms": 2618,
+  "ask consensus": 11424,
+  "ask store view": 238,
+  "ask_again answers": 32784,
+  "ask_again arms": 2618,
+  "ask_again consensus": 11424,
+  "ask_again store view": 238,
+  "ask_control answers": 32784,
+  "ask_control arms": 2618,
+  "ask_control consensus": 11424,
+  "ask_control store view": 238,
+  "ask_restored answers": 32784,
+  "ask_restored arms": 2618,
+  "ask_restored consensus": 11424,
+  "ask_restored store view": 238,
+  "ask_withdrawn answers": 29328,
+  "ask_withdrawn arms": 2618,
+  "ask_withdrawn consensus": 11424,
+  "ask_withdrawn store view": 238
+ },
+ "different": {},
+ "each_source_alone": {
+  "cells": 4510,
+  "different": 0
+ },
+ "false_checker": {
+  "durable lesson held": 77,
+  "durable value overwritten or added": 0,
+  "experimental view changed": 77,
+  "jobs with a false checker": 108
+ },
+ "guard": {
+  "attempts_while_answering": 0,
+  "full table present": 0,
+  "hidden keys visible": 0,
+  "probes": 13090,
+  "probes refused": 13090,
+  "refused_during_import": 0,
+  "stale": 0,
+  "workers": 1190,
+  "wrong number of cases": 0
+ },
+ "guard_ok": true,
+ "jobs": 238,
+ "jobs_with_challenges": 238,
+ "late_copies": {
+  "[\"withdrawn\", \"revoked\", \"revoked\"]": 238
+ },
+ "rebuild_same": [
+  238,
+  238
+ ],
+ "rebuild_withdrawn_same": [
+  238,
+  238
+ ],
+ "restore": {
+  "[\"revoked\", \"imported\"]": 238
+ },
+ "restore_refused_changes_nothing": 238,
+ "second_gate_pass_writes": 0,
+ "seconds": {
+  "alone world": 76.5,
+  "ask": 43.8,
+  "ask_again": 40.7,
+  "ask_control": 49.4,
+  "ask_restored": 44.9,
+  "ask_withdrawn": 46.8,
+  "challenge world": 77.3,
+  "learn world": 100.0,
+  "rebuild world": 72.5,
+  "rebuild_withdrawn world": 68.0,
+  "regate control": 33.1,
+  "regate world": 17.9,
+  "restore world": 88.8,
+  "withdraw world": 81.2
+ },
+ "store_ok": true,
+ "support": {
+  "F3 old: gains over no lesson": 79,
+  "F3 old: gone when any one source goes": 9,
+  "F3 old: stays without each single source": 0,
+  "F3 old: stays without some source (alternative support)": 70,
+  "F3: gains over no lesson": 29,
+  "F3: gone when any one source goes": 0,
+  "F3: stays without each single source": 0,
+  "F3: stays without some source (alternative support)": 29,
+  "UNI old: gains over no lesson": 79,
+  "UNI old: gone when any one source goes": 9,
+  "UNI old: stays without each single source": 0,
+  "UNI old: stays without some source (alternative support)": 70,
+  "UNI: gains over no lesson": 29,
+  "UNI: gone when any one source goes": 0,
+  "UNI: stays without each single source": 0,
+  "UNI: stays without some source (alternative support)": 29,
+  "cover: gains over no lesson": 653,
+  "cover: gone when any one source goes": 156,
+  "cover: stays without each single source": 466,
+  "cover: stays without some source (alternative support)": 31,
+  "natural: gains over no lesson": 706,
+  "natural: gone when any one source goes": 183,
+  "natural: stays without each single source": 503,
+  "natural: stays without some source (alternative support)": 20
+ },
+ "total": 860.9,
+ "transcripts": {
+  "F3 / false": 4,
+  "F3 / true": 2,
+  "F3 old / false": 4,
+  "F3 old / true": 4,
+  "UNI / false": 4,
+  "UNI / true": 2,
+  "UNI old / false": 4,
+  "UNI old / true": 4,
+  "cover / false": 46,
+  "cover / true": 59,
+  "natural / false": 46,
+  "natural / true": 59
+ }
+}

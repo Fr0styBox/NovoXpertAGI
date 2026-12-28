@@ -1,0 +1,259 @@
+{
+ "G1": {
+  "passed": true,
+  "bad": 0,
+  "train_range": {
+   "update_index": [
+    39,
+    111
+   ],
+   "cond_index": [
+    29,
+    100
+   ],
+   "length": [
+    63,
+    128
+   ]
+  },
+  "outside": {
+   "near": 0,
+   "far": 0,
+   "novel": 0
+  },
+  "max_len": {
+   "near": 127,
+   "far": 128,
+   "novel": 128,
+   "train": 128
+  }
+ },
+ "G2": {
+  "passed": false,
+  "worst_dev": 9.200000000000003,
+  "ridge": {
+   "near": 48.4,
+   "far": 48.4,
+   "novel": 50.4
+  },
+  "large_sample": {
+   "update_index": {
+    "near": 47.4,
+    "far": 51.5,
+    "novel": 49.6
+   },
+   "gap_if": {
+    "near": 46.0,
+    "far": 54.2,
+    "novel": 53.0
+   },
+   "gap_cond_end": {
+    "near": 50.0,
+    "far": 50.0,
+    "novel": 50.0
+   },
+   "gap_mod2": {
+    "near": 40.8,
+    "far": 59.2,
+    "novel": 49.6
+   },
+   "gap_mod3": {
+    "near": 50.0,
+    "far": 50.0,
+    "novel": 50.0
+   },
+   "gap_mod4": {
+    "near": 40.8,
+    "far": 59.2,
+    "novel": 49.6
+   },
+   "gap_mod5": {
+    "near": 52.4,
+    "far": 48.9,
+    "novel": 48.6
+   },
+   "gap_mod6": {
+    "near": 50.4,
+    "far": 52.3,
+    "novel": 55.0
+   },
+   "gap_mod7": {
+    "near": 50.0,
+    "far": 50.0,
+    "novel": 50.0
+   }
+  },
+  "single": {
+   "else_before_update": {
+    "near": 50.0,
+    "far": 50.0,
+    "novel": 50.0
+   },
+   "n_else": {
+    "near": 50.0,
+    "far": 50.0,
+    "novel": 50.0
+   },
+   "n_if": {
+    "near": 50.0,
+    "far": 50.0,
+    "novel": 50.0
+   },
+   "n_if_before": {
+    "near": 50.0,
+    "far": 50.0,
+    "novel": 50.0
+   },
+   "n_else_before": {
+    "near": 50.0,
+    "far": 50.0,
+    "novel": 50.0
+   },
+   "update_index": {
+    "near": 53.9,
+    "far": 48.0,
+    "novel": 54.3
+   },
+   "cond_index": {
+    "near": 50.0,
+    "far": 50.0,
+    "novel": 50.0
+   },
+   "length": {
+    "near": 50.0,
+    "far": 50.0,
+    "novel": 50.0
+   },
+   "u": {
+    "near": 50.0,
+    "far": 50.0,
+    "novel": 50.0
+   },
+   "v": {
+    "near": 50.0,
+    "far": 50.0,
+    "novel": 50.0
+   },
+   "structure": {
+    "near": 50.0,
+    "far": 50.0,
+    "novel": 50.0
+   },
+   "depth": {
+    "near": 50.0,
+    "far": 50.0,
+    "novel": 50.0
+   },
+   "gap_if": {
+    "near": 53.9,
+    "far": 46.1,
+    "novel": 55.1
+   },
+   "gap_cond_end": {
+    "near": 50.0,
+    "far": 50.0,
+    "novel": 50.0
+   },
+   "gap_mod2": {
+    "near": 50.0,
+    "far": 43.8,
+    "novel": 59.4
+   },
+   "gap_mod3": {
+    "near": 50.0,
+    "far": 50.0,
+    "novel": 50.0
+   },
+   "gap_mod4": {
+    "near": 50.0,
+    "far": 43.8,
+    "novel": 59.4
+   },
+   "gap_mod5": {
+    "near": 48.4,
+    "far": 50.4,
+    "novel": 47.3
+   },
+   "gap_mod6": {
+    "near": 54.7,
+    "far": 46.9,
+    "novel": 56.2
+   },
+   "gap_mod7": {
+    "near": 50.0,
+    "far": 50.0,
+    "novel": 50.0
+   },
+   "op": {
+    "near": 50.0,
+    "far": 50.0,
+    "novel": 50.0
+   },
+   "neg": {
+    "near": 50.0,
+    "far": 50.0,
+    "novel": 50.0
+   },
+   "op&neg": {
+    "near": 50.0,
+    "far": 50.0,
+    "novel": 50.0
+   },
+   "op&branch": {
+    "near": 50.0,
+    "far": 50.0,
+    "novel": 50.0
+   },
+   "neg&branch": {
+    "near": 50.0,
+    "far": 50.0,
+    "novel": 50.0
+   }
+  }
+ },
+ "G3": {
+  "passed": true,
+  "max_change_outside": 2.384185791015625e-07,
+  "max_change_inside": 0.5629281997680664,
+  "probes": 153
+ },
+ "G4": {
+  "passed": true,
+  "seen_in_training": {
+   "near": {
+    "exact": 0.0,
+    "collapsed": 100.0
+   },
+   "far": {
+    "exact": 0.0,
+    "collapsed": 100.0
+   },
+   "novel": {
+    "exact": 0.0,
+    "collapsed": 0.0
+   }
+  }
+ },
+ "C1": {
+  "far-22301": [
+   100.0,
+   64
+  ],
+  "novel-22301": [
+   100.0,
+   64
+  ],
+  "far-22302": [
+   100.0,
+   64
+  ],
+  "novel-22302": [
+   100.0,
+   64
+  ],
+  "stop": false
+ },
+ "order_c": 0.027691923081874847,
+ "seconds": 100.62228069989942,
+ "time": "17:42:54Z"
+}

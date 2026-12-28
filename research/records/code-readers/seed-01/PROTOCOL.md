@@ -1,0 +1,15 @@
+# Seed 01 local protocol (frozen before fitting, 2026-12-23T17:39Z)
+
+- Kit zip sha256: 509f6a3920d37426eb2bba26b7e261f6fbbbb584bf6f37aea4ef996849805b5c; kit SHA256SUMS sha256: cc23b5932ce85f656be69b2cb1cd6ae1779ff83fd952171dc9856ef53f767fe3 (all entries verified OK).
+- Private source: NT3 ergt_text + _locked_runtime, git fcb25df2ae5ae4e39b03b37faf54fca533193a31; per-file hashes in work/source-original.sha256 (sha256 of that list: c414d2242ce11f811809c159b4694bb2fdbbc850392ec6c3f063b7afaa5d17f5). Private copy identical, used read-only from work/nt3.
+- Reader code (new, private): reader-code.sha256 (sha256 of list: 9f2eab8dd8a86c17834fc5b4b90fb96d41562b995960e03c253af66c21d21cf4).
+- Reader interpreter: Python 3.13.10, torch 2.15.0+cpu (private ERGT venv). Data interpreter: Python 3.13.10, pyarrow 25.0.1 from a separate existing environment, run with -I -B (read-only, deviation: it belongs to another local product; nothing installed or written there).
+- Panel: c2585c9d39180b0c066afa617fb1c1a8ff117f9f1a2c20dd62651281b1edc601 *inputs.jsonl 414cad2dabab392e3654c157181fecad510e3a6ddac4508c0a08f20bffdfdec7 *targets.jsonl 
+- Split: fit groups 0-3 (12 rows; vocabulary and all fitting); held out groups 4-7 renamed (12) and 8-11 contrast (12) untouched until freeze.
+- Model: KernelSubstrate kernel=identity (NT3 ergt_identity arm), hidden 64, field_steps 3, 8 worlds, sparse_top_k 16 (NT3 default), max_tokens 128; span head (first, last, mean, length); 2 relation slots per token with +/-3 token window; pointer over all candidate spans using per-world means of E[i,j] and E[j,i]; NULL scored 0; loss L = CE_span + CE_pair + 0.1 * NT3 physics regularizer; balanced positive/negative CE.
+- Training: seed 21101, fresh weights, one arm, microbatch 2, FP32, AdamW lr 1e-3 (other defaults), deterministic shuffle of the 12 rows, 2 intra-op / 1 inter-op threads, OMP/MKL 2, CPU only, no external embeddings.
+- Gates: pre-step pair-only gradient into pointer, edge tensor and substrate.world_log_scale (with detached-edge control), finite outputs, masking; step 32: mean supervised loss steps 25-32 < steps 1-8, finite, task gradient into geometry > 0, else stop. Then continue to 128 updates or 600 s cumulative training, whichever first. No sweep; final state used.
+- Watchdog: below-normal priority, 200 ms tree sampling, 4 GiB tree limit, 900 s wall deadline for the training process (includes setup).
+- Evaluation: frozen reader and argmax decoder; intact, disturbed (one seeded permutation, seed 21102, of valid token indices on both axes of every world, pointer edge features only) and restored (intact rerun); score with lab/score_graphs.py, lab/diagnose.py, lab/compare.py as the task brief lists; held-out rows used once.
+- Decision screens: as the task brief sets (10/12 exact and 11/12 all-six on training, nonzero recall per predicate; 9/12 on each unseen split; edge screen intact_only > disturbed_only on 24 held-out rows).
+- Network: exactly one inbound file, the pinned OpenCodeInstruct shard (done before this protocol; digest matched). No other network use. Teacher rows never enter weights, tokenizer or validation.

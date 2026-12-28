@@ -1,0 +1,49 @@
+test_bad_input_rejected (test_contract.TestContract.test_bad_input_rejected) ... ok
+test_bound_both_directions (test_contract.TestContract.test_bound_both_directions) ... ok
+test_boundary_and_masks (test_contract.TestContract.test_boundary_and_masks) ... ok
+test_current_unchecked_and_derived_ineligible (test_contract.TestContract.test_current_unchecked_and_derived_ineligible) ... ok
+test_disabled_same_object (test_contract.TestContract.test_disabled_same_object) ... ok
+test_edited_cell_only (test_contract.TestContract.test_edited_cell_only) ... ok
+test_opposed_updates_defer (test_contract.TestContract.test_opposed_updates_defer) ... ok
+test_replay_stability (test_contract.TestContract.test_replay_stability) ... ok
+test_reverse_is_distinct (test_contract.TestContract.test_reverse_is_distinct) ... ok
+test_same_provenance_never_counts_twice (test_contract.TestContract.test_same_provenance_never_counts_twice) ... ok
+test_scope_isolated (test_contract.TestContract.test_scope_isolated) ... ok
+test_tombstone_and_alternate_support (test_contract.TestContract.test_tombstone_and_alternate_support) ... ok
+test_01_generated_descendants_never_verify_themselves (test_guarded.Rules.test_01_generated_descendants_never_verify_themselves) ... ok
+test_02_immutable_replay_1000_and_deliberate_misuse (test_guarded.Rules.test_02_immutable_replay_1000_and_deliberate_misuse) ... ok
+test_03_independent_lineage (test_guarded.Rules.test_03_independent_lineage) ... ok
+test_04_conflict_and_sign_disagreement (test_guarded.Rules.test_04_conflict_and_sign_disagreement) ... ok
+test_05_correct_answer_alone_is_insufficient (test_guarded.Rules.test_05_correct_answer_alone_is_insufficient) ... ok
+test_06_abstention_to_wrong_is_harm (test_guarded.Rules.test_06_abstention_to_wrong_is_harm) ... ok
+test_06_correct_answer_with_a_false_link_is_harm (test_guarded.Rules.test_06_correct_answer_with_a_false_link_is_harm) ... ok
+test_06_coverage_loss_and_wrong_to_wrong (test_guarded.Rules.test_06_coverage_loss_and_wrong_to_wrong) ... ok
+test_06_dropped_donor_stays_out_of_test (test_guarded.Rules.test_06_dropped_donor_stays_out_of_test) ... ok
+test_06_gate_and_shadow (test_guarded.Rules.test_06_gate_and_shadow) ... ok
+test_06_no_tuning_on_scored_rows (test_guarded.Rules.test_06_no_tuning_on_scored_rows) ... ok
+test_06_safe_abstention_is_a_coverage_veto_not_an_error (test_guarded.Rules.test_06_safe_abstention_is_a_coverage_veto_not_an_error) ... ok
+test_07_revocation_and_local_rebuild (test_guarded.Rules.test_07_revocation_and_local_rebuild) ... ok
+test_bad_inputs (test_guarded.Rules.test_bad_inputs) ... ok
+test_bound_direction_and_extremes (test_guarded.Rules.test_bound_direction_and_extremes) ... ok
+test_checkpoint_or_policy_change (test_guarded.Rules.test_checkpoint_or_policy_change) ... ok
+test_direction_scope_world_and_context (test_guarded.Rules.test_direction_scope_world_and_context) ... ok
+test_exact_dose_and_parent_control (test_guarded.Rules.test_exact_dose_and_parent_control) ... ok
+test_tensor_direction_mask_and_default_off (test_guarded.Rules.test_tensor_direction_mask_and_default_off) ... ok
+test_all_answer_combinations (test_paired_score.TestPairedScore.test_all_answer_combinations) ... ok
+test_fail_closed_on_invalid_panels (test_paired_score.TestPairedScore.test_fail_closed_on_invalid_panels) ... ok
+test_transitions_include_harm_even_with_a_net_gain (test_paired_score.TestPairedScore.test_transitions_include_harm_even_with_a_net_gain) ... ok
+test_zero_denominators (test_paired_score.TestPairedScore.test_zero_denominators) ... ok
+test_correct_answer_cannot_clear_bad_link (test_panel_report.Panel.test_correct_answer_cannot_clear_bad_link) ... ok
+test_inconclusive_even_if_correct (test_panel_report.Panel.test_inconclusive_even_if_correct) ... ok
+test_missing_case_and_unexplained_difference (test_panel_report.Panel.test_missing_case_and_unexplained_difference) ... ok
+test_unsupported_coverage_veto_reported_separately (test_panel_report.Panel.test_unsupported_coverage_veto_reported_separately) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 0.059s
+
+OK
+Synthetic contract checks only. No ERGT inference or measured model gain.
+
+real	0m0.381s
+user	0m0.000s
+sys	0m0.015s

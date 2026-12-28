@@ -6,6 +6,7 @@
 
 | Document | What it is | How it changes |
 |---|---|---|
+| [Distributed Collective Intelligence](distributed-collective-intelligence.pdf) and its [TeX source](distributed-collective-intelligence.tex) | **The newest and most complete text**, 28 December 2026, about 100 pages. One document from the first word of an input to a decision, a question, a learned rule and its withdrawal. It opens with a summary for every reader, gives the formulas of ERGT and of the brain with their place in the code, reports the results up to Brain 01.9 and lists what would refute our claim. Not peer reviewed. | A new edition is a separate file. |
 | [Position paper](global-brain.md) and its [PDF](global-brain-preprint.pdf) | *Building a Global Brain with NovoXpertAGI*, first edition, 21 December 2026. The public argument, with one exploratory offline study. Not peer reviewed. | It stays byte for byte as published. A correction or a new edition is a separate file. |
 | [Figure 1](figures/figure-1-network.png), [figure 2](figures/figure-2-counterexample.png) and [figure 3](figures/figure-3-pass-rate.png) | The three figures of that first edition. | They stay unchanged with the paper, so they show the earlier design. |
 | [Technical paper](architecture.md) | The architecture proposal and preliminary experiments, December 2026. | It is the technical companion to the position paper. Where it differs from Design 3.0, follow Design 3.0. |
@@ -13,7 +14,7 @@
 
 ## Printable copy of the current design
 
-Read the [PDF of Design 3.0](../../docs/NovoXpertAGI-design-3.pdf). It is generated from the Markdown page, so the Markdown is the source to edit. With Chrome or Edge installed, build it offline from the repository root:
+Read the [PDF of Design 3.0](../../docs/NovoXpertAGI-design-3.pdf). It is generated from the Markdown page, so the Markdown is the source to edit. The current PDF was built before 28 December 2026 and still describes ERGT as private; the Markdown is up to date. With Chrome or Edge installed, build it offline from the repository root:
 
 ```sh
 python -B scripts/docs/build_design_pdf.py

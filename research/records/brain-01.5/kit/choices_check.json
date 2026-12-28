@@ -1,0 +1,993 @@
+{
+  "scope": "Clean warm branches only. Counterfactual menus, no model rerun. Feasible-uniform is a post-hoc donor baseline restricted to positive expected admission, computed without proof paths. Calls omit the eight shared earlier receipts.",
+  "totals": {
+    "trace": {
+      "gains": 41.0,
+      "losses": 1.0,
+      "net": 40.0,
+      "new_wrong": 1.0,
+      "new_unsupported": 0.0,
+      "calls": 7.0
+    },
+    "split": {
+      "gains": 16.0,
+      "losses": 0.0,
+      "net": 16.0,
+      "new_wrong": 0.0,
+      "new_unsupported": 0.0,
+      "calls": 7.0
+    },
+    "R": {
+      "gains": 41.0,
+      "losses": 1.0,
+      "net": 40.0,
+      "new_wrong": 1.0,
+      "new_unsupported": 0.0,
+      "calls": 7.0
+    },
+    "H": {
+      "gains": 41.0,
+      "losses": 1.0,
+      "net": 40.0,
+      "new_wrong": 1.0,
+      "new_unsupported": 0.0,
+      "calls": 7.0
+    },
+    "forecast": {
+      "gains": 41.0,
+      "losses": 1.0,
+      "net": 40.0,
+      "new_wrong": 1.0,
+      "new_unsupported": 0.0,
+      "calls": 7.0
+    },
+    "admission": {
+      "gains": 41.0,
+      "losses": 1.0,
+      "net": 40.0,
+      "new_wrong": 1.0,
+      "new_unsupported": 0.0,
+      "calls": 7.0
+    },
+    "risk_trace": {
+      "gains": 41.0,
+      "losses": 1.0,
+      "net": 40.0,
+      "new_wrong": 1.0,
+      "new_unsupported": 0.0,
+      "calls": 7.0
+    },
+    "uniform": {
+      "gains": 14.25,
+      "losses": 0.25,
+      "net": 14.0,
+      "new_wrong": 0.25,
+      "new_unsupported": 0.0,
+      "calls": 8.0
+    },
+    "uniform_matched": {
+      "gains": 14.25,
+      "losses": 0.25,
+      "net": 14.0,
+      "new_wrong": 0.25,
+      "new_unsupported": 0.0,
+      "calls": 7.0
+    },
+    "split_tie_average": {
+      "gains": 23.666666666666668,
+      "losses": 0.5,
+      "net": 23.166666666666668,
+      "new_wrong": 0.5,
+      "new_unsupported": 0.0,
+      "calls": 7.0
+    },
+    "plain_forecast_tie_average": {
+      "gains": 41.0,
+      "losses": 1.0,
+      "net": 40.0,
+      "new_wrong": 1.0,
+      "new_unsupported": 0.0,
+      "calls": 7.0
+    },
+    "feasible_uniform": {
+      "gains": 31.5,
+      "losses": 0.5,
+      "net": 31.0,
+      "new_wrong": 0.5,
+      "new_unsupported": 0.0,
+      "calls": 7.0
+    },
+    "prior_only": {
+      "gains": 0.0,
+      "losses": 0.0,
+      "net": 0.0,
+      "new_wrong": 0.0,
+      "new_unsupported": 0.0,
+      "calls": 0.0
+    }
+  },
+  "split_uniform_ties_exact": {
+    "gains": "71/3",
+    "losses": "1/2",
+    "net": "139/6",
+    "new_wrong": "1/2",
+    "new_unsupported": "0",
+    "calls": "7"
+  },
+  "split_tie_distribution_of_net": {
+    "12": 2,
+    "16": 4,
+    "17": 2,
+    "18": 2,
+    "19": 2,
+    "20": 2,
+    "21": 4,
+    "22": 4,
+    "23": 4,
+    "24": 2,
+    "25": 4,
+    "26": 2,
+    "27": 4,
+    "28": 2,
+    "29": 2,
+    "30": 2,
+    "31": 2,
+    "34": 2
+  },
+  "oracle_one_new_question_net": 40,
+  "picks": {
+    "trace": [
+      [
+        "q3"
+      ],
+      [
+        "q2"
+      ],
+      [
+        "q3"
+      ],
+      [
+        "none"
+      ],
+      [
+        "q1"
+      ],
+      [
+        "q0"
+      ],
+      [
+        "q3"
+      ],
+      [
+        "q3"
+      ]
+    ],
+    "split": [
+      [
+        "q2"
+      ],
+      [
+        "q0"
+      ],
+      [
+        "q0"
+      ],
+      [
+        "none"
+      ],
+      [
+        "q0"
+      ],
+      [
+        "q1"
+      ],
+      [
+        "q0"
+      ],
+      [
+        "q0"
+      ]
+    ],
+    "R": [
+      [
+        "q3"
+      ],
+      [
+        "q0"
+      ],
+      [
+        "q3"
+      ],
+      [
+        "none"
+      ],
+      [
+        "q1"
+      ],
+      [
+        "q0"
+      ],
+      [
+        "q3"
+      ],
+      [
+        "q3"
+      ]
+    ],
+    "H": [
+      [
+        "q3"
+      ],
+      [
+        "q2"
+      ],
+      [
+        "q3"
+      ],
+      [
+        "none"
+      ],
+      [
+        "q1"
+      ],
+      [
+        "q0"
+      ],
+      [
+        "q3"
+      ],
+      [
+        "q3"
+      ]
+    ],
+    "forecast": [
+      [
+        "q3"
+      ],
+      [
+        "q2"
+      ],
+      [
+        "q3"
+      ],
+      [
+        "none"
+      ],
+      [
+        "q1"
+      ],
+      [
+        "q0"
+      ],
+      [
+        "q3"
+      ],
+      [
+        "q3"
+      ]
+    ],
+    "admission": [
+      [
+        "q3"
+      ],
+      [
+        "q2"
+      ],
+      [
+        "q3"
+      ],
+      [
+        "none"
+      ],
+      [
+        "q1"
+      ],
+      [
+        "q0"
+      ],
+      [
+        "q3"
+      ],
+      [
+        "q3"
+      ]
+    ],
+    "risk_trace": [
+      [
+        "q3"
+      ],
+      [
+        "q2"
+      ],
+      [
+        "q3"
+      ],
+      [
+        "none"
+      ],
+      [
+        "q1"
+      ],
+      [
+        "q0"
+      ],
+      [
+        "q3"
+      ],
+      [
+        "q3"
+      ]
+    ],
+    "uniform": [
+      [
+        "q0",
+        "q1",
+        "q2",
+        "q3"
+      ],
+      [
+        "q0",
+        "q1",
+        "q2",
+        "q3"
+      ],
+      [
+        "q0",
+        "q1",
+        "q2",
+        "q3"
+      ],
+      [
+        "q0",
+        "q1",
+        "q2",
+        "q3"
+      ],
+      [
+        "q0",
+        "q1",
+        "q2",
+        "q3"
+      ],
+      [
+        "q0",
+        "q1",
+        "q2",
+        "q3"
+      ],
+      [
+        "q0",
+        "q1",
+        "q2",
+        "q3"
+      ],
+      [
+        "q0",
+        "q1",
+        "q2",
+        "q3"
+      ]
+    ],
+    "uniform_matched": [
+      [
+        "q0",
+        "q1",
+        "q2",
+        "q3"
+      ],
+      [
+        "q0",
+        "q1",
+        "q2",
+        "q3"
+      ],
+      [
+        "q0",
+        "q1",
+        "q2",
+        "q3"
+      ],
+      [
+        "none"
+      ],
+      [
+        "q0",
+        "q1",
+        "q2",
+        "q3"
+      ],
+      [
+        "q0",
+        "q1",
+        "q2",
+        "q3"
+      ],
+      [
+        "q0",
+        "q1",
+        "q2",
+        "q3"
+      ],
+      [
+        "q0",
+        "q1",
+        "q2",
+        "q3"
+      ]
+    ],
+    "split_tie_average": [
+      [
+        "q0",
+        "q2"
+      ],
+      [
+        "q0"
+      ],
+      [
+        "q0"
+      ],
+      [
+        "none"
+      ],
+      [
+        "q0",
+        "q1",
+        "q3"
+      ],
+      [
+        "q0",
+        "q1"
+      ],
+      [
+        "q0",
+        "q3"
+      ],
+      [
+        "q0",
+        "q3"
+      ]
+    ],
+    "plain_forecast_tie_average": [
+      [
+        "q3"
+      ],
+      [
+        "q0",
+        "q2"
+      ],
+      [
+        "q3"
+      ],
+      [
+        "none"
+      ],
+      [
+        "q1"
+      ],
+      [
+        "q0"
+      ],
+      [
+        "q3"
+      ],
+      [
+        "q3"
+      ]
+    ],
+    "feasible_uniform": [
+      [
+        "q3"
+      ],
+      [
+        "q0",
+        "q2"
+      ],
+      [
+        "q3"
+      ],
+      [
+        "none"
+      ],
+      [
+        "q0",
+        "q1"
+      ],
+      [
+        "q0",
+        "q1"
+      ],
+      [
+        "q0",
+        "q3"
+      ],
+      [
+        "q0",
+        "q3"
+      ]
+    ],
+    "prior_only": [
+      [
+        "none"
+      ],
+      [
+        "none"
+      ],
+      [
+        "none"
+      ],
+      [
+        "none"
+      ],
+      [
+        "none"
+      ],
+      [
+        "none"
+      ],
+      [
+        "none"
+      ],
+      [
+        "none"
+      ]
+    ]
+  },
+  "episodes": {
+    "e0": {
+      "menu": {
+        "q0": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "q1": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "q2": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "q3": {
+          "gains": 3,
+          "losses": 0,
+          "net": 3,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "none": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 0
+        }
+      },
+      "prior_survivors": 3,
+      "split": {
+        "q0": "1/3",
+        "q1": "0",
+        "q2": "1/3",
+        "q3": "0"
+      },
+      "expected_two_source_slots": {
+        "q0": "0",
+        "q1": "0",
+        "q2": "0",
+        "q3": "1"
+      }
+    },
+    "e1": {
+      "menu": {
+        "q0": {
+          "gains": 4,
+          "losses": 0,
+          "net": 4,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "q1": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "q2": {
+          "gains": 4,
+          "losses": 0,
+          "net": 4,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "q3": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "none": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 0
+        }
+      },
+      "prior_survivors": 3,
+      "split": {
+        "q0": "1",
+        "q1": "1/3",
+        "q2": "0",
+        "q3": "0"
+      },
+      "expected_two_source_slots": {
+        "q0": "1",
+        "q1": "0",
+        "q2": "1",
+        "q3": "0"
+      }
+    },
+    "e2": {
+      "menu": {
+        "q0": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "q1": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "q2": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "q3": {
+          "gains": 3,
+          "losses": 0,
+          "net": 3,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "none": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 0
+        }
+      },
+      "prior_survivors": 3,
+      "split": {
+        "q0": "1",
+        "q1": "0",
+        "q2": "0",
+        "q3": "0"
+      },
+      "expected_two_source_slots": {
+        "q0": "0",
+        "q1": "0",
+        "q2": "0",
+        "q3": "1"
+      }
+    },
+    "e3": {
+      "menu": {
+        "q0": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "q1": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "q2": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "q3": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "none": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 0
+        }
+      },
+      "prior_survivors": 2,
+      "split": {
+        "q0": "0",
+        "q1": "0",
+        "q2": "0",
+        "q3": "0"
+      },
+      "expected_two_source_slots": {
+        "q0": "0",
+        "q1": "0",
+        "q2": "0",
+        "q3": "0"
+      }
+    },
+    "e4": {
+      "menu": {
+        "q0": {
+          "gains": 4,
+          "losses": 0,
+          "net": 4,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "q1": {
+          "gains": 7,
+          "losses": 0,
+          "net": 7,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "q2": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "q3": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "none": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 0
+        }
+      },
+      "prior_survivors": 3,
+      "split": {
+        "q0": "2/3",
+        "q1": "2/3",
+        "q2": "0",
+        "q3": "2/3"
+      },
+      "expected_two_source_slots": {
+        "q0": "1/3",
+        "q1": "2/3",
+        "q2": "0",
+        "q3": "0"
+      }
+    },
+    "e5": {
+      "menu": {
+        "q0": {
+          "gains": 8,
+          "losses": 0,
+          "net": 8,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "q1": {
+          "gains": 3,
+          "losses": 0,
+          "net": 3,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "q2": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "q3": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "none": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 0
+        }
+      },
+      "prior_survivors": 4,
+      "split": {
+        "q0": "5/6",
+        "q1": "5/6",
+        "q2": "0",
+        "q3": "0"
+      },
+      "expected_two_source_slots": {
+        "q0": "1/2",
+        "q1": "1/4",
+        "q2": "0",
+        "q3": "0"
+      }
+    },
+    "e6": {
+      "menu": {
+        "q0": {
+          "gains": 4,
+          "losses": 0,
+          "net": 4,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "q1": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "q2": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "q3": {
+          "gains": 8,
+          "losses": 0,
+          "net": 8,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "none": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 0
+        }
+      },
+      "prior_survivors": 4,
+      "split": {
+        "q0": "1/2",
+        "q1": "0",
+        "q2": "0",
+        "q3": "1/2"
+      },
+      "expected_two_source_slots": {
+        "q0": "1/4",
+        "q1": "0",
+        "q2": "0",
+        "q3": "1/2"
+      }
+    },
+    "e7": {
+      "menu": {
+        "q0": {
+          "gains": 1,
+          "losses": 0,
+          "net": 1,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "q1": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "q2": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "q3": {
+          "gains": 8,
+          "losses": 1,
+          "net": 7,
+          "new_wrong": 1,
+          "new_unsupported": 0,
+          "calls": 1
+        },
+        "none": {
+          "gains": 0,
+          "losses": 0,
+          "net": 0,
+          "new_wrong": 0,
+          "new_unsupported": 0,
+          "calls": 0
+        }
+      },
+      "prior_survivors": 3,
+      "split": {
+        "q0": "2/3",
+        "q1": "0",
+        "q2": "0",
+        "q3": "2/3"
+      },
+      "expected_two_source_slots": {
+        "q0": "1/3",
+        "q1": "0",
+        "q2": "0",
+        "q3": "2/3"
+      }
+    }
+  }
+}

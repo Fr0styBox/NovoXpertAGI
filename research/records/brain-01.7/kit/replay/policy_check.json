@@ -1,0 +1,134 @@
+{
+  "audit": {
+    "stress_joint_sibling_differences_by_reply": {
+      "NO": {
+        "count": 9,
+        "no_lesson_minus_accepted": 39,
+        "positive_differences": 43,
+        "negative_differences": -4
+      },
+      "YES": {
+        "count": 2,
+        "no_lesson_minus_accepted": 9,
+        "positive_differences": 9,
+        "negative_differences": 0
+      },
+      "STOP": {
+        "count": 3,
+        "no_lesson_minus_accepted": 16,
+        "positive_differences": 16,
+        "negative_differences": 0
+      }
+    },
+    "identical_sibling_ID_sets_between_cohorts": true,
+    "unique_admissions": 32,
+    "probes": 224,
+    "eligible_option_records": 267,
+    "reported_bank_noise_totals_reproduced": 42,
+    "five_bank_wrong_bundle_yes_events": 9,
+    "distinct_affected_admissions": 4,
+    "distinct_chosen_donors_for_wrong_yes": 5,
+    "events_touching_wrong_slot": 0,
+    "support_lists_using_alias_space": 48,
+    "store_receipts_confirmed_canonical": 32,
+    "wrong_yes_with_equally_ranked_contradiction": 2,
+    "clean_joint_yes_with_some_learned_slots_not_forced": 3,
+    "illustrative_break_even_bad_lesson_fraction_at_5pct": 0.058284
+  },
+  "net_scores": {
+    "stress": {
+      "snapshots": 14,
+      "distinct_sibling_cases": 96,
+      "joint_reply_counts": {
+        "STOP": 3,
+        "NO": 9,
+        "YES": 2
+      },
+      "no_lesson": 86,
+      "accept": 22,
+      "joint": 61.0,
+      "joint_5pct": 59.5,
+      "equal_episode_delta_5pct": 1.817708,
+      "role_no_lesson_accept_joint": {
+        "exposed": [
+          56,
+          9,
+          36.0
+        ],
+        "open": [
+          2,
+          -12,
+          -3.0
+        ],
+        "unsupported": [
+          0,
+          -3,
+          0.0
+        ],
+        "unaffected": [
+          28,
+          28,
+          28.0
+        ]
+      },
+      "retrospective_logged_joint_hold_untested_after_yes": 72.0,
+      "retrospective_logged_joint_keep_only_forced_after_yes": 72.0,
+      "retrospective_more_slots_first": 64.0,
+      "retrospective_more_slots_and_hold_untested": 70.0,
+      "retrospective_max_separation_uniform_ties": 64.5,
+      "retrospective_uniform_over_all_eligible": 66.583333,
+      "recorded_hash_order": 68.0
+    },
+    "clean": {
+      "snapshots": 8,
+      "distinct_sibling_cases": 96,
+      "joint_reply_counts": {
+        "STOP": 2,
+        "YES": 6
+      },
+      "no_lesson": 48,
+      "accept": 70,
+      "joint": 70.0,
+      "joint_5pct": 69.1,
+      "equal_episode_delta_5pct": -0.1125,
+      "role_no_lesson_accept_joint": {
+        "exposed": [
+          32,
+          32,
+          32.0
+        ],
+        "open": [
+          0,
+          22,
+          22.0
+        ],
+        "unsupported": [
+          0,
+          0,
+          0.0
+        ],
+        "unaffected": [
+          16,
+          16,
+          16.0
+        ]
+      },
+      "retrospective_logged_joint_hold_untested_after_yes": 65.0,
+      "retrospective_logged_joint_keep_only_forced_after_yes": 63.0,
+      "retrospective_more_slots_first": 70.0,
+      "retrospective_more_slots_and_hold_untested": 67.0,
+      "retrospective_max_separation_uniform_ties": 70.0,
+      "retrospective_uniform_over_all_eligible": 70.0,
+      "recorded_hash_order": 70.0
+    }
+  },
+  "scope": [
+    "Fresh siblings only. No model execution, historical index audit or data generation.",
+    "All bank memberships checked except the joint3 subsampling order. It is checked as a subset.",
+    "The hash-control picks were checked for eligibility and scored as recorded. Its tie seed was not inferred.",
+    "Alternative policies reuse existing predictions and the known answer for the selected donor only.",
+    "Holding after YES substitutes recorded identical rule subsets. STOP retains the original lesson.",
+    "A touched slot has a local contrast. A forced slot agrees in all completions left by a truthful YES when unknowns survive.",
+    "Reweighted scores are descriptive. Costs are zero in the illustrative break-even calculation."
+  ]
+}

@@ -11,14 +11,16 @@ Each lane can be developed, tested and reviewed on its own. The dependency rule 
 | Lane | Code | Contract | Own tests | May import |
 |---|---|---|---|---|
 | Reader boundary | [reader.py](../core/orchestration/reader.py) | [ReaderPort](specifications/reader-port.md) | [test_reader.py](../tests/unit/test_reader.py) | standard library |
-| World journal | [world.py](../core/orchestration/world.py) | Stable key plus digest, [design 3.0](V3.md) | [test_world.py](../tests/integration/test_world.py) | standard library |
+| World journal | [world.py](../core/orchestration/world.py) | Stable key plus digest, [design 3.0](V3.md) | [test_world.py](../tests/integration/test_world.py), [test_world_roots.py](../tests/integration/test_world_roots.py) | standard library |
 | Exchange | [exchange.py](../core/orchestration/exchange.py) | Data-only records, withdrawal floors | [test_exchange.py](../tests/integration/test_exchange.py) | world |
 | Learning | [learning.py](../core/orchestration/learning.py) | Diagnose before asking, teacher budget 0 | [test_v3_service.py](../tests/integration/test_v3_service.py) | world |
+| Composition | [composition.py](../core/orchestration/composition.py) | Supported records only, one question from a failed derivation | [test_fact_loop.py](../tests/integration/test_fact_loop.py) | world |
+| Reader bridge | [world_bridge.py](../adapters/readers/world_bridge.py) | One proposed record per relation, provider label kept, code readings only support after admission | [test_fact_loop.py](../tests/integration/test_fact_loop.py), [test_code_admission.py](../tests/integration/test_code_admission.py) | reader, world, profile |
 | Rehearsal fixtures | [rehearsal.py](../core/orchestration/rehearsal.py) | Fixture provider only | [test_v3_service.py](../tests/integration/test_v3_service.py) | reader |
 | Service | [service.py](../core/orchestration/service.py) | Three actions, one route | [test_v3_service.py](../tests/integration/test_v3_service.py) | reader, rehearsal, world, M0 planner and dispatcher |
 | CLI and editor | [v3.py](../applications/cli/v3.py), [applications/vscode](../applications/vscode/README.md) | Same result through both routes | [test_v3_service.py](../tests/integration/test_v3_service.py), Node tests | service |
 | Research | [V3 study](../research/benchmarks/v3-transfer-v1/protocol.md) | Frozen before data | [test_v3_manifest.py](../tests/reproducibility/test_v3_manifest.py) | nothing from the product |
-| Private reader | Outside this repository | ReaderPort | The owner's own checks | not applicable |
+| ERGT reader | The [ERGT repository](https://github.com/jalaljafari2009/ERGT) | ReaderPort | Its own tests | not applicable |
 
 A reader written by anyone, in any language, can plug in through the JSON contract. It does not need this repository's code and this repository does not need its weights.
 
@@ -40,7 +42,7 @@ A reader written by anyone, in any language, can plug in through the JSON contra
 
 ## Reserved work
 
-Evaluation step 2 (mixed replay, [issue #2](https://github.com/jalaljafari2009/NovoXpertAGI/issues/2)) is the contribution in [PR #29](https://github.com/jalaljafari2009/NovoXpertAGI/pull/29). It is integrated unchanged on the local design 3.0 review branch with its authorship and history, and its replay reproduces byte for byte. Merging into `main` stays the owner's decision. Do not start a second implementation. M4 starts with a reviewed design proposal. Independent evaluation families under [issue #9](https://github.com/jalaljafari2009/NovoXpertAGI/issues/9) must come from someone who did not design the policy.
+Evaluation step 2 (mixed replay, [issue #2](https://github.com/jalaljafari2009/NovoXpertAGI/issues/2)) is the contribution in [PR #29](https://github.com/jalaljafari2009/NovoXpertAGI/pull/29). It is in `main` since 24 December 2026, unchanged and with its authorship and history, and its replay reproduces byte for byte. Do not start a second implementation. M4 starts with a reviewed design proposal. Independent evaluation families under [issue #9](https://github.com/jalaljafari2009/NovoXpertAGI/issues/9) must come from someone who did not design the policy.
 
 ## Twelve contribution routes (proposed)
 
@@ -61,7 +63,7 @@ These map the [twelve worktree lanes](worktrees.md) to first tasks under design 
 | Desktop | Show uncertainty and the next check in the editor. Verify cancellation and parity with the CLI. | Product integration | Rehearsal command, real Windows host |
 | Papers | Reproduce one public case on a clean checkout. Record command, limitation, failure and exact revision. | New contributors | Not started |
 
-The ERGT team owns real geometry construction. Every other lane can run against the labelled fixtures without private code, weights, accounts, model calls or a GPU. A real software reader is still needed to validate reading quality.
+Real geometry construction is developed in the [ERGT repository](https://github.com/jalaljafari2009/ERGT). Every other lane can run against the labelled fixtures without that code, weights, accounts, model calls or a GPU. A real software reader is still needed to validate reading quality.
 
 ## Tracking a task (proposed)
 

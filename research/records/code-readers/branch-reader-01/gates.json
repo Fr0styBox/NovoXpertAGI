@@ -1,0 +1,356 @@
+{
+ "gate1": {
+  "passed": true,
+  "max_tokens": {
+   "near": 89,
+   "far": 112,
+   "kind": 88,
+   "fill": 75,
+   "decoy": 108
+  },
+  "bad": []
+ },
+ "gate2": {
+  "passed": true,
+  "ridge_near": 50.0,
+  "balance": {
+   "train": {
+    "b=1": [
+     50.0,
+     760
+    ],
+    "b=2": [
+     50.0,
+     840
+    ],
+    "branch=else": [
+     50.0,
+     800
+    ],
+    "branch=then": [
+     50.0,
+     800
+    ],
+    "d=1": [
+     50.0,
+     488
+    ],
+    "d=2": [
+     50.0,
+     616
+    ],
+    "d=3": [
+     50.0,
+     496
+    ],
+    "kind=add": [
+     50.0,
+     736
+    ],
+    "kind=write": [
+     50.0,
+     864
+    ],
+    "neg=0": [
+     50.0,
+     800
+    ],
+    "neg=0&branch=else": [
+     50.0,
+     400
+    ],
+    "neg=0&branch=then": [
+     50.0,
+     400
+    ],
+    "neg=1": [
+     50.0,
+     800
+    ],
+    "neg=1&branch=else": [
+     50.0,
+     400
+    ],
+    "neg=1&branch=then": [
+     50.0,
+     400
+    ],
+    "op=in": [
+     50.0,
+     800
+    ],
+    "op=in&branch=else": [
+     50.0,
+     400
+    ],
+    "op=in&branch=then": [
+     50.0,
+     400
+    ],
+    "op=in&neg=0": [
+     50.0,
+     400
+    ],
+    "op=in&neg=1": [
+     50.0,
+     400
+    ],
+    "op=not in": [
+     50.0,
+     800
+    ],
+    "op=not in&branch=else": [
+     50.0,
+     400
+    ],
+    "op=not in&branch=then": [
+     50.0,
+     400
+    ],
+    "op=not in&neg=0": [
+     50.0,
+     400
+    ],
+    "op=not in&neg=1": [
+     50.0,
+     400
+    ]
+   },
+   "near": {
+    "b=1": [
+     50.0,
+     72
+    ],
+    "b=2": [
+     50.0,
+     120
+    ],
+    "branch=else": [
+     50.0,
+     96
+    ],
+    "branch=then": [
+     50.0,
+     96
+    ],
+    "d=1": [
+     50.0,
+     56
+    ],
+    "d=2": [
+     50.0,
+     72
+    ],
+    "d=3": [
+     50.0,
+     64
+    ],
+    "kind=add": [
+     50.0,
+     120
+    ],
+    "kind=write": [
+     50.0,
+     72
+    ],
+    "neg=0": [
+     50.0,
+     96
+    ],
+    "neg=0&branch=else": [
+     50.0,
+     48
+    ],
+    "neg=0&branch=then": [
+     50.0,
+     48
+    ],
+    "neg=1": [
+     50.0,
+     96
+    ],
+    "neg=1&branch=else": [
+     50.0,
+     48
+    ],
+    "neg=1&branch=then": [
+     50.0,
+     48
+    ],
+    "op=in": [
+     50.0,
+     96
+    ],
+    "op=in&branch=else": [
+     50.0,
+     48
+    ],
+    "op=in&branch=then": [
+     50.0,
+     48
+    ],
+    "op=in&neg=0": [
+     50.0,
+     48
+    ],
+    "op=in&neg=1": [
+     50.0,
+     48
+    ],
+    "op=not in": [
+     50.0,
+     96
+    ],
+    "op=not in&branch=else": [
+     50.0,
+     48
+    ],
+    "op=not in&branch=then": [
+     50.0,
+     48
+    ],
+    "op=not in&neg=0": [
+     50.0,
+     48
+    ],
+    "op=not in&neg=1": [
+     50.0,
+     48
+    ]
+   },
+   "far": {
+    "b=1": [
+     50.0,
+     192
+    ],
+    "b=2": [
+     50.0,
+     192
+    ],
+    "branch=else": [
+     50.0,
+     192
+    ],
+    "branch=then": [
+     50.0,
+     192
+    ],
+    "d=5": [
+     50.0,
+     144
+    ],
+    "d=6": [
+     50.0,
+     128
+    ],
+    "d=7": [
+     50.0,
+     112
+    ],
+    "kind=add": [
+     50.0,
+     176
+    ],
+    "kind=write": [
+     50.0,
+     208
+    ],
+    "neg=0": [
+     50.0,
+     192
+    ],
+    "neg=0&branch=else": [
+     50.0,
+     96
+    ],
+    "neg=0&branch=then": [
+     50.0,
+     96
+    ],
+    "neg=1": [
+     50.0,
+     192
+    ],
+    "neg=1&branch=else": [
+     50.0,
+     96
+    ],
+    "neg=1&branch=then": [
+     50.0,
+     96
+    ],
+    "op=in": [
+     50.0,
+     192
+    ],
+    "op=in&branch=else": [
+     50.0,
+     96
+    ],
+    "op=in&branch=then": [
+     50.0,
+     96
+    ],
+    "op=in&neg=0": [
+     50.0,
+     96
+    ],
+    "op=in&neg=1": [
+     50.0,
+     96
+    ],
+    "op=not in": [
+     50.0,
+     192
+    ],
+    "op=not in&branch=else": [
+     50.0,
+     96
+    ],
+    "op=not in&branch=then": [
+     50.0,
+     96
+    ],
+    "op=not in&neg=0": [
+     50.0,
+     96
+    ],
+    "op=not in&neg=1": [
+     50.0,
+     96
+    ]
+   }
+  }
+ },
+ "gate3": {
+  "passed": true,
+  "max_change_outside": 0.0,
+  "max_change_inside": 0.667400598526001,
+  "probes": 301
+ },
+ "gate4": {
+  "passed": true,
+  "status": "completed",
+  "loss_1_10": 2.0452614784240724,
+  "loss_31_40": 1.73638836145401,
+  "scale_grad_min": 0.006590534932911396,
+  "s_per_step": 1.6315044774964917,
+  "s_per_row_far": 0.12779188645799877,
+  "projected_minutes_all": 79.36840336482274,
+  "within_35": false
+ },
+ "time": "14:15:53Z",
+ "gate4_retime": {
+  "s_per_step": 0.8087221399997361,
+  "s_per_row_far": 0.0850062520839856,
+  "time": "14:17:48Z",
+  "projection_minutes": {
+   "full": 41.733575830061454,
+   "drop1": 39.489410775044234,
+   "drop2": 32.907842312536864,
+   "drop3": 26.168491145872395,
+   "drop4": 25.035074451419252,
+   "drop5": 20.028059561135404
+  }
+ }
+}

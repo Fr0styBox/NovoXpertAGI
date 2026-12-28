@@ -1,12 +1,12 @@
-# ReaderPort · JSON contract between the core and a private reader
+# ReaderPort · JSON contract between the core and a local reader
 
 [Design 3.0](../V3.md) · [Adapter](../../core/orchestration/reader.py) · [Tests](../../tests/unit/test_reader.py) · [Exchange boundary](README.md)
 
-**Version 1, Implemented on the adapter side.** A reader is a separate local program. The core sends one request on standard input and reads one response from standard output. No reader code, weights or data enter this repository. The reader's own license applies to it.
+**Version 1, Implemented on the adapter side.** A reader is a separate local program. The core sends one request on standard input and reads one response from standard output. No reader code, weights or data enter this repository. The reader's own license applies to it. The ERGT engine is developed in the public [ERGT repository](https://github.com/jalaljafari2009/ERGT) under MIT. This contract did not change when it became public.
 
 ## Locating a reader
 
-Set `NOVOX_ERGT_HOME` to an absolute folder that contains `ergt_reader.py`. The adapter runs it as `python -I -B ergt_reader.py` with a minimal environment, the folder as working directory and a 30 second timeout. It never imports the reader into the core process.
+Set `NOVOX_ERGT_HOME` to an absolute folder that contains `ergt_reader.py`. The adapter runs it as `python -I -B ergt_reader.py` with a minimal environment, the folder as working directory and a timeout, 30 seconds unless the caller sets another. It never imports the reader into the core process.
 
 | Situation | Adapter result (`provider`, `status`, `reason`) |
 |---|---|
@@ -17,6 +17,7 @@ Set `NOVOX_ERGT_HOME` to an absolute folder that contains `ergt_reader.py`. The 
 | Unknown response schema | `unavailable`, `incompatible`, `response_schema` |
 | Version not accepted by the caller | `unavailable`, `incompatible`, `reader_version` |
 | Reader declines the task | `unavailable`, `unsupported_task`, the reader's reason |
+| Profile or decision present but malformed | `unavailable`, `unavailable`, `malformed_profile` / `malformed_decision` |
 | Valid reading | `ergt`, `proposed`, the reader's reason |
 
 No row falls back to a fixture.
@@ -30,6 +31,8 @@ No row falls back to a fixture.
  "context": {},
  "accept_readers": ["ergt-nt3/example"]}
 ```
+
+`context` holds task inputs that are not in the text, such as the question and the declared genders of a kinship story. It is empty unless the caller supplies it, and it must never hold an answer.
 
 `accept_readers` is `null` or the list of reader versions the caller can use.
 
@@ -54,16 +57,105 @@ No row falls back to a fixture.
 - Unknown fields, spans outside the text and a `source` that differs from the request are refused.
 - Dense pair tensors are never sent or stored.
 
+### Optional records inside `reader`
+
+`profile` says how the reader ran. Leave it out, or send exactly these fields. A reader that leaves it out still works and is shown as "not reported".
+
+| Field | Value |
+|---|---|
+| `requested`, `used`, `reason` | Non-empty text. The two names differ when the reader took another path |
+| `fallback` | `true` when `used` replaced the requested profile |
+| `error_type` | Name of the error behind the fallback, or `null` |
+| `threads` | Integer, at least 1 |
+| `closure_calls` | Integer, at least 0 |
+| `closure_function` | Text or `null` |
+| `steps_executed` | Integer, at least 0, or `null` |
+
+`decision` is the reader's own answer to a two-way question: `{"answer": "...", "candidate_costs": [a, b]}`. Each cost is a finite number, or `null` when there is none. It is a proposal like the reading. It is shown and not stored.
+
+These records are the reader's statement about itself. The adapter checks their form, not their truth.
+
+### Two things called "profile"
+
+| | Performance profile | Shape profile |
+|---|---|---|
+| Where | The `profile` record above, parsed by [reader.py](../../core/orchestration/reader.py) | [profile.py](../../core/orchestration/profile.py), named `py.keyed_filter/2` |
+| Says | How the reader ran: path taken, fallback, threads | What form a code reading must have, and whether syntax or evidence supports it |
+| Comes from | The reader, about itself | A check that runs after the reading is frozen |
+| Changes what may be relied on | Never. It is provenance | Yes. It sets the status of the reading, see [evidence and flow](evidence-and-flow.md) |
+
+A fast or a fallback run is not a better or worse reading, and an admitted reading says nothing about speed.
+
 ## Providers
 
 | Provider | Selected by | What it is |
 |---|---|---|
 | `fixture` | An explicit `FixtureReader` in rehearsals | A test double. Never for user input, scores or release evidence. |
-| `ergt` | `reader_for("real")` and `NOVOX_ERGT_HOME` | The private ERGT install described below. |
+| `ergt` | `reader_for("real")` and `NOVOX_ERGT_HOME` | The local ERGT install described below. |
 | `ast-baseline` | Direct use of [`AstBaselineReader`](../../adapters/readers/ast_baseline.py) only | A **non-learned** rule over Python's `ast` module for the task `python_duplicate_filter`. It is not ERGT and not a learned reader. `reader_for` never returns it, and it never replaces a missing ERGT install. |
 
 The AST baseline parses and never executes the code it reads. It accepts one Python function that keeps the first record of each key: empty `seen` and output containers, one `for` loop over a parameter, then a return of the output. The loop is written as `if key in seen: continue` or as `if key not in seen:`. It returns typed spans as `type` bindings (`record`, `position`, `key`, `field:i`, `condition`, `insert_key`, `append_record`) and the relations `provides`, `component_i`, `tested_by`, `stored_by`, `emitted_by` and `guards`. Each span indexes the request text in characters. The match is syntactic. It assumes that field reads have no side effects and that keys are hashable. Any other shape gives `unavailable` with a reason such as `syntax_error:line_3` or `unsupported_shape:expected_one_loop:line_2`. Other tasks give `unsupported_task`. Every answer passes the same `check_response` validator as ERGT answers. It also runs as a contract program, `python -I -B adapters/readers/ast_baseline.py`. It is the baseline that a learned code reader must beat on AST-defined targets ([tests](../../tests/unit/test_ast_reader.py)).
 
-## Private install on the owner's machine
+Two more non-learned parser readers use the same provider label for the tasks `py.keyed_filter/2` and `py.flow/1`. They are also used directly only. See [evidence and flow](evidence-and-flow.md).
 
-The owner keeps a wrapper outside every repository. It verifies the pinned NT3 checkpoint, the frozen `ergt_text` files and the locked runtime against the NT3 protocol digests, without deserializing anything. At the migration it answers `unsupported_task` for every task except `kinship_text`, and `unavailable` with `dependency_missing:torch` for kinship text on a host without PyTorch. The bridge from a region to the NT3 input format is not built.
+## One request from the command line
+
+[`v3.py read`](../../applications/cli/v3.py) sends one text to the configured ERGT reader and to nothing else. It has no fixture or parser option, and an unknown option is refused.
+
+```sh
+python -B applications/cli/v3.py read kinship_text --text-file story.txt --gender Ava=female --gender Ben=male --gender Cleo=female --question Ava Cleo --world world.sqlite3
+python -B applications/cli/v3.py read a3_problem_text --text-file problem.txt --timeout 600
+```
+
+Set `NOVOX_ERGT_HOME`. Set `NOVOX_ERGT_PYTHON` to an interpreter when the reader needs one other than the one that runs the command. The timeout is 180 seconds unless you set another.
+
+- The output always holds `provider`, `reader`, `profile`, `status` and `reason`. The exit code is 0 only for a usable reading stored without a conflict.
+- The reader must name itself `ergt-nt3/...` for `kinship_text` or `ergt-a3/...` for `a3_problem_text` and give a `sha256:` fingerprint. Otherwise the result is `incompatible` with `reader_identity`. This stops another program from passing under its own name. It cannot detect a program that lies about its name.
+- Relations are stored as proposals. `answer` uses supported records only. `proposal` composes the unconfirmed relations of this reading and is labelled so.
+- Without `--world` nothing outlives the command.
+
+`v3.py status` says whether a reader is installed. It locates the program and does not run it.
+
+## Confirm, teach, ask and withdraw
+
+`read` stores proposals, and its `answer` stays `missing` until a person confirms relations and teaches the rule that joins them. These commands work on an existing journal and start no reader.
+
+```sh
+python -B applications/cli/v3.py confirm --world world.sqlite3 --source story-1 --relation Ava brother Ben --by Mina
+python -B applications/cli/v3.py confirm --world world.sqlite3 --source story-1 --relation Ben daughter Cleo --by Mina
+python -B applications/cli/v3.py teach --world world.sqlite3 --rule brother daughter niece --story story-1 --by Mina
+python -B applications/cli/v3.py ask --world world.sqlite3 --question Ava Cleo
+python -B applications/cli/v3.py withdraw --world world.sqlite3 --rule brother daughter --by Mina
+```
+
+- `--source` and `--story` take the `source` name that `read` printed. Give each text a name with `read --source`.
+- `confirm` and `withdraw` act on one record. If several match, the command lists them and changes nothing. Choose with `--source` or `--record`.
+- A contested, disputed or unadmitted relation cannot be confirmed.
+- `teach` needs a story that is stored in the same scope, or `--reference TEXT` for a rule that comes from no story. A different rule for the same pair must be withdrawn first.
+- `ask` changes nothing. It names who confirmed each relation it used, and who taught each rule and on which story.
+- `withdraw` restores the earlier answer. A withdrawn relation does not come back when the text is read again. A rule can be taught again by a new command.
+- `--by` is recorded as given. Nobody checks that name. `--scope` is `kinship_text` unless you set it.
+- Exit code 0 means done, 1 refused with a `reason`, 2 malformed. `ask` exits 0 for `answered`, `missing` and `conflict` alike.
+
+The `use` of a rule tells a supplied answer from a transferred one:
+
+| `use` | Meaning |
+|---|---|
+| `supplied_for_this_story` | The answer rests on a relation of the story that the rule was taught on, or on the same relation under another story name. It shows storage, not transfer |
+| `reused_from_another_story` | None of the relations used belongs to the story that the rule was taught on |
+| `general_reference` | Taught from a reference, not from a story |
+| `unlabelled` | Stored by another program without a label |
+
+The label repeats what the teacher declared. It cannot detect a rule that was taken from the tested story and declared as something else.
+
+## From a reading to the world journal
+
+[`store_reading`](../../adapters/readers/world_bridge.py) admits one record per directed relation. Each record keeps head, relation, tail, span, score as reported, source, region digest, reader version, fingerprint, profile and unresolved mentions. The profile is provenance only: the same relation read again under another profile gives no second record, and the first provenance stays. Different content under the same key is quarantined as a conflict. The state is always `proposed`. Only independent evidence can promote it, for example the [confirm command](#confirm-teach-ask-and-withdraw). A relation with a rival binding is marked `contested` and cannot support a decision. An unusable result stores nothing and returns the reader's status. A reading of code (`py.` and `python_` tasks) also needs [admission](evidence-and-flow.md#admission-in-the-world-journal) before any of its relations can support a decision. Kinship and A3 readings do not. The provider label is copied, so a fixture or parser reading cannot appear as ERGT.
+
+ERGT is the learned route for building directed geometry under study. That is a research role. It does not mean that an install is present, and without one every call above returns `unavailable`.
+
+## The install used so far
+
+Anyone can install the [engine](https://github.com/jalaljafari2009/ERGT). It does not yet include a program that speaks this contract, and it comes without checkpoints or CLUTRR-derived data (CC BY-NC 4.0). A user therefore supplies a trained checkpoint and a small `ergt_reader.py` wrapper.
+
+The owner keeps such a wrapper outside every repository. It verifies the pinned NT3 checkpoint, the frozen `ergt_text` files and the locked runtime against the NT3 protocol digests, without deserializing anything. At the migration it answers `unsupported_task` for every task except `kinship_text`, and `unavailable` with `dependency_missing:torch` for kinship text on a host without PyTorch. The bridge from a region to the NT3 input format is not built.

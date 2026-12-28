@@ -1,0 +1,119 @@
+
+reading: 
+  legacy/partly_unseen: {'stories': 9, 'exact': 7, 'gold': 62, 'found': 61, 'false': 2, 'no_reading': 0} 
+  legacy/seen: {'stories': 34, 'exact': 32, 'gold': 208, 'found': 207, 'false': 1, 'no_reading': 0} 
+  donor/seen: {'stories': 24, 'exact': 23, 'gold': 168, 'found': 168, 'false': 1, 'no_reading': 0}
+
+== as_read
+
+ daughter+sister: asked [(['daughter', 'sister'], 'answered', 'daughter')]
+  same budget: {'frequency_story': ['daughter', 'father', 'husband'], 'frequency_journal': ['daughter', 'father', 'husband']} random {'other': 0.492, 'right': 0.508}
+  graph     legacy_needs_rule/partly_unseen n   3  correct 0>3  wrong 0>0  abstained 3>0  gained 3 lost 0
+  graph     legacy_needs_rule/seen     n  12  correct 0>12  wrong 0>0  abstained 12>0  gained 12 lost 0
+  graph     legacy_no_need/partly_unseen n   6  correct 5>5  wrong 0>0  abstained 1>1  gained 0 lost 0
+  graph     legacy_no_need/seen        n  22  correct 22>22  wrong 0>0  abstained 0>0  gained 0 lost 0
+
+ sister+mother: asked [(['sister', 'mother'], 'answered', 'mother')]
+  same budget: {'frequency_story': ['daughter', 'father', 'husband'], 'frequency_journal': ['daughter', 'mother', 'wife']} random {'other': 0.492, 'right': 0.508}
+  graph     legacy_needs_rule/partly_unseen n   5  correct 0>5  wrong 0>0  abstained 5>0  gained 5 lost 0
+  graph     legacy_needs_rule/seen     n  10  correct 0>10  wrong 0>0  abstained 10>0  gained 10 lost 0
+  graph     legacy_no_need/partly_unseen n   4  correct 3>3  wrong 0>0  abstained 1>1  gained 0 lost 0
+  graph     legacy_no_need/seen        n  24  correct 24>24  wrong 0>0  abstained 0>0  gained 0 lost 0
+
+ son+grandfather: asked [(['grandfather', 'father'], 'no_single_answer', None), (['grandfather', 'father'], 'no_single_answer', None), (['grandfather', 'daughter'], 'no_single_answer', None), (['grandfather', 'daughter'], 'answered', 'aunt')]
+  same budget: {'frequency_story': ['grandson', 'father', 'son'], 'frequency_journal': ['son', 'grandfather', 'father']} random {'none': 0.0095, 'other': 0.1475, 'right': 0.843}
+  graph     legacy_needs_rule/partly_unseen n   1  correct 0>0  wrong 0>0  abstained 1>1  gained 0 lost 0
+  graph     legacy_needs_rule/seen     n   7  correct 0>0  wrong 0>0  abstained 7>7  gained 0 lost 0
+  graph     legacy_no_need/partly_unseen n   8  correct 8>8  wrong 0>0  abstained 0>0  gained 0 lost 0
+  graph     legacy_no_need/seen        n  27  correct 27>27  wrong 0>0  abstained 0>0  gained 0 lost 0
+  assigned  legacy_needs_rule/partly_unseen n   1  correct 0>0  wrong 0>0  abstained 1>1  gained 0 lost 0
+  assigned  legacy_needs_rule/seen     n   7  correct 0>7  wrong 0>0  abstained 7>0  gained 7 lost 0
+  assigned  legacy_no_need/partly_unseen n   8  correct 8>8  wrong 0>0  abstained 0>0  gained 0 lost 0
+  assigned  legacy_no_need/seen        n  27  correct 27>27  wrong 0>0  abstained 0>0  gained 0 lost 0
+
+ father+father: asked [(['father', 'father'], 'no_case', None), (['father', 'father'], 'answered', 'grandfather')]
+  same budget: {'frequency_story': ['aunt', 'father', 'grandfather'], 'frequency_journal': ['aunt', 'father', 'grandfather']} random {'other': 0.719, 'right': 0.281}
+  graph     legacy_needs_rule/seen     n   6  correct 0>6  wrong 0>0  abstained 6>0  gained 6 lost 0
+  graph     legacy_no_need/partly_unseen n   9  correct 8>8  wrong 0>0  abstained 1>1  gained 0 lost 0
+  graph     legacy_no_need/seen        n  28  correct 28>28  wrong 0>0  abstained 0>0  gained 0 lost 0
+  transfer {'verdict': 'not applicable: no fresh stories here', 'gained': 0, 'n': 0, 'share': 0, 'rules_at_or_above': 0, 'lost': 0, 'new_wrong': 0, 'all_decisions': 0}
+  question {'verdict': 'no difference shown', 'decisions': 47, 'graph': 21, 'rival': 'journal', 'rival_hits': 25, 'random_expected': 20.1, 'p': 0.5966148958541453, 'first_question_right': 3, 'rules': 4}
+  persistence {'verdict': 'exact', 'episodes': 5, 'wrong_scope_changes': 0}
+  graph_against_plain_table {'decisions_that_differ': 0}
+  irrelevant_rule {'gained_on_need': 0, 'lost': 0}
+
+== gold_checked
+
+ daughter+sister: asked [(['daughter', 'sister'], 'answered', 'daughter')]
+  same budget: {'frequency_story': ['daughter', 'father', 'husband'], 'frequency_journal': ['daughter', 'father', 'husband']} random {'other': 0.492, 'right': 0.508}
+  graph     legacy_needs_rule/partly_unseen n   3  correct 0>3  wrong 0>0  abstained 3>0  gained 3 lost 0
+  graph     legacy_needs_rule/seen     n  12  correct 0>12  wrong 0>0  abstained 12>0  gained 12 lost 0
+  graph     legacy_no_need/partly_unseen n   6  correct 5>5  wrong 0>0  abstained 1>1  gained 0 lost 0
+  graph     legacy_no_need/seen        n  22  correct 22>22  wrong 0>0  abstained 0>0  gained 0 lost 0
+
+ sister+mother: asked [(['sister', 'mother'], 'answered', 'mother')]
+  same budget: {'frequency_story': ['daughter', 'father', 'husband'], 'frequency_journal': ['daughter', 'mother', 'wife']} random {'other': 0.492, 'right': 0.508}
+  graph     legacy_needs_rule/partly_unseen n   5  correct 0>5  wrong 0>0  abstained 5>0  gained 5 lost 0
+  graph     legacy_needs_rule/seen     n  10  correct 0>10  wrong 0>0  abstained 10>0  gained 10 lost 0
+  graph     legacy_no_need/partly_unseen n   4  correct 3>3  wrong 0>0  abstained 1>1  gained 0 lost 0
+  graph     legacy_no_need/seen        n  24  correct 24>24  wrong 0>0  abstained 0>0  gained 0 lost 0
+
+ son+grandfather: asked [(['grandfather', 'father'], 'no_single_answer', None), (['grandfather', 'father'], 'no_single_answer', None), (['grandfather', 'daughter'], 'no_single_answer', None), (['grandfather', 'daughter'], 'answered', 'aunt')]
+  same budget: {'frequency_story': ['grandson', 'father', 'son'], 'frequency_journal': ['son', 'grandfather', 'father']} random {'none': 0.0095, 'other': 0.1475, 'right': 0.843}
+  graph     legacy_needs_rule/partly_unseen n   1  correct 0>0  wrong 0>0  abstained 1>1  gained 0 lost 0
+  graph     legacy_needs_rule/seen     n   7  correct 0>0  wrong 0>0  abstained 7>7  gained 0 lost 0
+  graph     legacy_no_need/partly_unseen n   8  correct 8>8  wrong 0>0  abstained 0>0  gained 0 lost 0
+  graph     legacy_no_need/seen        n  27  correct 27>27  wrong 0>0  abstained 0>0  gained 0 lost 0
+  assigned  legacy_needs_rule/partly_unseen n   1  correct 0>0  wrong 0>0  abstained 1>1  gained 0 lost 0
+  assigned  legacy_needs_rule/seen     n   7  correct 0>7  wrong 0>0  abstained 7>0  gained 7 lost 0
+  assigned  legacy_no_need/partly_unseen n   8  correct 8>8  wrong 0>0  abstained 0>0  gained 0 lost 0
+  assigned  legacy_no_need/seen        n  27  correct 27>27  wrong 0>0  abstained 0>0  gained 0 lost 0
+
+ father+father: asked [(['father', 'father'], 'no_case', None), (['father', 'father'], 'answered', 'grandfather')]
+  same budget: {'frequency_story': ['aunt', 'father', 'grandfather'], 'frequency_journal': ['aunt', 'father', 'grandfather']} random {'other': 0.719, 'right': 0.281}
+  graph     legacy_needs_rule/seen     n   6  correct 0>6  wrong 0>0  abstained 6>0  gained 6 lost 0
+  graph     legacy_no_need/partly_unseen n   9  correct 8>8  wrong 0>0  abstained 1>1  gained 0 lost 0
+  graph     legacy_no_need/seen        n  28  correct 28>28  wrong 0>0  abstained 0>0  gained 0 lost 0
+  transfer {'verdict': 'not applicable: no fresh stories here', 'gained': 0, 'n': 0, 'share': 0, 'rules_at_or_above': 0, 'lost': 0, 'new_wrong': 0, 'all_decisions': 0}
+  question {'verdict': 'no difference shown', 'decisions': 46, 'graph': 21, 'rival': 'journal', 'rival_hits': 25, 'random_expected': 20.1, 'p': 0.5966148958541453, 'first_question_right': 3, 'rules': 4}
+  persistence {'verdict': 'exact', 'episodes': 5, 'wrong_scope_changes': 0}
+  graph_against_plain_table {'decisions_that_differ': 0}
+  irrelevant_rule {'gained_on_need': 0, 'lost': 0}
+
+== gold_graph
+
+ daughter+sister: asked [(['daughter', 'sister'], 'answered', 'daughter')]
+  same budget: {'frequency_story': ['daughter', 'father', 'husband'], 'frequency_journal': ['daughter', 'father', 'husband']} random {'other': 0.492, 'right': 0.508}
+  graph     legacy_needs_rule/partly_unseen n   3  correct 0>3  wrong 0>0  abstained 3>0  gained 3 lost 0
+  graph     legacy_needs_rule/seen     n  12  correct 0>12  wrong 0>0  abstained 12>0  gained 12 lost 0
+  graph     legacy_no_need/partly_unseen n   6  correct 6>6  wrong 0>0  abstained 0>0  gained 0 lost 0
+  graph     legacy_no_need/seen        n  22  correct 22>22  wrong 0>0  abstained 0>0  gained 0 lost 0
+
+ sister+mother: asked [(['sister', 'mother'], 'answered', 'mother')]
+  same budget: {'frequency_story': ['daughter', 'father', 'husband'], 'frequency_journal': ['daughter', 'mother', 'wife']} random {'other': 0.492, 'right': 0.508}
+  graph     legacy_needs_rule/partly_unseen n   5  correct 0>5  wrong 0>0  abstained 5>0  gained 5 lost 0
+  graph     legacy_needs_rule/seen     n  10  correct 0>10  wrong 0>0  abstained 10>0  gained 10 lost 0
+  graph     legacy_no_need/partly_unseen n   4  correct 4>4  wrong 0>0  abstained 0>0  gained 0 lost 0
+  graph     legacy_no_need/seen        n  24  correct 24>24  wrong 0>0  abstained 0>0  gained 0 lost 0
+
+ son+grandfather: asked [(['grandfather', 'father'], 'no_single_answer', None), (['grandfather', 'father'], 'no_single_answer', None), (['grandfather', 'daughter'], 'no_single_answer', None), (['grandfather', 'daughter'], 'answered', 'aunt')]
+  same budget: {'frequency_story': ['grandson', 'father', 'son'], 'frequency_journal': ['son', 'grandfather', 'father']} random {'none': 0.0095, 'other': 0.1475, 'right': 0.843}
+  graph     legacy_needs_rule/partly_unseen n   1  correct 0>0  wrong 0>0  abstained 1>1  gained 0 lost 0
+  graph     legacy_needs_rule/seen     n   7  correct 0>0  wrong 0>0  abstained 7>7  gained 0 lost 0
+  graph     legacy_no_need/partly_unseen n   8  correct 8>8  wrong 0>0  abstained 0>0  gained 0 lost 0
+  graph     legacy_no_need/seen        n  27  correct 27>27  wrong 0>0  abstained 0>0  gained 0 lost 0
+  assigned  legacy_needs_rule/partly_unseen n   1  correct 0>1  wrong 0>0  abstained 1>0  gained 1 lost 0
+  assigned  legacy_needs_rule/seen     n   7  correct 0>7  wrong 0>0  abstained 7>0  gained 7 lost 0
+  assigned  legacy_no_need/partly_unseen n   8  correct 8>8  wrong 0>0  abstained 0>0  gained 0 lost 0
+  assigned  legacy_no_need/seen        n  27  correct 27>27  wrong 0>0  abstained 0>0  gained 0 lost 0
+
+ father+father: asked [(['father', 'father'], 'no_case', None), (['father', 'father'], 'answered', 'grandfather')]
+  same budget: {'frequency_story': ['aunt', 'father', 'grandfather'], 'frequency_journal': ['aunt', 'father', 'grandfather']} random {'other': 0.719, 'right': 0.281}
+  graph     legacy_needs_rule/seen     n   6  correct 0>6  wrong 0>0  abstained 6>0  gained 6 lost 0
+  graph     legacy_no_need/partly_unseen n   9  correct 9>9  wrong 0>0  abstained 0>0  gained 0 lost 0
+  graph     legacy_no_need/seen        n  28  correct 28>28  wrong 0>0  abstained 0>0  gained 0 lost 0
+  transfer {'verdict': 'not applicable: no fresh stories here', 'gained': 0, 'n': 0, 'share': 0, 'rules_at_or_above': 0, 'lost': 0, 'new_wrong': 0, 'all_decisions': 0}
+  question {'verdict': 'no difference shown', 'decisions': 47, 'graph': 21, 'rival': 'journal', 'rival_hits': 26, 'random_expected': 20.4, 'p': 0.48685024166479707, 'first_question_right': 3, 'rules': 4}
+  persistence {'verdict': 'exact', 'episodes': 5, 'wrong_scope_changes': 0}
+  graph_against_plain_table {'decisions_that_differ': 0}
+  irrelevant_rule {'gained_on_need': 0, 'lost': 0}

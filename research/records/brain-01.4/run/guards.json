@@ -1,0 +1,14 @@
+{
+ "episodes_where_another_prior_answer_moves_trace": 2,
+ "menu_order": true,
+ "reversal": true,
+ "selector_files": [
+  "items.json (donor rows)",
+  "donors.json",
+  "episodes.json",
+  "panel.jsonl (donor rows)",
+  "receipts.json"
+ ],
+ "targets_removed_and_renamed": true,
+ "uninformative_menu_stops": true
+}

@@ -1,0 +1,64 @@
+{
+ "wrong": [],
+ "admissions": [
+  {
+   "rule": "husband+daughter",
+   "side": "E1",
+   "alive": 5,
+   "admission": "ranked"
+  },
+  {
+   "rule": "husband+daughter",
+   "side": "E2",
+   "alive": 5,
+   "admission": "ranked"
+  },
+  {
+   "rule": "brother+father",
+   "side": "E1",
+   "alive": 4,
+   "admission": "ranked"
+  },
+  {
+   "rule": "brother+father",
+   "side": "E2",
+   "alive": 4,
+   "admission": "ranked"
+  },
+  {
+   "rule": "sister+father",
+   "side": "E1",
+   "alive": 4,
+   "admission": "ranked"
+  },
+  {
+   "rule": "sister+father",
+   "side": "E2",
+   "alive": 4,
+   "admission": "ranked"
+  },
+  {
+   "rule": "brother+mother",
+   "side": "E1",
+   "alive": 3,
+   "admission": "ranked"
+  },
+  {
+   "rule": "brother+mother",
+   "side": "E2",
+   "alive": 4,
+   "admission": "ranked"
+  }
+ ],
+ "episodes": 60,
+ "targets": {
+  "noneed": 8,
+  "reverse": 8,
+  "donor": 28,
+  "scope": 8,
+  "need": 24,
+  "trap": 8
+ },
+ "short": {},
+ "skipped": {}
+}

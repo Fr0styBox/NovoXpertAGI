@@ -1,0 +1,172 @@
+{"what": "lock19.py part dev2/run 21101-B 0 4", "cpu_seconds": 37.3, "peak_mb": 74.0}
+{"what": "lock19.py part dev2/run 21101-B 1 4", "cpu_seconds": 42.6, "peak_mb": 74.1}
+{"what": "lock19.py part dev2/run 21101-B 3 4", "cpu_seconds": 96.3, "peak_mb": 74.4}
+{"what": "score19.py tables dev2/run 21101 3 4", "cpu_seconds": 6.3, "peak_mb": 74.5}
+{"what": "score19.py tables dev2/run 21101 0 4", "cpu_seconds": 6.2, "peak_mb": 74.5}
+{"what": "score19.py tables dev2/run 21101 1 4", "cpu_seconds": 7.1, "peak_mb": 75.1}
+{"what": "score19.py tables dev2/run 21101 2 4", "cpu_seconds": 7.5, "peak_mb": 74.8}
+{"what": "read19.py dev2/run 23509", "cpu_seconds": 257.8, "peak_mb": 371.0}
+{"what": "score19.py score dev2/run dev2/sealed 21101-B 3 4", "cpu_seconds": 3.5, "peak_mb": 42.3}
+{"what": "score19.py score dev2/run dev2/sealed 21101-B 2 4", "cpu_seconds": 3.7, "peak_mb": 42.4}
+{"what": "score19.py score dev2/run dev2/sealed 21101-B 1 4", "cpu_seconds": 3.7, "peak_mb": 42.3}
+{"what": "score19.py score dev2/run dev2/sealed 21101-B 0 4", "cpu_seconds": 3.8, "peak_mb": 42.2}
+{"what": "lock19.py part dev2/run 21101-B 2 4", "cpu_seconds": 137.2, "peak_mb": 74.8}
+{"what": "lock19.py join dev2/run 21101-B 4", "cpu_seconds": 2.9, "peak_mb": 47.9}
+{"what": "score19.py score dev2/run dev2/sealed 21101-B 0 4", "cpu_seconds": 5.7, "peak_mb": 93.1}
+{"what": "score19.py score dev2/run dev2/sealed 21101-B 3 4", "cpu_seconds": 6.1, "peak_mb": 93.2}
+{"what": "score19.py score dev2/run dev2/sealed 21101-B 1 4", "cpu_seconds": 6.6, "peak_mb": 93.4}
+{"what": "score19.py score dev2/run dev2/sealed 21101-B 2 4", "cpu_seconds": 6.7, "peak_mb": 93.0}
+{"what": "lock19.py part dev2/run 21101-B 6 8", "cpu_seconds": 12.7, "peak_mb": 74.3}
+{"what": "lock19.py part dev2/run 21101-B 5 8", "cpu_seconds": 12.4, "peak_mb": 74.3}
+{"what": "lock19.py part dev2/run 21101-B 7 8", "cpu_seconds": 13.1, "peak_mb": 74.3}
+{"what": "lock19.py part dev2/run 21101-B 4 8", "cpu_seconds": 12.9, "peak_mb": 74.2}
+{"what": "lock19.py part dev2/run 21101-B 0 8", "cpu_seconds": 22.5, "peak_mb": 75.0}
+{"what": "lock19.py part dev2/run 21101-B 1 8", "cpu_seconds": 31.4, "peak_mb": 75.6}
+{"what": "lock19.py part dev2/run 21101-B 3 8", "cpu_seconds": 58.8, "peak_mb": 76.2}
+{"what": "lock19.py part dev2/run 21101-B 2 8", "cpu_seconds": 72.2, "peak_mb": 75.4}
+{"what": "lock19.py join dev2/run 21101-B 8", "cpu_seconds": 4.1, "peak_mb": 72.0}
+{"what": "score19.py tables dev2/run 23509 0 4", "cpu_seconds": 6.5, "peak_mb": 74.1}
+{"what": "score19.py tables dev2/run 23509 1 4", "cpu_seconds": 7.1, "peak_mb": 74.2}
+{"what": "score19.py tables dev2/run 23509 3 4", "cpu_seconds": 8.6, "peak_mb": 74.0}
+{"what": "score19.py tables dev2/run 23509 2 4", "cpu_seconds": 8.5, "peak_mb": 74.1}
+{"what": "score19.py score dev2/run dev2/sealed 21101-B 0 4", "cpu_seconds": 7.4, "peak_mb": 103.8}
+{"what": "score19.py score dev2/run dev2/sealed 21101-B 3 4", "cpu_seconds": 8.5, "peak_mb": 104.0}
+{"what": "score19.py score dev2/run dev2/sealed 21101-B 1 4", "cpu_seconds": 8.9, "peak_mb": 104.1}
+{"what": "score19.py score dev2/run dev2/sealed 21101-B 2 4", "cpu_seconds": 8.4, "peak_mb": 103.9}
+{"what": "safety19.py dev2/run dev2/sealed", "cpu_seconds": 7.8, "peak_mb": 140.1}
+{"what": "metrics19.py dev2/run dev2/sealed 21101-B", "cpu_seconds": 19.5, "peak_mb": 42.5}
+{"what": "lock19.py part dev2/run 21101-B 5 8", "cpu_seconds": 14.3, "peak_mb": 74.1}
+{"what": "lock19.py part dev2/run 21101-B 6 8", "cpu_seconds": 14.4, "peak_mb": 74.2}
+{"what": "lock19.py part dev2/run 21101-B 7 8", "cpu_seconds": 14.5, "peak_mb": 74.4}
+{"what": "lock19.py part dev2/run 21101-B 4 8", "cpu_seconds": 15.6, "peak_mb": 74.4}
+{"what": "lock19.py part dev2/run 21101-B 0 8", "cpu_seconds": 20.1, "peak_mb": 75.2}
+{"what": "lock19.py part dev2/run 21101-B 1 8", "cpu_seconds": 26.4, "peak_mb": 75.6}
+{"what": "lock19.py part dev2/run 21101-B 3 8", "cpu_seconds": 53.2, "peak_mb": 76.1}
+{"what": "lock19.py part dev2/run 21101-B 2 8", "cpu_seconds": 63.6, "peak_mb": 75.4}
+{"what": "lock19.py join dev2/run 21101-B 8", "cpu_seconds": 3.6, "peak_mb": 74.0}
+{"what": "score19.py score dev2/run dev2/sealed 21101-B 3 4", "cpu_seconds": 5.1, "peak_mb": 104.6}
+{"what": "score19.py score dev2/run dev2/sealed 21101-B 1 4", "cpu_seconds": 5.2, "peak_mb": 104.6}
+{"what": "score19.py score dev2/run dev2/sealed 21101-B 0 4", "cpu_seconds": 5.1, "peak_mb": 104.7}
+{"what": "score19.py score dev2/run dev2/sealed 21101-B 2 4", "cpu_seconds": 6.3, "peak_mb": 104.6}
+{"what": "explore19.py dev2/run dev2/sealed 0 3", "cpu_seconds": 4.1, "peak_mb": 108.4}
+{"what": "explore19.py dev2/run dev2/sealed 2 3", "cpu_seconds": 4.4, "peak_mb": 108.2}
+{"what": "explore19.py dev2/run dev2/sealed 1 3", "cpu_seconds": 4.5, "peak_mb": 108.0}
+{"what": "metrics19.py dev2/run dev2/sealed 21101-B", "cpu_seconds": 21.8, "peak_mb": 42.4}
+{"what": "explore19.py dev2/run dev2/sealed join 3", "cpu_seconds": 2.6, "peak_mb": 41.0}
+{"what": "run19.py dev2/run dev2/sealed", "cpu_seconds": 5.0, "peak_mb": 110.6}
+{"what": "check19.py apart dev2/run dev2/sealed", "cpu_seconds": 3.5, "peak_mb": 41.1}
+{"what": "check19.py numbers dev2/run dev2/sealed", "cpu_seconds": 23.0, "peak_mb": 79.9}
+{"what": "check19.py solver dev2/run dev2/sealed", "cpu_seconds": 11.3, "peak_mb": 76.3}
+{"what": "run19.py dev2/run dev2/sealed", "cpu_seconds": 5.3, "peak_mb": 111.2}
+{"what": "lock19.py part dev2/run 21101-S 5 6", "cpu_seconds": 12.8, "peak_mb": 80.9}
+{"what": "lock19.py part dev2/run 21101-S 4 6", "cpu_seconds": 14.8, "peak_mb": 80.7}
+{"what": "run19.py dev2/run dev2/sealed", "cpu_seconds": 10.3, "peak_mb": 115.8}
+{"what": "lock19.py part dev2/run 21101-S 0 6", "cpu_seconds": 22.8, "peak_mb": 80.9}
+{"what": "lock19.py part dev2/run 21101-S 1 6", "cpu_seconds": 23.5, "peak_mb": 80.2}
+{"what": "lock19.py part dev2/run 21101-S 3 6", "cpu_seconds": 30.9, "peak_mb": 80.8}
+{"what": "lock19.py part dev2/run 21101-S 2 6", "cpu_seconds": 42.5, "peak_mb": 80.7}
+{"what": "lock19.py join dev2/run 21101-S 6", "cpu_seconds": 5.1, "peak_mb": 42.1}
+{"what": "score19.py score dev2/run dev2/sealed 21101-S 1 3", "cpu_seconds": 4.8, "peak_mb": 89.8}
+{"what": "score19.py score dev2/run dev2/sealed 21101-S 0 3", "cpu_seconds": 5.2, "peak_mb": 89.2}
+{"what": "score19.py score dev2/run dev2/sealed 21101-S 2 3", "cpu_seconds": 5.3, "peak_mb": 89.4}
+{"what": "metrics19.py dev2/run dev2/sealed 21101-B,21101-S", "cpu_seconds": 41.6, "peak_mb": 47.7}
+{"what": "freeze19.py write", "cpu_seconds": 3.6, "peak_mb": 43.3}
+{"what": "freeze19.py check", "cpu_seconds": 4.0, "peak_mb": 43.3}
+{"what": "proofs19.py dev2/run dev2/sealed 0 3", "cpu_seconds": 3.6, "peak_mb": 84.0}
+{"what": "proofs19.py dev2/run dev2/sealed 1 3", "cpu_seconds": 4.5, "peak_mb": 84.2}
+{"what": "proofs19.py dev2/run dev2/sealed 2 3", "cpu_seconds": 4.2, "peak_mb": 84.0}
+{"what": "build_return19.py dev2/run dev2/sealed dev2/out", "cpu_seconds": 18.8, "peak_mb": 124.1}
+{"what": "freeze19.py check", "cpu_seconds": 2.8, "peak_mb": 43.6}
+{"what": "proofs19.py <local> <local> 0 3", "cpu_seconds": 5.5, "peak_mb": 84.1}
+{"what": "proofs19.py <local> <local> 1 3", "cpu_seconds": 5.1, "peak_mb": 84.1}
+{"what": "proofs19.py <local> <local> 2 3", "cpu_seconds": 5.2, "peak_mb": 83.9}
+{"what": "build_return19.py <local> <local> <local>", "cpu_seconds": 20.4, "peak_mb": 122.7}
+{"what": "make19.py main/run main/sealed 12 brain-019 dev/run dev2/run", "cpu_seconds": 1110.8, "peak_mb": 220.6}
+{"what": "proofs19.py <local> <local> 2 3", "cpu_seconds": 6.4, "peak_mb": 84.2}
+{"what": "proofs19.py <local> <local> 1 3", "cpu_seconds": 7.2, "peak_mb": 84.0}
+{"what": "proofs19.py <local> <local> 0 3", "cpu_seconds": 7.3, "peak_mb": 83.9}
+{"what": "build_return19.py <local> <local> <local>", "cpu_seconds": 21.6, "peak_mb": 123.5}
+{"what": "read19.py main/run 21101", "cpu_seconds": 1647.9, "peak_mb": 674.2}
+{"what": "freeze19.py check", "cpu_seconds": 3.7, "peak_mb": 43.3}
+{"what": "lock19.py part main/run 21101-B 1 6", "cpu_seconds": 220.7, "peak_mb": 353.7}
+{"what": "lock19.py part main/run 21101-B 0 6", "cpu_seconds": 228.8, "peak_mb": 353.1}
+{"what": "lock19.py part main/run 21101-B 5 6", "cpu_seconds": 294.3, "peak_mb": 353.2}
+{"what": "lock19.py part main/run 21101-B 4 6", "cpu_seconds": 295.7, "peak_mb": 352.9}
+{"what": "lock19.py part main/run 21101-B 3 6", "cpu_seconds": 356.3, "peak_mb": 353.4}
+{"what": "lock19.py part main/run 21101-B 2 6", "cpu_seconds": 400.0, "peak_mb": 353.7}
+{"what": "lock19.py join main/run 21101-B 6", "cpu_seconds": 9.8, "peak_mb": 332.2}
+{"what": "freeze19.py check", "cpu_seconds": 3.6, "peak_mb": 43.6}
+{"what": "lock19.py part main/run 21101-A 0 6", "cpu_seconds": 131.5, "peak_mb": 390.4}
+{"what": "lock19.py part main/run 21101-A 5 6", "cpu_seconds": 148.9, "peak_mb": 389.3}
+{"what": "lock19.py part main/run 21101-A 1 6", "cpu_seconds": 152.4, "peak_mb": 390.5}
+{"what": "lock19.py part main/run 21101-A 3 6", "cpu_seconds": 161.4, "peak_mb": 390.1}
+{"what": "lock19.py part main/run 21101-A 4 6", "cpu_seconds": 191.8, "peak_mb": 390.0}
+{"what": "lock19.py part main/run 21101-A 2 6", "cpu_seconds": 228.0, "peak_mb": 390.4}
+{"what": "lock19.py join main/run 21101-A 6", "cpu_seconds": 7.0, "peak_mb": 129.3}
+{"what": "freeze19.py check", "cpu_seconds": 4.6, "peak_mb": 43.5}
+{"what": "lock19.py part main/run 21101-S 0 6", "cpu_seconds": 119.7, "peak_mb": 390.7}
+{"what": "lock19.py part main/run 21101-S 1 6", "cpu_seconds": 144.9, "peak_mb": 390.7}
+{"what": "lock19.py part main/run 21101-S 5 6", "cpu_seconds": 145.1, "peak_mb": 389.8}
+{"what": "lock19.py part main/run 21101-S 3 6", "cpu_seconds": 154.3, "peak_mb": 390.2}
+{"what": "lock19.py part main/run 21101-S 4 6", "cpu_seconds": 178.5, "peak_mb": 390.7}
+{"what": "lock19.py part main/run 21101-S 2 6", "cpu_seconds": 215.7, "peak_mb": 390.5}
+{"what": "lock19.py join main/run 21101-S 6", "cpu_seconds": 6.9, "peak_mb": 129.3}
+{"what": "read19.py main/run 22307", "cpu_seconds": 1962.5, "peak_mb": 662.9}
+{"what": "freeze19.py check", "cpu_seconds": 5.2, "peak_mb": 43.9}
+{"what": "lock19.py part main/run 22307-B 0 6", "cpu_seconds": 105.0, "peak_mb": 350.7}
+{"what": "lock19.py part main/run 22307-B 1 6", "cpu_seconds": 109.2, "peak_mb": 350.5}
+{"what": "lock19.py part main/run 22307-B 3 6", "cpu_seconds": 122.4, "peak_mb": 350.8}
+{"what": "lock19.py part main/run 22307-B 5 6", "cpu_seconds": 124.6, "peak_mb": 350.7}
+{"what": "lock19.py part main/run 22307-B 4 6", "cpu_seconds": 150.4, "peak_mb": 350.6}
+{"what": "lock19.py part main/run 22307-B 2 6", "cpu_seconds": 180.4, "peak_mb": 350.7}
+{"what": "lock19.py join main/run 22307-B 6", "cpu_seconds": 6.2, "peak_mb": 121.7}
+{"what": "read19.py main/run 23509", "cpu_seconds": 1975.9, "peak_mb": 668.4}
+{"what": "freeze19.py check", "cpu_seconds": 5.5, "peak_mb": 43.1}
+{"what": "score19.py tables main/run 21101 2 4", "cpu_seconds": 27.5, "peak_mb": 352.3}
+{"what": "score19.py tables main/run 21101 3 4", "cpu_seconds": 29.9, "peak_mb": 352.8}
+{"what": "score19.py tables main/run 21101 0 4", "cpu_seconds": 37.3, "peak_mb": 352.7}
+{"what": "score19.py tables main/run 21101 1 4", "cpu_seconds": 38.8, "peak_mb": 352.4}
+{"what": "score19.py tables main/run 22307 3 4", "cpu_seconds": 28.1, "peak_mb": 351.1}
+{"what": "score19.py tables main/run 22307 2 4", "cpu_seconds": 30.7, "peak_mb": 351.1}
+{"what": "score19.py tables main/run 22307 0 4", "cpu_seconds": 41.3, "peak_mb": 351.1}
+{"what": "score19.py tables main/run 22307 1 4", "cpu_seconds": 47.7, "peak_mb": 351.1}
+{"what": "score19.py tables main/run 23509 3 4", "cpu_seconds": 30.7, "peak_mb": 349.7}
+{"what": "score19.py tables main/run 23509 2 4", "cpu_seconds": 35.1, "peak_mb": 349.5}
+{"what": "score19.py tables main/run 23509 0 4", "cpu_seconds": 45.9, "peak_mb": 349.4}
+{"what": "score19.py tables main/run 23509 1 4", "cpu_seconds": 49.8, "peak_mb": 349.4}
+{"what": "score19.py score main/run main/sealed 21101-B 2 4", "cpu_seconds": 22.7, "peak_mb": 529.0}
+{"what": "score19.py score main/run main/sealed 21101-B 3 4", "cpu_seconds": 26.6, "peak_mb": 529.3}
+{"what": "score19.py score main/run main/sealed 21101-B 0 4", "cpu_seconds": 28.2, "peak_mb": 529.1}
+{"what": "score19.py score main/run main/sealed 21101-B 1 4", "cpu_seconds": 30.0, "peak_mb": 529.0}
+{"what": "score19.py score main/run main/sealed 21101-A 2 4", "cpu_seconds": 22.8, "peak_mb": 435.5}
+{"what": "score19.py score main/run main/sealed 21101-A 0 4", "cpu_seconds": 25.5, "peak_mb": 435.2}
+{"what": "score19.py score main/run main/sealed 21101-A 3 4", "cpu_seconds": 25.3, "peak_mb": 435.6}
+{"what": "score19.py score main/run main/sealed 21101-A 1 4", "cpu_seconds": 27.0, "peak_mb": 435.1}
+{"what": "score19.py score main/run main/sealed 21101-S 2 4", "cpu_seconds": 18.9, "peak_mb": 435.6}
+{"what": "score19.py score main/run main/sealed 21101-S 0 4", "cpu_seconds": 21.6, "peak_mb": 435.0}
+{"what": "score19.py score main/run main/sealed 21101-S 3 4", "cpu_seconds": 21.0, "peak_mb": 435.4}
+{"what": "score19.py score main/run main/sealed 21101-S 1 4", "cpu_seconds": 23.5, "peak_mb": 435.4}
+{"what": "score19.py score main/run main/sealed 22307-B 2 4", "cpu_seconds": 18.3, "peak_mb": 430.9}
+{"what": "score19.py score main/run main/sealed 22307-B 3 4", "cpu_seconds": 19.5, "peak_mb": 430.5}
+{"what": "score19.py score main/run main/sealed 22307-B 0 4", "cpu_seconds": 20.8, "peak_mb": 430.6}
+{"what": "score19.py score main/run main/sealed 22307-B 1 4", "cpu_seconds": 23.8, "peak_mb": 430.6}
+{"what": "metrics19.py main/run main/sealed", "cpu_seconds": 248.4, "peak_mb": 138.9}
+{"what": "safety19.py main/run main/sealed", "cpu_seconds": 40.8, "peak_mb": 761.8}
+{"what": "explore19.py main/run main/sealed 2 4", "cpu_seconds": 20.1, "peak_mb": 555.8}
+{"what": "explore19.py main/run main/sealed 3 4", "cpu_seconds": 20.2, "peak_mb": 555.9}
+{"what": "explore19.py main/run main/sealed 1 4", "cpu_seconds": 20.0, "peak_mb": 556.0}
+{"what": "explore19.py main/run main/sealed 0 4", "cpu_seconds": 19.5, "peak_mb": 556.3}
+{"what": "explore19.py main/run main/sealed join 4", "cpu_seconds": 4.1, "peak_mb": 69.6}
+{"what": "run19.py main/run main/sealed", "cpu_seconds": 43.7, "peak_mb": 578.4}
+{"what": "check19.py apart main/run main/sealed", "cpu_seconds": 4.2, "peak_mb": 57.1}
+{"what": "check19.py numbers main/run main/sealed", "cpu_seconds": 39.0, "peak_mb": 389.9}
+{"what": "check19.py solver main/run main/sealed", "cpu_seconds": 89.6, "peak_mb": 383.4}
+{"what": "proofs19.py main/run main/sealed 0 4", "cpu_seconds": 14.3, "peak_mb": 402.7}
+{"what": "proofs19.py main/run main/sealed 1 4", "cpu_seconds": 14.3, "peak_mb": 402.9}
+{"what": "proofs19.py main/run main/sealed 2 4", "cpu_seconds": 14.7, "peak_mb": 402.8}
+{"what": "proofs19.py main/run main/sealed 3 4", "cpu_seconds": 15.0, "peak_mb": 402.8}
+{"what": "freeze19.py check", "cpu_seconds": 3.5, "peak_mb": 43.4}
+{"what": "freeze19.py check", "cpu_seconds": 3.2, "peak_mb": 43.8}
+{"what": "build_return19.py", "cpu_seconds": 139.2, "peak_mb": 620.8}
+{"what": "build_return19.py", "cpu_seconds": 128.6, "peak_mb": 623.9}
+{"what": "pack19.py", "cpu_seconds": 473.5, "peak_mb": 232.2}

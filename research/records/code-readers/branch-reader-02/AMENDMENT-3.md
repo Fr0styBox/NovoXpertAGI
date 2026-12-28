@@ -1,0 +1,7 @@
+# Branch Reader 02 | third amendment, written while the first fit trains and before any prediction exists
+Source: independent review in work/verify02. Frozen code and the registered thresholds are unchanged. These points narrow what may be claimed.
+1. **No "scope understanding" claim.** Token counts before and after the update, with if/else order, predict the branch at 89 to 94% on every panel. Gate G2 only tested cues against the label and could not show this. Combined with the condition polarity such a cue would pass the 75% line. "Scope read" in score2.py output therefore means only "accuracy at least 75% on the panel".
+2. **E - D compares the edge readout.** Before it is called an effect of induced geometry, repeat gate G3 on the trained models: with edges zeroed, a one-token edit outside the +-3 window must leave the pooled state unchanged. If it does not, D also contains induced transport and the wording is limited to the readout path.
+3. **Reachability is not informative.** The edge tensor is dense, so check C1 here and the 100% reachability reported for Branch Reader 01 are automatic. The stop rule had no force.
+4. **Dead updates.** In 32 of 64 S1+S3 octet rows a decoy sets the counter to zero before `c > 0`. Labels hold only under the stated convention that this guard is free. Report novel accuracy without these rows as well.
+5. **One seed is not a verdict.** If only one seed of an arm completes, the result is provisional whatever score2.py prints. Report D's edge mass against its training range.

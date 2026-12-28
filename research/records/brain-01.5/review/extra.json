@@ -1,0 +1,102 @@
+{
+ "challenge": {
+  "an emitted pair contradicts itself in the pool": {
+   "clashes": 7,
+   "false_pool_claims": 6,
+   "kinds": {
+    "right>wrong": 4,
+    "wrong>right": 2,
+    "wrong>wrong": 1
+   },
+   "pool_claims": 22,
+   "right_answers_at_full_coverage_else_keep": {
+    "accept": 2,
+    "alert_first, flipped": 4.0,
+    "alert_first, right": 6.0,
+    "keep": 4,
+    "look_ahead, right": 6.0
+   },
+   "stories": 7
+  },
+  "break_even_error_rate_against_keep": 0.564,
+  "no such alert": {
+   "clashes": 18,
+   "false_pool_claims": 5,
+   "kinds": {
+    "right>wrong": 8,
+    "wrong>right": 3,
+    "wrong>wrong": 7
+   },
+   "pool_claims": 43,
+   "right_answers_at_full_coverage_else_keep": {
+    "accept": 3,
+    "alert_first, flipped": 5.683,
+    "alert_first, right": 9.0,
+    "keep": 8,
+    "look_ahead, right": 9.0
+   },
+   "stories": 18
+  },
+  "old_or_new_cost": {
+   "right>wrong": {
+    "new shorter": 12
+   },
+   "wrong>right": {
+    "new shorter": 5
+   },
+   "wrong>wrong": {
+    "new shorter": 8
+   }
+  }
+ },
+ "natural": {
+  "an emitted pair contradicts itself in the pool": {
+   "clashes": 14,
+   "false_pool_claims": 16,
+   "kinds": {
+    "right>wrong": 9,
+    "wrong>right": 5
+   },
+   "pool_claims": 45,
+   "right_answers_at_full_coverage_else_keep": {
+    "accept": 5,
+    "alert_first, flipped": 9.0,
+    "alert_first, right": 13.5,
+    "keep": 9,
+    "look_ahead, right": 13.5
+   },
+   "stories": 12
+  },
+  "break_even_error_rate_against_keep": "none below 1",
+  "no such alert": {
+   "clashes": 11,
+   "false_pool_claims": 6,
+   "kinds": {
+    "right>wrong": 4,
+    "wrong>right": 6,
+    "wrong>wrong": 1
+   },
+   "pool_claims": 29,
+   "right_answers_at_full_coverage_else_keep": {
+    "accept": 6,
+    "alert_first, flipped": 5.81,
+    "alert_first, right": 5.0,
+    "keep": 4,
+    "look_ahead, right": 5.0
+   },
+   "stories": 9
+  },
+  "old_or_new_cost": {
+   "right>wrong": {
+    "new shorter": 13
+   },
+   "wrong>right": {
+    "new shorter": 11
+   },
+   "wrong>wrong": {
+    "new shorter": 1
+   }
+  }
+ },
+ "note": "Exploratory, looked at after the result."
+}

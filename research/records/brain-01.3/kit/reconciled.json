@@ -1,0 +1,86 @@
+{
+  "kind": "aggregate reconciliation only",
+  "arm_rows": 108,
+  "comparison_rows": 117,
+  "budgets": {
+    "10": {
+      "checks_per_200": 10,
+      "total_checks": 20,
+      "correct_T": 388,
+      "correct_H": 375,
+      "T_wrong_pairs": 195,
+      "H_wrong_pairs": 196,
+      "paired_gains": 13,
+      "paired_losses": 0,
+      "exact_two_sided_p": 0.000244140625,
+      "tier_1_or_2_by_length": [
+        9,
+        10
+      ],
+      "tier_0_by_length": [
+        1,
+        0
+      ]
+    },
+    "25": {
+      "checks_per_200": 25,
+      "total_checks": 50,
+      "correct_T": 394,
+      "correct_H": 378,
+      "T_wrong_pairs": 165,
+      "H_wrong_pairs": 160,
+      "paired_gains": 16,
+      "paired_losses": 0,
+      "exact_two_sided_p": 3.0517578125e-05,
+      "tier_1_or_2_by_length": [
+        9,
+        20
+      ],
+      "tier_0_by_length": [
+        16,
+        5
+      ]
+    },
+    "50": {
+      "checks_per_200": 50,
+      "total_checks": 100,
+      "correct_T": 393,
+      "correct_H": 382,
+      "T_wrong_pairs": 108,
+      "H_wrong_pairs": 103,
+      "paired_gains": 12,
+      "paired_losses": 1,
+      "exact_two_sided_p": 0.00341796875,
+      "tier_1_or_2_by_length": [
+        9,
+        20
+      ],
+      "tier_0_by_length": [
+        41,
+        30
+      ]
+    }
+  },
+  "lower_bound_correct_answers_on_imperfect_graphs_at_50": {
+    "H": 51,
+    "T": 61,
+    "S": 61,
+    "P": 70
+  },
+  "trace": {
+    "equal_to_reader_decision": 400,
+    "equal_to_solver": 400,
+    "mismatches": 0,
+    "seconds": {
+      "trace 4": 0.88,
+      "trace 8": 6.7
+    },
+    "stories": 400
+  },
+  "reader": {
+    "bit_equal_forward": true,
+    "failed": 0,
+    "max_score_residual": 9.5347422757186e-07,
+    "relations": 7333
+  }
+}

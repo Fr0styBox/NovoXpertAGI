@@ -1,0 +1,54 @@
+{
+ "branches": 36,
+ "cells": {
+  "ask": 3456,
+  "ask committed": 3456,
+  "ask_again": 3456,
+  "ask_again committed": 3456,
+  "ask_control": 3456,
+  "ask_control committed": 3456,
+  "ask_withdrawn": 3456,
+  "ask_withdrawn committed": 3264
+ },
+ "different": {
+  "ask": 0,
+  "ask committed": 0,
+  "ask_again": 0,
+  "ask_again committed": 0,
+  "ask_control": 0,
+  "ask_control committed": 0,
+  "ask_withdrawn": 0,
+  "ask_withdrawn committed": 0
+ },
+ "guard": {
+  "attempts_while_answering": 0,
+  "full_table_present": false,
+  "probes_refused": [
+   24,
+   24
+  ],
+  "refused_during_import": 0
+ },
+ "late_copies": {
+  "[\"withdrawn\", \"revoked\"]": 2
+ },
+ "rebuild_same": [
+  36,
+  36
+ ],
+ "second_gate_pass_writes": 0,
+ "seconds": {
+  "ask control 9": 2.6,
+  "ask world 2": 2.6,
+  "ask world 4": 2.6,
+  "ask world 7": 2.4,
+  "challenge world 1": 8.9,
+  "learn world 0": 11.8,
+  "rebuild world 5": 12.3,
+  "regate control 8": 2.7,
+  "regate world 3": 2.6,
+  "withdraw world 6": 2.6
+ },
+ "unmatched_workers": 0,
+ "workers": 4
+}

@@ -1,0 +1,248 @@
+near rows 160 field mismatches NONE
+  structure differences (type,gold,derived) {('other', 'S0', 'S2'): 3, ('other', 'S0', 'S1'): 1, ('other', 'S2', 'S1+S2'): 2, ('other', 'S3', 'S1+S3'): 1, ('other', 'S3', 'S2+S3'): 3}
+  gold label contradicted by concrete reachability with counter tracked: none
+  groups 16 not a full octet: 0 none types/group Counter({('after', 'other'): 16})
+far rows 320 field mismatches NONE
+  structure differences (type,gold,derived) {('other', 'S3', 'S1+S3'): 5, ('other', 'S0', 'S1'): 5, ('other', 'S3', 'S2+S3'): 3, ('other', 'S0', 'S2'): 3}
+  gold label contradicted by concrete reachability with counter tracked: none
+  groups 32 not a full octet: 0 none types/group Counter({('after', 'other'): 32})
+novel rows 320 field mismatches NONE
+  structure differences (type,gold,derived) {('other', 'S4', 'S2+S4'): 6, ('other', 'S4', 'S1+S4'): 2}
+  gold label contradicted by concrete reachability with counter tracked: {('octet', 'S1+S3'): '32/64'}
+  groups 32 not a full octet: 0 none types/group Counter({('after', 'other'): 32})
+
+== near
+ E-22401 MISSING
+ D-22401 MISSING
+ E-22402 MISSING
+ D-22402 MISSING
+  E-D 22401: n/a
+  E-D 22402: n/a
+
+== far
+ E-22401 MISSING
+ D-22401 MISSING
+ E-22402 MISSING
+ D-22402 MISSING
+  E-D 22401: n/a
+  E-D 22402: n/a
+
+== novel
+ E-22401 MISSING
+ D-22401 MISSING
+ E-22402 MISSING
+ D-22402 MISSING
+  E-D 22401: n/a
+  E-D 22402: n/a
+
+== registered rules (amendment 2 item 7, both seeds must agree)
+missing cells: [('E', 22401, 'near'), ('E', 22401, 'far'), ('E', 22401, 'novel'), ('E', 22402, 'near'), ('E', 22402, 'far'), ('E', 22402, 'novel'), ('D', 22401, 'near'), ('D', 22401, 'far'), ('D', 22401, 'novel'), ('D', 22402, 'near'), ('D', 22402, 'far'), ('D', 22402, 'novel')]
+E near >= 90 both seeds: n/a [None, None]
+
+== shortcuts, octet rows: 402 features x {label direct, label from cue + condition polarity, branch}; threshold 60%
+  label|x marker_after                     far+near->novel 87.5+-4.8 novel->far+near 90.6+-2.8 BOTH
+  y       marker_after                     far+near->novel 84.4+-6.1 novel->far+near 90.6+-2.8 BOTH
+  y       n_else_after                     far+near->novel 78.1+-6.3 novel->far+near 78.1+-3.6 BOTH
+  y       n_else_after%3                   far+near->novel 78.1+-6.3 novel->far+near 78.1+-3.6 BOTH
+  y       n_else_after%4                   far+near->novel 78.1+-6.3 novel->far+near 78.1+-3.6 BOTH
+  y       n_else_after%5                   far+near->novel 78.1+-6.3 novel->far+near 78.1+-3.6 BOTH
+  y       n_else_after%6                   far+near->novel 78.1+-6.3 novel->far+near 78.1+-3.6 BOTH
+  y       n_else_after%7                   far+near->novel 78.1+-6.3 novel->far+near 78.1+-3.6 BOTH
+  y       n_else_after%8                   far+near->novel 78.1+-6.3 novel->far+near 78.1+-3.6 BOTH
+  label|x n_else_after                     far+near->novel 81.2+-5.1 novel->far+near 75.0+-0.0 BOTH
+  label|x n_else_after%3                   far+near->novel 78.1+-6.3 novel->far+near 75.0+-0.0 BOTH
+  label|x n_else_after%4                   far+near->novel 81.2+-5.1 novel->far+near 75.0+-0.0 BOTH
+  label|x n_else_after%5                   far+near->novel 81.2+-5.1 novel->far+near 75.0+-0.0 BOTH
+  label|x n_else_after%6                   far+near->novel 81.2+-5.1 novel->far+near 75.0+-0.0 BOTH
+  label|x n_else_after%7                   far+near->novel 81.2+-5.1 novel->far+near 75.0+-0.0 BOTH
+  label|x n_else_after%8                   far+near->novel 81.2+-5.1 novel->far+near 75.0+-0.0 BOTH
+  label|x tokall_lastelse_u%8              far+near->novel 75.4+-3.9 novel->far+near 74.2+-3.8 BOTH
+  y       tokall_lastelse_u%8              far+near->novel 75.4+-3.9 novel->far+near 74.2+-3.8 BOTH
+  label|x line_after_last_else             far+near->novel 71.9+-3.1 novel->far+near 75.0+-3.4 BOTH
+  label|x last_body_line                   far+near->novel 71.9+-3.1 novel->far+near 78.1+-3.6 BOTH
+  label|x lastelse_line%4                  far+near->novel 71.9+-4.5 novel->far+near 82.3+-3.8 BOTH
+  y       lastelse_line%4                  far+near->novel 71.9+-4.5 novel->far+near 82.3+-3.8 BOTH
+  y       tok_lastelse_u%6                 far+near->novel 72.3+-4.2 novel->far+near 70.8+-4.2 BOTH
+  label|x tok_lastelse_u%6                 far+near->novel 72.3+-4.2 novel->far+near 70.3+-3.8 BOTH
+  label|x lastelse_line%3                  far+near->novel 70.3+-4.9 novel->far+near 72.9+-3.6 BOTH
+  y       lastelse_line%3                  far+near->novel 70.3+-4.9 novel->far+near 72.9+-3.6 BOTH
+  label|x tok_lastelse_u%2                 far+near->novel 70.3+-4.3 novel->far+near 69.8+-4.1 BOTH
+  y       tok_lastelse_u%2                 far+near->novel 70.3+-4.3 novel->far+near 69.8+-4.1 BOTH
+  y       tokall_u_end//3                  far+near->novel 70.3+-5.4 novel->far+near 69.8+-4.6 BOTH
+  label|x marker_seq                       far+near->novel 68.8+-3.0 novel->far+near 78.1+-2.5 BOTH
+  label|x tokall_u_end//3                  far+near->novel 75.8+-4.3 novel->far+near 68.8+-4.7 BOTH
+  label|x firstelse_line%8                 far+near->novel 79.7+-4.4 novel->far+near 68.8+-4.6 BOTH
+  label|x firstelse_line//3                far+near->novel 68.8+-4.3 novel->far+near 72.9+-4.7 BOTH
+  y       tok_u_end//3                     far+near->novel 70.3+-5.4 novel->far+near 68.8+-3.5 BOTH
+  y       line_u_end%7                     far+near->novel 68.8+-6.2 novel->far+near 71.9+-6.3 BOTH
+  y       firstelse_line%8                 far+near->novel 79.7+-4.4 novel->far+near 68.8+-4.6 BOTH
+  y       firstelse_line//3                far+near->novel 68.8+-4.3 novel->far+near 72.9+-4.7 BOTH
+  label|x line_u_end%7                     far+near->novel 68.0+-5.5 novel->far+near 71.9+-6.3 BOTH
+  label|x tok_lastelse_u%7                 far+near->novel 70.3+-5.5 novel->far+near 67.4+-3.7 BOTH
+  label|x tokall_lastelse_u//3             far+near->novel 68.8+-4.5 novel->far+near 67.4+-3.6 BOTH
+  y       tok_lastelse_u%7                 far+near->novel 69.1+-5.5 novel->far+near 67.4+-3.7 BOTH
+  label|x line_u_end                       far+near->novel 66.4+-5.2 novel->far+near 71.9+-6.3 BOTH
+  label|x tok_u_end//3                     far+near->novel 70.3+-5.4 novel->far+near 66.1+-2.4 BOTH
+  label|x n_pass_after                     far+near->novel 65.6+-4.2 novel->far+near 90.6+-2.8 BOTH
+  label|x n_pass_after%3                   far+near->novel 65.6+-4.2 novel->far+near 90.6+-2.8 BOTH
+  label|x n_pass_after%4                   far+near->novel 65.6+-4.2 novel->far+near 90.6+-2.8 BOTH
+  label|x n_pass_after%5                   far+near->novel 65.6+-4.2 novel->far+near 90.6+-2.8 BOTH
+  label|x n_pass_after%6                   far+near->novel 65.6+-4.2 novel->far+near 90.6+-2.8 BOTH
+  label|x n_pass_after%7                   far+near->novel 65.6+-4.2 novel->far+near 90.6+-2.8 BOTH
+  label|x n_pass_after%8                   far+near->novel 65.6+-4.2 novel->far+near 90.6+-2.8 BOTH
+  y       tokall_u_end                     far+near->novel 65.6+-5.7 novel->far+near 66.7+-4.5 BOTH
+  y       n_else_before                    far+near->novel 68.8+-4.3 novel->far+near 65.6+-3.4 BOTH
+  y       n_pass_after                     far+near->novel 65.6+-4.2 novel->far+near 90.6+-2.8 BOTH
+  y       marker_seq                       far+near->novel 81.2+-4.3 novel->far+near 65.6+-3.4 BOTH
+  y       tokall_lastelse_u//3             far+near->novel 68.8+-4.3 novel->far+near 65.6+-3.4 BOTH
+  y       char_u_end//3                    far+near->novel 70.3+-4.9 novel->far+near 65.6+-4.3 BOTH
+  y       n_else_before%4                  far+near->novel 68.8+-4.3 novel->far+near 65.6+-3.4 BOTH
+  y       n_else_before%5                  far+near->novel 68.8+-4.3 novel->far+near 65.6+-3.4 BOTH
+  y       n_else_before%6                  far+near->novel 68.8+-4.3 novel->far+near 65.6+-3.4 BOTH
+  y       n_else_before%7                  far+near->novel 68.8+-4.3 novel->far+near 65.6+-3.4 BOTH
+  y       n_else_before%8                  far+near->novel 68.8+-4.3 novel->far+near 65.6+-3.4 BOTH
+  y       n_pass_after%3                   far+near->novel 65.6+-4.2 novel->far+near 90.6+-2.8 BOTH
+  y       n_pass_after%4                   far+near->novel 65.6+-4.2 novel->far+near 90.6+-2.8 BOTH
+  y       n_pass_after%5                   far+near->novel 65.6+-4.2 novel->far+near 90.6+-2.8 BOTH
+  y       n_pass_after%6                   far+near->novel 65.6+-4.2 novel->far+near 90.6+-2.8 BOTH
+  y       n_pass_after%7                   far+near->novel 65.6+-4.2 novel->far+near 90.6+-2.8 BOTH
+  y       n_pass_after%8                   far+near->novel 65.6+-4.2 novel->far+near 90.6+-2.8 BOTH
+  label|x tok_lastelse_u%5                 far+near->novel 71.9+-3.9 novel->far+near 64.6+-3.4 BOTH
+  label|x char_u%2                         far+near->novel 65.6+-8.5 novel->far+near 64.6+-7.0 BOTH
+  label|x char_u%4                         far+near->novel 65.6+-8.5 novel->far+near 64.6+-7.0 BOTH
+  label|x char_u%6                         far+near->novel 65.6+-8.5 novel->far+near 64.6+-7.0 BOTH
+  label|x char_u%8                         far+near->novel 65.6+-8.5 novel->far+near 64.6+-7.0 BOTH
+  label|x lastelse_line%5                  far+near->novel 71.9+-4.5 novel->far+near 64.6+-5.1 BOTH
+  y       lastelse_line                    far+near->novel 68.8+-4.3 novel->far+near 64.6+-3.3 BOTH
+  y       tok_lastelse_u%5                 far+near->novel 70.7+-3.9 novel->far+near 64.6+-3.4 BOTH
+  y       char_u%2                         far+near->novel 65.6+-8.5 novel->far+near 64.6+-7.0 BOTH
+  y       char_u%4                         far+near->novel 65.6+-8.5 novel->far+near 64.6+-7.0 BOTH
+  y       char_u%6                         far+near->novel 65.6+-8.5 novel->far+near 64.6+-7.0 BOTH
+  y       char_u%8                         far+near->novel 65.6+-8.5 novel->far+near 64.6+-7.0 BOTH
+  y       lastelse_line%5                  far+near->novel 71.9+-4.5 novel->far+near 64.6+-5.1 BOTH
+  label|x lastelse_line                    far+near->novel 68.8+-4.3 novel->far+near 64.1+-3.9 BOTH
+  label|x tok_lastelse_u%4                 far+near->novel 66.4+-4.7 novel->far+near 64.1+-3.7 BOTH
+  y       line_u_end                       far+near->novel 64.1+-6.8 novel->far+near 71.9+-6.3 BOTH
+  y       tok_lastelse_u%4                 far+near->novel 66.4+-4.7 novel->far+near 64.1+-3.7 BOTH
+  y       line_u_end%8                     far+near->novel 64.1+-6.8 novel->far+near 71.9+-6.3 BOTH
+  label|x tokall_lastelse_u%7              far+near->novel 70.3+-4.1 novel->far+near 63.8+-3.4 BOTH
+  y       tokall_lastelse_u%7              far+near->novel 68.4+-4.5 novel->far+near 63.8+-3.4 BOTH
+  label|x firstelse_line%7                 far+near->novel 79.7+-5.9 novel->far+near 63.5+-4.1 BOTH
+  y       lastelse_line%8                  far+near->novel 68.8+-4.3 novel->far+near 63.5+-3.6 BOTH
+  y       lastelse_line//3                 far+near->novel 68.8+-4.3 novel->far+near 63.5+-3.2 BOTH
+  label|x tok_lastelse_u                   far+near->novel 68.8+-4.3 novel->far+near 63.3+-3.6 BOTH
+  label|x line_u_end%8                     far+near->novel 63.3+-6.1 novel->far+near 71.9+-6.3 BOTH
+  label|x char_u_end//3                    far+near->novel 71.1+-4.2 novel->far+near 63.0+-3.6 BOTH
+  label|x lastelse_line//3                 far+near->novel 68.8+-4.3 novel->far+near 63.0+-3.9 BOTH
+  y       tok_lastelse_u//3                far+near->novel 68.8+-4.3 novel->far+near 63.0+-3.2 BOTH
+  label|x tokall_lastelse_u                far+near->novel 62.9+-3.6 novel->far+near 64.3+-3.3 BOTH
+  label|x tok_lastelse_u%8                 far+near->novel 62.9+-4.8 novel->far+near 65.9+-3.7 BOTH
+  label|x lastelse_line%8                  far+near->novel 68.8+-4.3 novel->far+near 62.5+-4.1 BOTH
+  y       before2                          far+near->novel 68.8+-4.3 novel->far+near 62.5+-3.2 BOTH
+  y       line_u_end%6                     far+near->novel 62.5+-5.0 novel->far+near 65.6+-6.2 BOTH
+  y       tok_lastelse_u                   far+near->novel 68.8+-4.3 novel->far+near 62.2+-3.1 BOTH
+  y       tok_lastelse_u%8                 far+near->novel 62.1+-4.8 novel->far+near 64.1+-3.7 BOTH
+  label|x tok_lastelse_u//3                far+near->novel 68.8+-4.3 novel->far+near 62.0+-3.7 BOTH
+  label|x firstelse_line%5                 far+near->novel 62.5+-5.0 novel->far+near 62.0+-3.8 BOTH
+  label|x line_u_end%6                     far+near->novel 61.7+-4.9 novel->far+near 65.6+-6.2 BOTH
+  label|x before1                          far+near->novel 81.2+-4.3 novel->far+near 61.5+-3.1 BOTH
+  label|x lastif_line%4                    far+near->novel 67.2+-6.6 novel->far+near 61.5+-3.1 BOTH
+  y       tokall_lastelse_u                far+near->novel 70.7+-4.1 novel->far+near 61.5+-3.1 BOTH
+  y       before1                          far+near->novel 81.2+-4.3 novel->far+near 61.5+-3.1 BOTH
+  y       around                           far+near->novel 65.6+-4.2 novel->far+near 61.5+-3.1 BOTH
+  y       lastif_line%4                    far+near->novel 67.2+-6.6 novel->far+near 61.5+-3.1 BOTH
+  label|x tokall_lastelse_u%4              far+near->novel 61.3+-4.9 novel->far+near 63.5+-3.0 BOTH
+  label|x tok_if_lastelse_glob             far+near->novel 66.8+-3.2 novel->far+near 61.2+-2.5 BOTH
+  label|x line_u//3                        far+near->novel 81.2+-4.3 novel->far+near 60.9+-3.1 BOTH
+  label|x lastelse_line%6                  far+near->novel 69.5+-4.5 novel->far+near 60.9+-5.0 BOTH
+  label|x before2                          far+near->novel 67.2+-2.8 novel->far+near 60.4+-2.8 BOTH
+  label|x line_u_end%4                     far+near->novel 64.1+-6.8 novel->far+near 60.4+-4.7 BOTH
+  y       char_u_end                       far+near->novel 60.9+-3.7 novel->far+near 60.4+-3.0 BOTH
+  y       line_u//3                        far+near->novel 81.2+-4.3 novel->far+near 60.4+-3.3 BOTH
+  y       line_u_end%4                     far+near->novel 64.1+-6.8 novel->far+near 60.4+-4.7 BOTH
+  label|x tokall_u_end                     far+near->novel 60.2+-5.1 novel->far+near 62.0+-3.7 BOTH
+  y       tok_if_lastelse_glob//3          far+near->novel 62.9+-3.1 novel->far+near 60.2+-3.4 BOTH
+  label|x tokall_lastelse_u%5              far+near->novel 59.8+-4.4 novel->far+near 60.4+-3.9 
+  label|x line_before_last_else_prior      far+near->novel 59.4+-3.5 novel->far+near 84.4+-3.4 
+  label|x around                           far+near->novel 71.1+-3.6 novel->far+near 59.4+-2.6 
+  label|x line_u_end//3                    far+near->novel 71.9+-4.5 novel->far+near 59.4+-2.8 
+  y       line_before_last_else_prior      far+near->novel 59.4+-3.5 novel->far+near 84.4+-3.4 
+  y       line_after_last_else             far+near->novel 59.4+-3.5 novel->far+near 71.9+-3.6 
+  y       last_body_line                   far+near->novel 59.4+-3.5 novel->far+near 78.1+-3.6 
+  y       line_u_end//3                    far+near->novel 71.9+-4.5 novel->far+near 59.4+-2.8 
+  y       firstelse_line%7                 far+near->novel 79.7+-5.9 novel->far+near 59.4+-4.1 
+  label|x tok_if_lastelse_glob//3          far+near->novel 58.6+-2.4 novel->far+near 65.9+-3.2 
+  label|x line_u_end%5                     far+near->novel 58.6+-5.0 novel->far+near 69.8+-5.2 
+  y       char_u                           far+near->novel 60.2+-5.2 novel->far+near 58.6+-3.8 
+  label   tok_u%2                          far+near->novel 67.2+-7.3 novel->far+near 58.3+-7.2 
+  label   tok_u%4                          far+near->novel 67.2+-7.3 novel->far+near 58.3+-7.2 
+  label   tok_u%6                          far+near->novel 67.2+-7.3 novel->far+near 58.3+-7.2 
+  label   tok_u%8                          far+near->novel 67.2+-7.3 novel->far+near 58.3+-7.2 
+  label|x tok_u%2                          far+near->novel 67.2+-7.3 novel->far+near 58.3+-7.2 
+  label|x tok_u%4                          far+near->novel 67.2+-7.3 novel->far+near 58.3+-7.2 
+  label|x tok_u%6                          far+near->novel 67.2+-7.3 novel->far+near 58.3+-7.2 
+  label|x tok_u%8                          far+near->novel 64.1+-6.4 novel->far+near 58.3+-7.2 
+  label|x tokall_if_lastelse_glob//3       far+near->novel 62.5+-2.7 novel->far+near 58.3+-2.9 
+  y       lastelse_line%6                  far+near->novel 70.3+-4.9 novel->far+near 58.3+-5.0 
+  label|x tokall_lastif_u//3               far+near->novel 70.7+-4.3 novel->far+near 58.1+-2.8 
+  label|x firstelse_line                   far+near->novel 57.8+-7.1 novel->far+near 67.2+-3.6 
+  label|x n_else_before                    far+near->novel 57.8+-6.1 novel->far+near 65.6+-3.4 
+  label|x n_else_before%4                  far+near->novel 57.8+-6.1 novel->far+near 65.6+-3.4 
+  label|x n_else_before%5                  far+near->novel 57.8+-6.1 novel->far+near 65.6+-3.4 
+  label|x n_else_before%6                  far+near->novel 57.8+-6.1 novel->far+near 65.6+-3.4 
+  label|x n_else_before%7                  far+near->novel 57.8+-6.1 novel->far+near 65.6+-3.4 
+  label|x n_else_before%8                  far+near->novel 57.8+-6.1 novel->far+near 65.6+-3.4 
+  y       firstelse_line                   far+near->novel 57.8+-7.1 novel->far+near 61.5+-4.3 
+  y       tokall_lastif_u//3               far+near->novel 76.2+-5.0 novel->far+near 57.8+-3.3 
+  y       line_u_end%5                     far+near->novel 57.8+-5.5 novel->far+near 75.0+-5.8 
+  y       tokall_lastelse_u%5              far+near->novel 65.6+-5.8 novel->far+near 57.6+-3.8 
+  label|x lastelse_line%7                  far+near->novel 68.8+-4.3 novel->far+near 57.3+-4.9 
+  label|x char_u_end                       far+near->novel 60.9+-4.0 novel->far+near 56.8+-3.0 
+  label|x tokall_lastif_u                  far+near->novel 77.3+-4.3 novel->far+near 56.2+-2.7 
+  label|x line_before_last_else_any        far+near->novel 56.2+-4.3 novel->far+near 64.1+-4.6 
+  label|x n_else_before%2                  far+near->novel 56.2+-6.2 novel->far+near 68.8+-6.8 
+  label|x n_pass_after%2                   far+near->novel 56.2+-6.2 novel->far+near 81.2+-5.7 
+  y       line_before_last_else_any        far+near->novel 56.2+-4.3 novel->far+near 64.6+-5.4 
+  y       tokall_lastelse_u%4              far+near->novel 61.3+-4.9 novel->far+near 56.2+-3.2 
+  y       lastelse_line%7                  far+near->novel 68.8+-4.3 novel->far+near 56.2+-4.9 
+  y       n_else_before%2                  far+near->novel 56.2+-6.2 novel->far+near 68.8+-6.8 
+  y       n_pass_after%2                   far+near->novel 56.2+-6.2 novel->far+near 81.2+-5.7 
+  label|x tok_lastif_u//3                  far+near->novel 69.5+-4.2 novel->far+near 55.5+-2.6 
+  label|x lastif_line%7                    far+near->novel 67.2+-6.6 novel->far+near 55.2+-3.7 
+  y       tok_lastif_u%8                   far+near->novel 65.6+-4.7 novel->far+near 55.2+-2.3 
+  y       lastif_line%7                    far+near->novel 67.2+-6.6 novel->far+near 55.2+-3.7 
+  y       tok_if_lastelse_glob             far+near->novel 74.2+-3.7 novel->far+near 54.9+-3.2 
+  label|x tok_lastif_u                     far+near->novel 65.2+-4.7 novel->far+near 54.7+-2.5 
+  label|x tokall_lastif_u%7                far+near->novel 67.2+-4.5 novel->far+near 54.4+-2.0 
+  y       tok_lastif_u//3                  far+near->novel 65.2+-4.8 novel->far+near 54.4+-3.1 
+  label|x lastif_line%2                    far+near->novel 71.9+-6.7 novel->far+near 54.2+-2.0 
+  y       lastif_line%2                    far+near->novel 71.9+-6.7 novel->far+near 54.2+-2.0 
+  y       tokall_lastif_u%7                far+near->novel 75.4+-4.8 novel->far+near 53.9+-1.9 
+  y       tok_lastif_u                     far+near->novel 61.7+-5.2 novel->far+near 53.6+-2.4 
+  y       tokall_lastif_u                  far+near->novel 82.4+-4.7 novel->far+near 53.6+-2.5 
+  label|x gap_line                         far+near->novel 53.1+-7.4 novel->far+near 62.0+-2.2 
+  label|x after_if                         far+near->novel 64.1+-3.9 novel->far+near 53.1+-1.8 
+  label|x tok_u_end%6                      far+near->novel 60.2+-5.5 novel->far+near 53.1+-4.4 
+  label|x tok_lastif_u%7                   far+near->novel 62.1+-3.4 novel->far+near 53.1+-2.5 
+  label|x gap_line%8                       far+near->novel 53.1+-7.4 novel->far+near 60.9+-2.7 
+  y       tok_u_end                        far+near->novel 53.1+-6.3 novel->far+near 60.4+-4.5 
+  y       gap_line                         far+near->novel 53.1+-7.4 novel->far+near 70.8+-4.2 
+  y       after_if                         far+near->novel 65.6+-4.2 novel->far+near 53.1+-1.8 
+  y       gap_line%8                       far+near->novel 53.1+-7.4 novel->far+near 70.8+-4.2 
+  y       firstelse_line%5                 far+near->novel 62.5+-5.0 novel->far+near 53.1+-3.5 
+  y       tok_u//3                         far+near->novel 61.7+-3.3 novel->far+near 52.9+-1.8 
+  y       tok_u_end%6                      far+near->novel 64.1+-5.6 novel->far+near 52.1+-3.9 
+  label   tok_if_u%2                       far+near->novel 51.6+-7.9 novel->far+near 64.6+-7.0 
+  label   tok_if_u%4                       far+near->novel 51.6+-7.9 novel->far+near 64.6+-7.0 
+  label|x tok_if_u%2                       far+near->novel 51.6+-7.9 novel->far+near 64.6+-7.0 
+  label|x tok_if_u%4                       far+near->novel 51.6+-7.9 novel->far+near 60.4+-5.4 
+  label|x line_u_end%3                     far+near->novel 65.6+-5.7 novel->far+near 51.0+-5.3 
+  y       line_u_end%3                     far+near->novel 65.6+-5.7 novel->far+near 51.0+-5.3 
+  label|x lastif_line%8                    far+near->novel 67.2+-6.6 novel->far+near 49.0+-3.9 
+  label|x line_u                           far+near->novel 73.4+-5.5 novel->far+near 47.4+-5.8 
+  label|x lastif_line                      far+near->novel 67.2+-6.6 novel->far+near 46.9+-4.1 
+  y       line_u                           far+near->novel 73.4+-5.5 novel->far+near 46.9+-5.8 
+  y       gap_line%7                       far+near->novel 39.1+-8.6 novel->far+near 61.5+-5.8 
+  y       lastif_line%8                    far+near->novel 67.2+-6.6 novel->far+near 38.5+-5.4 
+  y       lastif_line                      far+near->novel 67.2+-6.6 novel->far+near 34.4+-5.6 
+  cues above 60% in at least one direction: 205 of 1206

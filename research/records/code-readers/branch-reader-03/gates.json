@@ -1,0 +1,1489 @@
+{
+ "G1": {
+  "passed": true,
+  "bad": 0,
+  "train_range": {
+   "update_index": [63, 105],
+   "cond_index": [14, 86],
+   "length": [88, 128]
+  },
+  "outside": {
+   "near": 0,
+   "inter": 0,
+   "extra": 0
+  },
+  "gap_quartiles": {
+   "train": {
+    "octet": [10, 35, 45, 58, 89],
+    "none": [21, 35, 44, 56, 88]
+   },
+   "near": {
+    "octet": [11, 37, 49, 62, 81],
+    "none": [24, 37, 47, 61, 81]
+   },
+   "inter": {
+    "octet": [26, 45, 54, 68, 87],
+    "none": [25, 44, 51, 63, 87]
+   },
+   "extra": {
+    "octet": [30, 53, 62, 72, 86],
+    "none": [32, 47, 56, 71, 84]
+   }
+  },
+  "max_len": {
+   "train": 128,
+   "near": 128,
+   "inter": 128,
+   "extra": 128
+  }
+ },
+ "gap_gate": {
+  "passed": true,
+  "limit": 65.0,
+  "metric": "balanced accuracy, none against octet",
+  "gap_if": {
+   "cut": 24.0,
+   "none_when": "above",
+   "fitted_on_train": {
+    "near": 53.1,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 54.4,
+    "big near": 53.0,
+    "big inter": 50.3,
+    "big extra": 50.0
+   },
+   "fitted_on_the_panel_itself": {
+    "near": 55.9,
+    "inter": 57.8,
+    "extra": 62.0,
+    "train": 54.4,
+    "big near": 53.1,
+    "big inter": 55.2,
+    "big extra": 58.0
+   }
+  },
+  "gap_cond_end": {
+   "cut": 17.0,
+   "none_when": "above",
+   "fitted_on_train": {
+    "near": 53.1,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 54.5,
+    "big near": 54.4,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "fitted_on_the_panel_itself": {
+    "near": 56.2,
+    "inter": 58.3,
+    "extra": 61.5,
+    "train": 54.5,
+    "big near": 54.4,
+    "big inter": 55.0,
+    "big extra": 58.1
+   }
+  }
+ },
+ "branch_cue_gate": {
+  "passed": true,
+  "limit": 65.0,
+  "counts_linear": {
+   "near": 50.0,
+   "inter": 50.0,
+   "extra": 50.0,
+   "train": 50.0,
+   "big near": 50.0,
+   "big inter": 50.0,
+   "big extra": 50.0
+  },
+  "counts_and_marker_order_linear": {
+   "near": 50.0,
+   "inter": 50.0,
+   "extra": 50.0,
+   "train": 50.0,
+   "big near": 50.0,
+   "big inter": 50.0,
+   "big extra": 50.0
+  },
+  "marker_order_lookup": {
+   "near": 50.0,
+   "inter": 50.0,
+   "extra": 50.0,
+   "train": 50.0,
+   "big near": 50.0,
+   "big inter": 50.0,
+   "big extra": 50.0
+  }
+ },
+ "strongest": {
+  "branch": {
+   "near": {
+    "single": [75.0, "gap_end_mod5"],
+    "combined": [100.0, "marker_order_from_cond"]
+   },
+   "inter": {
+    "single": [62.5, "elses_between"],
+    "combined": [100.0, "marker_order_from_cond"]
+   },
+   "extra": {
+    "single": [63.5, "lines_between"],
+    "combined": [100.0, "marker_order_from_cond"]
+   },
+   "train": {
+    "single": [64.5, "gap_cond_end"],
+    "combined": [100.0, "marker_order_from_cond"]
+   },
+   "big near": {
+    "single": [66.3, "lines_between"],
+    "combined": [100.0, "marker_order_from_cond"]
+   },
+   "big inter": {
+    "single": [62.5, "elses_between"],
+    "combined": [100.0, "marker_order_from_cond"]
+   },
+   "big extra": {
+    "single": [63.7, "lines_between"],
+    "combined": [100.0, "marker_order_from_cond"]
+   }
+  },
+  "label": {
+   "near": {
+    "single": [62.5, "gap_mod6"],
+    "combined": [50.0, "marker_order_from_cond"]
+   },
+   "inter": {
+    "single": [50.5, "gap_mod4"],
+    "combined": [50.0, "marker_order_from_cond"]
+   },
+   "extra": {
+    "single": [54.2, "gap_mod7"],
+    "combined": [50.0, "marker_order_from_cond"]
+   },
+   "train": {
+    "single": [56.0, "gap_if"],
+    "combined": [50.0, "marker_order_from_cond"]
+   },
+   "big near": {
+    "single": [51.2, "to_last_marker"],
+    "combined": [50.0, "marker_order_from_cond"]
+   },
+   "big inter": {
+    "single": [54.7, "gap_mod7"],
+    "combined": [50.0, "marker_order_from_cond"]
+   },
+   "big extra": {
+    "single": [56.2, "gap_mod6"],
+    "combined": [50.0, "marker_order_from_cond"]
+   }
+  },
+  "none": {
+   "near": {
+    "single": [75.0, "depth_difference"],
+    "combined": [82.8, "counts_before_between_after_linear"]
+   },
+   "inter": {
+    "single": [75.0, "depth_difference"],
+    "combined": [82.3, "counts_before_between_after_linear"]
+   },
+   "extra": {
+    "single": [75.0, "depth_difference"],
+    "combined": [79.2, "counts_before_between_after_linear"]
+   },
+   "train": {
+    "single": [75.0, "depth_difference"],
+    "combined": [86.0, "counts_before_between_after_linear"]
+   },
+   "big near": {
+    "single": [75.0, "depth_difference"],
+    "combined": [86.2, "counts_before_between_after_linear"]
+   },
+   "big inter": {
+    "single": [75.0, "depth_difference"],
+    "combined": [79.4, "counts_before_between_after_linear"]
+   },
+   "big extra": {
+    "single": [75.0, "depth_difference"],
+    "combined": [77.5, "counts_before_between_after_linear"]
+   }
+  }
+ },
+ "all_cues": {
+  "branch": {
+   "gap_if": {
+    "near": 62.5,
+    "inter": 39.3,
+    "extra": 59.6,
+    "train": 62.1,
+    "big near": 55.8,
+    "big inter": 43.9,
+    "big extra": 56.1
+   },
+   "gap_cond_end": {
+    "near": 71.9,
+    "inter": 35.4,
+    "extra": 58.3,
+    "train": 64.5,
+    "big near": 50.6,
+    "big inter": 48.8,
+    "big extra": 55.0
+   },
+   "gap_mod2": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "gap_mod3": {
+    "near": 45.3,
+    "inter": 47.9,
+    "extra": 49.0,
+    "train": 50.6,
+    "big near": 48.8,
+    "big inter": 53.1,
+    "big extra": 48.1
+   },
+   "gap_mod4": {
+    "near": 51.6,
+    "inter": 47.9,
+    "extra": 49.0,
+    "train": 51.4,
+    "big near": 48.1,
+    "big inter": 50.6,
+    "big extra": 51.9
+   },
+   "gap_mod5": {
+    "near": 56.2,
+    "inter": 48.4,
+    "extra": 49.0,
+    "train": 50.6,
+    "big near": 51.9,
+    "big inter": 50.9,
+    "big extra": 49.4
+   },
+   "gap_mod6": {
+    "near": 45.3,
+    "inter": 47.9,
+    "extra": 49.0,
+    "train": 50.6,
+    "big near": 48.8,
+    "big inter": 53.1,
+    "big extra": 48.1
+   },
+   "gap_mod7": {
+    "near": 48.4,
+    "inter": 52.6,
+    "extra": 54.7,
+    "train": 51.3,
+    "big near": 50.6,
+    "big inter": 53.1,
+    "big extra": 45.3
+   },
+   "gap_mod8": {
+    "near": 51.6,
+    "inter": 48.4,
+    "extra": 49.5,
+    "train": 51.5,
+    "big near": 47.5,
+    "big inter": 49.4,
+    "big extra": 51.2
+   },
+   "gap_end_mod2": {
+    "near": 62.5,
+    "inter": 47.9,
+    "extra": 47.9,
+    "train": 51.5,
+    "big near": 46.2,
+    "big inter": 43.8,
+    "big extra": 56.2
+   },
+   "gap_end_mod3": {
+    "near": 40.6,
+    "inter": 45.8,
+    "extra": 47.9,
+    "train": 51.2,
+    "big near": 47.5,
+    "big inter": 56.2,
+    "big extra": 46.2
+   },
+   "gap_end_mod4": {
+    "near": 53.1,
+    "inter": 45.8,
+    "extra": 47.9,
+    "train": 52.9,
+    "big near": 46.2,
+    "big inter": 51.2,
+    "big extra": 53.8
+   },
+   "gap_end_mod5": {
+    "near": 75.0,
+    "inter": 43.8,
+    "extra": 45.8,
+    "train": 52.3,
+    "big near": 57.5,
+    "big inter": 53.8,
+    "big extra": 47.5
+   },
+   "gap_end_mod6": {
+    "near": 59.4,
+    "inter": 43.8,
+    "extra": 47.9,
+    "train": 52.1,
+    "big near": 50.0,
+    "big inter": 46.2,
+    "big extra": 53.8
+   },
+   "gap_end_mod7": {
+    "near": 46.9,
+    "inter": 52.1,
+    "extra": 58.3,
+    "train": 52.9,
+    "big near": 52.5,
+    "big inter": 57.5,
+    "big extra": 37.5
+   },
+   "gap_end_mod8": {
+    "near": 50.0,
+    "inter": 58.3,
+    "extra": 50.0,
+    "train": 53.2,
+    "big near": 48.8,
+    "big inter": 41.2,
+    "big extra": 51.2
+   },
+   "update_index": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "cond_index": {
+    "near": 56.2,
+    "inter": 62.5,
+    "extra": 56.2,
+    "train": 62.9,
+    "big near": 63.7,
+    "big inter": 62.5,
+    "big extra": 60.0
+   },
+   "length": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "tokens_after": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "to_last_marker": {
+    "near": 53.9,
+    "inter": 49.5,
+    "extra": 48.2,
+    "train": 51.7,
+    "big near": 50.6,
+    "big inter": 49.7,
+    "big extra": 46.2
+   },
+   "relative_gap": {
+    "near": 62.5,
+    "inter": 44.3,
+    "extra": 54.2,
+    "train": 62.8,
+    "big near": 61.6,
+    "big inter": 50.3,
+    "big extra": 45.9
+   },
+   "ifs_before_cond": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "elses_before_cond": {
+    "near": 62.5,
+    "inter": 62.5,
+    "extra": 62.5,
+    "train": 62.5,
+    "big near": 62.5,
+    "big inter": 62.5,
+    "big extra": 62.5
+   },
+   "cond_depth": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "update_depth": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "depth_difference": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "ifs_between": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "elses_between": {
+    "near": 62.5,
+    "inter": 62.5,
+    "extra": 62.5,
+    "train": 62.5,
+    "big near": 62.5,
+    "big inter": 62.5,
+    "big extra": 62.5
+   },
+   "lines_between": {
+    "near": 59.4,
+    "inter": 41.7,
+    "extra": 63.5,
+    "train": 63.7,
+    "big near": 66.3,
+    "big inter": 42.5,
+    "big extra": 63.7
+   },
+   "ifs_before_update": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "elses_before_update": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "elses_after_update": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "indents_before_update": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "dedents_before_update": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "dedents_after_update": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "nots_before_update": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "if_total": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "cond_right": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "cond_right_5": {
+    "near": 46.9,
+    "inter": 50.0,
+    "extra": 54.2,
+    "train": 51.1,
+    "big near": 52.5,
+    "big inter": 47.5,
+    "big extra": 51.2
+   },
+   "cond_left": {
+    "near": 43.8,
+    "inter": 58.3,
+    "extra": 52.1,
+    "train": 52.3,
+    "big near": 50.0,
+    "big inter": 53.8,
+    "big extra": 55.0
+   },
+   "update_left": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "update_right": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "marker_order_from_cond": {
+    "near": 100.0,
+    "inter": 100.0,
+    "extra": 100.0,
+    "train": 100.0,
+    "big near": 100.0,
+    "big inter": 100.0,
+    "big extra": 100.0
+   },
+   "counts_before_between_after_linear": {
+    "near": 78.1,
+    "inter": 72.9,
+    "extra": 75.0,
+    "train": 76.8,
+    "big near": 76.2,
+    "big inter": 73.8,
+    "big extra": 67.5
+   },
+   "counts_before_after_linear": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   }
+  },
+  "label": {
+   "gap_if": {
+    "near": 57.8,
+    "inter": 43.8,
+    "extra": 48.4,
+    "train": 56.0,
+    "big near": 50.6,
+    "big inter": 51.6,
+    "big extra": 47.0
+   },
+   "gap_cond_end": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "gap_mod2": {
+    "near": 62.5,
+    "inter": 47.9,
+    "extra": 47.9,
+    "train": 51.5,
+    "big near": 46.2,
+    "big inter": 43.8,
+    "big extra": 56.2
+   },
+   "gap_mod3": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "gap_mod4": {
+    "near": 56.2,
+    "inter": 50.5,
+    "extra": 48.4,
+    "train": 51.5,
+    "big near": 48.4,
+    "big inter": 45.9,
+    "big extra": 54.1
+   },
+   "gap_mod5": {
+    "near": 56.2,
+    "inter": 44.3,
+    "extra": 47.4,
+    "train": 51.3,
+    "big near": 48.8,
+    "big inter": 47.2,
+    "big extra": 50.6
+   },
+   "gap_mod6": {
+    "near": 62.5,
+    "inter": 47.9,
+    "extra": 47.9,
+    "train": 51.5,
+    "big near": 46.2,
+    "big inter": 43.8,
+    "big extra": 56.2
+   },
+   "gap_mod7": {
+    "near": 58.6,
+    "inter": 50.0,
+    "extra": 54.2,
+    "train": 51.4,
+    "big near": 46.6,
+    "big inter": 54.7,
+    "big extra": 48.4
+   },
+   "gap_mod8": {
+    "near": 57.8,
+    "inter": 48.4,
+    "extra": 51.0,
+    "train": 51.9,
+    "big near": 45.6,
+    "big inter": 47.5,
+    "big extra": 54.7
+   },
+   "gap_end_mod2": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "gap_end_mod3": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "gap_end_mod4": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "gap_end_mod5": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "gap_end_mod6": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "gap_end_mod7": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "gap_end_mod8": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "update_index": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "cond_index": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "length": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "tokens_after": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "to_last_marker": {
+    "near": 51.6,
+    "inter": 48.4,
+    "extra": 51.8,
+    "train": 52.0,
+    "big near": 51.2,
+    "big inter": 50.0,
+    "big extra": 51.6
+   },
+   "relative_gap": {
+    "near": 50.8,
+    "inter": 45.8,
+    "extra": 51.0,
+    "train": 53.4,
+    "big near": 51.2,
+    "big inter": 49.7,
+    "big extra": 45.9
+   },
+   "ifs_before_cond": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "elses_before_cond": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "cond_depth": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "update_depth": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "depth_difference": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "ifs_between": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "elses_between": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "lines_between": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "ifs_before_update": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "elses_before_update": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "elses_after_update": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "indents_before_update": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "dedents_before_update": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "dedents_after_update": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "nots_before_update": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "if_total": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "cond_right": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "cond_right_5": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "cond_left": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "update_left": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "update_right": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "marker_order_from_cond": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "counts_before_between_after_linear": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "counts_before_after_linear": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   }
+  },
+  "none": {
+   "gap_if": {
+    "near": 55.9,
+    "inter": 52.3,
+    "extra": 57.8,
+    "train": 58.5,
+    "big near": 54.1,
+    "big inter": 53.1,
+    "big extra": 51.5
+   },
+   "gap_cond_end": {
+    "near": 56.2,
+    "inter": 58.9,
+    "extra": 55.2,
+    "train": 60.2,
+    "big near": 56.9,
+    "big inter": 55.0,
+    "big extra": 50.6
+   },
+   "gap_mod2": {
+    "near": 50.0,
+    "inter": 45.8,
+    "extra": 51.0,
+    "train": 50.4,
+    "big near": 53.8,
+    "big inter": 48.1,
+    "big extra": 46.9
+   },
+   "gap_mod3": {
+    "near": 55.5,
+    "inter": 49.0,
+    "extra": 40.1,
+    "train": 50.1,
+    "big near": 51.2,
+    "big inter": 47.8,
+    "big extra": 52.2
+   },
+   "gap_mod4": {
+    "near": 51.6,
+    "inter": 49.2,
+    "extra": 48.2,
+    "train": 50.7,
+    "big near": 52.0,
+    "big inter": 49.8,
+    "big extra": 48.0
+   },
+   "gap_mod5": {
+    "near": 47.7,
+    "inter": 52.1,
+    "extra": 49.7,
+    "train": 50.8,
+    "big near": 48.4,
+    "big inter": 49.4,
+    "big extra": 49.4
+   },
+   "gap_mod6": {
+    "near": 50.0,
+    "inter": 46.9,
+    "extra": 50.0,
+    "train": 51.7,
+    "big near": 52.5,
+    "big inter": 55.0,
+    "big extra": 48.8
+   },
+   "gap_mod7": {
+    "near": 46.9,
+    "inter": 50.3,
+    "extra": 55.5,
+    "train": 51.5,
+    "big near": 49.4,
+    "big inter": 47.8,
+    "big extra": 48.8
+   },
+   "gap_mod8": {
+    "near": 48.8,
+    "inter": 49.2,
+    "extra": 43.8,
+    "train": 51.8,
+    "big near": 52.3,
+    "big inter": 52.0,
+    "big extra": 46.7
+   },
+   "gap_end_mod2": {
+    "near": 53.1,
+    "inter": 46.9,
+    "extra": 50.0,
+    "train": 50.8,
+    "big near": 51.9,
+    "big inter": 51.2,
+    "big extra": 46.9
+   },
+   "gap_end_mod3": {
+    "near": 48.4,
+    "inter": 49.0,
+    "extra": 58.3,
+    "train": 50.8,
+    "big near": 45.6,
+    "big inter": 43.8,
+    "big extra": 42.5
+   },
+   "gap_end_mod4": {
+    "near": 53.1,
+    "inter": 52.1,
+    "extra": 53.1,
+    "train": 51.3,
+    "big near": 52.5,
+    "big inter": 55.0,
+    "big extra": 43.1
+   },
+   "gap_end_mod5": {
+    "near": 45.3,
+    "inter": 50.0,
+    "extra": 53.1,
+    "train": 51.3,
+    "big near": 50.6,
+    "big inter": 53.1,
+    "big extra": 48.1
+   },
+   "gap_end_mod6": {
+    "near": 53.1,
+    "inter": 43.8,
+    "extra": 57.3,
+    "train": 50.8,
+    "big near": 49.4,
+    "big inter": 42.5,
+    "big extra": 38.8
+   },
+   "gap_end_mod7": {
+    "near": 56.2,
+    "inter": 54.2,
+    "extra": 50.0,
+    "train": 51.7,
+    "big near": 55.0,
+    "big inter": 50.6,
+    "big extra": 51.9
+   },
+   "gap_end_mod8": {
+    "near": 53.1,
+    "inter": 51.0,
+    "extra": 54.2,
+    "train": 52.8,
+    "big near": 56.2,
+    "big inter": 55.0,
+    "big extra": 50.6
+   },
+   "update_index": {
+    "near": 53.1,
+    "inter": 53.1,
+    "extra": 50.0,
+    "train": 58.1,
+    "big near": 58.4,
+    "big inter": 51.2,
+    "big extra": 45.0
+   },
+   "cond_index": {
+    "near": 64.1,
+    "inter": 62.5,
+    "extra": 56.2,
+    "train": 60.8,
+    "big near": 63.1,
+    "big inter": 61.9,
+    "big extra": 56.9
+   },
+   "length": {
+    "near": 63.3,
+    "inter": 51.0,
+    "extra": 52.1,
+    "train": 57.3,
+    "big near": 56.9,
+    "big inter": 54.1,
+    "big extra": 47.8
+   },
+   "tokens_after": {
+    "near": 68.8,
+    "inter": 55.2,
+    "extra": 51.0,
+    "train": 55.4,
+    "big near": 45.0,
+    "big inter": 43.1,
+    "big extra": 46.9
+   },
+   "to_last_marker": {
+    "near": 48.8,
+    "inter": 51.0,
+    "extra": 49.3,
+    "train": 66.3,
+    "big near": 66.3,
+    "big inter": 51.6,
+    "big extra": 52.1
+   },
+   "relative_gap": {
+    "near": 57.8,
+    "inter": 55.2,
+    "extra": 49.0,
+    "train": 60.6,
+    "big near": 63.1,
+    "big inter": 52.7,
+    "big extra": 47.3
+   },
+   "ifs_before_cond": {
+    "near": 62.5,
+    "inter": 62.5,
+    "extra": 62.5,
+    "train": 62.5,
+    "big near": 62.5,
+    "big inter": 62.5,
+    "big extra": 62.5
+   },
+   "elses_before_cond": {
+    "near": 57.8,
+    "inter": 57.3,
+    "extra": 52.1,
+    "train": 58.8,
+    "big near": 58.1,
+    "big inter": 53.1,
+    "big extra": 51.2
+   },
+   "cond_depth": {
+    "near": 75.0,
+    "inter": 75.0,
+    "extra": 75.0,
+    "train": 75.0,
+    "big near": 75.0,
+    "big inter": 75.0,
+    "big extra": 75.0
+   },
+   "update_depth": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "depth_difference": {
+    "near": 75.0,
+    "inter": 75.0,
+    "extra": 75.0,
+    "train": 75.0,
+    "big near": 75.0,
+    "big inter": 75.0,
+    "big extra": 75.0
+   },
+   "ifs_between": {
+    "near": 62.5,
+    "inter": 62.5,
+    "extra": 62.5,
+    "train": 62.5,
+    "big near": 62.5,
+    "big inter": 62.5,
+    "big extra": 62.5
+   },
+   "elses_between": {
+    "near": 57.8,
+    "inter": 57.3,
+    "extra": 52.1,
+    "train": 58.8,
+    "big near": 58.1,
+    "big inter": 53.1,
+    "big extra": 51.2
+   },
+   "lines_between": {
+    "near": 48.4,
+    "inter": 30.2,
+    "extra": 60.4,
+    "train": 61.8,
+    "big near": 56.9,
+    "big inter": 39.4,
+    "big extra": 44.4
+   },
+   "ifs_before_update": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "elses_before_update": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "elses_after_update": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "indents_before_update": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "dedents_before_update": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "dedents_after_update": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "nots_before_update": {
+    "near": 52.3,
+    "inter": 53.1,
+    "extra": 44.8,
+    "train": 50.7,
+    "big near": 54.1,
+    "big inter": 50.6,
+    "big extra": 48.4
+   },
+   "if_total": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "cond_right": {
+    "near": 50.0,
+    "inter": 50.0,
+    "extra": 50.0,
+    "train": 50.0,
+    "big near": 50.0,
+    "big inter": 50.0,
+    "big extra": 50.0
+   },
+   "cond_right_5": {
+    "near": 51.6,
+    "inter": 59.4,
+    "extra": 44.8,
+    "train": 51.9,
+    "big near": 59.4,
+    "big inter": 51.2,
+    "big extra": 53.8
+   },
+   "cond_left": {
+    "near": 60.9,
+    "inter": 62.5,
+    "extra": 60.4,
+    "train": 63.7,
+    "big near": 66.2,
+    "big inter": 58.8,
+    "big extra": 61.3
+   },
+   "update_left": {
+    "near": 59.4,
+    "inter": 56.2,
+    "extra": 54.2,
+    "train": 65.4,
+    "big near": 63.7,
+    "big inter": 57.5,
+    "big extra": 55.0
+   },
+   "update_right": {
+    "near": 56.2,
+    "inter": 56.2,
+    "extra": 52.1,
+    "train": 51.7,
+    "big near": 46.9,
+    "big inter": 44.4,
+    "big extra": 44.4
+   },
+   "marker_order_from_cond": {
+    "near": 71.9,
+    "inter": 76.0,
+    "extra": 72.9,
+    "train": 76.6,
+    "big near": 74.4,
+    "big inter": 75.0,
+    "big extra": 73.1
+   },
+   "counts_before_between_after_linear": {
+    "near": 82.8,
+    "inter": 82.3,
+    "extra": 79.2,
+    "train": 86.0,
+    "big near": 86.2,
+    "big inter": 79.4,
+    "big extra": 77.5
+   },
+   "counts_before_after_linear": {
+    "near": 67.2,
+    "inter": 78.1,
+    "extra": 74.0,
+    "train": 72.2,
+    "big near": 70.6,
+    "big inter": 73.8,
+    "big extra": 76.9
+   }
+  }
+ },
+ "G3": {
+  "passed": true,
+  "max_change_outside": 2.682209014892578e-07,
+  "max_change_inside": 0.5143821835517883,
+  "probes": 123
+ },
+ "G4": {
+  "passed": true,
+  "seen_in_training": {
+   "near": {
+    "exact": 0.0,
+    "collapsed": 100.0
+   },
+   "inter": {
+    "exact": 0.0,
+    "collapsed": 100.0
+   },
+   "extra": {
+    "exact": 0.0,
+    "collapsed": 100.0
+   }
+  }
+ },
+ "order_c": 0.02906738594174385,
+ "all_passed": true,
+ "seconds": 135.0199319999665,
+ "time": "19:24:59Z"
+}

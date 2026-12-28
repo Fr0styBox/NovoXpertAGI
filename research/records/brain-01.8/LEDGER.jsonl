@@ -1,0 +1,89 @@
+{"event": "start", "n": 1, "what": "kit checks", "spent_before": 0, "at": "2026-12-28T03:55:52"}
+{"event": "stop", "n": 1, "what": "kit checks", "seconds": 93.4, "exit": 0}
+{"event": "start", "n": 2, "what": "development: old panels", "spent_before": 93.4, "at": "2026-12-28T03:59:21"}
+{"event": "stop", "n": 2, "what": "development: old panels", "seconds": 14.2, "exit": 0}
+{"event": "start", "n": 3, "what": "rehearsal: panel", "spent_before": 107.6, "at": "2026-12-28T04:01:02"}
+{"event": "stop", "n": 3, "what": "rehearsal: panel", "seconds": 21.4, "exit": 0}
+{"event": "start", "n": 4, "what": "rehearsal: read", "spent_before": 129.0, "at": "2026-12-28T04:01:24"}
+{"event": "stop", "n": 4, "what": "rehearsal: read", "seconds": 33.6, "exit": 0}
+{"event": "start", "n": 5, "what": "rehearsal: panel, larger stress pool", "spent_before": 162.6, "at": "2026-12-28T04:02:07"}
+{"event": "stop", "n": 5, "what": "rehearsal: panel, larger stress pool", "seconds": 28.8, "exit": 0}
+{"event": "start", "n": 6, "what": "rehearsal: read again with stress stories", "spent_before": 191.4, "at": "2026-12-28T04:05:52"}
+{"event": "stop", "n": 6, "what": "rehearsal: read again with stress stories", "seconds": 27.8, "exit": 0}
+{"event": "start", "n": 7, "what": "rehearsal: lock", "spent_before": 219.2, "at": "2026-12-28T04:06:20"}
+{"event": "stop", "n": 7, "what": "rehearsal: lock", "seconds": 9.7, "exit": 0}
+{"event": "start", "n": 8, "what": "rehearsal: score", "spent_before": 228.9, "at": "2026-12-28T04:06:36"}
+{"event": "stop", "n": 8, "what": "rehearsal: score", "seconds": 6.6, "exit": 1}
+{"event": "start", "n": 9, "what": "rehearsal: score, second start", "spent_before": 235.5, "at": "2026-12-28T04:06:49"}
+{"event": "stop", "n": 9, "what": "rehearsal: score, second start", "seconds": 18.2, "exit": 0}
+{"event": "start", "n": 10, "what": "rehearsal: metrics", "spent_before": 253.7, "at": "2026-12-28T04:07:58"}
+{"event": "stop", "n": 10, "what": "rehearsal: metrics", "seconds": 4.5, "exit": 0}
+{"event": "start", "n": 11, "what": "rehearsal: pointer", "spent_before": 258.2, "at": "2026-12-28T04:08:37"}
+{"event": "stop", "n": 11, "what": "rehearsal: pointer", "seconds": 5.0, "exit": 0}
+{"event": "start", "n": 12, "what": "rehearsal: store", "spent_before": 263.2, "at": "2026-12-28T04:09:32"}
+{"event": "stop", "n": 12, "what": "rehearsal: store", "seconds": 38.6, "exit": 0}
+{"event": "start", "n": 13, "what": "rehearsal: checks", "spent_before": 301.8, "at": "2026-12-28T04:11:17"}
+{"event": "stop", "n": 13, "what": "rehearsal: checks", "seconds": 5.1, "exit": 0}
+{"event": "start", "n": 14, "what": "rehearsal: decision", "spent_before": 306.9, "at": "2026-12-28T04:11:23"}
+{"event": "stop", "n": 14, "what": "rehearsal: decision", "seconds": 2.3, "exit": 0}
+{"event": "start", "n": 15, "what": "rehearsal: end to end B-fixed", "spent_before": 309.2, "at": "2026-12-28T04:11:25"}
+{"event": "stop", "n": 15, "what": "rehearsal: end to end B-fixed", "seconds": 8.8, "exit": 0}
+{"event": "start", "n": 16, "what": "rehearsal: read with the old story", "spent_before": 318.0, "at": "2026-12-28T04:12:11"}
+{"event": "stop", "n": 16, "what": "rehearsal: read with the old story", "seconds": 20.7, "exit": 0}
+{"event": "start", "n": 17, "what": "fixtures", "spent_before": 338.7, "at": "2026-12-28T04:12:32"}
+{"event": "stop", "n": 17, "what": "fixtures", "seconds": 41.2, "exit": 0}
+{"event": "start", "n": 18, "what": "freeze", "spent_before": 379.9, "at": "2026-12-28T04:13:20"}
+{"event": "stop", "n": 18, "what": "freeze", "seconds": 4.1, "exit": 0}
+{"event": "start", "n": 19, "what": "panel", "spent_before": 384.0, "at": "2026-12-28T04:13:24"}
+{"event": "stop", "n": 19, "what": "panel", "seconds": 162.9, "exit": 0}
+{"event": "start", "n": 20, "what": "read", "spent_before": 546.9, "at": "2026-12-28T04:16:07"}
+{"event": "stop", "n": 20, "what": "read", "seconds": 113.7, "exit": 0}
+{"event": "start", "n": 21, "what": "lock", "spent_before": 660.6, "at": "2026-12-28T04:18:01"}
+{"event": "stop", "n": 21, "what": "lock", "seconds": 22.7, "exit": 0}
+{"event": "start", "n": 22, "what": "score", "spent_before": 683.3, "at": "2026-12-28T04:18:30"}
+{"event": "stop", "n": 22, "what": "score", "seconds": 53.2, "exit": 0}
+{"event": "start", "n": 23, "what": "metrics", "spent_before": 736.5, "at": "2026-12-28T04:19:23"}
+{"event": "stop", "n": 23, "what": "metrics", "seconds": 5.0, "exit": 0}
+{"event": "start", "n": 24, "what": "pointer", "spent_before": 741.5, "at": "2026-12-28T04:19:28"}
+{"event": "stop", "n": 24, "what": "pointer", "seconds": 9.2, "exit": 0}
+{"event": "start", "n": 25, "what": "store", "spent_before": 750.7, "at": "2026-12-28T04:19:38"}
+{"event": "stop", "n": 25, "what": "store", "seconds": 60.8, "exit": 0}
+{"event": "start", "n": 26, "what": "checks", "spent_before": 811.5, "at": "2026-12-28T04:20:39"}
+{"event": "stop", "n": 26, "what": "checks", "seconds": 27.6, "exit": 0}
+{"event": "start", "n": 27, "what": "decision", "spent_before": 839.1, "at": "2026-12-28T04:21:07"}
+{"event": "stop", "n": 27, "what": "decision", "seconds": 3.0, "exit": 0}
+{"event": "start", "n": 28, "what": "end to end B", "spent_before": 842.1, "at": "2026-12-28T04:21:39"}
+{"event": "stop", "n": 28, "what": "end to end B", "seconds": 56.7, "exit": 0}
+{"event": "start", "n": 29, "what": "end to end B-fixed", "spent_before": 898.8, "at": "2026-12-28T04:22:36"}
+{"event": "stop", "n": 29, "what": "end to end B-fixed", "seconds": 56.9, "exit": 0}
+{"event": "start", "n": 30, "what": "end to end J", "spent_before": 955.7, "at": "2026-12-28T04:23:33"}
+{"event": "stop", "n": 30, "what": "end to end J", "seconds": 51.7, "exit": 0}
+{"event": "start", "n": 31, "what": "freeze check", "spent_before": 1007.4, "at": "2026-12-28T04:24:25"}
+{"event": "stop", "n": 31, "what": "freeze check", "seconds": 4.2, "exit": 0}
+{"event": "start", "n": 32, "what": "review: extras", "spent_before": 1011.6, "at": "2026-12-28T04:24:29"}
+{"event": "stop", "n": 32, "what": "review: extras", "seconds": 20.9, "exit": 0}
+{"event": "start", "n": 33, "what": "review: witness rule, reply census", "spent_before": 1032.5, "at": "2026-12-28T04:25:40"}
+{"event": "stop", "n": 33, "what": "review: witness rule, reply census", "seconds": 10.9, "exit": 0}
+{"event": "start", "n": 34, "what": "review: witness rule on 01.7 and wrong checkers", "spent_before": 1043.4, "at": "2026-12-28T04:26:18"}
+{"event": "stop", "n": 34, "what": "review: witness rule on 01.7 and wrong checkers", "seconds": 36.2, "exit": 0}
+{"event": "start", "n": 35, "what": "recount: main numbers", "spent_before": 1079.6, "at": "2026-12-28T04:31:18"}
+{"event": "stop", "n": 35, "what": "recount: main numbers", "seconds": 10.3, "exit": 0}
+{"event": "start", "n": 36, "what": "recount: S from the sharp links, net without accepts", "spent_before": 1089.9, "at": "2026-12-28T04:31:51"}
+{"event": "stop", "n": 36, "what": "recount: S from the sharp links, net without accepts", "seconds": 9.9, "exit": 0}
+{"event": "stop", "n": 0, "what": "recount: a process that hung on standard input outside the timer, estimated", "seconds": 130, "exit": "stopped"}
+{"event": "start", "n": 37, "what": "build the return", "spent_before": 1229.8, "at": "2026-12-28T04:32:40"}
+{"event": "stop", "n": 37, "what": "build the return", "seconds": 25.9, "exit": 0}
+{"event": "start", "n": 38, "what": "replay from the return, without fixtures, with store", "spent_before": 1255.7, "at": "2026-12-28T04:33:09"}
+{"event": "stop", "n": 38, "what": "replay from the return, without fixtures, with store", "seconds": 244.3, "exit": "cap"}
+{"event": "start", "n": 39, "what": "replay from the return, everything", "spent_before": 1500.0, "after_the_cap": "lifted by the owner", "at": "2026-12-28T10:11:12"}
+{"event": "stop", "n": 39, "what": "replay from the return, everything", "seconds": 339.4, "exit": 1, "after_the_cap": "lifted by the owner"}
+{"event": "start", "n": 40, "what": "replay: find the difference", "spent_before": 1839.4, "after_the_cap": "lifted by the owner", "at": "2026-12-28T10:16:59"}
+{"event": "stop", "n": 40, "what": "replay: find the difference", "seconds": 51.1, "exit": 0, "after_the_cap": "lifted by the owner"}
+{"event": "start", "n": 41, "what": "build the return again", "spent_before": 1890.5, "after_the_cap": "lifted by the owner", "at": "2026-12-28T10:18:05"}
+{"event": "stop", "n": 41, "what": "build the return again", "seconds": 28.9, "exit": 0, "after_the_cap": "lifted by the owner"}
+{"event": "start", "n": 42, "what": "replay from the return, second time", "spent_before": 1919.4, "after_the_cap": "lifted by the owner", "at": "2026-12-28T10:18:34"}
+{"event": "stop", "n": 42, "what": "replay from the return, second time", "seconds": 322.5, "exit": 0, "after_the_cap": "lifted by the owner"}
+{"event": "start", "n": 43, "what": "leak scan", "spent_before": 2241.9, "after_the_cap": "lifted by the owner", "at": "2026-12-28T10:24:07"}
+{"event": "stop", "n": 43, "what": "leak scan", "seconds": 28.1, "exit": 0, "after_the_cap": "lifted by the owner"}
+{"event": "start", "n": 44, "what": "write the zip", "spent_before": 2270.0, "after_the_cap": "lifted by the owner", "at": "2026-12-28T10:24:44"}
+{"event": "stop", "n": 44, "what": "write the zip", "seconds": 31.3, "exit": 0, "after_the_cap": "lifted by the owner"}

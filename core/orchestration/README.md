@@ -10,11 +10,13 @@ Added on the migration branch beside M0–M3, which are unchanged. They follow t
 
 | Module | Role |
 |---|---|
-| [reader.py](reader.py) | ReaderPort adapter. `FixtureReader` for rehearsals, `ErgtReader` for a private install via `NOVOX_ERGT_HOME`. No fallback. `check_response` validates every answer, including the non-learned [AST baseline](../../adapters/readers/ast_baseline.py). |
-| [world.py](world.py) | Versioned world journal sidecar, checkpointed shadow import of the M1 journal, withdrawal floors, rollback delta. |
+| [reader.py](reader.py) | ReaderPort adapter. `FixtureReader` for rehearsals, `ErgtReader` for a local install of the separate [ERGT engine](https://github.com/jalaljafari2009/ERGT) via `NOVOX_ERGT_HOME`. No fallback. `check_response` validates every answer, including the non-learned [AST baseline](../../adapters/readers/ast_baseline.py). |
+| [world.py](world.py) | Versioned world journal sidecar, checkpointed shadow import of the M1 journal, withdrawal floors, optional [evidence roots](../../docs/specifications/evidence-and-flow.md#withdrawal-by-origin), rollback delta. |
 | [service.py](service.py) | Check My Fix, Remember This and Continue Elsewhere over the M0 planner and dispatcher. |
 | [learning.py](learning.py) | Diagnosis, local question drafts, an inert scripted teacher reply. |
 | [exchange.py](exchange.py) | Data-only lesson exchange persisted in the world journal. |
+| [profile.py](profile.py), [lesson.py](lesson.py) | Admission of one code reading and data-only lessons. In review. The reader bridge calls the admission, the service calls neither. See [evidence and flow](../../docs/specifications/evidence-and-flow.md). |
+| [composition.py](composition.py) | Answer a relation question from supported records, or name the one missing rule. Stores a checked rule with the observation it cites. |
 | [rehearsal.py](rehearsal.py) | Fixture-only shop and hand-authored readings. Never user data. |
 
 ```sh

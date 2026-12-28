@@ -2,17 +2,17 @@
 
 [Status](STATUS.md) · [Collaboration guide](COLLABORATION.md) · [First contributor](CONTRIBUTOR_ONE.md) · [Design 3.0](V3.md) · [Migration record](MIGRATION.md)
 
-**Start here.** This is the single list of project work. Every task has a stable ID, a state, what it waits for and a check that says when it is done. Anyone, anywhere, can pick a `ready` task and finish it alone with one checkout, offline, on invented data. You do not need to ask first. The [status page](STATUS.md) keeps the evidence and history behind each row. The [collaboration guide](COLLABORATION.md) explains lanes, contracts and the task fields.
+**Start here.** This is the single list of project work. Every task has a stable ID, a state, what it waits for and a check that says when it is done. Anyone, anywhere, can ask for a `ready` task and finish it alone with one checkout, offline, on invented data. **The project owner assigns each task before work starts.** The [status page](STATUS.md) keeps the evidence and history behind each row. The [collaboration guide](COLLABORATION.md) explains lanes, contracts and the task fields.
 
 [test_task_board.py](../tests/reproducibility/test_task_board.py) checks this page: IDs are unique, states are known, every `done` row links its evidence and every `ready` row has a done-when check.
 
 ## How to take a task
 
 1. Check this page and the open pull requests for the task ID. If a draft pull request already names it, join that pull request instead of starting a second implementation.
-2. Claim it with a draft pull request or an issue comment whose title starts with the task ID, for example `T07: family-level intervals`. A claim coordinates work. It is not ownership. A claim with no update for 14 days is open again.
+2. Ask for it in an issue whose title starts with the task ID, for example `T07: family-level intervals`. The project owner assigns the issue to you. That assignment is the go-ahead. It coordinates work and is not ownership. An assignment with no update for 14 days is open again.
 3. Work on a topic branch from the latest `main`. Change one lane, through its contract. Run `python -B scripts/check.py` and the task's own check.
 4. In the pull request, fill the [task fields](COLLABORATION.md#tracking-a-task-proposed): what changed, the exact commands, what failed, what you skipped and the next step. Change this row's state to `in review` in the same pull request.
-5. A different person reviews. Only a maintainer marks a row `done`, after checking the landed change, and moves your evidence link into it. If you stop, write the last passing revision and the next action in the pull request. Your credit stays.
+5. A different person reviews, and only the project owner merges into `main`. Only a maintainer marks a row `done`, after checking the landed change, and moves your evidence link into it. If you stop, write the last passing revision and the next action in the pull request. Your credit stays.
 
 ## States
 
@@ -45,7 +45,7 @@
 | ID | Task | State | Needs first | Done when | Links |
 |---|---|---|---|---|---|
 | T07 | Evaluation step 1: frozen development protocol and manifest | `done` | | `python -B research/benchmarks/skill-transfer-v1/generate.py --check` | [Protocol](../research/benchmarks/skill-transfer-v1/protocol.md) |
-| T08 | Evaluation step 2: mixed replay at equal budget, by its PR #29 author | `in review` | Owner merge of PR #29 | `python -B research/experiments/skill-transfer/lab/mixed_replay.py --check` | [Mixed replay](../research/experiments/skill-transfer/lab/MIXED_REPLAY.md), [PR #29](https://github.com/jalaljafari2009/NovoXpertAGI/pull/29) |
+| T08 | Evaluation step 2: mixed replay at equal budget, by its PR #29 author | `done` | | `python -B research/experiments/skill-transfer/lab/mixed_replay.py --check` | [Mixed replay](../research/experiments/skill-transfer/lab/MIXED_REPLAY.md), [PR #29](https://github.com/jalaljafari2009/NovoXpertAGI/pull/29) |
 | T09 | Second reviewer reruns the step 2 replay on a clean checkout | `ready` | A person other than the author | Byte-identical `--check` and a short report of command, revision and result | [Mixed replay](../research/experiments/skill-transfer/lab/MIXED_REPLAY.md), [automated rerun, not a substitute](../research/reproductions/2026-12-24-b1f1003-t09-t22.md) |
 | T10 | Step 3: family-level paired intervals with a cluster bootstrap | `in review` | | A script with `--check` and a test; one interval per policy and cap on the wrapped suite, counts per family | [Intervals](../research/experiments/skill-transfer/lab/STRATEGY_REPLAY.md), [Issue #6](https://github.com/jalaljafari2009/NovoXpertAGI/issues/6) |
 | T32 | Step 3, second part: intervals for the five frozen mixes, including unrelated tasks | `ready` | | A script with `--check` and a test; the text says how nested mixes and few clusters limit the intervals | [Mixed replay](../research/experiments/skill-transfer/lab/MIXED_REPLAY.md) |
@@ -70,12 +70,15 @@ Each lane already has a rehearsal on invented data. The next useful step is a ne
 | T25 | Agents: revoke authority after planning, zero dispatches, reject a late reply | `in review` | | A failing-then-passing test in the service suite | [test_v3_service.py](../tests/integration/test_v3_service.py) |
 | T26 | Network: withdrawal delivered before its lesson, stale replay after restart | `in review` | | A new case in the exchange tests | [test_exchange.py](../tests/integration/test_exchange.py) |
 | T27 | Privacy: changing bytes or destination voids export approval, in the editor handoff too | `in review` | | A test per route | [test_export_approval.py](../tests/privacy/test_export_approval.py), [actions.test.cjs](../tests/editor/actions.test.cjs) |
-| T28 | A real ERGT reader behind `NOVOX_ERGT_HOME` | `blocked` | The private ERGT team; the current readers read kinship text only | `v3.py check --reader real` gives a labelled reading | [ReaderPort](specifications/reader-port.md) |
+| T33 | Code-reading admission, data-only lessons, value-flow reader, and the commands `read`, `confirm`, `teach`, `ask` and `withdraw` | `in review` | | The seven suites pass, and `python -B scripts/flow_check.py --functions 2000 --seed 1 --strict` on CPython 3.13 | [Evidence and flow](specifications/evidence-and-flow.md), [ReaderPort](specifications/reader-port.md#confirm-teach-ask-and-withdraw) |
+| T34 | Withdrawal by origin in the world journal: a source takes its copies and the rules that rest on them with it | `in review` | | `python -B -m unittest discover -s tests/integration -p test_world_roots.py` | [Withdrawal by origin](specifications/evidence-and-flow.md#withdrawal-by-origin) |
+| T35 | Bind the records of `confirm` and `teach` to their origins, so that `withdraw` uses T34 | `waiting` | T34 | A renamed copy stops keeping a taught rule alive, shown through the command line | [ReaderPort](specifications/reader-port.md#confirm-teach-ask-and-withdraw) |
+| T28 | A real ERGT reader behind `NOVOX_ERGT_HOME` | `blocked` | Work in the [ERGT repository](https://github.com/jalaljafari2009/ERGT); the current readers read kinship and A3 text only | `v3.py read kinship_text` gives a stored reading with its version and profile | [ReaderPort](specifications/reader-port.md) |
 | T29 | B13 to B20 | `blocked` | A source that names them | Each block mapped by its real title | [Design 3.0](V3.md) |
 
 ## Owner decisions
 
 | ID | Decision | State | Prepared material |
 |---|---|---|---|
-| T30 | Merge PR #29, then the design 3.0 review branch, into `main` | `owner` | [Migration record](MIGRATION.md#integrating-parallel-branches-into-design-30) |
+| T30 | Merge PR #29, then the design 3.0 review branch, into `main`. Both landed on 24 December 2026, in merges `97eab65` (PR #29) and `0624372` (PR #30) | `done` | [Migration record](MIGRATION.md#integrating-parallel-branches-into-design-30) |
 | T31 | Publication, release, collaborators, licensing, media | `owner` | [Status](STATUS.md#decisions-that-stay-with-the-project-owner) |

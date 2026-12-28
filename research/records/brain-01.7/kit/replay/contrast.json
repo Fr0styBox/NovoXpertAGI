@@ -1,0 +1,223 @@
+{
+  "plan_and_amendment_text_hash_match": true,
+  "steps": 24,
+  "failed_steps_s": [
+    66.2,
+    110.0,
+    228.8
+  ],
+  "summed_seconds": 1558.7,
+  "peer_roles": {
+    "prior": 5,
+    "menu": 19
+  },
+  "peer_actually_in_clean_receipts": 9,
+  "consecutive_export_chains": 208,
+  "stress": {
+    "NO_before_less_unchecked_net": 39,
+    "NO_bit_all_active_slots_uniquely_correct": 0,
+    "NO_bit_any_wrong_slot_uniquely_correctable": 0,
+    "NO_bit_mixed_good_slot_forced": 0,
+    "NO_bit_surviving_worlds_total": 40,
+    "NO_bit_true_world_retained": 9,
+    "NO_bit_unique_world": 0,
+    "NO_n": 9,
+    "NO_strictly_smaller_after_term": 8,
+    "NO_term_all_active_slots_uniquely_correct": 8,
+    "NO_term_any_wrong_slot_uniquely_correctable": 8,
+    "NO_term_mixed_good_slot_forced": 2,
+    "NO_term_surviving_worlds_total": 16,
+    "NO_term_true_world_retained": 9,
+    "NO_term_unique_world": 6,
+    "STOP_before_less_unchecked_net": 16,
+    "STOP_n": 3,
+    "YES_before_less_unchecked_net": 9,
+    "YES_bit_all_active_slots_uniquely_correct": 0,
+    "YES_bit_any_wrong_slot_uniquely_correctable": 0,
+    "YES_bit_mixed_good_slot_forced": 2,
+    "YES_bit_surviving_worlds_total": 6,
+    "YES_bit_true_world_retained": 2,
+    "YES_bit_unique_world": 0,
+    "YES_n": 2,
+    "YES_strictly_smaller_after_term": 0,
+    "YES_term_all_active_slots_uniquely_correct": 0,
+    "YES_term_any_wrong_slot_uniquely_correctable": 0,
+    "YES_term_mixed_good_slot_forced": 2,
+    "YES_term_surviving_worlds_total": 6,
+    "YES_term_true_world_retained": 2,
+    "YES_term_unique_world": 0
+  },
+  "clean": {
+    "STOP_before_less_unchecked_net": -4,
+    "STOP_n": 2,
+    "YES_before_less_unchecked_net": -18,
+    "YES_bit_all_active_slots_uniquely_correct": 3,
+    "YES_bit_any_wrong_slot_uniquely_correctable": 0,
+    "YES_bit_surviving_worlds_total": 16,
+    "YES_bit_true_world_retained": 6,
+    "YES_bit_unique_world": 2,
+    "YES_n": 6,
+    "YES_strictly_smaller_after_term": 0,
+    "YES_term_all_active_slots_uniquely_correct": 3,
+    "YES_term_any_wrong_slot_uniquely_correctable": 0,
+    "YES_term_surviving_worlds_total": 16,
+    "YES_term_true_world_retained": 6,
+    "YES_term_unique_world": 2
+  },
+  "profiles": [
+    [
+      "clean",
+      "e1",
+      "right",
+      "YES",
+      6,
+      2,
+      2
+    ],
+    [
+      "clean",
+      "e3",
+      "right",
+      "YES",
+      9,
+      6,
+      6
+    ],
+    [
+      "clean",
+      "e4",
+      "right",
+      "YES",
+      6,
+      1,
+      1
+    ],
+    [
+      "clean",
+      "e5",
+      "right",
+      "YES",
+      6,
+      1,
+      1
+    ],
+    [
+      "clean",
+      "e6",
+      "right",
+      "YES",
+      9,
+      3,
+      3
+    ],
+    [
+      "clean",
+      "e7",
+      "right",
+      "YES",
+      9,
+      3,
+      3
+    ],
+    [
+      "stress",
+      "e1",
+      "wrong",
+      "NO",
+      6,
+      4,
+      2
+    ],
+    [
+      "stress",
+      "e1",
+      "wrong",
+      "NO",
+      6,
+      4,
+      2
+    ],
+    [
+      "stress",
+      "e3",
+      "wrong",
+      "NO",
+      9,
+      6,
+      6
+    ],
+    [
+      "stress",
+      "e4",
+      "mixed",
+      "NO",
+      6,
+      5,
+      1
+    ],
+    [
+      "stress",
+      "e4",
+      "wrong",
+      "NO",
+      6,
+      4,
+      1
+    ],
+    [
+      "stress",
+      "e4",
+      "wrong",
+      "NO",
+      6,
+      4,
+      1
+    ],
+    [
+      "stress",
+      "e5",
+      "mixed",
+      "NO",
+      6,
+      5,
+      1
+    ],
+    [
+      "stress",
+      "e5",
+      "wrong",
+      "NO",
+      6,
+      4,
+      1
+    ],
+    [
+      "stress",
+      "e5",
+      "wrong",
+      "NO",
+      6,
+      4,
+      1
+    ],
+    [
+      "stress",
+      "e6",
+      "mixed",
+      "YES",
+      9,
+      3,
+      3
+    ],
+    [
+      "stress",
+      "e7",
+      "mixed",
+      "YES",
+      9,
+      3,
+      3
+    ]
+  ],
+  "caution": "Diagnostic only. One observed ordinary term reveals more information than one bit. No revival, deployment, substitution or second independent source is implied. Unknown forecasts survive. The two original receipts are deliberately excluded in both views, since their compatibility is at issue."
+}

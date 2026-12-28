@@ -1,0 +1,118 @@
+{
+ "entries": [
+  {
+   "what": "generator prototype, 24 cells (import 26 s included)",
+   "seconds": 58
+  },
+  {
+   "what": "gates3.py",
+   "seconds": 152.1,
+   "open": false,
+   "at": "2026-12-24T19:07:35Z"
+  },
+  {
+   "what": "gates3.py",
+   "seconds": 28.0,
+   "open": false,
+   "at": "2026-12-24T19:11:23Z"
+  },
+  {
+   "what": "gates3.py",
+   "seconds": 24.9,
+   "open": false,
+   "at": "2026-12-24T19:12:24Z"
+  },
+  {
+   "what": "gates3.py",
+   "seconds": 198.5,
+   "open": false,
+   "at": "2026-12-24T19:13:57Z"
+  },
+  {
+   "what": "gates3.py",
+   "seconds": 21.8,
+   "open": false,
+   "at": "2026-12-24T19:18:23Z"
+  },
+  {
+   "what": "gates3.py",
+   "seconds": 21.2,
+   "open": false,
+   "at": "2026-12-24T19:19:39Z"
+  },
+  {
+   "what": "gates3.py",
+   "seconds": 82.5,
+   "open": false,
+   "at": "2026-12-24T19:20:20Z",
+   "note": "interrupted, 30 s added"
+  },
+  {
+   "what": "rest of the gate run cut off at 118 s by its own shell timeout",
+   "seconds": 36
+  },
+  {
+   "what": "gates3.py",
+   "seconds": 135.2,
+   "open": false,
+   "at": "2026-12-24T19:22:44Z"
+  },
+  {
+   "what": "smoke3.py",
+   "seconds": 36.4,
+   "open": false,
+   "at": "2026-12-24T19:25:16Z"
+  },
+  {
+   "what": "checks_br02.py 1 all",
+   "seconds": 91.7,
+   "open": false,
+   "at": "2026-12-24T19:26:19Z"
+  },
+  {
+   "what": "checks_br02.py 1 all",
+   "seconds": 85.6,
+   "open": false,
+   "at": "2026-12-24T19:29:28Z",
+   "note": "interrupted, 30 s added"
+  },
+  {
+   "what": "checks_br02.py 1 all",
+   "seconds": 103.5,
+   "open": false,
+   "at": "2026-12-24T19:49:30Z"
+  },
+  {
+   "what": "small tests: resume with a stand-in model, pointing-loss timing, gap arithmetic, scorer and dry runs (estimate)",
+   "seconds": 60
+  },
+  {
+   "what": "start-up, imports",
+   "seconds": 7.2
+  },
+  {
+   "what": "E-23401",
+   "seconds": 622.7,
+   "open": false,
+   "at": "2026-12-24T19:55:28Z",
+   "note": "interrupted, 30 s added"
+  },
+  {
+   "what": "start-up, imports",
+   "seconds": 13.4
+  },
+  {
+   "what": "E-23401",
+   "seconds": 1440.3,
+   "open": false,
+   "at": "2026-12-24T20:05:40Z"
+  },
+  {
+   "what": "E-sup-23401",
+   "seconds": 1854.1,
+   "open": false,
+   "at": "2026-12-24T20:29:40Z"
+  }
+ ],
+ "total_seconds": 5073.1
+}

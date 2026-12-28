@@ -1,0 +1,116 @@
+# SPDX-License-Identifier: MIT
+"""Answer a relation question from supported records, or ask the one question that is missing.
+
+Input is a list of directed relations and scoped composition rules, both read from the
+world journal. ``answer`` uses supported records only and names every record it used.
+When no answer follows, ``question`` derives the missing fact from the failed
+derivation, lists rival rules and states what each predicts before anyone checks. It
+never proposes a rule as true. A tie or two different answers gives ``conflict``.
+"""
+from __future__ import annotations
+
+from dataclasses import dataclass
+
+from .world import Key, World
+
+RULE = "novoxpert.composition-rule/1"
+MAX_HOPS = 4
+
+
+@dataclass(frozen=True)
+class Answer:
+    status: str                      # answered, missing, conflict
+    relation: str | None = None
+    used: tuple[str, ...] = ()       # record keys that the answer depends on
+    missing: tuple[tuple[str, str], ...] = ()
+
+
+def rules(world: World, owner, scope) -> dict:
+    """Supported, live composition rules of one scope: {(first, second): {result: key}}."""
+    table = {}
+    for r in world.project(owner, scope)["records"]:
+        if r["kind"] == "lesson" and r["state"] == "supported" and "compose" in r["payload"]:
+            first, second = r["payload"]["compose"]
+            table.setdefault((first, second), {})[r["payload"]["result"]] = r["key"]
+    return table
+
+
+def answer(edges, table, start, goal) -> Answer:
+    """edges: (head, relation, tail, key). Every simple path of at most MAX_HOPS is composed."""
+    out = {}
+    for h, r, t, k in edges:
+        out.setdefault(h, []).append((r, t, k))
+    found, missing = {}, set()
+
+    def reduce(seq, keys):
+        """All results of composing seq in any bracketing, with the records used."""
+        if len(seq) == 1:
+            return {seq[0]: keys}
+        results = {}
+        for cut in range(1, len(seq)):
+            left, right = reduce(seq[:cut], keys[:cut]), reduce(seq[cut:], keys[cut:])
+            for a, ka in left.items():
+                for b, kb in right.items():
+                    if (a, b) not in table:
+                        missing.add((a, b))
+                    for res, rule_key in table.get((a, b), {}).items():
+                        results.setdefault(res, ka + kb + (rule_key,))
+        return results
+
+    def walk(node, seen, seq, keys):
+        if node == goal and seq:
+            for res, used in reduce(seq, keys).items():
+                found.setdefault(res, tuple(sorted(set(used))))
+            return
+        if len(seq) == MAX_HOPS:
+            return
+        for r, t, k in sorted(out.get(node, ())):
+            if t not in seen:
+                walk(t, seen | {t}, seq + (r,), keys + (k,))
+    walk(start, {start}, (), ())
+    if len(found) == 1:
+        (rel, used), = found.items()
+        return Answer("answered", rel, used)
+    if found:
+        return Answer("conflict", None, tuple(sorted({k for v in found.values() for k in v})))
+    return Answer("missing", None, (), tuple(sorted(missing)))
+
+
+def question(edges, table, vocabulary, start, goal, checkable):
+    """Choose one missing rule from the failed derivation and a case that can settle it.
+
+    vocabulary: relation names already in the scope, the source of rival results.
+    checkable: (first, second) -> a case name that a local verifier can inspect, other
+    than the case under question. Returns None when nothing follows or can be checked.
+    """
+    now = answer(edges, table, start, goal)
+    if now.status != "missing":
+        return None
+    options = []
+    for pair in now.missing:
+        if pair not in checkable:
+            continue
+        predicted = {}
+        for rival in sorted(vocabulary):
+            trial = {**table, pair: {rival: "hypothetical"}}
+            predicted[rival] = answer(edges, trial, start, goal).relation
+        if any(predicted.values()):
+            options.append((-len({v for v in predicted.values() if v}), pair, predicted))
+    if not options:
+        return None
+    _, pair, predicted = min(options, key=lambda o: (o[0], o[1]))
+    return {"origin": "graph", "missing": pair, "check": checkable[pair],
+            "rivals": sorted(predicted), "predicted_answer": predicted,
+            "affects": [start, goal]}
+
+
+def learn_rule(world: World, owner, scope, pair, result, evidence_payload, verifier, *, revision=1):
+    """Store the verifier's observation, then a rule that cites it. Return the rule key."""
+    seen = Key(owner, "verifier:" + verifier, "novoxpert.check/1", f"{scope}/{pair[0]}/{pair[1]}", revision)
+    world.admit(seen, "observation", scope, evidence_payload,
+                {"provider": "local-verifier", "verifier": verifier}, "supported")
+    rule = Key(owner, "rules", RULE, f"{scope}/{pair[0]}/{pair[1]}", revision)
+    world.admit(rule, "lesson", scope, {"compose": list(pair), "result": result, "depends_on": [seen.text]},
+                {"provider": "local-rule", "verifier": verifier}, "proposed")
+    world.promote(rule, seen)
+    return rule
