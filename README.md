@@ -2,7 +2,7 @@
 
 # NovoXpertAGI
 
-**An open research project. The goal is a global, distributed, continually learning cognitive graph for the pursuit of artificial general intelligence.** Today it is a local prototype. No network between users exists yet, and no learning gain has been measured.
+**An open research project. The goal is a global, distributed, continually learning cognitive graph for the pursuit of artificial general intelligence.** Today it is a local prototype. No network between users exists yet, and no learning gain has been measured outside controlled simulations.
 
 [Design 3.0](docs/DESIGN_3.md) · [Built or proposed](docs/V3.md) · [Project status](docs/STATUS.md) · [Task board](docs/TASKS.md) · [Roadmap](ROADMAP.md) · [Manifesto](MANIFESTO.md) · [Papers](research/papers/README.md) · [Join us](CONTRIBUTING.md) · [MIT](LICENSE)
 
