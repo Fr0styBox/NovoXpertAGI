@@ -16,8 +16,9 @@ Times are the commit times, UTC+03:30.
 | `4534e46` | 2026-12-28 03:35:53 | Brain 01.7 | [brain-01.7](brain-01.7/README.md) |
 | `2e3a2e8` | 2026-12-28 11:03:42 | Brain 01.8 | [brain-01.8](brain-01.8/README.md) |
 | none | package finished on 2026-12-28 | Brain 01.9 | [brain-01.9](brain-01.9/README.md) |
+| none | pilot folder, 2026-12-23 | Persistent geometry | [persistent-geometry](persistent-geometry/README.md) |
 
-Brain 01.9 was copied from its finished local package and was not in a private commit at that time. `SOURCES.json` marks it `local package, 2026-12-28`.
+Brain 01.9 was copied from its finished local package and was not in a private commit at that time. `SOURCES.json` marks it `local package, 2026-12-28`. The files of the persistent-geometry pilots were copied from their local folders and are marked `local pilot folder, 2026-12-23`, the day of the runs. No plan was frozen by hash for them.
 
 All other files were copied from `2e3a2e8` (branch `records/brain-sessions`) and `dbd1dd0` (branch `main`). A bundle of the whole private repository is kept offline. Its SHA-256 is `2adcadd3bcd13fe48935ed910bf510414aba022abc3f58afbe0ef30dd38ef79e`. The commit and bundle identifiers let the project show an unchanged history later. They are not proof for an outsider today.
 
@@ -42,7 +43,7 @@ All other files were copied from `2e3a2e8` (branch `records/brain-sessions`) and
 | Branch Reader 01, 02 | `M/work/branch01/RESULTS.md`, `M/work/branch02/RESULTS.md` |
 | Branch Reader 03 | `R/lead/work/branch03/RESULTS.md` |
 | Kinship text and Test 2 (summary) | `R/lead/state/events/000003.json`, `000004.json`, and the cards NT3-Rule and TESTS-02 in `R/lead/state/findings/` |
-| Persistent geometry (summary) | `R/audit05/parts/AB.md`, and the Persistent-v2 rows of `R/audit05/FINDING-STATUS.csv` |
+| Persistent geometry | [NOTE.md](persistent-geometry/NOTE.md) and the rows beside it. The first summary came from `R/audit05/parts/AB.md`, and the Persistent-v2 rows of `R/audit05/FINDING-STATUS.csv` |
 | Reader in the application (summary) | `R/audit05/ERGT-NOVOXPERTAGI-INTEGRATION-AUDIT.md`, `R/audit05/parts/CDE.md`, `R/lead/state/events/000012.json`, `000013.json`, `R/optimization06/deliverables/NOVOXPERTAGI-RUNTIME-INTEGRATION.md` |
 | XR Round 01 (summary) | cards XR-Round-01 in `R/lead/state/findings/` and `R/audit05/FINDING-STATUS.csv` |
 | Earlier engine pilots (summary) | `R/audit05/parts/AB.md` and the CPU rows of `R/audit05/FINDING-STATUS.csv` |

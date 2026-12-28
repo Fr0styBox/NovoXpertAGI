@@ -27,7 +27,7 @@ The brain studies use [ERGT](../../docs/specifications/reader-port.md) as a read
 
 ## Before the brain studies: memory, reading and plumbing
 
-Summaries only.
+Summaries only, except for persistent geometry, which has its code and rows.
 
 | Study | Question | Verdict as recorded |
 |---|---|---|
@@ -62,9 +62,10 @@ Things you can run now, offline, with Python 3.10 or later:
 cd research/records/brain-01.1/kit11 && python -B run_checks.py
 cd research/records/brain-01.4/kit4 && python -B test_bridge.py
 cd research/records/code-readers/branch-reader-02 && python -B score2.py
+cd research/records/persistent-geometry && python -B recount.py --check
 ```
 
-The first two test the rules on synthetic fixtures. The third recomputes a study's result file from its predictions and answer key.
+The first two test the rules on synthetic fixtures. The third recomputes a study's result file from its predictions and answer key. The fourth recomputes the numbers of a study's page from its rows.
 
 ## What was changed or left out
 
@@ -74,4 +75,4 @@ The first two test the rules on synthetic fixtures. The third recomputes a study
 - Task briefs, chat messages, review material for human annotators, model weights and databases are not here.
 - `L..`, `T..` and `S..` in the brain studies are aliases for relation words, types and rule slots. The list that decodes them is not published.
 - Notes say "private", "the owner" or "not pushed" in places. That describes the state on the day they were written.
-- Of the persistent-geometry, reader-integration, kinship-text, crossed-reading and Seed Brain studies only summaries are here. Their original notes mix results with material that is not public.
+- Of the reader-integration, kinship-text, crossed-reading and Seed Brain studies only summaries are here. Their original notes mix results with material that is not public.

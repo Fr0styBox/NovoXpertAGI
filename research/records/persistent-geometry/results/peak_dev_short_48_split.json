@@ -1,0 +1,25 @@
+{
+ "experiment": "peak:dev_short:48:split",
+ "elapsed_s": 1.51,
+ "results": {
+  "split": "dev_short",
+  "row": 48,
+  "tokens": 123,
+  "mode": "split",
+  "decision": "B",
+  "peak_mib": 233.44140625
+ },
+ "counters": {
+  "forwards": 3,
+  "pre": 3,
+  "post": 3,
+  "edge_calls": 3,
+  "injected_rows": 3,
+  "fused": 0,
+  "solves": 1,
+  "route_checks": 0,
+  "route_mismatch": 0,
+  "binding_conflicts": 0,
+  "ledger_skipped": 0
+ }
+}
