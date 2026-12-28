@@ -141,6 +141,7 @@ This page collects the lessons of our own experiments, including the failures an
 | Two readouts in Brain 01.8 lost no right answer | One case contradicts that | [Corrections of 01.8](records/brain-01.8/corrections/README.md) |
 | Brain 01.9 was a clear negative result | Too few cases could differ, so it is uninformative | [Corrections of 01.9](records/brain-01.9/CORRECTIONS-19.md) |
 | A rebuild takes 3.5 to 5 times as long as an update | The raw file gives 3.7 to 6.1 | [Persistent geometry](records/persistent-geometry/README.md) |
+| Withdrawing evidence restored the old geometry exactly in 10 of 10 cases | The script compared a stored value and did not run the reader again. Undoing an edit of the text was measured, 5 of 5. Section 41 of the article and its phrase "30 reversible geometric edits" should be read with this limit | [Persistent geometry](records/persistent-geometry/README.md) |
 
 ## How we work now
 

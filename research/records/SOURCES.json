@@ -5692,6 +5692,177 @@
    "source_sha256": "6eb44d7151c98fe103b0b5b255f196def10c822e414743d74402d0ecd43afc7e",
    "sha256": "6eb44d7151c98fe103b0b5b255f196def10c822e414743d74402d0ecd43afc7e",
    "edited": []
+  },
+  {
+   "path": "persistent-geometry/NOTE-first-pilot.md",
+   "source": "v1/results/SUMMARY.md",
+   "commit": "local pilot folder, 2026-12-23",
+   "source_sha256": "9f4fc64035a5f1b047dd29c89987a4f36d49ab6f49be0406ea926ebdf2c9e8cf",
+   "sha256": "9f4fc64035a5f1b047dd29c89987a4f36d49ab6f49be0406ea926ebdf2c9e8cf",
+   "edited": []
+  },
+  {
+   "path": "persistent-geometry/NOTE.md",
+   "source": "v2/return/SUMMARY.md",
+   "commit": "local pilot folder, 2026-12-23",
+   "source_sha256": "98dc45b15c3e6fb4ebcfb00588cdd6c18761fdd9027631fa07da2a9ffd0d8c9b",
+   "sha256": "f645e25b9e4cf15d124b98d57b1c23e42706263e3c6b29f448a8893158c8d384",
+   "edited": [
+    "content"
+   ]
+  },
+  {
+   "path": "persistent-geometry/code/boundary.py",
+   "source": "v1/candidate/boundary.py",
+   "commit": "local pilot folder, 2026-12-23",
+   "source_sha256": "f043fa6fd729b6b42da8fa0c3ff9815ad8a1f018144792e06c486f03c5c5d4ae",
+   "sha256": "b134e2b36755a367968660d44497086ed02ebd66fb43335c1843af549cb76182",
+   "edited": [
+    "content"
+   ]
+  },
+  {
+   "path": "persistent-geometry/code/engine-hook.diff",
+   "source": "v1/candidate/physics_core.py",
+   "commit": "local pilot folder, 2026-12-23",
+   "source_sha256": "4a91cda325e588252b4f027db1a5a558440f5435d4452dd398b9ce8b14426657",
+   "sha256": "69a1d57e793a8e1c1014c2484ffc7e089587209e1541193ed30ad77dcf032ff0",
+   "edited": [
+    "reduced"
+   ]
+  },
+  {
+   "path": "persistent-geometry/code/exp_v2.py",
+   "source": "v2/exp_v2.py",
+   "commit": "local pilot folder, 2026-12-23",
+   "source_sha256": "dfd14115c2b1244ace9dd23318a990fff6eaa819cdd5bfb4933d484efd276ee1",
+   "sha256": "aa24dd2e417e354a87eebea1d2190bab5b6edbd142d59e2bcc9acf38da46162a",
+   "edited": [
+    "paths",
+    "content"
+   ]
+  },
+  {
+   "path": "persistent-geometry/code/field_memory.py",
+   "source": "v1/candidate/field_memory.py",
+   "commit": "local pilot folder, 2026-12-23",
+   "source_sha256": "d8971d0d612fce50168cbba9d84c90034126e07764f2e252e380b8ca4e253b87",
+   "sha256": "d8971d0d612fce50168cbba9d84c90034126e07764f2e252e380b8ca4e253b87",
+   "edited": []
+  },
+  {
+   "path": "persistent-geometry/code/persistent_pilot.py",
+   "source": "v1/candidate/persistent_pilot.py",
+   "commit": "local pilot folder, 2026-12-23",
+   "source_sha256": "4ea171a9819d0a3046d51dec853d6d087bce7135d55bcffb81d1ee204004abe8",
+   "sha256": "00403ddcd6c6176d81e1ebbd42daa668785cf75cbd03d327968d0400b2f2d758",
+   "edited": [
+    "content"
+   ]
+  },
+  {
+   "path": "persistent-geometry/code/regions.py",
+   "source": "v1/candidate/regions.py",
+   "commit": "local pilot folder, 2026-12-23",
+   "source_sha256": "24cd9426c698c23f27795e0f032f53169c96598bedd574a18d834c81dbfa1831",
+   "sha256": "24cd9426c698c23f27795e0f032f53169c96598bedd574a18d834c81dbfa1831",
+   "edited": []
+  },
+  {
+   "path": "persistent-geometry/results/e1_memory.json",
+   "source": "v2/results/e1_memory.json",
+   "commit": "local pilot folder, 2026-12-23",
+   "source_sha256": "9d37da607fd65d329ce81936ede0d523b37997ee2781a4a0bb4d693d739c7063",
+   "sha256": "9d37da607fd65d329ce81936ede0d523b37997ee2781a4a0bb4d693d739c7063",
+   "edited": []
+  },
+  {
+   "path": "persistent-geometry/results/e2_edge.json",
+   "source": "v2/results/e2_edge.json",
+   "commit": "local pilot folder, 2026-12-23",
+   "source_sha256": "7192645dec5c8d633018d9cf26bf23db1a4a738c047603c6fe4d4a71b538b17c",
+   "sha256": "7192645dec5c8d633018d9cf26bf23db1a4a738c047603c6fe4d4a71b538b17c",
+   "edited": []
+  },
+  {
+   "path": "persistent-geometry/results/e5_connected.json",
+   "source": "v2/results/e5_connected.json",
+   "commit": "local pilot folder, 2026-12-23",
+   "source_sha256": "3badf5aeb1e578d542c5653e4d5a727116112e87c9885a59d59be02e34e4e02b",
+   "sha256": "3badf5aeb1e578d542c5653e4d5a727116112e87c9885a59d59be02e34e4e02b",
+   "edited": []
+  },
+  {
+   "path": "persistent-geometry/results/e6_timing.json",
+   "source": "v2/results/e6_timing.json",
+   "commit": "local pilot folder, 2026-12-23",
+   "source_sha256": "2d1352f1a2d4b63a416700ce6b60857ae18bbffc8c4b53f017d4c5487c4655f3",
+   "sha256": "2d1352f1a2d4b63a416700ce6b60857ae18bbffc8c4b53f017d4c5487c4655f3",
+   "edited": []
+  },
+  {
+   "path": "persistent-geometry/results/first-pilot/metrics-attempt-1.json",
+   "source": "v1/results_attempt1/metrics.json",
+   "commit": "local pilot folder, 2026-12-23",
+   "source_sha256": "d47349c72bfd3701cde44cce6b9050c423312bfbceefc271606aee0efdc953ff",
+   "sha256": "d47349c72bfd3701cde44cce6b9050c423312bfbceefc271606aee0efdc953ff",
+   "edited": []
+  },
+  {
+   "path": "persistent-geometry/results/first-pilot/metrics.json",
+   "source": "v1/results/metrics.json",
+   "commit": "local pilot folder, 2026-12-23",
+   "source_sha256": "e237d6c5170254f6171855b5085e9678f57417da45ee5a72d44fe7d07e0875fd",
+   "sha256": "e237d6c5170254f6171855b5085e9678f57417da45ee5a72d44fe7d07e0875fd",
+   "edited": []
+  },
+  {
+   "path": "persistent-geometry/results/peak_dev_long_0_full.json",
+   "source": "v2/results/peak_dev_long_0_full.json",
+   "commit": "local pilot folder, 2026-12-23",
+   "source_sha256": "22e18faa3bad134bb70ae91985bb567789c47250e5880400cfc24f678ce9c662",
+   "sha256": "22e18faa3bad134bb70ae91985bb567789c47250e5880400cfc24f678ce9c662",
+   "edited": []
+  },
+  {
+   "path": "persistent-geometry/results/peak_dev_long_0_split.json",
+   "source": "v2/results/peak_dev_long_0_split.json",
+   "commit": "local pilot folder, 2026-12-23",
+   "source_sha256": "700de5c8f7a160f149620a652c166bbde5150ddd95e29c691b265005aa48a84c",
+   "sha256": "700de5c8f7a160f149620a652c166bbde5150ddd95e29c691b265005aa48a84c",
+   "edited": []
+  },
+  {
+   "path": "persistent-geometry/results/peak_dev_long_200_full.json",
+   "source": "v2/results/peak_dev_long_200_full.json",
+   "commit": "local pilot folder, 2026-12-23",
+   "source_sha256": "7eb840afc4aa7f95a3ae3e4e8ff863c1b6df53c633842b276a76dbde458b7941",
+   "sha256": "7eb840afc4aa7f95a3ae3e4e8ff863c1b6df53c633842b276a76dbde458b7941",
+   "edited": []
+  },
+  {
+   "path": "persistent-geometry/results/peak_dev_long_200_split.json",
+   "source": "v2/results/peak_dev_long_200_split.json",
+   "commit": "local pilot folder, 2026-12-23",
+   "source_sha256": "368fee288b13af17a1c382d0aefdcf540c6baf1e03e0fd025f66ffb48cce6e4e",
+   "sha256": "368fee288b13af17a1c382d0aefdcf540c6baf1e03e0fd025f66ffb48cce6e4e",
+   "edited": []
+  },
+  {
+   "path": "persistent-geometry/results/peak_dev_short_48_full.json",
+   "source": "v2/results/peak_dev_short_48_full.json",
+   "commit": "local pilot folder, 2026-12-23",
+   "source_sha256": "dd9b32477a68d38f958718ce073a26357726f1945316047435c183d26166cf3c",
+   "sha256": "dd9b32477a68d38f958718ce073a26357726f1945316047435c183d26166cf3c",
+   "edited": []
+  },
+  {
+   "path": "persistent-geometry/results/peak_dev_short_48_split.json",
+   "source": "v2/results/peak_dev_short_48_split.json",
+   "commit": "local pilot folder, 2026-12-23",
+   "source_sha256": "2b40539f5864f97e4339a6fc00706596b52b6cba099d33ca92cf643c7a342184",
+   "sha256": "2b40539f5864f97e4339a6fc00706596b52b6cba099d33ca92cf643c7a342184",
+   "edited": []
   }
  ]
 }

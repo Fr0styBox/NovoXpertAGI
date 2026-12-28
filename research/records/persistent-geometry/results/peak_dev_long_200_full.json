@@ -1,0 +1,25 @@
+{
+ "experiment": "peak:dev_long:200:full",
+ "elapsed_s": 19.82,
+ "results": {
+  "split": "dev_long",
+  "row": 200,
+  "tokens": 683,
+  "mode": "full",
+  "decision": "A",
+  "peak_mib": 785.03515625
+ },
+ "counters": {
+  "forwards": 0,
+  "pre": 0,
+  "post": 0,
+  "edge_calls": 0,
+  "injected_rows": 0,
+  "fused": 0,
+  "solves": 0,
+  "route_checks": 0,
+  "route_mismatch": 0,
+  "binding_conflicts": 0,
+  "ledger_skipped": 0
+ }
+}

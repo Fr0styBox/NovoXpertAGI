@@ -1,0 +1,259 @@
+{
+ "experiment": "memory",
+ "elapsed_s": 57.08,
+ "results": [
+  {
+   "base_row": 48,
+   "changed_facts": 2,
+   "representation_differs": {
+    "token": false,
+    "relational": true
+   },
+   "arms": {
+    "a": {
+     "empty": "abstain",
+     "field_only_token": "abstain",
+     "field_only_token_effect": 0.013883650302886963,
+     "wrong_scope_token": "abstain",
+     "field_only_relational": "abstain",
+     "field_only_relational_effect": 0.016982197761535645,
+     "wrong_scope_relational": "abstain",
+     "imports_only": "B",
+     "imports_plus_token": "B",
+     "imports_plus_token_effect": 0.013883650302886963,
+     "imports_plus_relational": "B",
+     "imports_plus_relational_effect": 0.016982197761535645,
+     "gold": "B"
+    },
+    "b": {
+     "empty": "abstain",
+     "field_only_token": "abstain",
+     "field_only_token_effect": 0.013883650302886963,
+     "wrong_scope_token": "abstain",
+     "field_only_relational": "abstain",
+     "field_only_relational_effect": 0.016982197761535645,
+     "wrong_scope_relational": "abstain",
+     "imports_only": "A",
+     "imports_plus_token": "A",
+     "imports_plus_token_effect": 0.013883650302886963,
+     "imports_plus_relational": "A",
+     "imports_plus_relational_effect": 0.016982197761535645,
+     "gold": "A"
+    }
+   }
+  },
+  {
+   "base_row": 54,
+   "changed_facts": 2,
+   "representation_differs": {
+    "token": false,
+    "relational": true
+   },
+   "arms": {
+    "a": {
+     "empty": "abstain",
+     "field_only_token": "abstain",
+     "field_only_token_effect": 0.012862324714660645,
+     "wrong_scope_token": "abstain",
+     "field_only_relational": "abstain",
+     "field_only_relational_effect": 0.013782143592834473,
+     "wrong_scope_relational": "abstain",
+     "imports_only": "B",
+     "imports_plus_token": "B",
+     "imports_plus_token_effect": 0.012862324714660645,
+     "imports_plus_relational": "B",
+     "imports_plus_relational_effect": 0.013782143592834473,
+     "gold": "B"
+    },
+    "b": {
+     "empty": "abstain",
+     "field_only_token": "abstain",
+     "field_only_token_effect": 0.012862324714660645,
+     "wrong_scope_token": "abstain",
+     "field_only_relational": "abstain",
+     "field_only_relational_effect": 0.013782143592834473,
+     "wrong_scope_relational": "abstain",
+     "imports_only": "A",
+     "imports_plus_token": "A",
+     "imports_plus_token_effect": 0.012862324714660645,
+     "imports_plus_relational": "A",
+     "imports_plus_relational_effect": 0.013782143592834473,
+     "gold": "A"
+    }
+   }
+  },
+  {
+   "base_row": 60,
+   "changed_facts": 2,
+   "representation_differs": {
+    "token": false,
+    "relational": true
+   },
+   "arms": {
+    "a": {
+     "empty": "abstain",
+     "field_only_token": "abstain",
+     "field_only_token_effect": 0.01718437671661377,
+     "wrong_scope_token": "abstain",
+     "field_only_relational": "abstain",
+     "field_only_relational_effect": 0.018324732780456543,
+     "wrong_scope_relational": "abstain",
+     "imports_only": "B",
+     "imports_plus_token": "B",
+     "imports_plus_token_effect": 0.01718437671661377,
+     "imports_plus_relational": "B",
+     "imports_plus_relational_effect": 0.018324732780456543,
+     "gold": "B"
+    },
+    "b": {
+     "empty": "abstain",
+     "field_only_token": "abstain",
+     "field_only_token_effect": 0.01718437671661377,
+     "wrong_scope_token": "abstain",
+     "field_only_relational": "abstain",
+     "field_only_relational_effect": 0.018324732780456543,
+     "wrong_scope_relational": "abstain",
+     "imports_only": "A",
+     "imports_plus_token": "A",
+     "imports_plus_token_effect": 0.01718437671661377,
+     "imports_plus_relational": "A",
+     "imports_plus_relational_effect": 0.018324732780456543,
+     "gold": "A"
+    }
+   }
+  },
+  {
+   "base_row": 66,
+   "changed_facts": 2,
+   "representation_differs": {
+    "token": false,
+    "relational": true
+   },
+   "arms": {
+    "a": {
+     "empty": "abstain",
+     "field_only_token": "abstain",
+     "field_only_token_effect": 0.01266428828239441,
+     "wrong_scope_token": "abstain",
+     "field_only_relational": "abstain",
+     "field_only_relational_effect": 0.013067156076431274,
+     "wrong_scope_relational": "abstain",
+     "imports_only": "B",
+     "imports_plus_token": "B",
+     "imports_plus_token_effect": 0.01266428828239441,
+     "imports_plus_relational": "B",
+     "imports_plus_relational_effect": 0.013067156076431274,
+     "gold": "B"
+    },
+    "b": {
+     "empty": "abstain",
+     "field_only_token": "abstain",
+     "field_only_token_effect": 0.01266428828239441,
+     "wrong_scope_token": "abstain",
+     "field_only_relational": "abstain",
+     "field_only_relational_effect": 0.013067156076431274,
+     "wrong_scope_relational": "abstain",
+     "imports_only": "A",
+     "imports_plus_token": "A",
+     "imports_plus_token_effect": 0.01266428828239441,
+     "imports_plus_relational": "A",
+     "imports_plus_relational_effect": 0.013067156076431274,
+     "gold": "A"
+    }
+   }
+  },
+  {
+   "base_row": 72,
+   "changed_facts": 2,
+   "representation_differs": {
+    "token": false,
+    "relational": true
+   },
+   "arms": {
+    "a": {
+     "empty": "abstain",
+     "field_only_token": "abstain",
+     "field_only_token_effect": 0.01118624210357666,
+     "wrong_scope_token": "abstain",
+     "field_only_relational": "abstain",
+     "field_only_relational_effect": 0.01473391056060791,
+     "wrong_scope_relational": "abstain",
+     "imports_only": "B",
+     "imports_plus_token": "B",
+     "imports_plus_token_effect": 0.01118624210357666,
+     "imports_plus_relational": "B",
+     "imports_plus_relational_effect": 0.01473391056060791,
+     "gold": "B"
+    },
+    "b": {
+     "empty": "abstain",
+     "field_only_token": "abstain",
+     "field_only_token_effect": 0.01118624210357666,
+     "wrong_scope_token": "abstain",
+     "field_only_relational": "abstain",
+     "field_only_relational_effect": 0.01473391056060791,
+     "wrong_scope_relational": "abstain",
+     "imports_only": "A",
+     "imports_plus_token": "A",
+     "imports_plus_token_effect": 0.01118624210357666,
+     "imports_plus_relational": "A",
+     "imports_plus_relational_effect": 0.01473391056060791,
+     "gold": "A"
+    }
+   }
+  },
+  {
+   "base_row": 78,
+   "changed_facts": 2,
+   "representation_differs": {
+    "token": false,
+    "relational": true
+   },
+   "arms": {
+    "a": {
+     "empty": "abstain",
+     "field_only_token": "abstain",
+     "field_only_token_effect": 0.012141227722167969,
+     "wrong_scope_token": "abstain",
+     "field_only_relational": "abstain",
+     "field_only_relational_effect": 0.0136871337890625,
+     "wrong_scope_relational": "abstain",
+     "imports_only": "B",
+     "imports_plus_token": "B",
+     "imports_plus_token_effect": 0.012141227722167969,
+     "imports_plus_relational": "B",
+     "imports_plus_relational_effect": 0.0136871337890625,
+     "gold": "B"
+    },
+    "b": {
+     "empty": "abstain",
+     "field_only_token": "abstain",
+     "field_only_token_effect": 0.012141227722167969,
+     "wrong_scope_token": "abstain",
+     "field_only_relational": "abstain",
+     "field_only_relational_effect": 0.0136871337890625,
+     "wrong_scope_relational": "abstain",
+     "imports_only": "A",
+     "imports_plus_token": "A",
+     "imports_plus_token_effect": 0.012141227722167969,
+     "imports_plus_relational": "A",
+     "imports_plus_relational_effect": 0.0136871337890625,
+     "gold": "A"
+    }
+   }
+  }
+ ],
+ "counters": {
+  "forwards": 0,
+  "pre": 0,
+  "post": 0,
+  "edge_calls": 0,
+  "injected_rows": 0,
+  "fused": 0,
+  "solves": 0,
+  "route_checks": 0,
+  "route_mismatch": 0,
+  "binding_conflicts": 0,
+  "ledger_skipped": 0
+ }
+}
