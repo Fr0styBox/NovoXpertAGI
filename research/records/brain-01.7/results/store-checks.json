@@ -1,0 +1,40 @@
+{
+ "branches": 38,
+ "cells": {
+  "ask": 1824,
+  "ask committed": 1824,
+  "ask_again": 1824,
+  "ask_again committed": 1824,
+  "ask_control": 1824,
+  "ask_control committed": 1824
+ },
+ "different": {
+  "ask": 0,
+  "ask committed": 0,
+  "ask_again": 0,
+  "ask_again committed": 0,
+  "ask_control": 0,
+  "ask_control committed": 0
+ },
+ "late_copies": {
+  "[\"withdrawn\", \"revoked\"]": 14
+ },
+ "rebuild_same": [
+  38,
+  38
+ ],
+ "second_gate_pass_writes": 0,
+ "seconds": {
+  "ask control 9": 5.7,
+  "ask world 2": 4.6,
+  "ask world 4": 4.3,
+  "ask world 7": 5.6,
+  "challenge world 1": 11.2,
+  "learn world 0": 11.9,
+  "rebuild world 5": 10.0,
+  "regate control 8": 5.1,
+  "regate world 3": 3.9,
+  "withdraw world 6": 4.7
+ },
+ "teacher_attempts": 0
+}

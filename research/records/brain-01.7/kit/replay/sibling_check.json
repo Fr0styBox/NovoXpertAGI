@@ -1,0 +1,16 @@
+{
+  "records": 768,
+  "cost_matches": 764,
+  "answer_matches": 768,
+  "distinct_input_rule_views": 408,
+  "mismatch_examples": [
+    [
+      "e0",
+      "69d68f4ded90",
+      3,
+      6,
+      true
+    ]
+  ],
+  "caveat": "This approximates the alias dictionary from donor DAGs and known slot assignments. It may leave a disabled composition active or omit an unseen mapping. No sibling answer or cost is used to build the table. Does not recover the native rulebook."
+}
