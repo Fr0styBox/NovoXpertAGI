@@ -1,0 +1,119 @@
+Q1, graph and cost equal to the first scoring: True
+digest a38d712c8d9b0912ce63d830724a81766f9fda77b5a0bba940edd31a9b85ad70
+Q0 {'4': {'q1': 193.0, 'q2': 196.0, 'q3': 191.0, 'wrong1': 4.0, 'open1': 3.0, 'pairs': 70.0}, '8': {'q1': 181.0, 'q2': 196.0, 'q3': 189.0, 'wrong1': 15.0, 'open1': 4.0, 'pairs': 178.0}, 'all': {'q1': 374.0, 'q2': 392.0, 'q3': 380.0, 'wrong1': 19.0, 'open1': 7.0, 'pairs': 248.0}} plain 369.0
+D shared hidden|0.05 Q10     Q1 385.5    wrong 7.5    open 7.0    future 389.3    wrong 6.1    pairs 229.9   false 199.7   lost 0.2    exact 268.6
+D shared hidden|0.05 Q25     Q1 387.2    wrong 4.7    open 8.1    future 389.05   wrong 5.55   pairs 212.8   false 180.8   lost 1.0    exact 274.2
+D shared known|0.05 Q10      Q1 385.6    wrong 7.4    open 7.0    future 389.4    wrong 6.1    pairs 229.6   false 199.6   lost 0.0    exact 268.6
+D shared known|0.05 Q25      Q1 387.6    wrong 4.3    open 8.1    future 389.7    wrong 5.35   pairs 211.3   false 180.3   lost 0.0    exact 274.2
+D|0.05 Q10                   Q1 385.6    wrong 7.4    open 7.0    future 389.4    wrong 6.1    pairs 229.6   false 199.6   lost 0.0    exact 268.6
+D|0.05 Q25                   Q1 387.6    wrong 4.3    open 8.1    future 389.7    wrong 5.35   pairs 211.3   false 180.3   lost 0.0    exact 274.2
+D|0.1 Q10                    Q1 384.8    wrong 8.2    open 7.0    future 389.0    wrong 6.45   pairs 231.0   false 200.8   lost 0.2    exact 268.1
+D|0.1 Q25                    Q1 386.3    wrong 5.6    open 8.1    future 388.95   wrong 5.8    pairs 215.7   false 184.0   lost 0.7    exact 272.8
+D|0 Q10                      Q1 386.0    wrong 7.0    open 7.0    future 389.5    wrong 6.0    pairs 229.0   false 199.0   lost 0.0    exact 269.0
+D|0 Q25                      Q1 388.0    wrong 4.0    open 8.0    future 390.0    wrong 5.0    pairs 209.0   false 178.0   lost 0.0    exact 275.0
+H|0.05 Q10                   Q1 372.9    wrong 18.2   open 8.9    future 386.75   wrong 7.65   pairs 230.6   false 198.8   lost 0.2    exact 269.6
+H|0.05 Q25                   Q1 378.6    wrong 14.3   open 7.1    future 389.15   wrong 5.75   pairs 203.5   false 168.8   lost 0.3    exact 285.3
+H|0.1 Q10                    Q1 373.0    wrong 18.3   open 8.7    future 386.55   wrong 7.9    pairs 232.2   false 200.5   lost 0.3    exact 269.2
+H|0.1 Q25                    Q1 378.4    wrong 14.5   open 7.1    future 388.85   wrong 6.05   pairs 207.9   false 173.3   lost 0.4    exact 284.2
+H|0 Q10                      Q1 373.0    wrong 18.0   open 9.0    future 387.0    wrong 7.5    pairs 229.0   false 197.0   lost 0.0    exact 270.0
+H|0 Q25                      Q1 379.0    wrong 14.0   open 7.0    future 389.5    wrong 5.5    pairs 200.0   false 165.0   lost 0.0    exact 286.0
+Mix|0.05 Q10                 Q1 381.0    wrong 11.1   open 7.9    future 388.95   wrong 6.55   pairs 227.6   false 197.6   lost 0.0    exact 268.9
+Mix|0.05 Q25                 Q1 386.3    wrong 4.4    open 9.3    future 389.45   wrong 4.75   pairs 204.4   false 173.2   lost 0.2    exact 280.0
+Mix|0.1 Q10                  Q1 380.5    wrong 11.6   open 7.9    future 388.6    wrong 6.75   pairs 229.2   false 198.9   lost 0.2    exact 268.5
+Mix|0.1 Q25                  Q1 385.2    wrong 5.5    open 9.3    future 388.8    wrong 5.25   pairs 209.4   false 176.8   lost 1.6    exact 278.8
+Mix|0 Q10                    Q1 381.0    wrong 11.0   open 8.0    future 389.0    wrong 6.5    pairs 227.0   false 197.0   lost 0.0    exact 269.0
+Mix|0 Q25                    Q1 387.0    wrong 4.0    open 9.0    future 390.0    wrong 4.5    pairs 201.0   false 170.0   lost 0.0    exact 281.0
+P|0.05 Q10                   Q1 385.7    wrong 7.4    open 6.9    future 388.85   wrong 6.55   pairs 229.7   false 199.5   lost 0.2    exact 267.8
+P|0.05 Q25                   Q1 393.1    wrong 2.4    open 4.5    future 391.15   wrong 5.2    pairs 209.3   false 179.8   lost 1.2    exact 274.8
+P|0.1 Q10                    Q1 384.9    wrong 8.2    open 6.9    future 388.5    wrong 6.85   pairs 231.3   false 200.7   lost 0.6    exact 267.4
+P|0.1 Q25                    Q1 391.2    wrong 4.3    open 4.5    future 390.4    wrong 5.55   pairs 214.6   false 182.5   lost 3.6    exact 274.1
+P|0 Q10                      Q1 386.0    wrong 7.0    open 7.0    future 389.0    wrong 6.5    pairs 229.0   false 199.0   lost 0.0    exact 268.0
+P|0 Q25                      Q1 395.0    wrong 1.0    open 4.0    future 392.5    wrong 4.5    pairs 203.0   false 175.0   lost 0.0    exact 277.0
+S|0.05 Q10                   Q1 385.7    wrong 7.4    open 6.9    future 388.85   wrong 6.55   pairs 229.7   false 199.5   lost 0.2    exact 267.8
+S|0.05 Q25                   Q1 391.7    wrong 2.0    open 6.3    future 390.4    wrong 4.6    pairs 209.8   false 176.0   lost 1.2    exact 275.1
+S|0.1 Q10                    Q1 384.9    wrong 8.2    open 6.9    future 388.5    wrong 6.85   pairs 231.3   false 200.7   lost 0.6    exact 267.4
+S|0.1 Q25                    Q1 389.8    wrong 3.9    open 6.3    future 389.6    wrong 5.0    pairs 215.1   false 179.0   lost 3.6    exact 274.4
+S|0 Q10                      Q1 386.0    wrong 7.0    open 7.0    future 389.0    wrong 6.5    pairs 229.0   false 199.0   lost 0.0    exact 268.0
+S|0 Q25                      Q1 393.0    wrong 1.0    open 6.0    future 391.5    wrong 4.0    pairs 206.0   false 173.0   lost 0.0    exact 276.0
+T2 shared hidden|0.05 Q10    Q1 381.9    wrong 11.1   open 7.0    future 388.45   wrong 6.55   pairs 235.2   false 206.2   lost 0.0    exact 265.9
+T2 shared hidden|0.05 Q25    Q1 387.6    wrong 5.2    open 7.2    future 389.55   wrong 5.7    pairs 222.0   false 191.7   lost 0.2    exact 270.7
+T2 shared known|0.05 Q10     Q1 374.0    wrong 19.0   open 7.0    future 386.5    wrong 8.5    pairs 246.1   false 217.1   lost 0.0    exact 261.0
+T2 shared known|0.05 Q25     Q1 374.0    wrong 19.0   open 7.0    future 386.2    wrong 8.65   pairs 243.4   false 214.3   lost 0.0    exact 262.3
+T2|0.05 Q10                  Q1 381.6    wrong 11.4   open 7.0    future 388.4    wrong 6.6    pairs 235.7   false 206.7   lost 0.0    exact 265.6
+T2|0.05 Q25                  Q1 387.1    wrong 5.6    open 7.3    future 389.55   wrong 5.8    pairs 222.6   false 192.5   lost 0.0    exact 270.1
+T2|0.1 Q10                   Q1 381.2    wrong 11.8   open 7.0    future 388.2    wrong 6.8    pairs 236.7   false 207.7   lost 0.0    exact 265.2
+T2|0.1 Q25                   Q1 386.2    wrong 6.5    open 7.3    future 389.25   wrong 6.1    pairs 225.3   false 195.0   lost 0.2    exact 269.3
+T2|0 Q10                     Q1 382.0    wrong 11.0   open 7.0    future 388.5    wrong 6.5    pairs 235.0   false 206.0   lost 0.0    exact 266.0
+T2|0 Q25                     Q1 388.0    wrong 5.0    open 7.0    future 390.0    wrong 5.5    pairs 221.0   false 191.0   lost 0.0    exact 271.0
+T|0.05 Q10                   Q1 385.6    wrong 7.4    open 7.0    future 389.35   wrong 6.05   pairs 229.8   false 199.6   lost 0.2    exact 268.7
+T|0.05 Q25                   Q1 387.1    wrong 4.8    open 8.1    future 389.25   wrong 5.3    pairs 212.3   false 180.1   lost 1.2    exact 274.3
+T|0.1 Q10                    Q1 384.7    wrong 8.3    open 7.0    future 388.95   wrong 6.4    pairs 231.6   false 201.0   lost 0.6    exact 268.2
+T|0.1 Q25                    Q1 385.0    wrong 6.8    open 8.2    future 388.25   wrong 5.75   pairs 218.7   false 183.0   lost 4.8    exact 273.2
+T|0 Q10                      Q1 386.0    wrong 7.0    open 7.0    future 389.5    wrong 6.0    pairs 229.0   false 199.0   lost 0.0    exact 269.0
+T|0 Q25                      Q1 388.0    wrong 4.0    open 8.0    future 390.0    wrong 5.0    pairs 209.0   false 178.0   lost 0.0    exact 275.0
+W|0.05 Q10                   Q1 382.6    wrong 9.1    open 8.3    future 388.65   wrong 5.2    pairs 226.0   false 197.0   lost 0.0    exact 269.6
+W|0.05 Q25                   Q1 388.4    wrong 2.3    open 9.3    future 390.95   wrong 3.35   pairs 199.8   false 174.1   lost 1.4    exact 282.6
+W|0.1 Q10                    Q1 382.3    wrong 9.6    open 8.1    future 388.4    wrong 5.5    pairs 227.6   false 198.5   lost 0.1    exact 269.2
+W|0.1 Q25                    Q1 387.0    wrong 3.4    open 9.6    future 390.15   wrong 3.9    pairs 203.8   false 177.2   lost 2.2    exact 281.6
+W|0 Q10                      Q1 383.0    wrong 9.0    open 8.0    future 389.0    wrong 5.0    pairs 225.0   false 196.0   lost 0.0    exact 270.0
+W|0 Q25                      Q1 390.0    wrong 2.0    open 8.0    future 392.0    wrong 3.0    pairs 196.0   false 172.0   lost 0.0    exact 284.0
+H|0.05|plain Q10             Q1 368.8    wrong 16.2   open 15.0   future 381.75   wrong 7.65   pairs 230.6   false 198.8   lost 0.2    exact 269.6
+H|0.05|plain Q25             Q1 372.6    wrong 13.3   open 14.1   future 383.65   wrong 5.75   pairs 203.5   false 168.8   lost 0.3    exact 285.3
+H|0.1|plain Q10              Q1 368.8    wrong 16.3   open 14.9   future 381.55   wrong 7.9    pairs 232.2   false 200.5   lost 0.3    exact 269.2
+H|0.1|plain Q25              Q1 372.5    wrong 13.5   open 14.0   future 383.4    wrong 6.05   pairs 207.9   false 173.3   lost 0.4    exact 284.2
+H|0|plain Q10                Q1 369.0    wrong 16.0   open 15.0   future 382.0    wrong 7.5    pairs 229.0   false 197.0   lost 0.0    exact 270.0
+H|0|plain Q25                Q1 373.0    wrong 13.0   open 14.0   future 384.0    wrong 5.5    pairs 200.0   false 165.0   lost 0.0    exact 286.0
+T|0.05|plain Q10             Q1 377.6    wrong 5.3    open 17.1   future 384.35   wrong 6.05   pairs 229.8   false 199.6   lost 0.2    exact 268.7
+T|0.05|plain Q25             Q1 379.9    wrong 3.4    open 16.7   future 384.7    wrong 5.25   pairs 212.3   false 180.1   lost 1.2    exact 274.3
+T|0.1|plain Q10              Q1 376.9    wrong 5.8    open 17.3   future 383.95   wrong 6.3    pairs 231.6   false 201.0   lost 0.6    exact 268.2
+T|0.1|plain Q25              Q1 377.9    wrong 4.4    open 17.7   future 383.7    wrong 5.6    pairs 218.7   false 183.0   lost 4.8    exact 273.2
+T|0|plain Q10                Q1 378.0    wrong 5.0    open 17.0   future 384.5    wrong 6.0    pairs 229.0   false 199.0   lost 0.0    exact 269.0
+T|0|plain Q25                Q1 381.0    wrong 3.0    open 16.0   future 385.5    wrong 5.0    pairs 209.0   false 178.0   lost 0.0    exact 275.0
+T-H 0 Q25                          Q1 9.0     [12, 3] future 0.5     [5, 4] wrong -10.0  pairs 9.0     different {'4': 14.0, '8': 25.0}
+T-H 0.05 Q25                       Q1 8.5     [15, 7] future 0.1     [7, 9] wrong -9.5   pairs 8.8     different {'4': 14.0, '8': 25.0}
+T-H 0.1 Q25                        Q1 6.6     [15, 10] future -0.6    [8, 10] wrong -7.7   pairs 10.8    different {'4': 14.0, '8': 25.0}
+T-W 0 Q25                          Q1 -2.0    [1, 3] future -2.0    [1, 5] wrong 2.0    pairs 13.0    different {'4': 18.0, '8': 12.0}
+T-W 0.05 Q25                       Q1 -1.3    [9, 7] future -1.7    [6, 9] wrong 2.5    pairs 12.5    different {'4': 18.0, '8': 12.0}
+T-W 0.1 Q25                        Q1 -2.0    [11, 10] future -1.9    [8, 11] wrong 3.4    pairs 14.9    different {'4': 18.0, '8': 12.0}
+W-H 0 Q25                          Q1 11.0    [12, 1] future 2.5     [8, 3] wrong -12.0  pairs -4.0    different {'4': 19.0, '8': 22.0}
+W-H 0.05 Q25                       Q1 9.8     [14, 10] future 1.8     [10, 10] wrong -12.0  pairs -3.7    different {'4': 19.0, '8': 22.0}
+W-H 0.1 Q25                        Q1 8.6     [14, 12] future 1.3     [10, 12] wrong -11.1  pairs -4.1    different {'4': 19.0, '8': 22.0}
+Mix-T 0 Q25                        Q1 -1.0    [0, 1] future 0.0     [0, 0] wrong 0.0    pairs -8.0    different {'4': 1.0, '8': 10.0}
+Mix-T 0.05 Q25                     Q1 -0.8    [3, 2] future 0.2     [3, 1] wrong -0.4   pairs -7.9    different {'4': 1.0, '8': 10.0}
+Mix-T 0.1 Q25                      Q1 0.2     [5, 2] future 0.55    [4, 2] wrong -1.3   pairs -9.3    different {'4': 1.0, '8': 10.0}
+Mix-H 0 Q25                        Q1 8.0     [11, 3] future 0.5     [5, 4] wrong -10.0  pairs 1.0     different {'4': 13.0, '8': 15.0}
+Mix-H 0.05 Q25                     Q1 7.7     [13, 4] future 0.3     [7, 6] wrong -9.9   pairs 0.9     different {'4': 13.0, '8': 15.0}
+Mix-H 0.1 Q25                      Q1 6.8     [14, 7] future -0.05   [6, 7] wrong -9.0   pairs 1.5     different {'4': 13.0, '8': 15.0}
+T2-T 0 Q25                         Q1 0.0     [0, 0] future 0.0     [1, 1] wrong 1.0    pairs 12.0    different {'4': 0.0, '8': 0.0}
+T2-T 0.05 Q25                      Q1 0.0     [5, 6] future 0.3     [5, 3] wrong 0.8    pairs 10.3    different {'4': 0.0, '8': 0.0}
+T2-T 0.1 Q25                       Q1 1.2     [9, 7] future 1.0     [9, 3] wrong -0.3   pairs 6.6     different {'4': 0.0, '8': 0.0}
+D-T 0 Q25                          Q1 0.0     [0, 0] future 0.0     [0, 0] wrong 0.0    pairs 0.0     different {'4': 0.0, '8': 0.0}
+D-T 0.05 Q25                       Q1 0.5     [4, 0] future 0.45    [5, 1] wrong -0.5   pairs -1.0    different {'4': 0.0, '8': 0.0}
+D-T 0.1 Q25                        Q1 1.3     [6, 0] future 0.7     [6, 1] wrong -1.2   pairs -3.0    different {'4': 0.0, '8': 0.0}
+D-T2 0 Q25                         Q1 0.0     [0, 0] future 0.0     [1, 1] wrong -1.0   pairs -12.0   different {'4': 5.0, '8': 12.0}
+D-T2 0.05 Q25                      Q1 0.5     [6, 1] future 0.15    [4, 1] wrong -1.3   pairs -11.3   different {'4': 4.0, '8': 11.5}
+D-T2 0.1 Q25                       Q1 0.1     [8, 6] future -0.3    [4, 4] wrong -0.9   pairs -9.6    different {'4': 3.6, '8': 10.2}
+D-H 0 Q25                          Q1 9.0     [12, 3] future 0.5     [5, 4] wrong -10.0  pairs 9.0     different {'4': 14.0, '8': 25.0}
+D-H 0.05 Q25                       Q1 9.0     [15, 3] future 0.55    [7, 5] wrong -10.0  pairs 7.8     different {'4': 14.0, '8': 24.5}
+D-H 0.1 Q25                        Q1 7.9     [15, 7] future 0.1     [8, 8] wrong -8.9   pairs 7.8     different {'4': 14.0, '8': 23.5}
+S-T 0 Q25                          Q1 5.0     [5, 0] future 1.5     [3, 0] wrong -3.0   pairs -3.0    different {'4': 5.0, '8': 3.0}
+S-T 0.05 Q25                       Q1 4.6     [5, 1] future 1.15    [3, 2] wrong -2.8   pairs -2.5    different {'4': 4.2, '8': 3.1}
+S-T 0.1 Q25                        Q1 4.8     [8, 1] future 1.35    [5, 2] wrong -2.9   pairs -3.6    different {'4': 4.3, '8': 3.5}
+P-S 0 Q25                          Q1 2.0     [2, 0] future 1.0     [2, 1] wrong 0.0    pairs -3.0    different {'4': 2.0, '8': 0.0}
+P-S 0.05 Q25                       Q1 1.4     [2, 1] future 0.75    [2, 3] wrong 0.4    pairs -0.5    different {'4': 3.3, '8': 0.0}
+P-S 0.1 Q25                        Q1 1.4     [2, 1] future 0.8     [2, 3] wrong 0.4    pairs -0.5    different {'4': 3.3, '8': 0.0}
+T-H|plain 0 Q25                    Q1 8.0     [10, 2] future 1.5     [5, 2] wrong -10.0  pairs 9.0     different {'4': 14.0, '8': 25.0}
+T-H|plain 0.05 Q25                 Q1 7.3     [12, 6] future 1.05    [7, 7] wrong -9.9   pairs 8.8     different {'4': 14.0, '8': 25.0}
+T-H|plain 0.1 Q25                  Q1 5.4     [12, 9] future 0.3     [8, 7] wrong -9.1   pairs 10.8    different {'4': 14.0, '8': 25.0}
+T2 shared known-T 0.05 Q25         Q1 -13.1   [5, 16] future -3.05   [5, 8] wrong 14.2   pairs 31.1    different {'4': 0.0, '8': 0.0}
+T2 shared known-T2 0.05 Q25        Q1 -13.1   [1, 16] future -3.35   [0, 7] wrong 13.4   pairs 20.8    different {'4': 0.0, '8': 0.0}
+T2 shared hidden-T 0.05 Q25        Q1 0.5     [4, 0] future 0.3     [4, 1] wrong 0.4    pairs 9.7     different {'4': 0.0, '8': 0.0}
+T2 shared hidden-T2 0.05 Q25       Q1 0.5     [6, 1] future 0.0     [2, 1] wrong -0.4   pairs -0.6    different {'4': 0.0, '8': 0.0}
+D shared known-T 0.05 Q25          Q1 0.5     [4, 0] future 0.45    [5, 1] wrong -0.5   pairs -1.0    different {'4': 0.0, '8': 0.0}
+D shared known-D 0.05 Q25          Q1 0.0     [0, 0] future 0.0     [0, 0] wrong 0.0    pairs 0.0     different {'4': 0.0, '8': 0.0}
+D shared hidden-T 0.05 Q25         Q1 0.1     [1, 0] future -0.2    [1, 1] wrong -0.1   pairs 0.5     different {'4': 0.0, '8': 0.0}
+D shared hidden-D 0.05 Q25         Q1 -0.4    [0, 3] future -0.65   [0, 4] wrong 0.4    pairs 1.5     different {'4': 0.0, '8': 0.0}
+same_plan_from_the_replies_alone {'H/4': True, 'H/8': True, 'W/4': True, 'W/8': True, 'T/4': True, 'T/8': True, 'Mix/4': True, 'Mix/8': True, 'T2/4': True, 'T2/8': True, 'D/4': True, 'D/8': True, 'S/4': True, 'S/8': True, 'P/4': True, 'P/8': True}
+exposure {'wrong_replies_on_priority': {'T|0.05/4': 5, 'T|0.05/8': 9, 'T|0.1/4': 14, 'T|0.1/8': 28}, 'hidden_not_correct_at_Q0': {'4': 13, '8': 15}, 'hidden_changed_by_a_clean_check': {'4': 7, '8': 9}, 'P_proposals_on_a_hidden_pair': {'P|0.05': 0.5, 'P|0.1': 0.6, 'P|0': 0.0}}
+second_checks {'0': {'T2': 17.0, 'D': 0.0, 'both': 0.0}, '0.05': {'T2': 16.6, 'D': 1.1, 'both': 0.1}, '0.1': {'T2': 16.8, 'D': 3.0, 'both': 0.6}}
+T_minus_W_by_Q0 {'0 Q10': {'correct': 0.0, 'wrong': 5.0, 'open': -2.0}, '0 Q25': {'correct': -1.0, 'wrong': 0.0, 'open': -1.0}, '0.05 Q10': {'correct': -0.1, 'wrong': 4.8, 'open': -1.7}, '0.05 Q25': {'correct': -0.4, 'wrong': 0.1, 'open': -1.0}, '0.1 Q10': {'correct': -0.3, 'wrong': 4.4, 'open': -1.7}, '0.1 Q25': {'correct': -0.7, 'wrong': -0.1, 'open': -1.2}}
