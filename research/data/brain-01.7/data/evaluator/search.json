@@ -1,0 +1,347 @@
+{
+ "draws": {
+  "donors": {
+   "other kind": 3019,
+   "paths": 7522,
+   "same words": 264,
+   "table disagrees": 3295,
+   "too short": 524
+  },
+  "siblings": {
+   "other kind": 3489,
+   "paths": 7164,
+   "same words": 104,
+   "table disagrees": 2695,
+   "too short": 588
+  },
+  "unscreened": {
+   "other kind": 1409,
+   "paths": 3317,
+   "same words": 69,
+   "table disagrees": 1365,
+   "too short": 234
+  },
+  "unsupported": {
+   "other kind": 140,
+   "paths": 353,
+   "table disagrees": 7,
+   "too short": 110
+  }
+ },
+ "log": [
+  {
+   "pair": [
+    3,
+    1
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 119,
+   "twin": 0
+  },
+  {
+   "pair": [
+    10,
+    0
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 226,
+   "twin": 0
+  },
+  {
+   "pair": [
+    0,
+    3
+   ],
+   "reason": "taken",
+   "side": null,
+   "twin": 0
+  },
+  {
+   "pair": [
+    3,
+    1
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 112,
+   "twin": 1
+  },
+  {
+   "pair": [
+    10,
+    0
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 218,
+   "twin": 1
+  },
+  {
+   "pair": [
+    0,
+    10
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 218,
+   "twin": 1
+  },
+  {
+   "pair": [
+    7,
+    5
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 245,
+   "twin": 1
+  },
+  {
+   "pair": [
+    1,
+    0
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 98,
+   "twin": 1
+  },
+  {
+   "pair": [
+    8,
+    10
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 249,
+   "twin": 1
+  },
+  {
+   "pair": [
+    9,
+    8
+   ],
+   "reason": "taken",
+   "side": null,
+   "twin": 1
+  },
+  {
+   "pair": [
+    3,
+    1
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 111,
+   "twin": 2
+  },
+  {
+   "pair": [
+    10,
+    0
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 214,
+   "twin": 2
+  },
+  {
+   "pair": [
+    0,
+    10
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 214,
+   "twin": 2
+  },
+  {
+   "pair": [
+    7,
+    5
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 242,
+   "twin": 2
+  },
+  {
+   "pair": [
+    1,
+    0
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 96,
+   "twin": 2
+  },
+  {
+   "pair": [
+    8,
+    10
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 240,
+   "twin": 2
+  },
+  {
+   "pair": [
+    4,
+    5
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 215,
+   "twin": 2
+  },
+  {
+   "pair": [
+    8,
+    5
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 274,
+   "twin": 2
+  },
+  {
+   "pair": [
+    2,
+    9
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 89,
+   "twin": 2
+  },
+  {
+   "pair": [
+    8,
+    6
+   ],
+   "reason": "taken",
+   "side": null,
+   "twin": 2
+  },
+  {
+   "pair": [
+    3,
+    1
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 109,
+   "twin": 3
+  },
+  {
+   "pair": [
+    10,
+    0
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 209,
+   "twin": 3
+  },
+  {
+   "pair": [
+    0,
+    10
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 209,
+   "twin": 3
+  },
+  {
+   "pair": [
+    7,
+    5
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 240,
+   "twin": 3
+  },
+  {
+   "pair": [
+    1,
+    0
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 94,
+   "twin": 3
+  },
+  {
+   "pair": [
+    4,
+    5
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 213,
+   "twin": 3
+  },
+  {
+   "pair": [
+    2,
+    9
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 89,
+   "twin": 3
+  },
+  {
+   "pair": [
+    6,
+    3
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 273,
+   "twin": 3
+  },
+  {
+   "pair": [
+    10,
+    2
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 144,
+   "twin": 3
+  },
+  {
+   "pair": [
+    0,
+    4
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 163,
+   "twin": 3
+  },
+  {
+   "pair": [
+    9,
+    4
+   ],
+   "reason": "taken",
+   "side": null,
+   "twin": 3
+  }
+ ],
+ "seconds": {
+  "donor pools": 18.1,
+  "earlier wordings": 2.4,
+  "episodes": 46.1,
+  "siblings": 12.2,
+  "words": 29.2
+ },
+ "tree_and_table_disagree": 308
+}

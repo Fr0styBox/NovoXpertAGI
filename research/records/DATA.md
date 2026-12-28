@@ -2,7 +2,7 @@
 
 Records hold notes, code and small results. The row-by-row data of Brain 01.3 to 01.9 are kept apart, because they carry another licence.
 
-**Where they are.** The rows are published in `research/data` of this repository under CC BY-NC 4.0. If that folder is not there yet, its pull request has not been merged. Files too large for git are attached to a GitHub release of this repository. If a file is in neither place, it has not been released.
+**Where they are.** The rows are published in [`research/data`](../data/README.md) of this repository under CC BY-NC 4.0. Files too large for git are attached to a GitHub release of this repository. If a file is in neither place, it has not been released.
 
 **Why another licence.** The stories behind these rows were made with templates derived from [CLUTRR](https://github.com/facebookresearch/clutrr) (Sinha and others, 2019), which is licensed CC BY-NC 4.0. That licence lets anyone share adapted material for **noncommercial** use, with credit to the source and a note of what was changed. The MIT licence of this project does not cover the rows.
 

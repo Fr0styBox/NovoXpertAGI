@@ -1,0 +1,627 @@
+# SPDX-License-Identifier: MIT
+"""A versioned world journal for design 3.0, kept beside the M1 journal (shadow mode).
+
+The M1 decision journal (journal.py) stays authoritative for execution attempts and
+is never written here. This sidecar stores admitted observations, lessons and
+objections under a stable source key, separates proposals from supported records,
+remembers withdrawal floors per origin and lineage, and can import an M1 journal in
+checkpointed, resumable batches. The projection is always rebuilt from rows.
+
+Identity of a record is (owner_partition, source_store_id, source_schema,
+record_id, source_revision) plus a canonical payload digest. Same key and digest is
+a replay. Same key and a different digest is a conflict kept in quarantine. Row
+order is never identity.
+
+Evidence roots (schema v2). A record may be bound to the canonical origins it rests on.
+An original observation has one root. A copy, inverse or other derivative names its
+upstream records and inherits their roots. A lesson names complete support sets
+(clauses). ``revoke_root`` is a permanent floor on one origin in one scope and holds
+for records that arrive later. A bound record is live only while one whole clause is.
+A file becomes v2 with its first binding, so that older code, which would ignore the
+revocations, refuses to open it. Unbound records project exactly as before.
+"""
+from __future__ import annotations
+
+from contextlib import contextmanager
+from dataclasses import dataclass
+from hashlib import sha256
+from itertools import product
+import json
+import sqlite3
+
+SCHEMA = "novoxpert.world.v1"
+ROOTED_SCHEMA = "novoxpert.world.v2"
+LEGACY_SCHEMA = "novoxpert.journal.v1"
+KINDS = frozenset({"observation", "prediction", "objection", "lesson", "decision"})
+STATES = frozenset({"proposed", "supported", "disputed"})
+
+_TABLES = """
+CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+CREATE TABLE records (key TEXT PRIMARY KEY, owner TEXT NOT NULL, origin TEXT NOT NULL,
+                      source_schema TEXT NOT NULL, lineage TEXT NOT NULL,
+                      revision INTEGER NOT NULL, kind TEXT NOT NULL, scope TEXT NOT NULL,
+                      state TEXT NOT NULL, digest TEXT NOT NULL, payload TEXT NOT NULL,
+                      provenance TEXT NOT NULL, generation INTEGER NOT NULL);
+CREATE TABLE quarantine (key TEXT NOT NULL, digest TEXT NOT NULL, reason TEXT NOT NULL,
+                         generation INTEGER NOT NULL, PRIMARY KEY (key, digest));
+CREATE TABLE floors (owner TEXT NOT NULL, origin TEXT NOT NULL, lineage TEXT NOT NULL,
+                     revision INTEGER NOT NULL, PRIMARY KEY (owner, origin, lineage));
+CREATE TABLE checkpoints (import_id TEXT PRIMARY KEY, source TEXT NOT NULL,
+                          position INTEGER NOT NULL, counts TEXT NOT NULL,
+                          done INTEGER NOT NULL);
+CREATE TABLE exchange (owner TEXT NOT NULL, publisher TEXT NOT NULL, lineage TEXT NOT NULL,
+                       scope TEXT NOT NULL, high INTEGER NOT NULL, revoked INTEGER NOT NULL,
+                       current TEXT, active INTEGER NOT NULL,
+                       PRIMARY KEY (owner, publisher, lineage, scope));
+"""
+
+
+_ROOT_TABLES = """
+CREATE TABLE IF NOT EXISTS bindings (key TEXT PRIMARY KEY, original INTEGER NOT NULL,
+                       quorum INTEGER NOT NULL, content TEXT, clauses TEXT NOT NULL,
+                       generation INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS root_floors (owner TEXT NOT NULL, scope TEXT NOT NULL,
+                       root TEXT NOT NULL, reason TEXT NOT NULL, generation INTEGER NOT NULL,
+                       PRIMARY KEY (owner, scope, root));
+CREATE TABLE IF NOT EXISTS pending (key TEXT NOT NULL, digest TEXT NOT NULL, owner TEXT NOT NULL,
+                       scope TEXT NOT NULL, body TEXT NOT NULL, PRIMARY KEY (key, digest));
+"""
+_MAX_CLAUSES = 64
+
+
+class WorldError(Exception):
+    """Refused. Nothing was written."""
+
+
+class UnsupportedWorld(WorldError):
+    """Unknown, foreign or newer schema. No implicit upgrade."""
+
+
+class SourceDrift(WorldError):
+    """The import source changed since the last checkpoint."""
+
+
+def canonical(value) -> str:
+    return json.dumps(value, sort_keys=True, separators=(",", ":"), ensure_ascii=True)
+
+
+def digest(value) -> str:
+    return sha256(canonical(value).encode()).hexdigest()
+
+
+def _text(value, label):
+    if not isinstance(value, str) or not value.strip() or len(value) > 200:
+        raise ValueError("Invalid " + label)
+
+
+@dataclass(frozen=True)
+class Key:
+    owner: str
+    store: str
+    schema: str
+    record: str
+    revision: int
+
+    def __post_init__(self):
+        for label in ("owner", "store", "schema", "record"):
+            _text(getattr(self, label), label)
+        if type(self.revision) is not int or self.revision < 0:
+            raise ValueError("Invalid revision")
+
+    @property
+    def text(self):
+        return canonical([self.owner, self.store, self.schema, self.record, self.revision])
+
+
+@dataclass(frozen=True)
+class Admitted:
+    outcome: str  # imported, already_seen, conflict, withdrawn; bound records also revoked, unresolved
+    key: str
+
+
+class World:
+    """One private SQLite file. Each write is one serialized transaction."""
+
+    def __init__(self, path, *, timeout=30.0):
+        self._db = sqlite3.connect(str(path), timeout=timeout, isolation_level=None)
+        self._before_commit = None  # Fault injection for tests only.
+        try:
+            self._open()
+        except sqlite3.DatabaseError as exc:
+            self.close()
+            raise UnsupportedWorld(f"Not a world journal: {exc}") from None
+        except BaseException:
+            self.close()
+            raise
+
+    def _open(self):
+        with self._transaction(hook=False):
+            tables = {r[0] for r in self._db.execute(
+                "SELECT name FROM sqlite_master WHERE type='table'")}
+            if not tables:
+                for statement in _TABLES.split(";"):
+                    if statement.strip():
+                        self._db.execute(statement)
+                self._db.execute("INSERT INTO meta VALUES ('schema', ?)", (SCHEMA,))
+                self._db.execute("INSERT INTO meta VALUES ('generation', '0')")
+                return
+        if "meta" not in tables:
+            raise UnsupportedWorld("A foreign database is not a world journal")
+        row = self._db.execute("SELECT value FROM meta WHERE key='schema'").fetchone()
+        if row is None or row[0] not in (SCHEMA, ROOTED_SCHEMA):
+            raise UnsupportedWorld(f"Unsupported world schema {row and row[0]!r}")
+
+    def close(self):
+        self._db.close()
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *exc):
+        self.close()
+
+    @contextmanager
+    def _transaction(self, hook=True):
+        self._db.execute("BEGIN IMMEDIATE")
+        try:
+            yield
+            if hook and self._before_commit is not None:
+                self._before_commit()
+            self._db.execute("COMMIT")
+        except BaseException:
+            self._db.execute("ROLLBACK")
+            raise
+
+    def _bump(self):
+        generation = int(self._db.execute(
+            "SELECT value FROM meta WHERE key='generation'").fetchone()[0]) + 1
+        self._db.execute("UPDATE meta SET value=? WHERE key='generation'", (str(generation),))
+        return generation
+
+    @property
+    def generation(self):
+        return int(self._db.execute("SELECT value FROM meta WHERE key='generation'").fetchone()[0])
+
+    # Admission -------------------------------------------------------------
+    def _admit(self, key: Key, kind, scope, payload, provenance, state, generation):
+        if kind not in KINDS or state not in STATES:
+            raise WorldError("Unknown kind or state")
+        _text(scope, "scope")
+        text, value = key.text, digest(payload)
+        lineage = key.store + "/" + key.record
+        floor = self._db.execute(
+            "SELECT revision FROM floors WHERE owner=? AND origin=? AND lineage=?",
+            (key.owner, key.store, lineage)).fetchone()
+        if floor and key.revision <= floor[0]:
+            return Admitted("withdrawn", text)
+        row = self._db.execute("SELECT digest FROM records WHERE key=?", (text,)).fetchone()
+        if row:
+            if row[0] == value:
+                return Admitted("already_seen", text)
+            self._db.execute("INSERT OR IGNORE INTO quarantine VALUES (?, ?, ?, ?)",
+                             (text, value, "conflict", generation))
+            return Admitted("conflict", text)
+        self._db.execute(
+            "INSERT INTO records VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+            (text, key.owner, key.store, key.schema, lineage, key.revision, kind, scope,
+             state, value, canonical(payload), canonical(provenance), generation))
+        return Admitted("imported", text)
+
+    def admit(self, key: Key, kind, scope, payload, provenance, state="proposed") -> Admitted:
+        """Admit one record. Provenance names the reader, verifier and policy versions."""
+        if type(provenance) is not dict or "provider" not in provenance:
+            raise WorldError("Provenance must name the provider")
+        with self._transaction():
+            generation = self._bump()
+            return self._admit(key, kind, scope, payload, provenance, state, generation)
+
+    def quarantine(self, key: Key, payload, reason):
+        _text(reason, "reason")
+        with self._transaction():
+            generation = self._bump()
+            self._db.execute("INSERT OR IGNORE INTO quarantine VALUES (?, ?, ?, ?)",
+                             (key.text, digest(payload), reason, generation))
+
+    def promote(self, key: Key, evidence_key: Key):
+        """Mark a proposal supported, citing a different, already admitted record."""
+        with self._transaction():
+            rows = {r[0]: r for r in self._db.execute(
+                "SELECT key, origin, state FROM records WHERE key IN (?, ?)",
+                (key.text, evidence_key.text))}
+            if key.text not in rows or evidence_key.text not in rows:
+                raise WorldError("Both records must be admitted")
+            if rows[evidence_key.text][1] == rows[key.text][1]:
+                raise WorldError("Promotion needs evidence from an independent origin")
+            self._bump()
+            self._db.execute("UPDATE records SET state='supported' WHERE key=?", (key.text,))
+
+    def withdraw(self, owner, origin, lineage, revision) -> tuple[str, ...]:
+        """Revoke one lineage through a revision. Return the keys that became inactive.
+
+        Withdrawing an observation that is bound directly to a root revokes the root, so its
+        copies and derivatives fall with it. Withdrawing a derivative removes only that record.
+        """
+        return self._floor(owner, origin, lineage, revision, True)
+
+    def remove_alias(self, owner, origin, lineage, revision) -> tuple[str, ...]:
+        """Delete one record name for good and leave its source alone, if another record shows it."""
+        return self._floor(owner, origin, lineage, revision, False)
+
+    def _floor(self, owner, origin, lineage, revision, source):
+        _text(lineage, "lineage")
+        with self._transaction():
+            self._bump()
+            row = self._db.execute(
+                "SELECT revision FROM floors WHERE owner=? AND origin=? AND lineage=?",
+                (owner, origin, lineage)).fetchone()
+            if row and row[0] >= revision:
+                return ()
+            for scope, root in self._own_roots(owner, origin, lineage, revision) if source else ():
+                self._revoke(owner, scope, root, "original withdrawn")
+            self._db.execute(
+                "INSERT INTO floors VALUES (?, ?, ?, ?) ON CONFLICT(owner, origin, lineage) "
+                "DO UPDATE SET revision=excluded.revision", (owner, origin, lineage, revision))
+            return tuple(r[0] for r in self._db.execute(
+                "SELECT key FROM records WHERE owner=? AND origin=? AND lineage=? "
+                "AND revision<=? ORDER BY key", (owner, origin, lineage, revision)))
+
+    def latest(self, owner, origin, lineage) -> int:
+        """Highest revision ever stored or withdrawn for one lineage, 0 when there is none."""
+        return self._db.execute(
+            "SELECT MAX(COALESCE((SELECT MAX(revision) FROM records WHERE owner=?1 AND origin=?2 "
+            "AND lineage=?3), 0), COALESCE((SELECT revision FROM floors WHERE owner=?1 AND origin=?2 "
+            "AND lineage=?3), 0))", (owner, origin, lineage)).fetchone()[0]
+
+    # Evidence roots ----------------------------------------------------------
+    @property
+    def rooted(self):
+        return self._db.execute("SELECT value FROM meta WHERE key='schema'").fetchone()[0] == ROOTED_SCHEMA
+
+    def _enable_roots(self):
+        if not self.rooted:
+            for statement in _ROOT_TABLES.split(";"):
+                if statement.strip():
+                    self._db.execute(statement)
+            self._db.execute("UPDATE meta SET value=? WHERE key='schema'", (ROOTED_SCHEMA,))
+
+    def _own_roots(self, owner, origin, lineage, revision):
+        if not self.rooted:
+            return []
+        return sorted({(scope, json.loads(c)[0][0]) for scope, c in self._db.execute(
+            "SELECT r.scope, b.clauses FROM records r JOIN bindings b ON b.key=r.key WHERE r.owner=? "
+            "AND r.origin=? AND r.lineage=? AND r.revision<=? AND b.original=1",
+            (owner, origin, lineage, revision))})
+
+    def _revoke(self, owner, scope, root, reason):
+        self._enable_roots()
+        self._db.execute("INSERT OR IGNORE INTO root_floors VALUES (?, ?, ?, ?, ?)",
+                         (owner, scope, root, reason, self._bump()))
+
+    def revoke_root(self, owner, scope, root, reason="source withdrawn"):
+        """Permanently withdraw one origin in one scope, whether or not anything has arrived."""
+        for value, label in ((owner, "owner"), (scope, "scope"), (root, "root"), (reason, "reason")):
+            _text(value, label)
+        with self._transaction():
+            self._revoke(owner, scope, root, reason)
+
+    def _clauses(self, owner, scope, kind, root, upstream, clauses, quorum):
+        """Resolve the support sets of one record, or None when its origin is unknown."""
+        if sum((root is not None, bool(upstream), bool(clauses))) != 1:
+            return None
+        if type(quorum) is not int or quorum < 1:
+            raise WorldError("The quorum must be a positive integer")
+        if root is not None:
+            _text(root, "root")
+            if kind != "observation" or quorum != 1:
+                raise WorldError("Only an observation can be an origin")
+            return [[root]], True, None, 1
+        if upstream:
+            parts, contents = [], []
+            for key in upstream:
+                row = self._db.execute(
+                    "SELECT b.clauses, b.content, r.scope, r.owner, b.quorum FROM bindings b JOIN records r "
+                    "ON r.key=b.key WHERE b.key=?", (key,)).fetchone()
+                if row is None or row[2] != scope or row[3] != owner:
+                    return None
+                parts.append(json.loads(row[0]))
+                contents.append(row[1])
+                quorum = max(quorum, row[4])
+            joined = {tuple(sorted(set().union(*choice))) for choice in product(*parts)}
+            if len(joined) > _MAX_CLAUSES:
+                raise WorldError("Too many support sets")
+            return [list(c) for c in sorted(joined)], False, contents[0] if len(contents) == 1 else None, quorum
+        known = self._present(owner, scope)
+        found = {tuple(sorted(set(c))) for c in clauses}
+        if len(found) > _MAX_CLAUSES:
+            raise WorldError("Too many support sets")
+        for c in found:
+            if len(c) < quorum:
+                raise WorldError("A support set has fewer independent origins than the quorum")
+            if not set(c) <= set(known):
+                return None
+        return [list(c) for c in sorted(found)], False, None, quorum
+
+    def _bind(self, key, owner, scope, kind, value, root, upstream, clauses, quorum, content, generation):
+        """Attach the origins of one stored record. A binding never changes."""
+        resolved = self._clauses(owner, scope, kind, root, upstream, clauses, quorum)
+        if resolved is None:
+            self._db.execute("INSERT OR IGNORE INTO quarantine VALUES (?, ?, ?, ?)",
+                             (key, value, "unresolved_root", generation))
+            return "unresolved"
+        support, original, inherited, quorum = resolved
+        content = content if content is not None else inherited
+        if kind == "observation" and content is None:
+            content = value
+        row = (key, int(original), quorum, content, canonical(support))
+        old = self._db.execute("SELECT key, original, quorum, content, clauses FROM bindings WHERE key=?", (key,)).fetchone()
+        if old is not None:
+            if old == row:
+                return "already_seen"
+            self._db.execute("INSERT OR IGNORE INTO quarantine VALUES (?, ?, ?, ?)",
+                             (key, digest(row), "binding_conflict", generation))
+            return "conflict"
+        self._db.execute("INSERT INTO bindings VALUES (?, ?, ?, ?, ?, ?)", (*row, generation))
+        return "bound"
+
+    def admit_evidence(self, key: Key, kind, scope, payload, provenance, state="proposed", *,
+                       root=None, upstream=(), clauses=(), quorum=1, content=None) -> Admitted:
+        """Admit one record together with its origins: exactly one of root, upstream, clauses.
+
+        root: the canonical origin of an original observation, resolved by trusted local
+        provenance, never by the sender's record name. upstream: keys of bound records in the
+        same scope this one was made from. clauses: complete sets of origins of a lesson,
+        each with at least ``quorum`` of them. content: the normalized evidence, by which two
+        records of one origin are compared. An unknown origin is quarantined. A record that names
+        its sources waits there and is admitted when they arrive.
+        """
+        if type(provenance) is not dict or "provider" not in provenance:
+            raise WorldError("Provenance must name the provider")
+        upstream = [k.text if isinstance(k, Key) else k for k in upstream]
+        origins = dict(root=root, upstream=upstream, clauses=[sorted(set(c)) for c in clauses], quorum=quorum,
+                       content=None if content is None else digest(content))
+        with self._transaction():
+            self._enable_roots()
+            generation = self._bump()
+            admitted = self._admit_bound(key, kind, scope, payload, provenance, state, origins, generation)
+            if admitted.outcome == "unresolved" and (upstream or clauses):
+                self._db.execute("INSERT OR IGNORE INTO pending VALUES (?, ?, ?, ?, ?)", (
+                    key.text, digest(payload), key.owner, scope, canonical([kind, payload, provenance, state, origins])))
+            elif admitted.outcome in ("imported", "revoked"):
+                self._settle(key.owner, scope, generation)
+            return admitted
+
+    def _admit_bound(self, key, kind, scope, payload, provenance, state, origins, generation):
+        self._db.execute("SAVEPOINT evidence")
+        admitted = self._admit(key, kind, scope, payload, provenance, state, generation)
+        done = lambda outcome: self._db.execute("RELEASE evidence") and Admitted(outcome, key.text)
+        if admitted.outcome in ("conflict", "withdrawn"):
+            return done(admitted.outcome)
+        if admitted.outcome == "already_seen" and self._db.execute(
+                "SELECT 1 FROM bindings WHERE key=?", (key.text,)).fetchone() is None:
+            return done("unresolved")                       # an old record is bound through bind() only
+        bound = self._bind(key.text, key.owner, scope, kind, digest(payload), generation=generation, **origins)
+        if bound == "unresolved":
+            self._db.execute("ROLLBACK TO evidence")
+            self._db.execute("INSERT OR IGNORE INTO quarantine VALUES (?, ?, ?, ?)",
+                             (key.text, digest(payload), "unresolved_root", generation))
+            return done("unresolved")
+        if bound == "conflict":
+            return done("conflict")
+        roots = {r for c in json.loads(self._db.execute(
+            "SELECT clauses FROM bindings WHERE key=?", (key.text,)).fetchone()[0]) for r in c}
+        if kind == "observation" and roots & self._revoked(key.owner, scope):
+            return done("revoked")
+        return done(admitted.outcome)
+
+    def _settle(self, owner, scope, generation):
+        """Try waiting records again, so that the order of arrival does not matter."""
+        progress = True
+        while progress:
+            progress = False
+            for text, value, body in self._db.execute(
+                    "SELECT key, digest, body FROM pending WHERE owner=? AND scope=? ORDER BY key, digest", (owner, scope)).fetchall():
+                kind, payload, provenance, state, origins = json.loads(body)
+                outcome = self._admit_bound(Key(*json.loads(text)), kind, scope, payload, provenance, state, origins, generation).outcome
+                if outcome != "unresolved":
+                    self._db.execute("DELETE FROM pending WHERE key=? AND digest=?", (text, value))
+                    self._db.execute("DELETE FROM quarantine WHERE key=? AND digest=? AND reason='unresolved_root'", (text, value))
+                    progress = True
+
+    def bind(self, key: Key, *, root=None, upstream=(), clauses=(), quorum=1, content=None) -> str:
+        """Give a record from before v2 its origins, resolved from trusted local provenance."""
+        with self._transaction():
+            self._enable_roots()
+            row = self._db.execute("SELECT owner, scope, kind, digest FROM records WHERE key=?", (key.text,)).fetchone()
+            if row is None:
+                raise WorldError("Unknown record")
+            generation = self._bump()
+            outcome = self._bind(key.text, *row, root, [k.text if isinstance(k, Key) else k for k in upstream],
+                                 clauses, quorum, None if content is None else digest(content), generation)
+            if outcome == "bound":
+                self._settle(row[0], row[1], generation)
+            return outcome
+
+    def _revoked(self, owner, scope):
+        return {r for r, in self._db.execute(
+            "SELECT root FROM root_floors WHERE owner=? AND scope=?", (owner, scope))}
+
+    def _present(self, owner, scope):
+        """{root: set of contents} over the current observations, each made from one origin."""
+        floors = {(o, l): r for o, l, r in self._db.execute(
+            "SELECT origin, lineage, revision FROM floors WHERE owner=?", (owner,))}
+        newest = {}
+        for origin, lineage, revision, clauses, content in self._db.execute(
+                "SELECT r.origin, r.lineage, r.revision, b.clauses, b.content FROM records r JOIN bindings b "
+                "ON b.key=r.key WHERE r.owner=? AND r.scope=? AND r.kind='observation'", (owner, scope)):
+            if revision > floors.get((origin, lineage), -1) and revision >= newest.get(lineage, (-1,))[0]:
+                newest[lineage] = revision, json.loads(clauses), content
+        out = {}
+        for _, clauses, content in newest.values():
+            if len(clauses) == 1 and len(clauses[0]) == 1:
+                out.setdefault(clauses[0][0], set()).add(content)
+        return out
+
+    def evidence(self, owner, scope) -> dict:
+        """Active, disputed and revoked origins of one scope, and records without a known origin."""
+        if not self.rooted:
+            return {"active": {}, "disputed": [], "revoked": [], "unbound": [
+                r["key"] for r in self.project(owner, scope)["records"]]}
+        revoked, present = self._revoked(owner, scope), self._present(owner, scope)
+        bound = {k for k, in self._db.execute("SELECT key FROM bindings")}
+        return {"active": {r: next(iter(c)) for r, c in sorted(present.items()) if len(c) == 1 and r not in revoked},
+                "disputed": sorted(r for r, c in present.items() if len(c) > 1 and r not in revoked),
+                "revoked": sorted(revoked),
+                "unbound": [r["key"] for r in self.project(owner, scope)["records"] if r["key"] not in bound]}
+
+    # Projection ------------------------------------------------------------
+    def project(self, owner, scope=None) -> dict:
+        """Rebuild the active state: highest live revision per lineage, above floors."""
+        floors = {(o, l): r for o, l, r in self._db.execute(
+            "SELECT origin, lineage, revision FROM floors WHERE owner=?", (owner,))}
+        best = {}
+        for key, origin, lineage, revision, kind, sc, state, value, payload in self._db.execute(
+                "SELECT key, origin, lineage, revision, kind, scope, state, digest, payload "
+                "FROM records WHERE owner=? ORDER BY key", (owner,)):
+            if scope is not None and sc != scope:
+                continue
+            if revision <= floors.get((origin, lineage), -1):
+                continue
+            if lineage in best and best[lineage]["revision"] >= revision:
+                continue
+            best[lineage] = {"key": key, "origin": origin, "revision": revision,
+                             "kind": kind, "scope": sc, "state": state, "digest": value,
+                             "payload": json.loads(payload)}
+        conflicts = sorted(k for k, in self._db.execute(
+            "SELECT DISTINCT q.key FROM quarantine q JOIN records r ON r.key=q.key "
+            "WHERE r.owner=? AND q.reason='conflict'", (owner,)))
+        for item in best.values():
+            if item["key"] in conflicts:
+                item["state"] = "disputed"
+        if self.rooted:
+            self._apply_roots(owner, best)
+        return {"records": [best[k] for k in sorted(best)], "conflicts": conflicts}
+
+    def _apply_roots(self, owner, best):
+        """Drop bound records without a live support set. A superseded revision never returns."""
+        bindings = {k: (q, json.loads(c)) for k, q, c in self._db.execute("SELECT key, quorum, clauses FROM bindings")}
+        states = {}
+        for lineage, item in list(best.items()):
+            if item["key"] not in bindings:
+                continue
+            scope = item["scope"]
+            if scope not in states:
+                present, revoked = self._present(owner, scope), self._revoked(owner, scope)
+                states[scope] = ({r for r, c in present.items() if len(c) == 1} - revoked, set(present) - revoked)
+            active, unrevoked = states[scope]
+            quorum, clauses = bindings[item["key"]]
+            if any(len(c) >= quorum and set(c) <= active for c in clauses):
+                continue
+            if item["kind"] == "observation" and any(set(c) <= unrevoked for c in clauses):
+                item["state"] = "disputed"                  # shown, never counted as evidence
+            else:
+                del best[lineage]
+
+    def rows(self, owner, scope=None) -> list[dict]:
+        """The live records of ``project`` with their schema, lineage, generation and provenance."""
+        more = {r["key"]: r for r in self.history(owner)}
+        return [dict(r, **{k: more[r["key"]][k] for k in
+                         ("source_schema", "lineage", "generation", "provenance")})
+                for r in self.project(owner, scope)["records"]]
+
+    def history(self, owner) -> list[dict]:
+        """Every record ever admitted, withdrawn ones included, in the order of admission."""
+        names = ("key", "origin", "source_schema", "lineage", "revision", "kind", "scope", "state",
+                 "digest", "payload", "provenance", "generation")
+        rows = [dict(zip(names, r)) for r in self._db.execute(
+            f"SELECT {', '.join(names)} FROM records WHERE owner=? ORDER BY generation, rowid", (owner,))]
+        for r in rows:
+            r["payload"], r["provenance"] = json.loads(r["payload"]), json.loads(r["provenance"])
+        return rows
+
+    def state_digest(self, owner, scope=None) -> str:
+        return digest(self.project(owner, scope))
+
+    def counts(self):
+        return {"records": self._db.execute("SELECT COUNT(*) FROM records").fetchone()[0],
+                "quarantine": self._db.execute("SELECT COUNT(*) FROM quarantine").fetchone()[0],
+                "floors": self._db.execute("SELECT COUNT(*) FROM floors").fetchone()[0]}
+
+    # Shadow import from the M1 journal ---------------------------------------
+    def import_journal(self, events, *, owner, store, source_identity, import_id,
+                       batch=8, exclude_statuses=frozenset()) -> dict:
+        """Import M1 events in checkpointed batches. Resume after the last checkpoint.
+
+        events: the list returned by Journal.events(owner), in revision order.
+        source_identity: schema plus a digest of the full event list. A restart with a
+        different identity raises SourceDrift instead of mixing two sources.
+        """
+        if type(batch) is not int or batch <= 0:
+            raise ValueError("Positive batch size required")
+        row = self._db.execute("SELECT source, position, counts, done FROM checkpoints "
+                               "WHERE import_id=?", (import_id,)).fetchone()
+        if row and row[0] != canonical(source_identity):
+            raise SourceDrift("Import source changed since the last checkpoint")
+        position = row[1] if row else 0
+        counts = json.loads(row[2]) if row else {
+            "input": len(events), "imported": 0, "already_seen": 0, "quarantined": 0,
+            "excluded": 0, "conflicts": 0}
+        if row and row[3]:
+            return counts
+        while position < len(events):
+            chunk = events[position:position + batch]
+            with self._transaction():
+                generation = self._bump()
+                for event in chunk:
+                    record = event.record
+                    key = Key(owner, store, LEGACY_SCHEMA,
+                              f"{event.task_id}/{event.attempt_id}", event.revision)
+                    if record["status"] in exclude_statuses:
+                        counts["excluded"] += 1
+                        continue
+                    if not event.accepted:
+                        cur = self._db.execute(
+                            "INSERT OR IGNORE INTO quarantine VALUES (?, ?, ?, ?)",
+                            (key.text, digest(record), "stale_expected_revision", generation))
+                        counts["quarantined"] += 1
+                        continue
+                    kind = "objection" if record["against"] is not None else "observation"
+                    result = self._admit(key, kind, record["scope"] or "unscoped", record,
+                                         {"provider": "legacy-journal",
+                                          "source_schema": LEGACY_SCHEMA,
+                                          "verifier": record["verifier"]},
+                                         "supported", generation)
+                    if result.outcome == "conflict":
+                        counts["quarantined"] += 1
+                        counts["conflicts"] += 1
+                    else:
+                        counts[result.outcome if result.outcome != "withdrawn"
+                               else "excluded"] += 1
+                position += len(chunk)
+                done = int(position >= len(events))
+                self._db.execute(
+                    "INSERT INTO checkpoints VALUES (?, ?, ?, ?, ?) ON CONFLICT(import_id) "
+                    "DO UPDATE SET position=excluded.position, counts=excluded.counts, "
+                    "done=excluded.done",
+                    (import_id, canonical(source_identity), position, canonical(counts), done))
+        return counts
+
+    def rollback_delta(self, owner) -> dict:
+        """Classify records for a return to the legacy client. Nothing is deleted.
+
+        Legacy-derived rows already exist in the old journal. V3-native rows have no
+        old representation and stay preserved and flagged in this sidecar.
+        """
+        rows = self._db.execute(
+            "SELECT source_schema, COUNT(*) FROM records WHERE owner=? GROUP BY source_schema",
+            (owner,)).fetchall()
+        compatible = sum(n for s, n in rows if s == LEGACY_SCHEMA)
+        preserved = sum(n for s, n in rows if s != LEGACY_SCHEMA)
+        return {"compatible": compatible, "incompatible_preserved": preserved,
+                "lossless_downgrade": preserved == 0}
+
+
+def source_identity(events, schema=LEGACY_SCHEMA):
+    """A stable identity for an M1 event list, independent of row order in SQLite."""
+    return {"schema": schema, "count": len(events),
+            "digest": digest([[e.revision, e.task_id, e.attempt_id, e.accepted, e.record]
+                              for e in events])}

@@ -1,0 +1,57 @@
+{
+ "after": {
+  "cost": 4,
+  "live_checks": 1,
+  "state": "correct",
+  "status": "answered"
+ },
+ "after reopening": {
+  "cost": 4,
+  "live_checks": 1,
+  "state": "correct",
+  "status": "answered"
+ },
+ "after withdrawal": {
+  "cost": 3,
+  "live_checks": 0,
+  "state": "wrong",
+  "status": "answered"
+ },
+ "before": {
+  "cost": 3,
+  "live_checks": 0,
+  "state": "wrong",
+  "status": "answered"
+ },
+ "check": {
+  "ok": true,
+  "relation_state": "proposed",
+  "verdict": false
+ },
+ "check replayed after withdrawal": "unknown_episode",
+ "rebuild": "verified",
+ "trace": {
+  "asked_position": 1,
+  "baseline": {
+   "cost": 3,
+   "minimum_proof_edges": 3,
+   "status": "answered"
+  },
+  "claim": "person 4 - T03 - person 1",
+  "claim_in_minimum_proof": true,
+  "graph_alert": true,
+  "length": 4,
+  "reader": {
+   "margin": 0.062,
+   "margin_rank": "1 of 14",
+   "score": 0.062,
+   "score_residual": 0.0,
+   "slot": 0,
+   "source_log_probability": 0.0,
+   "target_log_probability": -6.454
+  },
+  "reply": "NO",
+  "text_alert": false,
+  "tier": 2
+ }
+}

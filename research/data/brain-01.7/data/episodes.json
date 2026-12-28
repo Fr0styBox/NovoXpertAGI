@@ -1,0 +1,254 @@
+[
+ {
+  "domains": [
+   [
+    "T03",
+    "T08",
+    "T10"
+   ],
+   [
+    "T10",
+    "T05",
+    "T04"
+   ]
+  ],
+  "episode": "e0",
+  "menu": [
+   "0f9463ee21f5",
+   "24436281312a",
+   "7fdc041c6351",
+   "c0af6501fa80"
+  ],
+  "pair": [
+   0,
+   3
+  ],
+  "prior": "44ab72ed714d",
+  "twin": 0,
+  "unscreened": [
+   "0bceea69f355",
+   "5041380132d7",
+   "81aeee1be391"
+  ]
+ },
+ {
+  "domains": [
+   [
+    "T03",
+    "T08",
+    "T10"
+   ],
+   [
+    "T10",
+    "T05",
+    "T04"
+   ]
+  ],
+  "episode": "e1",
+  "menu": [
+   "1f092c4d6710",
+   "857fff9230e8",
+   "cebef17fae77",
+   "eb154fb20335"
+  ],
+  "pair": [
+   0,
+   3
+  ],
+  "prior": "f339abca500e",
+  "twin": 0,
+  "unscreened": [
+   "7a06be87cbea",
+   "b591ce13d88a",
+   "cf4e55f14f63"
+  ]
+ },
+ {
+  "domains": [
+   [
+    "T10",
+    "T04",
+    "T09"
+   ],
+   [
+    "T01",
+    "T08"
+   ]
+  ],
+  "episode": "e2",
+  "menu": [
+   "28316f4f751e",
+   "47642a0ae021",
+   "a0f59059a5b1",
+   "ebaaf5114b93"
+  ],
+  "pair": [
+   9,
+   8
+  ],
+  "prior": "ded10ada6b7b",
+  "twin": 1,
+  "unscreened": [
+   "963144f1faa4",
+   "e45dd5ae14c8",
+   "f99c8e88fd23"
+  ]
+ },
+ {
+  "domains": [
+   [
+    "T10",
+    "T04",
+    "T09"
+   ],
+   [
+    "T01",
+    "T08"
+   ]
+  ],
+  "episode": "e3",
+  "menu": [
+   "547233ecb221",
+   "809195c1336e",
+   "c208e88c0b20",
+   "d2d5c048e20a"
+  ],
+  "pair": [
+   9,
+   8
+  ],
+  "prior": "a241561ce693",
+  "twin": 1,
+  "unscreened": [
+   "847ca5865703",
+   "b410e4238d68",
+   "da64ce4b855c"
+  ]
+ },
+ {
+  "domains": [
+   [
+    "T01",
+    "T08"
+   ],
+   [
+    "T04",
+    "T03",
+    "T05"
+   ]
+  ],
+  "episode": "e4",
+  "menu": [
+   "7ed164e77552",
+   "a029dcbc7564",
+   "f20bd9612cc1",
+   "fa04e1095c8e"
+  ],
+  "pair": [
+   8,
+   6
+  ],
+  "prior": "8f01dc6a2919",
+  "twin": 2,
+  "unscreened": [
+   "8fa5f6b5312a",
+   "b2fc28ac5908",
+   "f7319c00fa12"
+  ]
+ },
+ {
+  "domains": [
+   [
+    "T01",
+    "T08"
+   ],
+   [
+    "T04",
+    "T03",
+    "T05"
+   ]
+  ],
+  "episode": "e5",
+  "menu": [
+   "65a30a8e225a",
+   "a812eb430da0",
+   "b4ba3ef292e1",
+   "b6be88caacc0"
+  ],
+  "pair": [
+   8,
+   6
+  ],
+  "prior": "f86854b89082",
+  "twin": 2,
+  "unscreened": [
+   "824d0d122ddf",
+   "9bcdcacd56b4",
+   "c527578ec22a"
+  ]
+ },
+ {
+  "domains": [
+   [
+    "T10",
+    "T04",
+    "T09"
+   ],
+   [
+    "T04",
+    "T09",
+    "T01"
+   ]
+  ],
+  "episode": "e6",
+  "menu": [
+   "0b364adebc27",
+   "4c212f3bca4b",
+   "91d6cb55c4b3",
+   "95b1ce6068cc"
+  ],
+  "pair": [
+   9,
+   4
+  ],
+  "prior": "573bea2a6292",
+  "twin": 3,
+  "unscreened": [
+   "05485ee3824c",
+   "85c598a5e20a",
+   "96d44b2bfd96"
+  ]
+ },
+ {
+  "domains": [
+   [
+    "T10",
+    "T04",
+    "T09"
+   ],
+   [
+    "T04",
+    "T09",
+    "T01"
+   ]
+  ],
+  "episode": "e7",
+  "menu": [
+   "2b03301d8826",
+   "662303f0e241",
+   "af0c5e411a6c",
+   "e51a7799ab16"
+  ],
+  "pair": [
+   9,
+   4
+  ],
+  "prior": "f0f1ecf7cc12",
+  "twin": 3,
+  "unscreened": [
+   "2e3e67d1d3ac",
+   "4cd72a214ffa",
+   "7186e391fe46"
+  ]
+ }
+]

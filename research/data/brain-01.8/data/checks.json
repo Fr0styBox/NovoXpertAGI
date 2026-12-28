@@ -1,0 +1,23 @@
+{
+ "changed_answers_lost_when_the_learned_value_is_removed": 199,
+ "changed_answers_with_proof": 199,
+ "controls_noticed": {
+  "altered value": true,
+  "missing row": true,
+  "renamed key": true,
+  "repeated origin": true,
+  "repeated row": true,
+  "swapped values": true
+ },
+ "ok": true,
+ "same_choices_after_renumbering_and_without_cache": [
+  34,
+  34
+ ],
+ "second_solver_under_other_names": {
+  "cells": 6144,
+  "different": 0,
+  "readouts": 10
+ },
+ "seconds": 22.9
+}

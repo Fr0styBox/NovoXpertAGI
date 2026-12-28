@@ -1,0 +1,41 @@
+{
+ "digest": "78fe3fb25e526d978215b8f17fc6fa46ed39c8b5e06aa875559c685bd75cd6fa",
+ "history": {
+  "claims": 2806,
+  "false": 110,
+  "per_bucket": [
+   [
+    2678,
+    12
+   ],
+   [
+    14,
+    14
+   ],
+   [
+    39,
+    9
+   ],
+   [
+    75,
+    75
+   ]
+  ]
+ },
+ "rates": [
+  0.004611346408221408,
+  0.599804131054131,
+  0.19174079888365603,
+  0.8870035193564606
+ ],
+ "seconds": {
+  "trace 4": 0.88,
+  "trace 8": 6.7
+ },
+ "trace": {
+  "equal_to_reader": 400,
+  "equal_to_solver": 400,
+  "mismatches": [],
+  "stories": 400
+ }
+}

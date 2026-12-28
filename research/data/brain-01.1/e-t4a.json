@@ -1,0 +1,132 @@
+{
+ "1 invented donor weights": {
+  "effect": {
+   "D": {
+    "answer": [
+     "wrong",
+     "wrong"
+    ],
+    "cells": [
+     [
+      0.461473286151886,
+      0.5113947987556458,
+      "shifted",
+      1.25,
+      0.2
+     ]
+    ],
+    "changed": 1,
+    "false_added": 0,
+    "false_removed": 0,
+    "first": "pointer_scores",
+    "harmful": false,
+    "shift": 2.689,
+    "true_added": 0,
+    "true_lost": 0
+   },
+   "E": {
+    "answer": [
+     "wrong",
+     "wrong"
+    ],
+    "cells": [
+     [
+      0.461473286151886,
+      0.48261088132858276,
+      "shifted",
+      1.25,
+      0.08482836399575129
+     ]
+    ],
+    "changed": 1,
+    "false_added": 0,
+    "false_removed": 0,
+    "first": "pointer_scores",
+    "harmful": false,
+    "shift": 1.14,
+    "true_added": 0,
+    "true_lost": 0
+   }
+  },
+  "evidence": [
+   "ok",
+   "ok"
+  ],
+  "repeats": {
+   "D": {
+    "exposed": true,
+    "max_drift": 0.0,
+    "repeats": 1000,
+    "seconds": 41.0
+   },
+   "E": {
+    "exposed": true,
+    "max_drift": 0.0,
+    "repeats": 1000,
+    "seconds": 41.7
+   }
+  },
+  "snapshot": "eligible",
+  "synthetic_ticket": true,
+  "ticket": "imported"
+ },
+ "1 real donor weights": {
+  "effect": {
+   "D": {
+    "answer": [
+     "wrong",
+     "wrong"
+    ],
+    "cells": [
+     [
+      0.461473286151886,
+      0.45301246643066406,
+      "shifted",
+      -0.03409346685249618,
+      -0.03409346685249618
+     ]
+    ],
+    "changed": 1,
+    "false_added": 0,
+    "false_removed": 0,
+    "first": "pointer_scores",
+    "harmful": false,
+    "shift": 0.457,
+    "true_added": 0,
+    "true_lost": 0
+   },
+   "E": {
+    "answer": [
+     "wrong",
+     "wrong"
+    ],
+    "cells": [
+     [
+      0.461473286151886,
+      0.46045711636543274,
+      "shifted",
+      -0.03409346685249618,
+      -0.004089631597569542
+     ]
+    ],
+    "changed": 1,
+    "false_added": 0,
+    "false_removed": 0,
+    "first": "pointer_scores",
+    "harmful": false,
+    "shift": 0.055,
+    "true_added": 0,
+    "true_lost": 0
+   }
+  },
+  "evidence": [
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "repeats": {},
+  "snapshot": "eligible",
+  "synthetic_ticket": true,
+  "ticket": "imported"
+ }
+}

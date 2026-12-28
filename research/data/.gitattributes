@@ -1,0 +1,2 @@
+# Keep every byte, so that SHA256SUMS can be checked on any system.
+* -text

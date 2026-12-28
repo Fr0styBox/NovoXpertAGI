@@ -1,0 +1,89 @@
+{
+ "fresh command after withdrawal": {
+  "cells_changed": 0,
+  "equals_reference": true,
+  "reasons": [
+   "insufficient",
+   "stale_ticket"
+  ]
+ },
+ "real world untouched": true,
+ "real world, real ticket": {
+  "before": {
+   "moved": 0,
+   "permitted": false,
+   "roots": 3,
+   "status": "eligible"
+  },
+  "one_withdrawn": {
+   "moved": 0,
+   "permitted": false,
+   "reasons": [
+    "snapshot_changed",
+    "stale_ticket"
+   ]
+  },
+  "rebuild": {
+   "mismatches": [],
+   "ok": true,
+   "status": "verified"
+  },
+  "reopened_equal": true,
+  "replay_of_withdrawn_episode": "tombstoned_root",
+  "replay_of_withdrawn_evidence": "tombstoned_root",
+  "supported_relations_after_one": {
+   "st02101": 0,
+   "st02102": 12,
+   "st02103": 12
+  },
+  "two_left": {
+   "q": 0.5,
+   "stale_ticket_accepted": false,
+   "status": "eligible"
+  },
+  "two_withdrawn": {
+   "moved": 0,
+   "permitted": false,
+   "status": "insufficient"
+  }
+ },
+ "scratch, active synthetic ticket": {
+  "before": {
+   "moved": 1,
+   "permitted": true,
+   "roots": 3,
+   "status": "eligible"
+  },
+  "one_withdrawn": {
+   "moved": 0,
+   "permitted": false,
+   "reasons": [
+    "snapshot_changed",
+    "stale_ticket"
+   ]
+  },
+  "rebuild": {
+   "mismatches": [],
+   "ok": true,
+   "status": "verified"
+  },
+  "reopened_equal": true,
+  "replay_of_withdrawn_episode": "tombstoned_root",
+  "replay_of_withdrawn_evidence": "tombstoned_root",
+  "supported_relations_after_one": {
+   "st02101": 0,
+   "st02102": 12,
+   "st02103": 12
+  },
+  "two_left": {
+   "q": 0.5,
+   "stale_ticket_accepted": false,
+   "status": "eligible"
+  },
+  "two_withdrawn": {
+   "moved": 0,
+   "permitted": false,
+   "status": "insufficient"
+  }
+ }
+}
