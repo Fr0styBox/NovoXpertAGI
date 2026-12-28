@@ -1,0 +1,8 @@
+replay near True
+replay far True
+replay novel True
+train label mismatches in first 800: 0
+near {'counts before/after, linear': 93.8, 'else_before': 81.2, 'LABEL else_before': 50.0, 'else_after': 81.2, 'LABEL else_after': 50.0, 'pass_after': 93.8, 'LABEL pass_after': 50.0, 'markers_before': 93.8, 'LABEL markers_before': 50.0, 'markers_after': 93.8, 'LABEL markers_after': 50.0, 'marker_order': 93.8, 'LABEL marker_order': 50.0}
+far {'counts before/after, linear': 89.1, 'else_before': 85.9, 'LABEL else_before': 50.0, 'else_after': 76.6, 'LABEL else_after': 50.0, 'pass_after': 89.1, 'LABEL pass_after': 50.0, 'markers_before': 89.1, 'LABEL markers_before': 50.0, 'markers_after': 89.1, 'LABEL markers_after': 50.0, 'marker_order': 89.1, 'LABEL marker_order': 50.0}
+novel {'counts before/after, linear': 90.6, 'else_before': 57.8, 'LABEL else_before': 50.0, 'else_after': 81.2, 'LABEL else_after': 50.0, 'pass_after': 65.6, 'LABEL pass_after': 50.0, 'markers_before': 68.8, 'LABEL markers_before': 50.0, 'markers_after': 87.5, 'LABEL markers_after': 50.0, 'marker_order': 56.2, 'LABEL marker_order': 50.0}
+peak MB 53 seconds 9.9

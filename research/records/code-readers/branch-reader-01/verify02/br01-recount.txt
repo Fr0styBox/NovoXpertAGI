@@ -1,0 +1,122 @@
+# BR01 recount, command: python -B verify.py E-22301 E-22302 N-22301 N-22302 D-22301 D-22302
+near rows 240 240 types Counter({'octet': 192, 'other': 24, 'after': 24}) label mismatches 0
+ E-22301 oct 192/192=100.0 complete 24/24 none 47/48=97.9 wrongacc 1 after 23/24=95.8 other 24/24=100.0
+    then 96/96=100.0 abst 0 flip 0 auxy {0: 96} auxx ok 96 by d {1: '28/28=100.0', 2: '36/36=100.0', 3: '32/32=100.0'}
+    else 96/96=100.0 abst 0 flip 0 auxy {1: 96} auxx ok 96 by d {1: '28/28=100.0', 2: '36/36=100.0', 3: '32/32=100.0'}
+    main=xor(auxx,auxy): 192 / 192
+    else by d-p {0: '36/36=100.0', 1: '44/44=100.0', 2: '16/16=100.0'} factor {"('in', 0)": '48/48=100.0', "('in', 1)": '48/48=100.0', "('not in', 0)": '48/48=100.0', "('not in', 1)": '48/48=100.0'}
+ E-22302 oct 192/192=100.0 complete 24/24 none 48/48=100.0 wrongacc 0 after 24/24=100.0 other 24/24=100.0
+    then 96/96=100.0 abst 0 flip 0 auxy {0: 96} auxx ok 96 by d {1: '28/28=100.0', 2: '36/36=100.0', 3: '32/32=100.0'}
+    else 96/96=100.0 abst 0 flip 0 auxy {1: 96} auxx ok 96 by d {1: '28/28=100.0', 2: '36/36=100.0', 3: '32/32=100.0'}
+    main=xor(auxx,auxy): 192 / 192
+    else by d-p {0: '36/36=100.0', 1: '44/44=100.0', 2: '16/16=100.0'} factor {"('in', 0)": '48/48=100.0', "('in', 1)": '48/48=100.0', "('not in', 0)": '48/48=100.0', "('not in', 1)": '48/48=100.0'}
+ N-22301 oct 164/192=85.4 complete 17/24 none 30/48=62.5 wrongacc 18 after 7/24=29.2 other 23/24=95.8
+    then 96/96=100.0 abst 0 flip 0 auxy {0: 96} auxx ok 96 by d {1: '28/28=100.0', 2: '36/36=100.0', 3: '32/32=100.0'}
+    else 68/96=70.8 abst 0 flip 28 auxy {0: 27, 1: 69} auxx ok 96 by d {1: '28/28=100.0', 2: '8/36=22.2', 3: '32/32=100.0'}
+    main=xor(auxx,auxy): 191 / 192
+    else by d-p {0: '36/36=100.0', 1: '16/44=36.4', 2: '16/16=100.0'} factor {"('in', 0)": '41/48=85.4', "('in', 1)": '41/48=85.4', "('not in', 0)": '41/48=85.4', "('not in', 1)": '41/48=85.4'}
+ N-22302 oct 164/192=85.4 complete 17/24 none 27/48=56.2 wrongacc 21 after 3/24=12.5 other 24/24=100.0
+    then 96/96=100.0 abst 0 flip 0 auxy {0: 96} auxx ok 96 by d {1: '28/28=100.0', 2: '36/36=100.0', 3: '32/32=100.0'}
+    else 68/96=70.8 abst 0 flip 28 auxy {0: 28, 1: 68} auxx ok 96 by d {1: '28/28=100.0', 2: '8/36=22.2', 3: '32/32=100.0'}
+    main=xor(auxx,auxy): 192 / 192
+    else by d-p {0: '36/36=100.0', 1: '16/44=36.4', 2: '16/16=100.0'} factor {"('in', 0)": '41/48=85.4', "('in', 1)": '41/48=85.4', "('not in', 0)": '41/48=85.4', "('not in', 1)": '41/48=85.4'}
+ D-22301 oct 192/192=100.0 complete 24/24 none 48/48=100.0 wrongacc 0 after 24/24=100.0 other 24/24=100.0
+    then 96/96=100.0 abst 0 flip 0 auxy {0: 96} auxx ok 96 by d {1: '28/28=100.0', 2: '36/36=100.0', 3: '32/32=100.0'}
+    else 96/96=100.0 abst 0 flip 0 auxy {1: 96} auxx ok 96 by d {1: '28/28=100.0', 2: '36/36=100.0', 3: '32/32=100.0'}
+    main=xor(auxx,auxy): 192 / 192
+    else by d-p {0: '36/36=100.0', 1: '44/44=100.0', 2: '16/16=100.0'} factor {"('in', 0)": '48/48=100.0', "('in', 1)": '48/48=100.0', "('not in', 0)": '48/48=100.0', "('not in', 1)": '48/48=100.0'}
+ D-22302 oct 192/192=100.0 complete 24/24 none 48/48=100.0 wrongacc 0 after 24/24=100.0 other 24/24=100.0
+    then 96/96=100.0 abst 0 flip 0 auxy {0: 96} auxx ok 96 by d {1: '28/28=100.0', 2: '36/36=100.0', 3: '32/32=100.0'}
+    else 96/96=100.0 abst 0 flip 0 auxy {1: 96} auxx ok 96 by d {1: '28/28=100.0', 2: '36/36=100.0', 3: '32/32=100.0'}
+    main=xor(auxx,auxy): 192 / 192
+    else by d-p {0: '36/36=100.0', 1: '44/44=100.0', 2: '16/16=100.0'} factor {"('in', 0)": '48/48=100.0', "('in', 1)": '48/48=100.0', "('not in', 0)": '48/48=100.0', "('not in', 1)": '48/48=100.0'}
+far rows 480 480 types Counter({'octet': 384, 'after': 48, 'other': 48}) label mismatches 0
+ E-22301 oct 337/384=87.8 complete 25/48 none 86/96=89.6 wrongacc 10 after 38/48=79.2 other 48/48=100.0
+    then 182/192=94.8 abst 0 flip 10 auxy {0: 191, 1: 1} auxx ok 192 by d {5: '65/72=90.3', 6: '61/64=95.3', 7: '56/56=100.0'}
+    else 155/192=80.7 abst 0 flip 37 auxy {1: 152, 0: 40} auxx ok 192 by d {5: '72/72=100.0', 6: '51/64=79.7', 7: '32/56=57.1'}
+    main=xor(auxx,auxy): 372 / 384
+    else by d-p {3: '44/72=61.1', 4: '67/76=88.2', 5: '36/36=100.0', 6: '8/8=100.0'} factor {"('in', 0)": '91/96=94.8', "('in', 1)": '77/96=80.2', "('not in', 0)": '87/96=90.6', "('not in', 1)": '82/96=85.4'}
+ E-22302 oct 311/384=81.0 complete 12/48 none 78/96=81.2 wrongacc 18 after 31/48=64.6 other 47/48=97.9
+    then 134/192=69.8 abst 1 flip 57 auxy {1: 64, 0: 127, 2: 1} auxx ok 192 by d {5: '62/72=86.1', 6: '36/64=56.2', 7: '36/56=64.3'}
+    else 177/192=92.2 abst 0 flip 15 auxy {1: 183, 0: 9} auxx ok 192 by d {5: '72/72=100.0', 6: '64/64=100.0', 7: '41/56=73.2'}
+    main=xor(auxx,auxy): 310 / 383
+    else by d-p {3: '61/72=84.7', 4: '73/76=96.1', 5: '35/36=97.2', 6: '8/8=100.0'} factor {"('in', 0)": '71/96=74.0', "('in', 1)": '91/96=94.8', "('not in', 0)": '93/96=96.9', "('not in', 1)": '56/96=58.3'}
+ N-22301 oct 89/384=23.2 complete 0/48 none 56/96=58.3 wrongacc 40 after 8/48=16.7 other 48/48=100.0
+    then 76/192=39.6 abst 114 flip 2 auxy {2: 87, 1: 34, 0: 71} auxx ok 192 by d {5: '0/72=0.0', 6: '26/64=40.6', 7: '50/56=89.3'}
+    else 13/192=6.8 abst 44 flip 135 auxy {0: 142, 1: 36, 2: 14} auxx ok 192 by d {5: '7/72=9.7', 6: '5/64=7.8', 7: '1/56=1.8'}
+    main=xor(auxx,auxy): 208 / 218
+    else by d-p {3: '5/72=6.9', 4: '5/76=6.6', 5: '3/36=8.3', 6: '0/8=0.0'} factor {"('in', 0)": '21/96=21.9', "('in', 1)": '27/96=28.1', "('not in', 0)": '14/96=14.6', "('not in', 1)": '27/96=28.1'}
+ N-22302 oct 117/384=30.5 complete 0/48 none 64/96=66.7 wrongacc 32 after 16/48=33.3 other 48/48=100.0
+    then 9/192=4.7 abst 104 flip 79 auxy {1: 80, 2: 96, 0: 16} auxx ok 192 by d {5: '0/72=0.0', 6: '0/64=0.0', 7: '9/56=16.1'}
+    else 108/192=56.2 abst 57 flip 27 auxy {2: 72, 1: 86, 0: 34} auxx ok 192 by d {5: '59/72=81.9', 6: '13/64=20.3', 7: '36/56=64.3'}
+    main=xor(auxx,auxy): 176 / 180
+    else by d-p {3: '35/72=48.6', 4: '53/76=69.7', 5: '14/36=38.9', 6: '6/8=75.0'} factor {"('in', 0)": '28/96=29.2', "('in', 1)": '36/96=37.5', "('not in', 0)": '30/96=31.2', "('not in', 1)": '23/96=24.0'}
+ D-22301 oct 224/384=58.3 complete 0/48 none 36/96=37.5 wrongacc 60 after 0/48=0.0 other 36/48=75.0
+    then 192/192=100.0 abst 0 flip 0 auxy {0: 192} auxx ok 192 by d {5: '72/72=100.0', 6: '64/64=100.0', 7: '56/56=100.0'}
+    else 32/192=16.7 abst 0 flip 160 auxy {0: 152, 1: 40} auxx ok 192 by d {5: '32/72=44.4', 6: '0/64=0.0', 7: '0/56=0.0'}
+    main=xor(auxx,auxy): 374 / 384
+    else by d-p {3: '13/72=18.1', 4: '19/76=25.0', 5: '0/36=0.0', 6: '0/8=0.0'} factor {"('in', 0)": '65/96=67.7', "('in', 1)": '50/96=52.1', "('not in', 0)": '59/96=61.5', "('not in', 1)": '50/96=52.1'}
+ D-22302 oct 260/384=67.7 complete 7/48 none 63/96=65.6 wrongacc 33 after 19/48=39.6 other 44/48=91.7
+    then 188/192=97.9 abst 0 flip 4 auxy {0: 192} auxx ok 192 by d {5: '72/72=100.0', 6: '64/64=100.0', 7: '52/56=92.9'}
+    else 72/192=37.5 abst 0 flip 120 auxy {1: 69, 0: 123} auxx ok 192 by d {5: '51/72=70.8', 6: '12/64=18.8', 7: '9/56=16.1'}
+    main=xor(auxx,auxy): 361 / 384
+    else by d-p {3: '31/72=43.1', 4: '34/76=44.7', 5: '5/36=13.9', 6: '2/8=25.0'} factor {"('in', 0)": '80/96=83.3', "('in', 1)": '56/96=58.3', "('not in', 0)": '61/96=63.5', "('not in', 1)": '63/96=65.6'}
+decoy rows 120 120 types Counter({'octet': 96, 'other': 12, 'after': 12}) label mismatches 0
+ E-22301 oct 9/96=9.4 complete 0/12 none 24/24=100.0 wrongacc 0 after 12/12=100.0 other 12/12=100.0
+    then 0/48=0.0 abst 48 flip 0 auxy {2: 40, 1: 5, 0: 3} auxx ok 47 by d {1: '0/20=0.0', 2: '0/12=0.0', 3: '0/16=0.0'}
+    else 9/48=18.8 abst 35 flip 4 auxy {1: 32, 0: 16} auxx ok 48 by d {1: '6/20=30.0', 2: '3/12=25.0', 3: '0/16=0.0'}
+    main=xor(auxx,auxy): 13 / 13
+    else by d-p {0: '9/32=28.1', 1: '0/16=0.0'} factor {"('in', 0)": '2/24=8.3', "('in', 1)": '0/24=0.0', "('not in', 0)": '0/24=0.0', "('not in', 1)": '7/24=29.2'}
+ E-22302 oct 12/96=12.5 complete 0/12 none 23/24=95.8 wrongacc 1 after 12/12=100.0 other 11/12=91.7
+    then 0/48=0.0 abst 41 flip 7 auxy {1: 9, 2: 38, 0: 1} auxx ok 47 by d {1: '0/20=0.0', 2: '0/12=0.0', 3: '0/16=0.0'}
+    else 12/48=25.0 abst 35 flip 1 auxy {1: 37, 2: 11} auxx ok 48 by d {1: '5/20=25.0', 2: '3/12=25.0', 3: '4/16=25.0'}
+    main=xor(auxx,auxy): 13 / 14
+    else by d-p {0: '8/32=25.0', 1: '4/16=25.0'} factor {"('in', 0)": '0/24=0.0', "('in', 1)": '0/24=0.0', "('not in', 0)": '0/24=0.0', "('not in', 1)": '12/24=50.0'}
+ N-22301 oct 11/96=11.5 complete 0/12 none 23/24=95.8 wrongacc 1 after 12/12=100.0 other 11/12=91.7
+    then 0/48=0.0 abst 48 flip 0 auxy {1: 30, 2: 15, 0: 3} auxx ok 48 by d {1: '0/20=0.0', 2: '0/12=0.0', 3: '0/16=0.0'}
+    else 11/48=22.9 abst 37 flip 0 auxy {1: 32, 0: 16} auxx ok 48 by d {1: '5/20=25.0', 2: '6/12=50.0', 3: '0/16=0.0'}
+    main=xor(auxx,auxy): 11 / 11
+    else by d-p {0: '11/32=34.4', 1: '0/16=0.0'} factor {"('in', 0)": '3/24=12.5', "('in', 1)": '0/24=0.0', "('not in', 0)": '0/24=0.0', "('not in', 1)": '8/24=33.3'}
+ N-22302 oct 1/96=1.0 complete 0/12 none 23/24=95.8 wrongacc 1 after 12/12=100.0 other 11/12=91.7
+    then 0/48=0.0 abst 48 flip 0 auxy {1: 33, 2: 15} auxx ok 48 by d {1: '0/20=0.0', 2: '0/12=0.0', 3: '0/16=0.0'}
+    else 1/48=2.1 abst 47 flip 0 auxy {1: 38, 2: 8, 0: 2} auxx ok 48 by d {1: '0/20=0.0', 2: '1/12=8.3', 3: '0/16=0.0'}
+    main=xor(auxx,auxy): 1 / 1
+    else by d-p {0: '1/32=3.1', 1: '0/16=0.0'} factor {"('in', 0)": '1/24=4.2', "('in', 1)": '0/24=0.0', "('not in', 0)": '0/24=0.0', "('not in', 1)": '0/24=0.0'}
+ D-22301 oct 7/96=7.3 complete 0/12 none 16/24=66.7 wrongacc 8 after 12/12=100.0 other 4/12=33.3
+    then 6/48=12.5 abst 0 flip 42 auxy {0: 24, 1: 24} auxx ok 48 by d {1: '0/20=0.0', 2: '0/12=0.0', 3: '6/16=37.5'}
+    else 1/48=2.1 abst 47 flip 0 auxy {2: 48} auxx ok 48 by d {1: '0/20=0.0', 2: '1/12=8.3', 3: '0/16=0.0'}
+    main=xor(auxx,auxy): 30 / 48
+    else by d-p {0: '1/32=3.1', 1: '0/16=0.0'} factor {"('in', 0)": '2/24=8.3', "('in', 1)": '0/24=0.0', "('not in', 0)": '0/24=0.0', "('not in', 1)": '5/24=20.8'}
+ D-22302 oct 8/96=8.3 complete 0/12 none 20/24=83.3 wrongacc 4 after 12/12=100.0 other 8/12=66.7
+    then 8/48=16.7 abst 28 flip 12 auxy {0: 29, 1: 19} auxx ok 48 by d {1: '0/20=0.0', 2: '2/12=16.7', 3: '6/16=37.5'}
+    else 0/48=0.0 abst 48 flip 0 auxy {2: 48} auxx ok 48 by d {1: '0/20=0.0', 2: '0/12=0.0', 3: '0/16=0.0'}
+    main=xor(auxx,auxy): 16 / 20
+    else by d-p {0: '0/32=0.0', 1: '0/16=0.0'} factor {"('in', 0)": '0/24=0.0', "('in', 1)": '6/24=25.0', "('not in', 0)": '0/24=0.0', "('not in', 1)": '2/24=8.3'}
+exit 0
+
+# sha256
+653ae578d2b590ed40b4e89fa7bea9c5e9685719a775942708e5c34c9a6fb74b *work/verify01/verify.py
+5da907a06ecada3829c068f5f8f2d56d3fc0f3e9b4ccb269f47d25d724faca55 *work/branch01/eval/near-inputs.jsonl
+5bbdcf34e8389bdb46a24a42fec07058e8ff2a67f8876dea5e165e68147de5c5 *work/branch01/eval/near-gold.jsonl
+fdebc492267cd7c413b9b3f20a43f08ba10d2be9bb286582c38acc7f5cc9b0c3 *work/branch01/eval/far-inputs.jsonl
+7232d56742ec77d5e9c07ff79e0c3c43ad90c0ebfb3c4dca4babe1967c6dd685 *work/branch01/eval/far-gold.jsonl
+000e552da2fa9cd0ac2bd3dba0828d43682ae02c7bff2a7b45bab48fdbac0566 *work/branch01/eval/decoy-inputs.jsonl
+ef26ceb9ecc82703d264c2153076cde5fe76b7cf796e0820050933980a9accbc *work/branch01/eval/decoy-gold.jsonl
+80ccb2f0d6c4649a3f8dc9c223729a9197e5af6a7250445bd88f7274d5782957 *work/branch01/runs/D-22301/pred-decoy.jsonl
+66096cb59c51165d642f04a95c04f8473ff268df6cb9e5570d827b426562b2f2 *work/branch01/runs/D-22301/pred-far.jsonl
+adc51c4adda6bfd76426a8fce4163bb2ec3a2d4553eb844468f3cbc4e348840f *work/branch01/runs/D-22301/pred-near.jsonl
+33d616f5b425cb5c3c7aed7c4de936dff869d5a741148754432de0cd0ff7d588 *work/branch01/runs/D-22302/pred-decoy.jsonl
+c336276c121a667ed6cdd46fcc3ceadaf3df17c963322fead63b811288152098 *work/branch01/runs/D-22302/pred-far.jsonl
+f9323e92bf14cac3a2bf02459dc5da622e91bfdc3f834bddd4b4c818fef70d0f *work/branch01/runs/D-22302/pred-near.jsonl
+09c6de35838b985201aa6e6c56f09c663a7ed52266fbf8c30ebba28c584edbbd *work/branch01/runs/E-22301/pred-decoy.jsonl
+2f37b7738636a5b132febb2444f30be57478ea7e07a81e62a6f9ee05b46e9fd5 *work/branch01/runs/E-22301/pred-far.jsonl
+c779a44553c1923c737afe8c98be4224e17df07df67e16b56098e95c5ac3d273 *work/branch01/runs/E-22301/pred-near.jsonl
+1277e303a26bb9fac14ac13aba12d876e3b69be745ffa81a27ffffecb2f0b214 *work/branch01/runs/E-22302/pred-decoy.jsonl
+f68d99361982b20ae04d761d200500d1fd7753ded1254b1f8a28ef7349048219 *work/branch01/runs/E-22302/pred-far.jsonl
+52177dc203e23690c4e067bff4476db9a130d7ccec1e47e6986cf9de49e1016d *work/branch01/runs/E-22302/pred-near.jsonl
+eb60839483a2195a18200a23462af44bdab345092fbaaa3271d268d23c3c8588 *work/branch01/runs/N-22301/pred-decoy.jsonl
+878c4e5e335a8556fcc3953919fe7fc4a81aa637211fccc1623e4c556c369604 *work/branch01/runs/N-22301/pred-far.jsonl
+1576aef8978cfcbaf42e37724b3482b5c7b7ba64b95f099790556aa5f01833c8 *work/branch01/runs/N-22301/pred-near.jsonl
+3ae4beedd2b291a22c93b47bc6dacac6fb3a37ba51a029553d86ed5f4f60d861 *work/branch01/runs/N-22302/pred-decoy.jsonl
+294b1981aea404b700adaf2725012c6643d2d42317daa4609920910e45969170 *work/branch01/runs/N-22302/pred-far.jsonl
+c1d8c1b0a3cd6017aecffecf2fcc9b857f00b3eb608683a88a63e0a682ac2f0c *work/branch01/runs/N-22302/pred-near.jsonl

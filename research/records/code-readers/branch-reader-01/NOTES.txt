@@ -1,0 +1,9 @@
+Decisions and deviations
+- Thu Dec 24 14:13:31 UTC 2026 gates.py: name 'train' shadowed the training function (plain coding bug, pilot had not started); fixed, re-frozen. Gates code only.
+- Thu Dec 24 14:17:00 UTC 2026 Gate 4 pilot measured 1.63 s/step, 0.128 s/row: projection 79 min, OVER the 35 min limit. The machine carried heavy load from unrelated processes (50-90% on all cores). An 8-step profile right after gave 0.62 s/step.
+  DEVIATION, decided before the re-measurement: the pilot timing is repeated exactly ONCE (same 40 steps, timing only, no accuracy looked at). Its projection, whatever it is, drives the section 8 drop order. The first number stays in gates.json.
+- Thu Dec 24 14:18:07 UTC 2026 Re-measured: 0.81 s/step, 0.085 s/row, projection 41.7 min. Drops applied in order: (1) kind, fill, 24-case evaluations; (2) D-22302. Projection now 32.9 min. 400 steps and 48 far octets kept.
+  run_all.py and score_branch.py adapted to the drops (D clause is single-seed), re-frozen before the first full fit.
+- Design choices not fixed by the plan: decoy seed 44106; one training row stream (seed 44101) for both model seeds, which differ in init and aliases; fresh rows come in shuffled blocks of 4 octet groups so balance is exact; 'after' rows split d into then/else/loop-level fillers; heads have no LayerNorm.
+- Known limits: 'other' rows are the only rows with a 4th parameter (t), as the plan's skeleton implies; near rows repeat structures seen in training (names differ only), so near is a familiar-form test.
+- Thu Dec 24 14:53:01 UTC 2026 D-22301 was not started: 38.1 min of the 40 min compute ceiling used (contention made fits 412-585 s). Effectively drop 5: arm D has no data, so only the first positive rule can be claimed. Drops 3 and 4 were not applied because the re-timed projection (32.9 min) did not call for them.

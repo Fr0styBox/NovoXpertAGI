@@ -1,0 +1,676 @@
+{
+ "verdict": {
+  "rules": [
+   "E near below 90 after 700 steps: not trainable at this budget"
+  ],
+  "stop_section_4": [
+   "E invalid again"
+  ],
+  "provisional": "one seed per arm, every outcome is provisional",
+  "valid": false,
+  "diagnostic_E_sup": {
+   "near": 41.4,
+   "inter": 37.0,
+   "extra": 34.9,
+   "near_d3": 43.8,
+   "reading": "not learned even with pointing supervision at this budget"
+  },
+  "final": "not trainable at this budget"
+ },
+ "test_groups": 24,
+ "runs": {
+  "E-23401": {
+   "status": "completed",
+   "steps": 700,
+   "train_seconds": 1798,
+   "eval_seconds": 212,
+   "last50": {
+    "total": 1.334,
+    "main": 0.863,
+    "x": 0.017,
+    "y": 0.922,
+    "geometry": 0.012,
+    "scale_grad": 0.296,
+    "acc": 0.522
+   },
+   "trained_G3": {
+    "passed": true,
+    "max_change_outside": 0.0,
+    "max_change_inside": 1.221126675605774,
+    "probes": 88
+   },
+   "train_mass": [
+    1.7366,
+    2.4206
+   ],
+   "panels": {
+    "near": {
+     "octet_rows": [
+      66,
+      128
+     ],
+     "accuracy": 51.6,
+     "octets": [
+      1,
+      16
+     ],
+     "quartets": [
+      2,
+      32
+     ],
+     "all_rows": 51.2,
+     "confusion": {
+      "-1": {
+       "-1": 37,
+       "0": 7,
+       "1": 20
+      },
+      "0": {
+       "-1": 7,
+       "0": 16,
+       "1": 9
+      },
+      "1": {
+       "-1": 27,
+       "0": 8,
+       "1": 29
+      }
+     },
+     "branch_confusion": {
+      "then": {
+       "then": 0,
+       "else": 64,
+       "none": 0
+      },
+      "else": {
+       "then": 0,
+       "else": 64,
+       "none": 0
+      },
+      "none": {
+       "then": 0,
+       "else": 21,
+       "none": 11
+      }
+     },
+     "abstained": 15,
+     "sign_errors": 47,
+     "wrong_acceptances": {
+      "after": [
+       6,
+       16
+      ],
+      "other": [
+       10,
+       16
+      ]
+     },
+     "condition_head": 100.0,
+     "branch_head": 50.0,
+     "by_d": {
+      "1": 62.5,
+      "2": 50.0,
+      "3": 53.1,
+      "5": 40.6
+     },
+     "by_structure": {
+      "X+in": 43.8,
+      "X+pre": 65.6,
+      "Y+in": 34.4,
+      "Y+pre": 62.5
+     },
+     "by_branch": {
+      "else": 50.0,
+      "then": 53.1
+     },
+     "by_target": {
+      "inner": 57.8,
+      "outer": 45.3
+     },
+     "by_neg": {
+      "0": 50.0,
+      "1": 53.1
+     },
+     "pointing": {
+      "mean_rank": 3.2,
+      "chance_rank": 3.5,
+      "rank_one": 17.2,
+      "strongest_edge_of_all_tokens": 0.0
+     },
+     "mass": [
+      1.6221,
+      2.0308,
+      2.3245
+     ]
+    },
+    "inter": {
+     "octet_rows": [
+      97,
+      192
+     ],
+     "accuracy": 50.5,
+     "octets": [
+      0,
+      24
+     ],
+     "quartets": [
+      1,
+      48
+     ],
+     "all_rows": 53.8,
+     "confusion": {
+      "-1": {
+       "-1": 58,
+       "0": 8,
+       "1": 30
+      },
+      "0": {
+       "-1": 6,
+       "0": 32,
+       "1": 10
+      },
+      "1": {
+       "-1": 45,
+       "0": 12,
+       "1": 39
+      }
+     },
+     "branch_confusion": {
+      "then": {
+       "then": 0,
+       "else": 96,
+       "none": 0
+      },
+      "else": {
+       "then": 0,
+       "else": 96,
+       "none": 0
+      },
+      "none": {
+       "then": 0,
+       "else": 21,
+       "none": 27
+      }
+     },
+     "abstained": 20,
+     "sign_errors": 75,
+     "wrong_acceptances": {
+      "after": [
+       5,
+       24
+      ],
+      "other": [
+       11,
+       24
+      ]
+     },
+     "condition_head": 100.0,
+     "branch_head": 50.0,
+     "by_d": {
+      "4": 50.5
+     },
+     "by_structure": {
+      "X+in": 25.0,
+      "X+pre": 70.8,
+      "Y+in": 41.7,
+      "Y+pre": 64.6
+     },
+     "by_branch": {
+      "else": 61.5,
+      "then": 39.6
+     },
+     "by_target": {
+      "inner": 61.5,
+      "outer": 39.6
+     },
+     "by_neg": {
+      "0": 47.9,
+      "1": 53.1
+     },
+     "pointing": {
+      "mean_rank": 3.16,
+      "chance_rank": 3.5,
+      "rank_one": 22.9,
+      "strongest_edge_of_all_tokens": 0.0
+     },
+     "mass": [
+      1.5568,
+      1.8903,
+      2.3066
+     ]
+    },
+    "extra": {
+     "octet_rows": [
+      90,
+      192
+     ],
+     "accuracy": 46.9,
+     "octets": [
+      0,
+      24
+     ],
+     "quartets": [
+      1,
+      48
+     ],
+     "all_rows": 51.7,
+     "confusion": {
+      "-1": {
+       "-1": 53,
+       "0": 19,
+       "1": 24
+      },
+      "0": {
+       "-1": 5,
+       "0": 34,
+       "1": 9
+      },
+      "1": {
+       "-1": 40,
+       "0": 19,
+       "1": 37
+      }
+     },
+     "branch_confusion": {
+      "then": {
+       "then": 0,
+       "else": 96,
+       "none": 0
+      },
+      "else": {
+       "then": 0,
+       "else": 96,
+       "none": 0
+      },
+      "none": {
+       "then": 0,
+       "else": 23,
+       "none": 25
+      }
+     },
+     "abstained": 38,
+     "sign_errors": 64,
+     "wrong_acceptances": {
+      "after": [
+       4,
+       24
+      ],
+      "other": [
+       10,
+       24
+      ]
+     },
+     "condition_head": 100.0,
+     "branch_head": 50.0,
+     "by_d": {
+      "6": 46.9
+     },
+     "by_structure": {
+      "X+in": 10.4,
+      "X+pre": 72.9,
+      "Y+in": 41.7,
+      "Y+pre": 62.5
+     },
+     "by_branch": {
+      "else": 60.4,
+      "then": 33.3
+     },
+     "by_target": {
+      "inner": 66.7,
+      "outer": 27.1
+     },
+     "by_neg": {
+      "0": 44.8,
+      "1": 49.0
+     },
+     "pointing": {
+      "mean_rank": 3.21,
+      "chance_rank": 3.5,
+      "rank_one": 18.2,
+      "strongest_edge_of_all_tokens": 0.0
+     },
+     "mass": [
+      1.6503,
+      1.9384,
+      2.372
+     ]
+    }
+   },
+   "mass_leaves_training_range": {
+    "near": true,
+    "inter": true,
+    "extra": true
+   }
+  },
+  "D-23401": {
+   "status": "not run"
+  },
+  "E-23402": {
+   "status": "not run"
+  },
+  "E-sup-23401": {
+   "status": "completed",
+   "steps": 700,
+   "train_seconds": 1701,
+   "eval_seconds": 152,
+   "last50": {
+    "total": 2.381,
+    "main": 0.987,
+    "x": 0.04,
+    "y": 1.035,
+    "geometry": 0.042,
+    "pointing": 1.704,
+    "scale_grad": 0.067,
+    "acc": 0.425
+   },
+   "trained_G3": {
+    "passed": true,
+    "max_change_outside": 0.0,
+    "max_change_inside": 0.3323819637298584,
+    "probes": 88
+   },
+   "train_mass": [
+    0.1954,
+    0.2476
+   ],
+   "panels": {
+    "near": {
+     "octet_rows": [
+      53,
+      128
+     ],
+     "accuracy": 41.4,
+     "octets": [
+      0,
+      16
+     ],
+     "quartets": [
+      0,
+      32
+     ],
+     "all_rows": 45.6,
+     "confusion": {
+      "-1": {
+       "-1": 12,
+       "0": 16,
+       "1": 36
+      },
+      "0": {
+       "-1": 1,
+       "0": 20,
+       "1": 11
+      },
+      "1": {
+       "-1": 11,
+       "0": 12,
+       "1": 41
+      }
+     },
+     "branch_confusion": {
+      "then": {
+       "then": 52,
+       "else": 12,
+       "none": 0
+      },
+      "else": {
+       "then": 52,
+       "else": 12,
+       "none": 0
+      },
+      "none": {
+       "then": 32,
+       "else": 0,
+       "none": 0
+      }
+     },
+     "abstained": 28,
+     "sign_errors": 47,
+     "wrong_acceptances": {
+      "after": [
+       3,
+       16
+      ],
+      "other": [
+       9,
+       16
+      ]
+     },
+     "condition_head": 100.0,
+     "branch_head": 50.0,
+     "by_d": {
+      "1": 46.9,
+      "2": 40.6,
+      "3": 43.8,
+      "5": 34.4
+     },
+     "by_structure": {
+      "X+in": 34.4,
+      "X+pre": 31.2,
+      "Y+in": 50.0,
+      "Y+pre": 50.0
+     },
+     "by_branch": {
+      "else": 14.1,
+      "then": 68.8
+     },
+     "by_target": {
+      "inner": 37.5,
+      "outer": 45.3
+     },
+     "by_neg": {
+      "0": 42.2,
+      "1": 40.6
+     },
+     "pointing": {
+      "mean_rank": 2.41,
+      "chance_rank": 3.5,
+      "rank_one": 40.6,
+      "strongest_edge_of_all_tokens": 40.4
+     },
+     "mass": [
+      0.1893,
+      0.2183,
+      0.2557
+     ]
+    },
+    "inter": {
+     "octet_rows": [
+      71,
+      192
+     ],
+     "accuracy": 37.0,
+     "octets": [
+      0,
+      24
+     ],
+     "quartets": [
+      0,
+      48
+     ],
+     "all_rows": 42.1,
+     "confusion": {
+      "-1": {
+       "-1": 17,
+       "0": 29,
+       "1": 50
+      },
+      "0": {
+       "-1": 2,
+       "0": 30,
+       "1": 16
+      },
+      "1": {
+       "-1": 15,
+       "0": 27,
+       "1": 54
+      }
+     },
+     "branch_confusion": {
+      "then": {
+       "then": 84,
+       "else": 12,
+       "none": 0
+      },
+      "else": {
+       "then": 84,
+       "else": 12,
+       "none": 0
+      },
+      "none": {
+       "then": 48,
+       "else": 0,
+       "none": 0
+      }
+     },
+     "abstained": 56,
+     "sign_errors": 65,
+     "wrong_acceptances": {
+      "after": [
+       5,
+       24
+      ],
+      "other": [
+       13,
+       24
+      ]
+     },
+     "condition_head": 100.0,
+     "branch_head": 50.0,
+     "by_d": {
+      "4": 37.0
+     },
+     "by_structure": {
+      "X+in": 29.2,
+      "X+pre": 29.2,
+      "Y+in": 41.7,
+      "Y+pre": 47.9
+     },
+     "by_branch": {
+      "else": 6.2,
+      "then": 67.7
+     },
+     "by_target": {
+      "inner": 29.2,
+      "outer": 44.8
+     },
+     "by_neg": {
+      "0": 36.5,
+      "1": 37.5
+     },
+     "pointing": {
+      "mean_rank": 2.16,
+      "chance_rank": 3.5,
+      "rank_one": 45.8,
+      "strongest_edge_of_all_tokens": 44.8
+     },
+     "mass": [
+      0.1685,
+      0.2196,
+      0.2469
+     ]
+    },
+    "extra": {
+     "octet_rows": [
+      67,
+      192
+     ],
+     "accuracy": 34.9,
+     "octets": [
+      0,
+      24
+     ],
+     "quartets": [
+      0,
+      48
+     ],
+     "all_rows": 42.5,
+     "confusion": {
+      "-1": {
+       "-1": 17,
+       "0": 34,
+       "1": 45
+      },
+      "0": {
+       "-1": 0,
+       "0": 35,
+       "1": 13
+      },
+      "1": {
+       "-1": 16,
+       "0": 30,
+       "1": 50
+      }
+     },
+     "branch_confusion": {
+      "then": {
+       "then": 88,
+       "else": 8,
+       "none": 0
+      },
+      "else": {
+       "then": 88,
+       "else": 8,
+       "none": 0
+      },
+      "none": {
+       "then": 48,
+       "else": 0,
+       "none": 0
+      }
+     },
+     "abstained": 64,
+     "sign_errors": 61,
+     "wrong_acceptances": {
+      "after": [
+       3,
+       24
+      ],
+      "other": [
+       10,
+       24
+      ]
+     },
+     "condition_head": 100.0,
+     "branch_head": 50.0,
+     "by_d": {
+      "6": 34.9
+     },
+     "by_structure": {
+      "X+in": 25.0,
+      "X+pre": 27.1,
+      "Y+in": 37.5,
+      "Y+pre": 50.0
+     },
+     "by_branch": {
+      "else": 2.1,
+      "then": 67.7
+     },
+     "by_target": {
+      "inner": 28.1,
+      "outer": 41.7
+     },
+     "by_neg": {
+      "0": 33.3,
+      "1": 36.5
+     },
+     "pointing": {
+      "mean_rank": 2.43,
+      "chance_rank": 3.5,
+      "rank_one": 39.1,
+      "strongest_edge_of_all_tokens": 38.5
+     },
+     "mass": [
+      0.1638,
+      0.22,
+      0.2476
+     ]
+    }
+   },
+   "mass_leaves_training_range": {
+    "near": true,
+    "inter": true,
+    "extra": true
+   }
+  }
+ }
+}

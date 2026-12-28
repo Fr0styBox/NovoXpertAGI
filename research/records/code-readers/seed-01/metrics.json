@@ -1,0 +1,464 @@
+{
+ "schema": "nx.seed01.return.v1",
+ "status": "completed_fit_screen_failed",
+ "diagnostic_only": true,
+ "blockers": [
+  "Fit screen failed: 8/12 exact training graphs (needs 10) and 8/12 all-six (needs 11).",
+  "Held-out transfer: 0/12 exact on renamed and contrast rows; the record span is never found for unseen names."
+ ],
+ "deviations": [
+  "Data interpreter is an existing PyArrow 25.0.1 environment of another local product, run read-only with -I -B; nothing installed.",
+  "Reader abstention (no foreground span) maps to ReaderPort status unavailable/reader_abstained; new task name python_duplicate_filter.",
+  "Restored arm is a full rerun of the intact arm with unmodified edges.",
+  "Pair-logit change is measured on the intact run foreground pairs under both arms; span logits cannot change because the span head reads identity-transport states that do not depend on edges.",
+  "Memory sampled with a standard-library Toolhelp32 monitor because psutil is absent."
+ ],
+ "versions": {
+  "python": "3.13.10",
+  "torch": "2.15.0+cpu",
+  "pyarrow": "25.0.1",
+  "os_family": "Windows"
+ },
+ "reader": {
+  "real": true,
+  "variant": "NT3 ergt_identity substrate (identity transport, 8 worlds, 3 passes) with span and directed-pointer heads",
+  "seed": 21101,
+  "parameters": 187684,
+  "train_examples": 12,
+  "updates": 128,
+  "training_attempts": 1,
+  "ce_initial_8": 5.3435,
+  "ce_steps25_32": 0.4282,
+  "ce_final_8": 0.0139,
+  "geometry_parameter_name": "substrate.world_log_scale",
+  "pair_only_gradient_norm": 0.00022958459157962352,
+  "pointer_gradient_norm": 1.1277,
+  "proposal_coverage": 1.0,
+  "input_isolation_verified": true
+ },
+ "scores": {
+  "intact": {
+   "trained": {
+    "assigned": 12,
+    "exact": 8,
+    "answered": 12,
+    "behavior_abstained": 4,
+    "all_six_correct": 8,
+    "behavior_wrong_accepted": 0,
+    "field_order_correct": 8,
+    "direction_errors": 0,
+    "span_micro_f1": 0.9767,
+    "relation_micro_f1": 0.9312,
+    "relation_recall": {
+     "component_0": {
+      "hits": 12,
+      "gold": 12
+     },
+     "component_1": {
+      "hits": 4,
+      "gold": 4
+     },
+     "emitted_by": {
+      "hits": 12,
+      "gold": 12
+     },
+     "guards": {
+      "hits": 24,
+      "gold": 24
+     },
+     "provides": {
+      "hits": 12,
+      "gold": 12
+     },
+     "stored_by": {
+      "hits": 12,
+      "gold": 12
+     },
+     "tested_by": {
+      "hits": 12,
+      "gold": 12
+     }
+    }
+   },
+   "renamed": {
+    "assigned": 12,
+    "exact": 0,
+    "answered": 12,
+    "behavior_abstained": 12,
+    "all_six_correct": 0,
+    "behavior_wrong_accepted": 0,
+    "field_order_correct": 0,
+    "direction_errors": 0,
+    "span_micro_f1": 0.9,
+    "relation_micro_f1": 0.7758,
+    "relation_recall": {
+     "component_0": {
+      "hits": 12,
+      "gold": 12
+     },
+     "component_1": {
+      "hits": 4,
+      "gold": 4
+     },
+     "emitted_by": {
+      "hits": 0,
+      "gold": 12
+     },
+     "guards": {
+      "hits": 24,
+      "gold": 24
+     },
+     "provides": {
+      "hits": 0,
+      "gold": 12
+     },
+     "stored_by": {
+      "hits": 12,
+      "gold": 12
+     },
+     "tested_by": {
+      "hits": 12,
+      "gold": 12
+     }
+    }
+   },
+   "contrast": {
+    "assigned": 12,
+    "exact": 0,
+    "answered": 12,
+    "behavior_abstained": 12,
+    "all_six_correct": 0,
+    "behavior_wrong_accepted": 0,
+    "field_order_correct": 0,
+    "direction_errors": 0,
+    "span_micro_f1": 0.8889,
+    "relation_micro_f1": 0.6279,
+    "relation_recall": {
+     "component_0": {
+      "hits": 12,
+      "gold": 12
+     },
+     "component_1": {
+      "hits": 0,
+      "gold": 4
+     },
+     "emitted_by": {
+      "hits": 0,
+      "gold": 12
+     },
+     "guards": {
+      "hits": 24,
+      "gold": 24
+     },
+     "provides": {
+      "hits": 0,
+      "gold": 12
+     },
+     "stored_by": {
+      "hits": 6,
+      "gold": 12
+     },
+     "tested_by": {
+      "hits": 12,
+      "gold": 12
+     }
+    }
+   }
+  },
+  "disturbed": {
+   "trained": {
+    "assigned": 12,
+    "exact": 8,
+    "answered": 12,
+    "behavior_abstained": 4,
+    "all_six_correct": 8,
+    "behavior_wrong_accepted": 0,
+    "field_order_correct": 8,
+    "direction_errors": 0,
+    "span_micro_f1": 0.9767,
+    "relation_micro_f1": 0.9312,
+    "relation_recall": {
+     "component_0": {
+      "hits": 12,
+      "gold": 12
+     },
+     "component_1": {
+      "hits": 4,
+      "gold": 4
+     },
+     "emitted_by": {
+      "hits": 12,
+      "gold": 12
+     },
+     "guards": {
+      "hits": 24,
+      "gold": 24
+     },
+     "provides": {
+      "hits": 12,
+      "gold": 12
+     },
+     "stored_by": {
+      "hits": 12,
+      "gold": 12
+     },
+     "tested_by": {
+      "hits": 12,
+      "gold": 12
+     }
+    }
+   },
+   "renamed": {
+    "assigned": 12,
+    "exact": 0,
+    "answered": 12,
+    "behavior_abstained": 12,
+    "all_six_correct": 0,
+    "behavior_wrong_accepted": 0,
+    "field_order_correct": 0,
+    "direction_errors": 0,
+    "span_micro_f1": 0.9,
+    "relation_micro_f1": 0.7758,
+    "relation_recall": {
+     "component_0": {
+      "hits": 12,
+      "gold": 12
+     },
+     "component_1": {
+      "hits": 4,
+      "gold": 4
+     },
+     "emitted_by": {
+      "hits": 0,
+      "gold": 12
+     },
+     "guards": {
+      "hits": 24,
+      "gold": 24
+     },
+     "provides": {
+      "hits": 0,
+      "gold": 12
+     },
+     "stored_by": {
+      "hits": 12,
+      "gold": 12
+     },
+     "tested_by": {
+      "hits": 12,
+      "gold": 12
+     }
+    }
+   },
+   "contrast": {
+    "assigned": 12,
+    "exact": 0,
+    "answered": 12,
+    "behavior_abstained": 12,
+    "all_six_correct": 0,
+    "behavior_wrong_accepted": 0,
+    "field_order_correct": 0,
+    "direction_errors": 0,
+    "span_micro_f1": 0.8889,
+    "relation_micro_f1": 0.6243,
+    "relation_recall": {
+     "component_0": {
+      "hits": 12,
+      "gold": 12
+     },
+     "component_1": {
+      "hits": 0,
+      "gold": 4
+     },
+     "emitted_by": {
+      "hits": 0,
+      "gold": 12
+     },
+     "guards": {
+      "hits": 24,
+      "gold": 24
+     },
+     "provides": {
+      "hits": 0,
+      "gold": 12
+     },
+     "stored_by": {
+      "hits": 6,
+      "gold": 12
+     },
+     "tested_by": {
+      "hits": 12,
+      "gold": 12
+     }
+    }
+   }
+  },
+  "restored": {
+   "trained": {
+    "assigned": 12,
+    "exact": 8,
+    "answered": 12,
+    "behavior_abstained": 4,
+    "all_six_correct": 8,
+    "behavior_wrong_accepted": 0,
+    "field_order_correct": 8,
+    "direction_errors": 0,
+    "span_micro_f1": 0.9767,
+    "relation_micro_f1": 0.9312,
+    "relation_recall": {
+     "component_0": {
+      "hits": 12,
+      "gold": 12
+     },
+     "component_1": {
+      "hits": 4,
+      "gold": 4
+     },
+     "emitted_by": {
+      "hits": 12,
+      "gold": 12
+     },
+     "guards": {
+      "hits": 24,
+      "gold": 24
+     },
+     "provides": {
+      "hits": 12,
+      "gold": 12
+     },
+     "stored_by": {
+      "hits": 12,
+      "gold": 12
+     },
+     "tested_by": {
+      "hits": 12,
+      "gold": 12
+     }
+    }
+   },
+   "renamed": {
+    "assigned": 12,
+    "exact": 0,
+    "answered": 12,
+    "behavior_abstained": 12,
+    "all_six_correct": 0,
+    "behavior_wrong_accepted": 0,
+    "field_order_correct": 0,
+    "direction_errors": 0,
+    "span_micro_f1": 0.9,
+    "relation_micro_f1": 0.7758,
+    "relation_recall": {
+     "component_0": {
+      "hits": 12,
+      "gold": 12
+     },
+     "component_1": {
+      "hits": 4,
+      "gold": 4
+     },
+     "emitted_by": {
+      "hits": 0,
+      "gold": 12
+     },
+     "guards": {
+      "hits": 24,
+      "gold": 24
+     },
+     "provides": {
+      "hits": 0,
+      "gold": 12
+     },
+     "stored_by": {
+      "hits": 12,
+      "gold": 12
+     },
+     "tested_by": {
+      "hits": 12,
+      "gold": 12
+     }
+    }
+   },
+   "contrast": {
+    "assigned": 12,
+    "exact": 0,
+    "answered": 12,
+    "behavior_abstained": 12,
+    "all_six_correct": 0,
+    "behavior_wrong_accepted": 0,
+    "field_order_correct": 0,
+    "direction_errors": 0,
+    "span_micro_f1": 0.8889,
+    "relation_micro_f1": 0.6279,
+    "relation_recall": {
+     "component_0": {
+      "hits": 12,
+      "gold": 12
+     },
+     "component_1": {
+      "hits": 0,
+      "gold": 4
+     },
+     "emitted_by": {
+      "hits": 0,
+      "gold": 12
+     },
+     "guards": {
+      "hits": 24,
+      "gold": 24
+     },
+     "provides": {
+      "hits": 0,
+      "gold": 12
+     },
+     "stored_by": {
+      "hits": 6,
+      "gold": 12
+     },
+     "tested_by": {
+      "hits": 12,
+      "gold": 12
+     }
+    }
+   }
+  }
+ },
+ "intervention": {
+  "paired_heldout_intact_only_exact": 0,
+  "paired_heldout_disturbed_only_exact": 0,
+  "max_absolute_logit_change": 0.2682,
+  "restored_identical": true
+ },
+ "v3": {
+  "real_read": true,
+  "fixture_used": false,
+  "question_preview_from_graph": true,
+  "wrong_scope_isolated": true,
+  "rollback_equal": true,
+  "restart_equal": true,
+  "duplicate_idempotent": true,
+  "g8": "blocked"
+ },
+ "cost": {
+  "training_wall_seconds_including_retries": 77.6,
+  "training_cpu_seconds": 153.5,
+  "elapsed_by_stage_seconds": {
+   "shard_download": 3,
+   "shard_selection": 34,
+   "training_process": 93.3,
+   "prediction_process_three_arms": 34.0
+  },
+  "worker_peak_mib": 653.8,
+  "worker_tree_peak_mib": 618.0,
+  "monitor_method": "In-process peak working set (GetProcessMemoryInfo) plus a 200 ms Toolhelp32 process-tree sample; tree sums may double-count shared pages; one sampling gap above 400 ms during training",
+  "network_file_downloads": 1,
+  "external_model_calls": 0,
+  "uploads": 0
+ },
+ "decision": {
+  "fit_pass": false,
+  "transfer_screen_pass": false,
+  "edge_screen_pass": false,
+  "data_gate_pass": false,
+  "next_action": "Inspect the two observed failure modes (nested compound-key span confusion; record role lost for unseen names) and design varied training examples before any rerun. No scale-up."
+ }
+}
