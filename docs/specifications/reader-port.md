@@ -1,8 +1,8 @@
-# ReaderPort · JSON contract between the core and a private reader
+# ReaderPort · JSON contract between the core and a local reader
 
 [Design 3.0](../V3.md) · [Adapter](../../core/orchestration/reader.py) · [Tests](../../tests/unit/test_reader.py) · [Exchange boundary](README.md)
 
-**Version 1, Implemented on the adapter side.** A reader is a separate local program. The core sends one request on standard input and reads one response from standard output. No reader code, weights or data enter this repository. The reader's own license applies to it.
+**Version 1, Implemented on the adapter side.** A reader is a separate local program. The core sends one request on standard input and reads one response from standard output. No reader code, weights or data enter this repository. The reader's own license applies to it. The ERGT engine is developed in the public [ERGT repository](https://github.com/jalaljafari2009/ERGT) under MIT. This contract did not change when it became public.
 
 ## Locating a reader
 
@@ -91,7 +91,7 @@ A fast or a fallback run is not a better or worse reading, and an admitted readi
 | Provider | Selected by | What it is |
 |---|---|---|
 | `fixture` | An explicit `FixtureReader` in rehearsals | A test double. Never for user input, scores or release evidence. |
-| `ergt` | `reader_for("real")` and `NOVOX_ERGT_HOME` | The private ERGT install described below. |
+| `ergt` | `reader_for("real")` and `NOVOX_ERGT_HOME` | The local ERGT install described below. |
 | `ast-baseline` | Direct use of [`AstBaselineReader`](../../adapters/readers/ast_baseline.py) only | A **non-learned** rule over Python's `ast` module for the task `python_duplicate_filter`. It is not ERGT and not a learned reader. `reader_for` never returns it, and it never replaces a missing ERGT install. |
 
 The AST baseline parses and never executes the code it reads. It accepts one Python function that keeps the first record of each key: empty `seen` and output containers, one `for` loop over a parameter, then a return of the output. The loop is written as `if key in seen: continue` or as `if key not in seen:`. It returns typed spans as `type` bindings (`record`, `position`, `key`, `field:i`, `condition`, `insert_key`, `append_record`) and the relations `provides`, `component_i`, `tested_by`, `stored_by`, `emitted_by` and `guards`. Each span indexes the request text in characters. The match is syntactic. It assumes that field reads have no side effects and that keys are hashable. Any other shape gives `unavailable` with a reason such as `syntax_error:line_3` or `unsupported_shape:expected_one_loop:line_2`. Other tasks give `unsupported_task`. Every answer passes the same `check_response` validator as ERGT answers. It also runs as a contract program, `python -I -B adapters/readers/ast_baseline.py`. It is the baseline that a learned code reader must beat on AST-defined targets ([tests](../../tests/unit/test_ast_reader.py)).
@@ -100,7 +100,7 @@ Two more non-learned parser readers use the same provider label for the tasks `p
 
 ## One request from the command line
 
-[`v3.py read`](../../applications/cli/v3.py) sends one text to the private reader and to nothing else. It has no fixture or parser option, and an unknown option is refused.
+[`v3.py read`](../../applications/cli/v3.py) sends one text to the configured ERGT reader and to nothing else. It has no fixture or parser option, and an unknown option is refused.
 
 ```sh
 python -B applications/cli/v3.py read kinship_text --text-file story.txt --gender Ava=female --gender Ben=male --gender Cleo=female --question Ava Cleo --world world.sqlite3
@@ -154,6 +154,8 @@ The label repeats what the teacher declared. It cannot detect a rule that was ta
 
 ERGT is the learned route for building directed geometry under study. That is a research role. It does not mean that an install is present, and without one every call above returns `unavailable`.
 
-## Private install on the owner's machine
+## The install used so far
 
-The owner keeps a wrapper outside every repository. It verifies the pinned NT3 checkpoint, the frozen `ergt_text` files and the locked runtime against the NT3 protocol digests, without deserializing anything. At the migration it answers `unsupported_task` for every task except `kinship_text`, and `unavailable` with `dependency_missing:torch` for kinship text on a host without PyTorch. The bridge from a region to the NT3 input format is not built.
+Anyone can install the [engine](https://github.com/jalaljafari2009/ERGT). It does not yet include a program that speaks this contract, and it comes without checkpoints or CLUTRR-derived data (CC BY-NC 4.0). A user therefore supplies a trained checkpoint and a small `ergt_reader.py` wrapper.
+
+The owner keeps such a wrapper outside every repository. It verifies the pinned NT3 checkpoint, the frozen `ergt_text` files and the locked runtime against the NT3 protocol digests, without deserializing anything. At the migration it answers `unsupported_task` for every task except `kinship_text`, and `unavailable` with `dependency_missing:torch` for kinship text on a host without PyTorch. The bridge from a region to the NT3 input format is not built.

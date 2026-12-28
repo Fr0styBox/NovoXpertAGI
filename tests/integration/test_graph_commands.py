@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: MIT
 """Confirm, teach, ask and withdraw from the command line, one new process per command.
 
-The stub worker of test_real_read stands in for the private install. Stories, relations and
+The stub worker of test_real_read stands in for a local install. Stories, relations and
 rules are invented. Nothing here runs or measures ERGT.
 """
 import json

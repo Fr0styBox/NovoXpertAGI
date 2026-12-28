@@ -2,7 +2,7 @@
 
 # NovoXpertAGI
 
-**A global, distributed, continually learning cognitive graph for the pursuit of artificial general intelligence.**
+**An open research project. The goal is a global, distributed, continually learning cognitive graph for the pursuit of artificial general intelligence.** Today it is a local prototype. No network between users exists yet, and no learning gain has been measured outside controlled simulations.
 
 [Design 3.0](docs/DESIGN_3.md) · [Built or proposed](docs/V3.md) · [Project status](docs/STATUS.md) · [Task board](docs/TASKS.md) · [Roadmap](ROADMAP.md) · [Manifesto](MANIFESTO.md) · [Papers](research/papers/README.md) · [Join us](CONTRIBUTING.md) · [MIT](LICENSE)
 
@@ -20,7 +20,7 @@ The useful result of that work is small: a rule, the conditions under which it h
 
 *Solid teal parts run today in one local rehearsal on invented data. Dashed amber parts are proposed. The next section gives the details.*
 
-- **A reader builds the geometry.** For each new observation, such as a code change or a test result, it works out who did what to which thing and which readings remain possible. In Design 3.0 that reader is ERGT, a separate private project.
+- **A reader builds the geometry.** For each new observation, such as a code change or a test result, it works out who did what to which thing and which readings remain possible. In Design 3.0 that reader is [ERGT](https://github.com/jalaljafari2009/ERGT), a separate open project.
 - **A world model remembers.** It keeps events, supporting and opposing evidence, and the rules that survived a test, each with its scope and version. A correction or withdrawal must reach every decision that relied on the old belief.
 - **The graph picks one useful next action.** It works back from the goal to the missing condition and forward from the evidence to what is possible. It takes one step, looks at the result and decides again. Stopping with a clear reason is a valid choice.
 - **The owner sets the limits.** Goal, budget, permissions and every export belong to a person. The question budget for outside teachers starts at zero.
@@ -36,7 +36,7 @@ Read [the full design](docs/DESIGN_3.md) or its [printable PDF](docs/NovoXpertAG
 
 | Part | Runs today, with tests | Proposed or missing |
 |---|---|---|
-| Reader | The [contract](docs/specifications/reader-port.md), a labelled test double, a small non-learned baseline for code and an adapter for a private ERGT install | **No ERGT reader for code exists.** A request for it stops with a reason and never falls back to the test double |
+| Reader | The [contract](docs/specifications/reader-port.md), a labelled test double, a small non-learned baseline for code and an adapter for a local [ERGT](https://github.com/jalaljafari2009/ERGT) install | **No ERGT reader for code exists.** A request for it stops with a reason and never falls back to the test double |
 | World model | A local [journal](core/orchestration/world.py) with evidence, corrections and withdrawals | Rebuilding views from real readings |
 | Choosing an action | A [planner and dispatcher](core/orchestration/README.md) that take one permitted step and replan | A learned policy for when to reuse, investigate or stop |
 | Learning | Comparison of fixed rival rules, and a question drafted locally | Inducing new rules. No learning gain has been measured |
@@ -90,7 +90,7 @@ A contribution can be a question with an overlooked constraint, a human correcti
 
 ## A personal node and a global graph
 
-The global graph is the set of claims that people can exchange, rebuild and challenge. No device needs all of it and no server owns it. Each node keeps the public knowledge it chooses, a private journal and the peer lessons it has tested.
+This section describes the goal. The global graph would be the set of claims that people can exchange, rebuild and challenge. No device would need all of it and no server would own it. Each node would keep the public knowledge it chooses, a private journal and the peer lessons it has tested.
 
 <p align="center"><img src="docs/assets/personal-node-and-network.svg" width="100%" alt="A personal node works offline. Observations pass through the reader into a versioned world model, which leads to one bounded action, an independent check and a new observation. Everything stays private by default. If the owner approves the exact text, a lesson goes to independent networks. Another owner quarantines it and runs a local check. A reply returns as untrusted data and is checked locally first. The networks are proposed, not built."></p>
 
@@ -110,7 +110,7 @@ Three decisions remain with the person: what to disclose, what to believe and wh
 
 **Can a donor learn something from a failure that helps a fresh, offline recipient solve an unfamiliar problem?** The design of the [transfer study](research/benchmarks/v3-transfer-v1/protocol.md) was frozen before any data. It compares a learned lesson with no lesson, an ordinary test and a simple typed rule. Unanswered tasks stay in the denominator. No result exists yet.
 
-Earlier experiments already show that sharing can hurt. In our [separate synthetic lab](research/experiments/skill-transfer/lab/README.md), a solver with one personal skill solved 4 out of 66 tasks. Skills from six simulated sources brought that to 24 under the same 600-operation cap. On 30 unrelated tasks the count **fell from two to one**. Recurring patterns were intentionally planted. On 364 follow-up tasks at a 1,500-operation cap, six shared skills doubled the overall pass rate, gaining 85 solutions and losing 31. In the one family the recipient already knew, the pass rate fell from 88.7% to 32.1%. The families were grouped after the experiment. In a [paired audit](research/experiments/skill-transfer/skill-effect-audit/README.md) one skill enabled 11 solutions and displaced 17.
+Earlier experiments already show that sharing can hurt. In our [separate synthetic lab](research/experiments/skill-transfer/lab/README.md), a solver with one personal skill solved 4 out of 66 tasks. Skills from six simulated sources brought that to 24 under the same 600-operation cap. On 30 unrelated tasks the count **fell from two to one**. Recurring patterns were intentionally planted. On 364 follow-up tasks at a 1,500-operation cap, six shared skills doubled the overall pass rate, gaining 85 solutions and losing 31. That comparison does not settle the question: when whole task families are resampled, [all four 95% cluster intervals include zero](docs/STATUS.md#measured-so-far-development-evidence-only), at both caps and for both policies. The step from 4 to 24 has no interval of its own, so read it as a count from one synthetic run, not as an established gain. In the one family the recipient already knew, the pass rate fell from 88.7% to 32.1%. The families were grouped after the experiment. In a [paired audit](research/experiments/skill-transfer/skill-effect-audit/README.md) one skill enabled 11 solutions and displaced 17.
 
 No language model took part, so these numbers cannot measure a reduction in model use. They explain why Design 3.0 makes each recipient test a lesson and keep the right to decline it. Reproduce the 364-task comparison offline with `python -B research/experiments/skill-transfer/lab/strategy_replay.py --check` and read the [replay](research/experiments/skill-transfer/lab/STRATEGY_REPLAY.md) and the [strategy review](docs/STRATEGY.md).
 

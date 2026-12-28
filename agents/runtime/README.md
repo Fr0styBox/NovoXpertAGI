@@ -14,7 +14,7 @@ Run one approved task in a disposable environment with a clear completion or ter
 
 The [catalogue demonstration](../../scripts/orchestration_demo.py) uses local simulated workers. A production isolation test must run separately. While an action is active, monitor the conditions its skill contract requires to remain true. If one fails, cancel the task, retain the reason and withhold staged outputs from dependent steps.
 
-**In [Design 3.0, section 12](../../docs/DESIGN_3.md#12-computing-and-economic-constraints),** a check also runs without network access or inherited credentials, and an unreviewed peer binary never runs. This isolation is proposed. The time limit and reduced environment used for a private reader process are not a sandbox.
+**In [Design 3.0, section 12](../../docs/DESIGN_3.md#12-computing-and-economic-constraints),** a check also runs without network access or inherited credentials, and an unreviewed peer binary never runs. This isolation is proposed. The time limit and reduced environment used for a local reader process are not a sandbox.
 
 ## First acceptance test
 

@@ -8,9 +8,9 @@ NovoXpertAGI is an open, volunteer-driven research project. Start with [README.m
 
 [Design 3.0](docs/DESIGN_3.md) is the canonical planning target. [V3.md](docs/V3.md) records which parts exist in code. The only active calendar is the proposed 90-day sequence in [ROADMAP.md](ROADMAP.md). The design keeps M0–M3, the editor and evaluation steps, and adds a reader boundary, a world journal sidecar and one rehearsal case.
 
-- ERGT is private and stays outside this repository. Never copy ERGT code, checkpoints or NT3 data here. NT3 data is CLUTRR-derived and CC-BY-NC 4.0. Reach a local install only through `NOVOX_ERGT_HOME` and the [ReaderPort contract](docs/specifications/reader-port.md).
+- ERGT is a separate project, developed in the public [ERGT repository](https://github.com/jalaljafari2009/ERGT) under MIT. It was private until December 2026. Keep it separate: never copy ERGT code, checkpoints or NT3 data here. NT3 data and checkpoints are CLUTRR-derived, CC BY-NC 4.0, and in neither repository. The manuscript of the ERGT article does not belong here either: never add or quote it. Reach a local install only through `NOVOX_ERGT_HOME` and the [ReaderPort contract](docs/specifications/reader-port.md).
 - A fixture reader result always says `provider: fixture`. Never relabel it as V3 or real. A missing real reader returns a status. Never fall back.
-- Current private readers cover A3 and NT3 kinship text. Report the real reader as unavailable for code tasks.
+- Current ERGT readers cover A3 and NT3 kinship text. Report the real reader as unavailable for code tasks.
 - Keep lanes independent: follow the dependency table in [docs/COLLABORATION.md](docs/COLLABORATION.md), one lane per pull request.
 - Write V3 records through `core/orchestration/world.py`. Leave the M1 journal and the editor reminder store as they are.
 

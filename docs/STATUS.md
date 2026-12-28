@@ -2,7 +2,7 @@
 
 [Contributor start](CONTRIBUTOR_ONE.md) · [Engineering plan](ORCHESTRATION_PLAN.md) · [Editor plan](CLAUDE_VSCODE_PLAN.md) · [Evaluation roadmap](CLAUDE_ROADMAP.md) · [Agent notes](../CLAUDE.md)
 
-**Design 3.0 transition of 23 December 2026.** The canonical target is now [design 3.0](DESIGN_3.md), and [V3.md](V3.md) tracks what is built. The rehearsal slice and the private reader boundary reached `main` on 24 December 2026 through PR #30 (merge `0624372`). The transition itself left the earlier rows unchanged.
+**Design 3.0 transition of 23 December 2026.** The canonical target is now [design 3.0](DESIGN_3.md), and [V3.md](V3.md) tracks what is built. The rehearsal slice and the reader boundary reached `main` on 24 December 2026 through PR #30 (merge `0624372`). The transition itself left the earlier rows unchanged.
 
 **Task board.** Every open and finished task, with its state and what it waits for, is on the [task board](TASKS.md). Start there to see what you can take.
 
@@ -38,7 +38,7 @@ The integration merge `71736e5` joins the core milestones and the editor. Both s
 | Gate | State | Evidence |
 |---|---|---|
 | Reader boundary (ReaderPort, `NOVOX_ERGT_HOME`) | Done, adapter side | [reader-port.md](specifications/reader-port.md), [test_reader.py](../tests/unit/test_reader.py) |
-| Real ERGT reader for code | **Unavailable**. Private readers cover A3 and NT3 kinship text only. NT3 inference also needs PyTorch, absent on the migration host | Private wrapper outside the repository answers `unsupported_task` for code |
+| Real ERGT reader for code | **Unavailable**. The engine is public in the [ERGT repository](https://github.com/jalaljafari2009/ERGT) since December 2026, without checkpoints. Its readers cover A3 and NT3 kinship text only. NT3 inference also needs PyTorch, absent on the migration host | The owner's local wrapper answers `unsupported_task` for code |
 | Rehearsal: receipt case 800 / 900 / 883, relay, revocation, version sets | Done with the fixture provider | [test_v3_service.py](../tests/integration/test_v3_service.py) |
 | World journal sidecar, shadow import, rollback drill | Done on invented data | [test_world.py](../tests/integration/test_world.py) |
 | Withdrawal by origin | In review, invented data. A renamed copy no longer keeps a rule alive when the records are bound to their origins. The commands do not bind yet | [evidence-and-flow.md](specifications/evidence-and-flow.md#withdrawal-by-origin), [test_world_roots.py](../tests/integration/test_world_roots.py) |

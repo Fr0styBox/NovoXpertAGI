@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-"""G3: the ReaderPort boundary. Contract stubs stand in for a private install.
+"""G3: the ReaderPort boundary. Contract stubs stand in for a local install.
 
 The stubs below are written into temporary folders by this test. They are not ERGT
 and report the identity "contract-stub". They exercise only the adapter's parsing,

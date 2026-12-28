@@ -13,7 +13,7 @@
 
 ## Printable copy of the current design
 
-Read the [PDF of Design 3.0](../../docs/NovoXpertAGI-design-3.pdf). It is generated from the Markdown page, so the Markdown is the source to edit. With Chrome or Edge installed, build it offline from the repository root:
+Read the [PDF of Design 3.0](../../docs/NovoXpertAGI-design-3.pdf). It is generated from the Markdown page, so the Markdown is the source to edit. The current PDF was built before 28 December 2026 and still describes ERGT as private; the Markdown is up to date. With Chrome or Edge installed, build it offline from the repository root:
 
 ```sh
 python -B scripts/docs/build_design_pdf.py
