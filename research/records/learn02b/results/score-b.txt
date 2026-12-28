@@ -1,0 +1,150 @@
+{
+ "state-dependent choice": {
+  "state": {
+   "reversals": 48,
+   "of": 48,
+   "stopped": 12,
+   "controls": 12
+  },
+  "narrow": {
+   "reversals": 48,
+   "of": 48,
+   "stopped": 4,
+   "controls": 12
+  },
+  "positive": true
+ },
+ "more useful choices": {
+  "narrow": {
+   "rules_won": 5,
+   "of": 8,
+   "pooled_right_minus_wrong": {
+    "narrow": 0.917,
+    "random": 0.871,
+    "freq": 0.857,
+    "blind": 0.812,
+    "freq_native": 0.716,
+    "best": 0.978
+   },
+   "pooled_net": {
+    "narrow": 5.982,
+    "random": 5.753,
+    "freq": 5.675,
+    "blind": 5.413,
+    "freq_native": 6.213,
+    "best": 6.293,
+    "zero": 0.0
+   },
+   "positive": false
+  },
+  "state": {
+   "rules_won": 0,
+   "of": 8,
+   "pooled_right_minus_wrong": {
+    "state": 0.592,
+    "random": 0.871,
+    "freq": 0.857,
+    "blind": 0.812,
+    "freq_native": 0.716,
+    "best": 0.978
+   },
+   "pooled_net": {
+    "state": 4.287,
+    "random": 5.753,
+    "freq": 5.675,
+    "blind": 5.413,
+    "freq_native": 6.213,
+    "best": 6.293,
+    "zero": 0.0
+   },
+   "positive": false
+  }
+ },
+ "transfer": {
+  "rules": {
+   "husband+daughter": true,
+   "brother+father": true,
+   "sister+father": true,
+   "brother+mother": true
+  },
+  "positive": true
+ },
+ "reversibility": {
+  "checks": {
+   "answers equal a clean rebuild: True": 8,
+   "choice as expected: True": 20,
+   "equal to the plain list: True": 8,
+   "nothing else changed: True": 8,
+   "rule gone after withdrawal: True": 8,
+   "same question after a restart: True": 8,
+   "stale answer refused: True": 8
+  },
+  "support": {
+   "husband+daughter": true,
+   "brother+father": true,
+   "sister+father": true,
+   "brother+mother": true
+  },
+  "positive": true
+ },
+ "dependence on geometry": {
+  "own_and_shuffled_net": [
+   [
+    228,
+    0
+   ],
+   [
+    204,
+    0
+   ],
+   [
+    228,
+    0
+   ],
+   [
+    180,
+    0
+   ]
+  ],
+  "positive": true
+ },
+ "reduced assistance": {
+  "requests": [
+   [
+    2,
+    14
+   ],
+   [
+    2,
+    18
+   ],
+   [
+    2,
+    12
+   ],
+   [
+    3,
+    14
+   ]
+  ],
+  "positive": true
+ }
+}
+arm_b-21101 exact [40, 84] useful question available [5, 8] {'zero': (0, 0, None), 'state': (144, 0, 30), 'narrow': (144, 0, 30), 'freq': (78, 0, 24), 'blind': (78, 0, 24), 'random': (48.0, 0, None), 'freq_native': (144, 0, None), 'told': (228, 0, None)}
+arm_b-22307 exact [60, 84] useful question available [6, 8] {'zero': (0, 0, None), 'state': (186, 0, 36), 'narrow': (186, 0, 36), 'freq': (108, 0, 23), 'blind': (90, 0, 24), 'random': (62.0, 0, None), 'freq_native': (172, 0, None), 'told': (252, 0, None)}
+arm_b-23509 exact [42, 84] useful question available [7, 8] {'zero': (0, 0, None), 'state': (204, 0, 42), 'narrow': (204, 0, 42), 'freq': (96, 0, 23), 'blind': (120, 0, 24), 'random': (68.0, 0, None), 'freq_native': (184, 0, None), 'told': (240, 0, None)}
+arm_b-24733 exact [49, 84] useful question available [7, 8] {'zero': (0, 0, None), 'state': (210, 0, 42), 'narrow': (210, 0, 42), 'freq': (99, 0, 23), 'blind': (120, 0, 24), 'random': (70.0, 0, None), 'freq_native': (184, 0, None), 'told': (240, 0, None)}
+ergt_identity-21101-shuffled exact [0, 84] useful question available [0, 8] {'zero': (0, 0, None), 'state': (0, 0, 0), 'narrow': (0, 0, 0), 'freq': (0, 0, 6), 'blind': (0, 0, 6), 'random': (0, 0, None), 'freq_native': (0, 4, None), 'told': (24, 0, None)}
+ergt_identity-21101 exact [68, 84] useful question available [7, 8] {'zero': (0, 0, None), 'state': (228, 0, 42), 'narrow': (228, 0, 42), 'freq': (108, 0, 23), 'blind': (132, 0, 24), 'random': (76.0, 0, None), 'freq_native': (200, 0, None), 'told': (264, 0, None)}
+ergt_identity-22307-shuffled exact [0, 84] useful question available [0, 8] {'zero': (0, 0, None), 'state': (0, 0, 0), 'narrow': (0, 0, 0), 'freq': (0, 0, 6), 'blind': (0, 0, 6), 'random': (0, 0, None), 'freq_native': (0, 0, None), 'told': (0, 12, None)}
+ergt_identity-22307 exact [64, 84] useful question available [7, 8] {'zero': (0, 0, None), 'state': (204, 0, 42), 'narrow': (204, 0, 42), 'freq': (96, 0, 23), 'blind': (114, 0, 24), 'random': (68.0, 0, None), 'freq_native': (176, 0, None), 'told': (228, 0, None)}
+ergt_identity-23509-shuffled exact [0, 84] useful question available [0, 8] {'zero': (0, 0, None), 'state': (0, 0, 0), 'narrow': (0, 0, 0), 'freq': (0, 0, 6), 'blind': (0, 0, 6), 'random': (0, 0, None), 'freq_native': (0, 0, None), 'told': (0, 12, None)}
+ergt_identity-23509 exact [60, 84] useful question available [7, 8] {'zero': (0, 0, None), 'state': (228, 0, 42), 'narrow': (228, 0, 42), 'freq': (93, 0, 20), 'blind': (132, 0, 24), 'random': (76.0, 0, None), 'freq_native': (200, 0, None), 'told': (264, 0, None)}
+ergt_identity-24733-shuffled exact [0, 84] useful question available [0, 8] {'zero': (0, 0, None), 'state': (0, 0, 0), 'narrow': (0, 0, 0), 'freq': (0, 0, 12), 'blind': (0, 0, 12), 'random': (0, 0, None), 'freq_native': (0, 0, None), 'told': (0, 0, None)}
+ergt_identity-24733 exact [56, 84] useful question available [6, 8] {'zero': (0, 0, None), 'state': (180, 0, 36), 'narrow': (180, 0, 36), 'freq': (105, 0, 24), 'blind': (90, 0, 24), 'random': (60.0, 0, None), 'freq_native': (140, 0, None), 'told': (240, 0, None)}
+ergt_identity_noedge-21101 exact [38, 84] useful question available [7, 8] {'zero': (0, 0, None), 'state': (228, 0, 42), 'narrow': (228, 0, 42), 'freq': (109, 0, 23), 'blind': (132, 0, 24), 'random': (76.0, 0, None), 'freq_native': (196, 0, None), 'told': (264, 0, None)}
+ergt_identity_noedge-22307 exact [55, 84] useful question available [6, 8] {'zero': (0, 0, None), 'state': (198, 0, 36), 'narrow': (198, 0, 36), 'freq': (63, 0, 17), 'blind': (132, 0, 24), 'random': (66.0, 0, None), 'freq_native': (200, 0, None), 'told': (264, 0, None)}
+ergt_identity_noedge-23509 exact [46, 84] useful question available [7, 8] {'zero': (0, 0, None), 'state': (210, 0, 42), 'narrow': (210, 0, 42), 'freq': (115, 0, 23), 'blind': (120, 0, 24), 'random': (70.0, 0, None), 'freq_native': (160, 0, None), 'told': (240, 0, None)}
+ergt_identity_noedge-24733 exact [26, 84] useful question available [5, 8] {'zero': (0, 0, None), 'state': (132, 12, 30), 'narrow': (132, 12, 30), 'freq': (38, 0, 17), 'blind': (54, 0, 18), 'random': (44.0, 4.0, None), 'freq_native': (140, 8, None), 'told': (228, 12, None)}
+gold exact [84, 84] useful question available [8, 8] {'zero': (0, 0, None), 'state': (288, 0, 48), 'narrow': (288, 0, 48), 'freq': (138, 0, 23), 'blind': (144, 0, 24), 'random': (96, 0, None), 'freq_native': (216, 0, None), 'told': (288, 0, None)}
+{"ergt_identity-21101": {"brother+father": {"carried": {"requests": 2, "correct": 8, "wrong": 1, "abstained": 5, "requests_on_unsupported": 0, "lesson": ["brother", "father", "father"]}, "carried, separation": {"requests": 2, "correct": 8, "wrong": 1, "abstained": 5, "requests_on_unsupported": 0, "lesson": ["brother", "father", "father"]}, "never": {"requests": 0, "correct": 3, "wrong": 1, "abstained": 10, "requests_on_unsupported": 0, "lesson": null}, "reset": {"requests": 12, "correct": 8, "wrong": 1, "abstained": 5, "requests_on_unsupported": 2, "lesson": null}, "reset, separation": {"requests": 12, "correct": 8, "wrong": 1, "abstained": 5, "requests_on_unsupported": 2, "lesson": null}, "told": {"requests": 0, "correct": 8, "wrong": 1, "abstained": 5, "requests_on_unsupported": 0, "lesson": ["brother", "father", "father"]}}, "brother+mother": {"carried": {"requests": 2, "correct": 9, "wrong": 0, "abstained": 5, "requests_on_unsupported": 0, "lesson": ["brother", "mother", "mother"]}, "carried, separation": {"requests": 2, "correct": 9, "wrong": 0, "abstained": 5, "requests_on_unsupported": 0, "lesson": ["brother", "mother", "mother"]}, "never": {"requests": 0, "correct": 3, "wrong": 0, "abstained": 11, "requests_on_unsupported": 0, "lesson": null}, "reset": {"requests": 18, "correct": 9, "wrong": 0, "abstained": 5, "requests_on_unsupported": 4, "lesson": null}, "reset, separation": {"requests": 13, "correct": 7, "wrong": 0, "abstained": 7, "requests_on_unsupported": 3, "lesson": null}, "told": {"requests": 0, "correct": 9, "wrong": 0, "abstained": 5, "requests_on_unsupported": 0, "lesson": ["brother", "mother", "mother"]}}, "husband+daughter": {"carried": {"requests": 2, "correct": 10, "wrong": 0, "abstained": 4, "requests_on_unsupported": 0, "lesson": ["husband", "daughter", "daughter"]}, "carried, separation": {"requests": 1, "correct": 4, "wrong": 0, "abstained": 10, "requests_on_unsupported": 0, "lesson": null}, "never": {"requests": 0, "correct": 4, "wrong": 0, "abstained": 10, "requests_on_unsupported": 0, "lesson": null}, "reset": {"requests": 12, "correct": 10, "wrong": 0, "abstained": 4, "requests_on_unsupported": 0, "lesson": ["husband", "daughter", "daughter"]}, "reset, separation": {"requests": 9, "correct": 7, "wrong": 0, "abstained": 7, "requests_on_unsupported": 0, "lesson": null}, "told": {"requests": 0, "correct": 10, "wrong": 0, "abstained": 4, "requests_on_unsupported": 0, "lesson": ["husband", "daughter", "daughter"]}}, "sister+father": {"carried": {"requests": 2, "correct": 9, "wrong": 0, "abstained": 5, "requests_on_unsupported": 0, "lesson": ["sister", "father", "father"]}, "carried, separation": {"requests": 2, "correct": 9, "wrong": 0, "abstained": 5, "requests_on_unsupported": 0, "lesson": ["sister", "father", "father"]}, "never": {"requests": 0, "correct": 4, "wrong": 0, "abstained": 10, "requests_on_unsupported": 0, "lesson": null}, "reset": {"requests": 11, "correct": 9, "wrong": 0, "abstained": 5, "requests_on_unsupported": 0, "lesson": ["sister", "father", "father"]}, "reset, separation": {"requests": 9, "correct": 8, "wrong": 0, "abstained": 6, "requests_on_unsupported": 0, "lesson": ["sister", "father", "father"]}, "told": {"requests": 0, "correct": 9, "wrong": 0, "abstained": 5, "requests_on_unsupported": 0, "lesson": ["sister", "father", "father"]}}}, "gold": {"brother+father": {"carried": {"requests": 2, "correct": 10, "wrong": 0, "abstained": 4, "requests_on_unsupported": 0, "lesson": ["brother", "father", "father"]}, "carried, separation": {"requests": 2, "correct": 10, "wrong": 0, "abstained": 4, "requests_on_unsupported": 0, "lesson": ["brother", "father", "father"]}, "never": {"requests": 0, "correct": 4, "wrong": 0, "abstained": 10, "requests_on_unsupported": 0, "lesson": null}, "reset": {"requests": 14, "correct": 10, "wrong": 0, "abstained": 4, "requests_on_unsupported": 2, "lesson": null}, "reset, separation": {"requests": 14, "correct": 10, "wrong": 0, "abstained": 4, "requests_on_unsupported": 2, "lesson": null}, "told": {"requests": 0, "correct": 10, "wrong": 0, "abstained": 4, "requests_on_unsupported": 0, "lesson": ["brother", "father", "father"]}}, "brother+mother": {"carried": {"requests": 2, "correct": 10, "wrong": 0, "abstained": 4, "requests_on_unsupported": 0, "lesson": ["brother", "mother", "mother"]}, "carried, separation": {"requests": 2, "correct": 10, "wrong": 0, "abstained": 4, "requests_on_unsupported": 0, "lesson": ["brother", "mother", "mother"]}, "never": {"requests": 0, "correct": 4, "wrong": 0, "abstained": 10, "requests_on_unsupported": 0, "lesson": null}, "reset": {"requests": 18, "correct": 10, "wrong": 0, "abstained": 4, "requests_on_unsupported": 4, "lesson": null}, "reset, separation": {"requests": 13, "correct": 8, "wrong": 0, "abstained": 6, "requests_on_unsupported": 3, "lesson": null}, "told": {"requests": 0, "correct": 10, "wrong": 0, "abstained": 4, "requests_on_unsupported": 0, "lesson": ["brother", "mother", "mother"]}}, "husband+daughter": {"carried": {"requests": 2, "correct": 10, "wrong": 0, "abstained": 4, "requests_on_unsupported": 0, "lesson": ["husband", "daughter", "daughter"]}, "carried, separation": {"requests": 1, "correct": 4, "wrong": 0, "abstained": 10, "requests_on_unsupported": 0, "lesson": null}, "never": {"requests": 0, "correct": 4, "wrong": 0, "abstained": 10, "requests_on_unsupported": 0, "lesson": null}, "reset": {"requests": 12, "correct": 10, "wrong": 0, "abstained": 4, "requests_on_unsupported": 0, "lesson": ["husband", "daughter", "daughter"]}, "reset, separation": {"requests": 9, "correct": 7, "wrong": 0, "abstained": 7, "requests_on_unsupported": 0, "lesson": null}, "told": {"requests": 0, "correct": 10, "wrong": 0, "abstained": 4, "requests_on_unsupported": 0, "lesson": ["husband", "daughter", "daughter"]}}, "sister+father": {"carried": {"requests": 3, "correct": 10, "wrong": 0, "abstained": 4, "requests_on_unsupported": 0, "lesson": ["sister", "father", "father"]}, "carried, separation": {"requests": 1, "correct": 4, "wrong": 0, "abstained": 10, "requests_on_unsupported": 0, "lesson": null}, "never": {"requests": 0, "correct": 4, "wrong": 0, "abstained": 10, "requests_on_unsupported": 0, "lesson": null}, "reset": {"requests": 14, "correct": 10, "wrong": 0, "abstained": 4, "requests_on_unsupported": 0, "lesson": ["sister", "father", "father"]}, "reset, separation": {"requests": 10, "correct": 8, "wrong": 0, "abstained": 6, "requests_on_unsupported": 0, "lesson": ["sister", "father", "father"]}, "told": {"requests": 0, "correct": 10, "wrong": 0, "abstained": 4, "requests_on_unsupported": 0, "lesson": ["sister", "father", "father"]}}}}
