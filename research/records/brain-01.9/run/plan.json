@@ -1,0 +1,249 @@
+{
+ "absent": "recorded, never replaced; no reseeding and no added units",
+ "arms": [
+  "N",
+  "U",
+  "V natural",
+  "R natural",
+  "E+ natural",
+  "V",
+  "R-matched",
+  "E+-matched",
+  "W",
+  "W1",
+  "W2",
+  "G",
+  "D",
+  "F3",
+  "F3 calm",
+  "UNI",
+  "uniform exact",
+  "uniform by family",
+  "any unused",
+  "R-matched, old recovery",
+  "W, old recovery",
+  "F3, old recovery",
+  "UNI, old recovery",
+  "uniform exact, old recovery"
+ ],
+ "bootstrap_draws": 10000,
+ "conditions": [
+  "truthful",
+  "independent",
+  "two",
+  "term",
+  "shared",
+  "one false world"
+ ],
+ "contrasts": [
+  [
+   "F3",
+   "UNI"
+  ],
+  [
+   "F3",
+   "uniform exact"
+  ],
+  [
+   "F3",
+   "uniform by family"
+  ],
+  [
+   "F3",
+   "any unused"
+  ],
+  [
+   "F3 calm",
+   "F3"
+  ],
+  [
+   "F3",
+   "R-matched"
+  ],
+  [
+   "F3",
+   "W"
+  ],
+  [
+   "F3",
+   "R natural"
+  ],
+  [
+   "F3",
+   "U"
+  ],
+  [
+   "F3",
+   "N"
+  ],
+  [
+   "W",
+   "R-matched"
+  ],
+  [
+   "W",
+   "R natural"
+  ],
+  [
+   "W1",
+   "R-matched"
+  ],
+  [
+   "E+-matched",
+   "R-matched"
+  ],
+  [
+   "R-matched",
+   "R natural"
+  ],
+  [
+   "R-matched, old recovery",
+   "R-matched"
+  ],
+  [
+   "F3, old recovery",
+   "UNI, old recovery"
+  ],
+  [
+   "F3, old recovery",
+   "uniform exact, old recovery"
+  ],
+  [
+   "F3, old recovery",
+   "R-matched, old recovery"
+  ],
+  [
+   "F3, old recovery",
+   "W, old recovery"
+  ],
+  [
+   "R-matched",
+   "N"
+  ],
+  [
+   "R-matched",
+   "U"
+  ],
+  [
+   "D",
+   "U"
+  ],
+  [
+   "D",
+   "N"
+  ],
+  [
+   "G",
+   "U"
+  ]
+ ],
+ "encoding": {
+  "probe": "[question, family, answer per world, hidden slots on the cheapest proofs per world]",
+  "reply_branches": {
+   "*": "a definite term that no world predicts",
+   "?": "unknown"
+  },
+  "rules": "slot number within the episode = type, joined by commas, sorted; empty means no lesson",
+  "worlds": "product of the two domains in stored order"
+ },
+ "engine": "f80be39057d40170de23c165d4e2302362e74654",
+ "error_rate": 0.05,
+ "exclusions": [
+  "wordings and families of all earlier and development panels and of the reader's corpora",
+  "chains of relation words of 01.7 and 01.8",
+  "slot pairs already used in this run"
+ ],
+ "from_development": [
+  "48 nested stream donors",
+  "row: learner picks its first story",
+  "secondary comparison with the 01.8 recovery order",
+  "size of the stress search"
+ ],
+ "held_back": "24733",
+ "order_of_hypotheses": [
+  "F3 - UNI, mixed, truthful, 21101-B",
+  "F3 - uniform exact",
+  "F3, old recovery - UNI, old recovery",
+  "W - R-matched",
+  "first question 2 x 2",
+  "stream rows",
+  "secondary routes",
+  "safety arms",
+  "everything else"
+ ],
+ "other_view": "23509",
+ "pairs_needed": 8,
+ "panels": {
+  "donor_lengths": [
+   3,
+   3,
+   3,
+   4,
+   4,
+   4,
+   5,
+   5
+  ],
+  "dose_rows": [
+   12,
+   48
+  ],
+  "episodes_per_pair": 2,
+  "free_stories": 400,
+  "lengths": [
+   3,
+   3,
+   3,
+   4,
+   4,
+   4,
+   5,
+   5,
+   6,
+   7,
+   8,
+   8,
+   9
+  ],
+  "load_per_slot": 3,
+  "other_endpoints": 24,
+  "pairs_per_panel": 12,
+  "priors": 25,
+  "siblings": 48,
+  "stream_donors": 48,
+  "stream_main_row": 24,
+  "stress_stories": 400,
+  "unsupported": 12
+ },
+ "primary": "21101-B",
+ "primary_contrast": [
+  "F3",
+  "UNI"
+ ],
+ "questions_at_most": 3,
+ "readers": {
+  "21101": "a94606f4a7cf8653179c28dafdb68dcb60f7ad44f38238288d573bc6676f50bc",
+  "22307": "e1d3cef6ee360d67631c6f401832f23c56cbe37fb12df4f9cccfbaffb353e63b",
+  "23509": "36def3693fad675db0a27c18feaa41ad8e33c8f3cf8a7ecf5022d8cf5e24d2af"
+ },
+ "routes": [
+  "21101-B",
+  "21101-A",
+  "21101-S",
+  "22307-B"
+ ],
+ "seeds": {
+  "bootstrap": "brain-019/bootstrap/<number of pairs>",
+  "false_term": "hash of (false term, question)",
+  "salt": "brain-019",
+  "stream_and_challenge": "brain-019",
+  "uniform": "hash of (uniform19, episode, snapshot, replies so far, question)"
+ },
+ "strata": [
+  "clean",
+  "mixed",
+  "two wrong"
+ ],
+ "study": "Brain 01.9",
+ "wall_clock_limit": null
+}

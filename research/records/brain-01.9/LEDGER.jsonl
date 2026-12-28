@@ -1,0 +1,290 @@
+{"event": "start", "n": "1798442681806992000-40196", "what": "kit policy tests", "at": "2026-12-28T10:54:41"}
+{"event": "stop", "n": "1798442681806992000-40196", "what": "kit policy tests", "seconds": 1.1, "exit": 0}
+{"event": "start", "n": "1798442683369809100-4972", "what": "kit verify with store", "at": "2026-12-28T10:54:43"}
+{"event": "stop", "n": "1798442683369809100-4972", "what": "kit verify with store", "seconds": 241.7, "exit": 0}
+{"event": "start", "n": "1798443167144880600-24872", "what": "development panel", "at": "2026-12-28T11:02:47"}
+{"event": "stop", "n": "1798443167144880600-24872", "what": "development panel", "seconds": 188.4, "exit": 0}
+{"event": "start", "n": "1798443355753621000-11396", "what": "development read 21101", "at": "2026-12-28T11:05:55"}
+{"event": "start", "n": "1798443568217135000-32804", "what": "development panel, after the critique", "at": "2026-12-28T11:09:28"}
+{"event": "stop", "n": "1798443355753621000-11396", "what": "development read 21101", "seconds": 220.5, "exit": 0}
+{"event": "stop", "n": "1798443568217135000-32804", "what": "development panel, after the critique", "seconds": 339.0, "exit": 0}
+{"event": "start", "n": "1798443981352536300-44136", "what": "development read 21101 (2)", "at": "2026-12-28T11:16:21"}
+{"event": "stop", "n": "1798443981352536300-44136", "what": "development read 21101 (2)", "seconds": 148.3, "exit": 0}
+{"event": "start", "n": "1798444129802656400-29240", "what": "development read 23509", "at": "2026-12-28T11:18:49"}
+{"event": "start", "n": "1798444150780182700-21236", "what": "development lock, part 0", "at": "2026-12-28T11:19:10"}
+{"event": "start", "n": "1798444150785224200-48776", "what": "development lock, part 1", "at": "2026-12-28T11:19:10"}
+{"event": "start", "n": "1798444150865107100-18412", "what": "development lock, part 2", "at": "2026-12-28T11:19:10"}
+{"event": "start", "n": "1798444150885433100-25184", "what": "development lock, part 3", "at": "2026-12-28T11:19:10"}
+{"event": "stop", "n": "1798444150780182700-21236", "what": "development lock, part 0", "seconds": 39.6, "exit": 0}
+{"event": "stop", "n": "1798444150785224200-48776", "what": "development lock, part 1", "seconds": 45.2, "exit": 0}
+{"event": "stop", "n": "1798444150885433100-25184", "what": "development lock, part 3", "seconds": 99.1, "exit": 0}
+{"event": "start", "n": "1798444265747651400-24228", "what": "development tables 21101, part 1", "at": "2026-12-28T11:21:05"}
+{"event": "start", "n": "1798444265760797700-35724", "what": "development tables 21101, part 0", "at": "2026-12-28T11:21:05"}
+{"event": "start", "n": "1798444265781652000-24908", "what": "development tables 21101, part 2", "at": "2026-12-28T11:21:05"}
+{"event": "start", "n": "1798444265836709400-48968", "what": "development tables 21101, part 3", "at": "2026-12-28T11:21:05"}
+{"event": "stop", "n": "1798444265760797700-35724", "what": "development tables 21101, part 0", "seconds": 7.4, "exit": 0}
+{"event": "stop", "n": "1798444265747651400-24228", "what": "development tables 21101, part 1", "seconds": 7.5, "exit": 0}
+{"event": "stop", "n": "1798444265781652000-24908", "what": "development tables 21101, part 2", "seconds": 7.9, "exit": 0}
+{"event": "start", "n": "1798444273899066300-40564", "what": "development score, part 0", "at": "2026-12-28T11:21:13"}
+{"event": "start", "n": "1798444273914813900-42312", "what": "development score, part 1", "at": "2026-12-28T11:21:13"}
+{"event": "start", "n": "1798444273930948900-19724", "what": "development score, part 2", "at": "2026-12-28T11:21:13"}
+{"event": "start", "n": "1798444274011850500-17704", "what": "development score, part 3", "at": "2026-12-28T11:21:14"}
+{"event": "stop", "n": "1798444129802656400-29240", "what": "development read 23509", "seconds": 146.8, "exit": 0}
+{"event": "stop", "n": "1798444274011850500-17704", "what": "development score, part 3", "seconds": 3.8, "exit": 1}
+{"event": "stop", "n": "1798444273930948900-19724", "what": "development score, part 2", "seconds": 3.9, "exit": 1}
+{"event": "stop", "n": "1798444273914813900-42312", "what": "development score, part 1", "seconds": 4.0, "exit": 1}
+{"event": "stop", "n": "1798444273899066300-40564", "what": "development score, part 0", "seconds": 4.1, "exit": 1}
+{"event": "stop", "n": "1798444150865107100-18412", "what": "development lock, part 2", "seconds": 141.0, "exit": 0}
+{"event": "start", "n": "1798444356017829600-36796", "what": "development score, part 0", "at": "2026-12-28T11:22:36"}
+{"event": "start", "n": "1798444356046665200-25976", "what": "development score, part 2", "at": "2026-12-28T11:22:36"}
+{"event": "start", "n": "1798444356137488100-37644", "what": "development score, part 3", "at": "2026-12-28T11:22:36"}
+{"event": "start", "n": "1798444356142404600-18780", "what": "development score, part 1", "at": "2026-12-28T11:22:36"}
+{"event": "stop", "n": "1798444356017829600-36796", "what": "development score, part 0", "seconds": 6.2, "exit": 0}
+{"event": "stop", "n": "1798444356137488100-37644", "what": "development score, part 3", "seconds": 6.3, "exit": 0}
+{"event": "stop", "n": "1798444356142404600-18780", "what": "development score, part 1", "seconds": 7.0, "exit": 0}
+{"event": "stop", "n": "1798444356046665200-25976", "what": "development score, part 2", "seconds": 7.4, "exit": 0}
+{"event": "start", "n": "1798444394655904200-32944", "what": "development lock (2), part 0", "at": "2026-12-28T11:23:14"}
+{"event": "start", "n": "1798444394693716600-18284", "what": "development lock (2), part 1", "at": "2026-12-28T11:23:14"}
+{"event": "start", "n": "1798444394709581200-31432", "what": "development lock (2), part 2", "at": "2026-12-28T11:23:14"}
+{"event": "start", "n": "1798444394715058400-43620", "what": "development lock (2), part 3", "at": "2026-12-28T11:23:14"}
+{"event": "start", "n": "1798444394751829500-11156", "what": "development lock (2), part 4", "at": "2026-12-28T11:23:14"}
+{"event": "start", "n": "1798444394756441800-40256", "what": "development lock (2), part 5", "at": "2026-12-28T11:23:14"}
+{"event": "start", "n": "1798444394769545100-1960", "what": "development lock (2), part 6", "at": "2026-12-28T11:23:14"}
+{"event": "start", "n": "1798444394790925100-37124", "what": "development lock (2), part 7", "at": "2026-12-28T11:23:14"}
+{"event": "stop", "n": "1798444394769545100-1960", "what": "development lock (2), part 6", "seconds": 13.9, "exit": 0}
+{"event": "stop", "n": "1798444394756441800-40256", "what": "development lock (2), part 5", "seconds": 14.0, "exit": 0}
+{"event": "stop", "n": "1798444394790925100-37124", "what": "development lock (2), part 7", "seconds": 14.5, "exit": 0}
+{"event": "stop", "n": "1798444394751829500-11156", "what": "development lock (2), part 4", "seconds": 14.8, "exit": 0}
+{"event": "stop", "n": "1798444394655904200-32944", "what": "development lock (2), part 0", "seconds": 23.8, "exit": 0}
+{"event": "stop", "n": "1798444394693716600-18284", "what": "development lock (2), part 1", "seconds": 34.3, "exit": 0}
+{"event": "stop", "n": "1798444394715058400-43620", "what": "development lock (2), part 3", "seconds": 63.6, "exit": 0}
+{"event": "stop", "n": "1798444394709581200-31432", "what": "development lock (2), part 2", "seconds": 76.5, "exit": 0}
+{"event": "start", "n": "1798444485498604100-24164", "what": "development tables 23509, part 0", "at": "2026-12-28T11:24:45"}
+{"event": "start", "n": "1798444485526706100-10508", "what": "development tables 23509, part 1", "at": "2026-12-28T11:24:45"}
+{"event": "start", "n": "1798444485583877300-39848", "what": "development tables 23509, part 3", "at": "2026-12-28T11:24:45"}
+{"event": "start", "n": "1798444485613621800-40436", "what": "development tables 23509, part 2", "at": "2026-12-28T11:24:45"}
+{"event": "stop", "n": "1798444485498604100-24164", "what": "development tables 23509, part 0", "seconds": 7.1, "exit": 0}
+{"event": "stop", "n": "1798444485526706100-10508", "what": "development tables 23509, part 1", "seconds": 7.6, "exit": 0}
+{"event": "stop", "n": "1798444485583877300-39848", "what": "development tables 23509, part 3", "seconds": 8.9, "exit": 0}
+{"event": "stop", "n": "1798444485613621800-40436", "what": "development tables 23509, part 2", "seconds": 9.4, "exit": 0}
+{"event": "start", "n": "1798444495523558400-32580", "what": "development score (2), part 0", "at": "2026-12-28T11:24:55"}
+{"event": "start", "n": "1798444495530954000-11944", "what": "development score (2), part 1", "at": "2026-12-28T11:24:55"}
+{"event": "start", "n": "1798444495538874900-20844", "what": "development score (2), part 2", "at": "2026-12-28T11:24:55"}
+{"event": "start", "n": "1798444495587090300-41296", "what": "development score (2), part 3", "at": "2026-12-28T11:24:55"}
+{"event": "stop", "n": "1798444495523558400-32580", "what": "development score (2), part 0", "seconds": 9.2, "exit": 0}
+{"event": "stop", "n": "1798444495587090300-41296", "what": "development score (2), part 3", "seconds": 9.6, "exit": 0}
+{"event": "stop", "n": "1798444495530954000-11944", "what": "development score (2), part 1", "seconds": 9.9, "exit": 0}
+{"event": "stop", "n": "1798444495538874900-20844", "what": "development score (2), part 2", "seconds": 10.1, "exit": 0}
+{"event": "start", "n": "1798444505970334500-12900", "what": "development metrics", "at": "2026-12-28T11:25:05"}
+{"event": "start", "n": "1798444617264667300-27192", "what": "development safety", "at": "2026-12-28T11:26:57"}
+{"event": "start", "n": "1798444617828199700-26484", "what": "development metrics (2)", "at": "2026-12-28T11:26:57"}
+{"event": "stop", "n": "1798444617264667300-27192", "what": "development safety", "seconds": 7.9, "exit": 0}
+{"event": "stop", "n": "1798444617828199700-26484", "what": "development metrics (2)", "seconds": 19.9, "exit": 0}
+{"event": "start", "n": "1798444668739868400-30780", "what": "development lock (3), part 0", "at": "2026-12-28T11:27:48"}
+{"event": "start", "n": "1798444668773923500-32980", "what": "development lock (3), part 2", "at": "2026-12-28T11:27:48"}
+{"event": "start", "n": "1798444668774590800-30800", "what": "development lock (3), part 1", "at": "2026-12-28T11:27:48"}
+{"event": "start", "n": "1798444668788426600-8972", "what": "development lock (3), part 3", "at": "2026-12-28T11:27:48"}
+{"event": "start", "n": "1798444668794871200-49292", "what": "development lock (3), part 4", "at": "2026-12-28T11:27:48"}
+{"event": "start", "n": "1798444668820866800-48684", "what": "development lock (3), part 5", "at": "2026-12-28T11:27:48"}
+{"event": "start", "n": "1798444668847145500-3260", "what": "development lock (3), part 6", "at": "2026-12-28T11:27:48"}
+{"event": "start", "n": "1798444668878090300-38156", "what": "development lock (3), part 7", "at": "2026-12-28T11:27:48"}
+{"event": "stop", "n": "1798444668820866800-48684", "what": "development lock (3), part 5", "seconds": 15.0, "exit": 0}
+{"event": "stop", "n": "1798444668847145500-3260", "what": "development lock (3), part 6", "seconds": 15.3, "exit": 0}
+{"event": "stop", "n": "1798444668878090300-38156", "what": "development lock (3), part 7", "seconds": 15.9, "exit": 0}
+{"event": "stop", "n": "1798444668794871200-49292", "what": "development lock (3), part 4", "seconds": 16.7, "exit": 0}
+{"event": "stop", "n": "1798444668739868400-30780", "what": "development lock (3), part 0", "seconds": 21.8, "exit": 0}
+{"event": "stop", "n": "1798444668774590800-30800", "what": "development lock (3), part 1", "seconds": 27.6, "exit": 0}
+{"event": "stop", "n": "1798444668788426600-8972", "what": "development lock (3), part 3", "seconds": 54.9, "exit": 0}
+{"event": "stop", "n": "1798444668773923500-32980", "what": "development lock (3), part 2", "seconds": 66.2, "exit": 0}
+{"event": "start", "n": "1798444739077096400-48664", "what": "development score (3), part 1", "at": "2026-12-28T11:28:59"}
+{"event": "start", "n": "1798444739093234500-4948", "what": "development score (3), part 2", "at": "2026-12-28T11:28:59"}
+{"event": "start", "n": "1798444739099144600-35908", "what": "development score (3), part 0", "at": "2026-12-28T11:28:59"}
+{"event": "start", "n": "1798444739118048500-48448", "what": "development score (3), part 3", "at": "2026-12-28T11:28:59"}
+{"event": "stop", "n": "1798444739118048500-48448", "what": "development score (3), part 3", "seconds": 5.4, "exit": 0}
+{"event": "stop", "n": "1798444739077096400-48664", "what": "development score (3), part 1", "seconds": 6.5, "exit": 0}
+{"event": "stop", "n": "1798444739099144600-35908", "what": "development score (3), part 0", "seconds": 6.5, "exit": 0}
+{"event": "stop", "n": "1798444739093234500-4948", "what": "development score (3), part 2", "seconds": 6.6, "exit": 0}
+{"event": "start", "n": "1798444747867840700-38532", "what": "development metrics (3)", "at": "2026-12-28T11:29:07"}
+{"event": "start", "n": "1798444747978918600-12788", "what": "development pairs, part 0", "at": "2026-12-28T11:29:07"}
+{"event": "start", "n": "1798444747986444100-46996", "what": "development pairs, part 1", "at": "2026-12-28T11:29:07"}
+{"event": "start", "n": "1798444748026830700-36932", "what": "development pairs, part 2", "at": "2026-12-28T11:29:08"}
+{"event": "stop", "n": "1798444747978918600-12788", "what": "development pairs, part 0", "seconds": 4.3, "exit": 0}
+{"event": "stop", "n": "1798444748026830700-36932", "what": "development pairs, part 2", "seconds": 4.4, "exit": 0}
+{"event": "stop", "n": "1798444747986444100-46996", "what": "development pairs, part 1", "seconds": 4.6, "exit": 0}
+{"event": "stop", "n": "1798444747867840700-38532", "what": "development metrics (3)", "seconds": 22.3, "exit": 0}
+{"event": "start", "n": "1798444773108830700-17340", "what": "development store", "at": "2026-12-28T11:29:33"}
+{"event": "stop", "n": "1798444773108830700-17340", "what": "development store", "seconds": 5.2, "exit": 1}
+{"event": "start", "n": "1798444846892287700-32832", "what": "development store (2)", "at": "2026-12-28T11:30:46"}
+{"event": "stop", "n": "1798444846892287700-32832", "what": "development store (2)", "seconds": 49.9, "exit": 1}
+{"event": "start", "n": "1798444940245714300-32212", "what": "development store (3)", "at": "2026-12-28T11:32:20"}
+{"event": "start", "n": "1798445115638213600-37180", "what": "development lock S, part 0", "at": "2026-12-28T11:35:15"}
+{"event": "start", "n": "1798445115643892300-31528", "what": "development lock S, part 1", "at": "2026-12-28T11:35:15"}
+{"event": "start", "n": "1798445115649797600-43460", "what": "development lock S, part 2", "at": "2026-12-28T11:35:15"}
+{"event": "start", "n": "1798445115673280000-48692", "what": "development lock S, part 3", "at": "2026-12-28T11:35:15"}
+{"event": "start", "n": "1798445115700447700-31976", "what": "development lock S, part 4", "at": "2026-12-28T11:35:15"}
+{"event": "start", "n": "1798445115701858900-24380", "what": "development lock S, part 5", "at": "2026-12-28T11:35:15"}
+{"event": "stop", "n": "1798445115701858900-24380", "what": "development lock S, part 5", "seconds": 14.1, "exit": 0}
+{"event": "stop", "n": "1798445115700447700-31976", "what": "development lock S, part 4", "seconds": 15.5, "exit": 0}
+{"event": "stop", "n": "1798444940245714300-32212", "what": "development store (3)", "seconds": 196.6, "exit": 0}
+{"event": "stop", "n": "1798445115638213600-37180", "what": "development lock S, part 0", "seconds": 24.0, "exit": 0}
+{"event": "stop", "n": "1798445115643892300-31528", "what": "development lock S, part 1", "seconds": 25.1, "exit": 0}
+{"event": "stop", "n": "1798445115673280000-48692", "what": "development lock S, part 3", "seconds": 32.6, "exit": 0}
+{"event": "stop", "n": "1798445115649797600-43460", "what": "development lock S, part 2", "seconds": 43.8, "exit": 0}
+{"event": "start", "n": "1798445165171660500-14652", "what": "development score S, part 0", "at": "2026-12-28T11:36:05"}
+{"event": "start", "n": "1798445165200474000-21284", "what": "development score S, part 1", "at": "2026-12-28T11:36:05"}
+{"event": "start", "n": "1798445165222263800-19896", "what": "development score S, part 2", "at": "2026-12-28T11:36:05"}
+{"event": "stop", "n": "1798445165200474000-21284", "what": "development score S, part 1", "seconds": 5.2, "exit": 0}
+{"event": "stop", "n": "1798445165171660500-14652", "what": "development score S, part 0", "seconds": 5.6, "exit": 0}
+{"event": "stop", "n": "1798445165222263800-19896", "what": "development score S, part 2", "seconds": 5.7, "exit": 0}
+{"event": "start", "n": "1798445233564282900-19348", "what": "panels", "at": "2026-12-28T11:37:13"}
+{"event": "stop", "n": "1798445233564282900-19348", "what": "panels", "seconds": 1162.9, "exit": 0}
+{"event": "start", "n": "1798446396599572700-7408", "what": "read 21101", "at": "2026-12-28T11:56:36"}
+{"event": "stop", "n": "1798446396599572700-7408", "what": "read 21101", "seconds": 1027.8, "exit": 0}
+{"event": "start", "n": "1798447424698045400-44632", "what": "read 22307", "at": "2026-12-28T12:13:44"}
+{"event": "start", "n": "1798447435957549400-20148", "what": "lock 21101-B, part 0", "at": "2026-12-28T12:13:55"}
+{"event": "start", "n": "1798447435982768600-30372", "what": "lock 21101-B, part 1", "at": "2026-12-28T12:13:55"}
+{"event": "start", "n": "1798447435998285600-19208", "what": "lock 21101-B, part 2", "at": "2026-12-28T12:13:55"}
+{"event": "start", "n": "1798447436010594600-39608", "what": "lock 21101-B, part 3", "at": "2026-12-28T12:13:56"}
+{"event": "start", "n": "1798447436033016400-39464", "what": "lock 21101-B, part 4", "at": "2026-12-28T12:13:56"}
+{"event": "start", "n": "1798447436044857600-44840", "what": "lock 21101-B, part 5", "at": "2026-12-28T12:13:56"}
+{"event": "stop", "n": "1798447435982768600-30372", "what": "lock 21101-B, part 1", "seconds": 244.6, "exit": 0}
+{"event": "stop", "n": "1798447435957549400-20148", "what": "lock 21101-B, part 0", "seconds": 252.4, "exit": 0}
+{"event": "stop", "n": "1798447436044857600-44840", "what": "lock 21101-B, part 5", "seconds": 323.3, "exit": 0}
+{"event": "stop", "n": "1798447436033016400-39464", "what": "lock 21101-B, part 4", "seconds": 324.0, "exit": 0}
+{"event": "stop", "n": "1798447436010594600-39608", "what": "lock 21101-B, part 3", "seconds": 388.8, "exit": 0}
+{"event": "stop", "n": "1798447435998285600-19208", "what": "lock 21101-B, part 2", "seconds": 431.7, "exit": 0}
+{"event": "start", "n": "1798447868012342500-27400", "what": "join 21101-B", "at": "2026-12-28T12:21:08"}
+{"event": "stop", "n": "1798447868012342500-27400", "what": "join 21101-B", "seconds": 10.1, "exit": 0}
+{"event": "start", "n": "1798447882402761500-32000", "what": "lock 21101-A, part 0", "at": "2026-12-28T12:21:22"}
+{"event": "start", "n": "1798447882436290400-17416", "what": "lock 21101-A, part 1", "at": "2026-12-28T12:21:22"}
+{"event": "start", "n": "1798447882445772200-31240", "what": "lock 21101-A, part 2", "at": "2026-12-28T12:21:22"}
+{"event": "start", "n": "1798447882468339200-21268", "what": "lock 21101-A, part 3", "at": "2026-12-28T12:21:22"}
+{"event": "start", "n": "1798447882588876800-50044", "what": "lock 21101-A, part 5", "at": "2026-12-28T12:21:22"}
+{"event": "start", "n": "1798447882604132000-36664", "what": "lock 21101-A, part 4", "at": "2026-12-28T12:21:22"}
+{"event": "stop", "n": "1798447882402761500-32000", "what": "lock 21101-A, part 0", "seconds": 149.7, "exit": 0}
+{"event": "stop", "n": "1798447882588876800-50044", "what": "lock 21101-A, part 5", "seconds": 170.4, "exit": 0}
+{"event": "stop", "n": "1798447882436290400-17416", "what": "lock 21101-A, part 1", "seconds": 175.0, "exit": 0}
+{"event": "stop", "n": "1798447882468339200-21268", "what": "lock 21101-A, part 3", "seconds": 184.6, "exit": 0}
+{"event": "stop", "n": "1798447882604132000-36664", "what": "lock 21101-A, part 4", "seconds": 214.9, "exit": 0}
+{"event": "stop", "n": "1798447882445772200-31240", "what": "lock 21101-A, part 2", "seconds": 253.8, "exit": 0}
+{"event": "start", "n": "1798448136415381000-41092", "what": "join 21101-A", "at": "2026-12-28T12:25:36"}
+{"event": "stop", "n": "1798448136415381000-41092", "what": "join 21101-A", "seconds": 7.6, "exit": 0}
+{"event": "start", "n": "1798448150819827000-8896", "what": "lock 21101-S, part 3", "at": "2026-12-28T12:25:50"}
+{"event": "start", "n": "1798448150827047200-41560", "what": "lock 21101-S, part 0", "at": "2026-12-28T12:25:50"}
+{"event": "start", "n": "1798448150832443600-2196", "what": "lock 21101-S, part 1", "at": "2026-12-28T12:25:50"}
+{"event": "start", "n": "1798448150882248500-31276", "what": "lock 21101-S, part 2", "at": "2026-12-28T12:25:50"}
+{"event": "start", "n": "1798448151121558900-28600", "what": "lock 21101-S, part 5", "at": "2026-12-28T12:25:51"}
+{"event": "start", "n": "1798448151137336400-49484", "what": "lock 21101-S, part 4", "at": "2026-12-28T12:25:51"}
+{"event": "stop", "n": "1798448150827047200-41560", "what": "lock 21101-S, part 0", "seconds": 148.1, "exit": 0}
+{"event": "stop", "n": "1798448150832443600-2196", "what": "lock 21101-S, part 1", "seconds": 173.7, "exit": 0}
+{"event": "stop", "n": "1798448151121558900-28600", "what": "lock 21101-S, part 5", "seconds": 174.5, "exit": 0}
+{"event": "stop", "n": "1798448150819827000-8896", "what": "lock 21101-S, part 3", "seconds": 182.3, "exit": 0}
+{"event": "stop", "n": "1798448151137336400-49484", "what": "lock 21101-S, part 4", "seconds": 207.9, "exit": 0}
+{"event": "stop", "n": "1798448150882248500-31276", "what": "lock 21101-S, part 2", "seconds": 256.8, "exit": 0}
+{"event": "start", "n": "1798448408051845800-49944", "what": "join 21101-S", "at": "2026-12-28T12:30:08"}
+{"event": "stop", "n": "1798448408051845800-49944", "what": "join 21101-S", "seconds": 7.2, "exit": 0}
+{"event": "stop", "n": "1798447424698045400-44632", "what": "read 22307", "seconds": 1594.7, "exit": 0}
+{"event": "start", "n": "1798449019752096500-29188", "what": "read 23509", "at": "2026-12-28T12:40:19"}
+{"event": "start", "n": "1798449026755178300-45800", "what": "lock 22307-B, part 0", "at": "2026-12-28T12:40:26"}
+{"event": "start", "n": "1798449026774417900-30012", "what": "lock 22307-B, part 1", "at": "2026-12-28T12:40:26"}
+{"event": "start", "n": "1798449026778228600-44760", "what": "lock 22307-B, part 2", "at": "2026-12-28T12:40:26"}
+{"event": "start", "n": "1798449027054262800-6284", "what": "lock 22307-B, part 3", "at": "2026-12-28T12:40:27"}
+{"event": "start", "n": "1798449027136686700-3048", "what": "lock 22307-B, part 4", "at": "2026-12-28T12:40:27"}
+{"event": "start", "n": "1798449027252842200-8344", "what": "lock 22307-B, part 5", "at": "2026-12-28T12:40:27"}
+{"event": "stop", "n": "1798449026755178300-45800", "what": "lock 22307-B, part 0", "seconds": 113.7, "exit": 0}
+{"event": "stop", "n": "1798449026774417900-30012", "what": "lock 22307-B, part 1", "seconds": 123.0, "exit": 0}
+{"event": "stop", "n": "1798449027054262800-6284", "what": "lock 22307-B, part 3", "seconds": 135.7, "exit": 0}
+{"event": "stop", "n": "1798449027252842200-8344", "what": "lock 22307-B, part 5", "seconds": 136.3, "exit": 0}
+{"event": "stop", "n": "1798449027136686700-3048", "what": "lock 22307-B, part 4", "seconds": 171.5, "exit": 0}
+{"event": "stop", "n": "1798449026778228600-44760", "what": "lock 22307-B, part 2", "seconds": 201.2, "exit": 0}
+{"event": "start", "n": "1798449228327395000-42640", "what": "join 22307-B", "at": "2026-12-28T12:43:48"}
+{"event": "stop", "n": "1798449228327395000-42640", "what": "join 22307-B", "seconds": 6.5, "exit": 0}
+{"event": "stop", "n": "1798449019752096500-29188", "what": "read 23509", "seconds": 1568.8, "exit": 0}
+{"event": "start", "n": "1798450598391712100-19504", "what": "tables 21101, part 1", "at": "2026-12-28T13:06:38"}
+{"event": "start", "n": "1798450598414139600-15156", "what": "tables 21101, part 0", "at": "2026-12-28T13:06:38"}
+{"event": "start", "n": "1798450598457404400-46732", "what": "tables 21101, part 2", "at": "2026-12-28T13:06:38"}
+{"event": "start", "n": "1798450598465187000-44", "what": "tables 21101, part 3", "at": "2026-12-28T13:06:38"}
+{"event": "stop", "n": "1798450598457404400-46732", "what": "tables 21101, part 2", "seconds": 34.4, "exit": 0}
+{"event": "stop", "n": "1798450598465187000-44", "what": "tables 21101, part 3", "seconds": 36.1, "exit": 0}
+{"event": "stop", "n": "1798450598414139600-15156", "what": "tables 21101, part 0", "seconds": 44.0, "exit": 0}
+{"event": "stop", "n": "1798450598391712100-19504", "what": "tables 21101, part 1", "seconds": 46.0, "exit": 0}
+{"event": "start", "n": "1798450644831971000-44524", "what": "tables 22307, part 1", "at": "2026-12-28T13:07:24"}
+{"event": "start", "n": "1798450644837014500-27720", "what": "tables 22307, part 0", "at": "2026-12-28T13:07:24"}
+{"event": "start", "n": "1798450644851406400-7724", "what": "tables 22307, part 2", "at": "2026-12-28T13:07:24"}
+{"event": "start", "n": "1798450644865027500-45904", "what": "tables 22307, part 3", "at": "2026-12-28T13:07:24"}
+{"event": "stop", "n": "1798450644865027500-45904", "what": "tables 22307, part 3", "seconds": 36.6, "exit": 0}
+{"event": "stop", "n": "1798450644851406400-7724", "what": "tables 22307, part 2", "seconds": 39.4, "exit": 0}
+{"event": "stop", "n": "1798450644837014500-27720", "what": "tables 22307, part 0", "seconds": 49.1, "exit": 0}
+{"event": "stop", "n": "1798450644831971000-44524", "what": "tables 22307, part 1", "seconds": 56.0, "exit": 0}
+{"event": "start", "n": "1798450701121575900-30536", "what": "tables 23509, part 0", "at": "2026-12-28T13:08:21"}
+{"event": "start", "n": "1798450701147194100-12728", "what": "tables 23509, part 1", "at": "2026-12-28T13:08:21"}
+{"event": "start", "n": "1798450701168012200-33092", "what": "tables 23509, part 2", "at": "2026-12-28T13:08:21"}
+{"event": "start", "n": "1798450701194591400-25028", "what": "tables 23509, part 3", "at": "2026-12-28T13:08:21"}
+{"event": "stop", "n": "1798450701194591400-25028", "what": "tables 23509, part 3", "seconds": 33.0, "exit": 0}
+{"event": "stop", "n": "1798450701168012200-33092", "what": "tables 23509, part 2", "seconds": 36.5, "exit": 0}
+{"event": "stop", "n": "1798450701121575900-30536", "what": "tables 23509, part 0", "seconds": 49.4, "exit": 0}
+{"event": "stop", "n": "1798450701147194100-12728", "what": "tables 23509, part 1", "seconds": 52.7, "exit": 0}
+{"event": "start", "n": "1798450754395544100-42056", "what": "score 21101-B, part 0", "at": "2026-12-28T13:09:14"}
+{"event": "start", "n": "1798450754498725800-33928", "what": "score 21101-B, part 1", "at": "2026-12-28T13:09:14"}
+{"event": "start", "n": "1798450754504813700-22032", "what": "score 21101-B, part 2", "at": "2026-12-28T13:09:14"}
+{"event": "start", "n": "1798450754525107200-36708", "what": "score 21101-B, part 3", "at": "2026-12-28T13:09:14"}
+{"event": "stop", "n": "1798450754504813700-22032", "what": "score 21101-B, part 2", "seconds": 24.1, "exit": 0}
+{"event": "stop", "n": "1798450754525107200-36708", "what": "score 21101-B, part 3", "seconds": 28.2, "exit": 0}
+{"event": "stop", "n": "1798450754395544100-42056", "what": "score 21101-B, part 0", "seconds": 30.3, "exit": 0}
+{"event": "stop", "n": "1798450754498725800-33928", "what": "score 21101-B, part 1", "seconds": 33.4, "exit": 0}
+{"event": "start", "n": "1798450788375508700-3528", "what": "score 21101-A, part 0", "at": "2026-12-28T13:09:48"}
+{"event": "start", "n": "1798450788477284100-25016", "what": "score 21101-A, part 2", "at": "2026-12-28T13:09:48"}
+{"event": "start", "n": "1798450788487292800-18780", "what": "score 21101-A, part 1", "at": "2026-12-28T13:09:48"}
+{"event": "start", "n": "1798450788489803200-45104", "what": "score 21101-A, part 3", "at": "2026-12-28T13:09:48"}
+{"event": "stop", "n": "1798450788477284100-25016", "what": "score 21101-A, part 2", "seconds": 26.4, "exit": 0}
+{"event": "stop", "n": "1798450788375508700-3528", "what": "score 21101-A, part 0", "seconds": 28.2, "exit": 0}
+{"event": "stop", "n": "1798450788489803200-45104", "what": "score 21101-A, part 3", "seconds": 29.1, "exit": 0}
+{"event": "stop", "n": "1798450788487292800-18780", "what": "score 21101-A, part 1", "seconds": 30.7, "exit": 0}
+{"event": "start", "n": "1798450819618043200-24204", "what": "score 21101-S, part 0", "at": "2026-12-28T13:10:19"}
+{"event": "start", "n": "1798450819633882700-43208", "what": "score 21101-S, part 1", "at": "2026-12-28T13:10:19"}
+{"event": "start", "n": "1798450819679236400-10000", "what": "score 21101-S, part 2", "at": "2026-12-28T13:10:19"}
+{"event": "start", "n": "1798450819732347800-48484", "what": "score 21101-S, part 3", "at": "2026-12-28T13:10:19"}
+{"event": "stop", "n": "1798450819679236400-10000", "what": "score 21101-S, part 2", "seconds": 21.1, "exit": 0}
+{"event": "stop", "n": "1798450819618043200-24204", "what": "score 21101-S, part 0", "seconds": 23.8, "exit": 0}
+{"event": "stop", "n": "1798450819732347800-48484", "what": "score 21101-S, part 3", "seconds": 23.7, "exit": 0}
+{"event": "stop", "n": "1798450819633882700-43208", "what": "score 21101-S, part 1", "seconds": 26.2, "exit": 0}
+{"event": "start", "n": "1798450846236770000-8060", "what": "score 22307-B, part 0", "at": "2026-12-28T13:10:46"}
+{"event": "start", "n": "1798450846285560500-26548", "what": "score 22307-B, part 1", "at": "2026-12-28T13:10:46"}
+{"event": "start", "n": "1798450846316206200-35360", "what": "score 22307-B, part 3", "at": "2026-12-28T13:10:46"}
+{"event": "start", "n": "1798450846323212700-39620", "what": "score 22307-B, part 2", "at": "2026-12-28T13:10:46"}
+{"event": "stop", "n": "1798450846323212700-39620", "what": "score 22307-B, part 2", "seconds": 19.5, "exit": 0}
+{"event": "stop", "n": "1798450846316206200-35360", "what": "score 22307-B, part 3", "seconds": 21.0, "exit": 0}
+{"event": "stop", "n": "1798450846236770000-8060", "what": "score 22307-B, part 0", "seconds": 22.3, "exit": 0}
+{"event": "stop", "n": "1798450846285560500-26548", "what": "score 22307-B, part 1", "seconds": 25.2, "exit": 0}
+{"event": "start", "n": "1798450871784299000-15056", "what": "metrics", "at": "2026-12-28T13:11:11"}
+{"event": "stop", "n": "1798450871784299000-15056", "what": "metrics", "seconds": 257.3, "exit": 0}
+{"event": "start", "n": "1798451129544738900-39632", "what": "safety", "at": "2026-12-28T13:15:29"}
+{"event": "stop", "n": "1798451129544738900-39632", "what": "safety", "seconds": 42.6, "exit": 0}
+{"event": "start", "n": "1798451172555011300-14836", "what": "planned pair, part 0", "at": "2026-12-28T13:16:12"}
+{"event": "start", "n": "1798451172557918800-45980", "what": "planned pair, part 1", "at": "2026-12-28T13:16:12"}
+{"event": "start", "n": "1798451172605065300-42064", "what": "planned pair, part 2", "at": "2026-12-28T13:16:12"}
+{"event": "start", "n": "1798451172620023800-34148", "what": "planned pair, part 3", "at": "2026-12-28T13:16:12"}
+{"event": "stop", "n": "1798451172605065300-42064", "what": "planned pair, part 2", "seconds": 26.4, "exit": 0}
+{"event": "stop", "n": "1798451172620023800-34148", "what": "planned pair, part 3", "seconds": 26.7, "exit": 0}
+{"event": "stop", "n": "1798451172557918800-45980", "what": "planned pair, part 1", "seconds": 27.1, "exit": 0}
+{"event": "stop", "n": "1798451172555011300-14836", "what": "planned pair, part 0", "seconds": 27.5, "exit": 0}
+{"event": "start", "n": "1798451200279987300-25772", "what": "planned pair, sum", "at": "2026-12-28T13:16:40"}
+{"event": "stop", "n": "1798451200279987300-25772", "what": "planned pair, sum", "seconds": 4.3, "exit": 0}
+{"event": "start", "n": "1798451212798569600-14768", "what": "store", "at": "2026-12-28T13:16:52"}
+{"event": "stop", "n": "1798451212798569600-14768", "what": "store", "seconds": 864.7, "exit": 0}
+{"event": "start", "n": "1798452077716642100-39320", "what": "check solver", "at": "2026-12-28T13:31:17"}
+{"event": "start", "n": "1798452077810037900-18352", "what": "check numbers", "at": "2026-12-28T13:31:17"}
+{"event": "start", "n": "1798452077845661600-28532", "what": "check apart", "at": "2026-12-28T13:31:17"}
+{"event": "stop", "n": "1798452077845661600-28532", "what": "check apart", "seconds": 4.5, "exit": 0}
+{"event": "stop", "n": "1798452077810037900-18352", "what": "check numbers", "seconds": 40.0, "exit": 0}
+{"event": "stop", "n": "1798452077716642100-39320", "what": "check solver", "seconds": 98.3, "exit": 0}
+{"event": "start", "n": "1798452176407321100-26408", "what": "proofs, part 0", "at": "2026-12-28T13:32:56"}
+{"event": "start", "n": "1798452176433016100-4020", "what": "proofs, part 1", "at": "2026-12-28T13:32:56"}
+{"event": "start", "n": "1798452176440018300-26708", "what": "proofs, part 2", "at": "2026-12-28T13:32:56"}
+{"event": "start", "n": "1798452176492674100-36096", "what": "proofs, part 3", "at": "2026-12-28T13:32:56"}
+{"event": "stop", "n": "1798452176407321100-26408", "what": "proofs, part 0", "seconds": 14.6, "exit": 0}
+{"event": "stop", "n": "1798452176433016100-4020", "what": "proofs, part 1", "seconds": 14.7, "exit": 0}
+{"event": "stop", "n": "1798452176440018300-26708", "what": "proofs, part 2", "seconds": 15.1, "exit": 0}
+{"event": "stop", "n": "1798452176492674100-36096", "what": "proofs, part 3", "seconds": 15.5, "exit": 0}
+{"event": "start", "n": "1798452367419818100-25124", "what": "portable replay with store", "at": "2026-12-28T13:36:07"}
+{"event": "stop", "n": "1798452367419818100-25124", "what": "portable replay with store", "seconds": 1638.5, "exit": 1}
