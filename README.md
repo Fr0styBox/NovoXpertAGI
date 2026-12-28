@@ -1,4 +1,6 @@
-<p align="center"><a href="https://github.com/jalaljafari2009/NovoXpertAGI/issues/new?template=tested-solution.yml"><img src="docs/assets/banner.png" width="100%" alt="You paid for the tokens. Who keeps the knowledge? Share one tested solution."></a></p>
+<p align="center"><a href="research/papers/distributed-collective-intelligence.pdf"><img src="docs/assets/hero.png" width="100%" alt="NovoXpertAGI. Intelligence that grows while it works. It learns from one checked experience. It doubts, asks and corrects itself. It can give knowledge back. The picture shows a brain made of a graph: checked lessons arrive from three people, one node holds a question, one rule has been withdrawn."></a></p>
+
+*The goal in one picture. Orange ticks are checked lessons that people bring in. The question mark is a doubt that becomes a question. The dashed circle is a rule that was withdrawn with its source.*
 
 # NovoXpertAGI
 
