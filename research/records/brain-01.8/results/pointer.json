@@ -1,0 +1,141 @@
+{
+ "a_smallest_true_fix_lies_inside": 35,
+ "checks": 111,
+ "disputed_kinds": {
+  "missing inverse": 33,
+  "spurious link": 52,
+  "wrong word": 31
+ },
+ "distinct_checks": 24,
+ "flagged": 3,
+ "not_exact_controls": 0,
+ "rate_otherwise": {
+  "not_right": 0.3718,
+  "open": 425,
+  "right": 1112,
+  "stories": 276,
+  "views": 1770,
+  "wrong": 233,
+  "wrong_share": 0.1316
+ },
+ "rate_when_in_doubt": {
+  "not_right": 0.4706,
+  "open": 1,
+  "right": 54,
+  "stories": 22,
+  "views": 102,
+  "wrong": 47,
+  "wrong_share": 0.4608
+ },
+ "repairable_errors": 35,
+ "reread": {
+  "J": {
+   "moves": {
+    "open->right": 1,
+    "right->open": 32,
+    "right->right": 22,
+    "wrong->open": 6,
+    "wrong->right": 22,
+    "wrong->wrong": 19
+   },
+   "net": 19
+  },
+  "disputed": {
+   "moves": {
+    "open->right": 1,
+    "right->open": 7,
+    "right->right": 47,
+    "wrong->open": 4,
+    "wrong->right": 34,
+    "wrong->wrong": 9
+   },
+   "net": 66
+  },
+  "links_on_the_proof": {
+   "moves": {
+    "open->open": 0.8,
+    "open->right": 0.2,
+    "right->open": 3.767,
+    "right->right": 50.233,
+    "wrong->open": 1.7,
+    "wrong->right": 12.367,
+    "wrong->wrong": 32.933
+   },
+   "net": 22.867
+  },
+  "links_without_partner": {
+   "moves": {
+    "open->open": 0.5,
+    "open->right": 0.5,
+    "right->open": 4.75,
+    "right->right": 49.25,
+    "wrong->open": 4.0,
+    "wrong->right": 30.0,
+    "wrong->wrong": 13.0
+   },
+   "net": 59.75
+  },
+  "lowest_margin_anywhere": {
+   "moves": {
+    "open->open": 1,
+    "right->open": 4,
+    "right->right": 50,
+    "wrong->open": 4,
+    "wrong->right": 26,
+    "wrong->wrong": 17
+   },
+   "net": 52
+  },
+  "lowest_margin_on_the_proof": {
+   "moves": {
+    "open->right": 1,
+    "right->open": 7,
+    "right->right": 47,
+    "wrong->open": 4,
+    "wrong->right": 34,
+    "wrong->wrong": 9
+   },
+   "net": 66
+  },
+  "whole_story": {
+   "moves": {
+    "open->right": 1,
+    "right->open": 4,
+    "right->right": 50,
+    "wrong->open": 4,
+    "wrong->right": 34,
+    "wrong->wrong": 9
+   },
+   "net": 69
+  }
+ },
+ "seconds": 5.9,
+ "share_of_errors_in_doubt": {
+  "open": [
+   1,
+   426
+  ],
+  "wrong": [
+   47,
+   280
+  ]
+ },
+ "unsupported": {
+  "False": {
+   "accepted": 4,
+   "not_right": 1.0,
+   "quiet": 615,
+   "stories": 96,
+   "views": 619,
+   "wrong_share": 0.0
+  },
+  "True": {
+   "accepted": 5,
+   "not_right": 1.0,
+   "stories": 1,
+   "views": 5,
+   "wrong_share": 0.0
+  }
+ },
+ "views_with_wrong_pairs_it_cannot_see": 3
+}
