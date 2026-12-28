@@ -2,19 +2,100 @@
 
 # NovoXpertAGI
 
-**An open research project. The goal is a global, distributed, continually learning cognitive graph for the pursuit of artificial general intelligence.** Today it is a local prototype. No network between users exists yet, and no learning gain has been measured outside controlled simulations.
+## Today's AI has to be trained again to become stronger. We are building one that grows while it works.
 
-[Design 3.0](docs/DESIGN_3.md) · [Built or proposed](docs/V3.md) · [Project status](docs/STATUS.md) · [Task board](docs/TASKS.md) · [Roadmap](ROADMAP.md) · [Manifesto](MANIFESTO.md) · [Papers](research/papers/README.md) · [Join us](CONTRIBUTING.md) · [MIT](LICENSE)
+**NovoXpertAGI is an open architecture for the next generation of artificial general intelligence: self-improving, distributed, and owned by the people who use it.** It learns from single checked experiences. It doubts, asks, corrects itself and can give knowledge back.
+
+[**Read the article (PDF)**](research/papers/distributed-collective-intelligence.pdf) · [What we learned](research/FINDINGS.md) · [Experiment records](research/records/README.md) · [The ERGT engine](https://github.com/jalaljafari2009/ERGT) · [Design 3.0](docs/DESIGN_3.md) · [Project status](docs/STATUS.md) · [Task board](docs/TASKS.md) · [Join us](CONTRIBUTING.md)
+
+A large language model stores what it knows inside billions of weights. To make it much stronger, its maker trains a new generation on large GPU clusters. We separate two things that such a model mixes: **the skill of reading** and **the knowledge gained**.
+
+- **A compact reader is trained beforehand and then stays fixed.** The one in our language experiments has 5.1 million trained parameters.
+- **Knowledge lives outside it, in a graph** that grows with every checked answer. A new lesson counts from the next decision on, without a training run.
+- **Every brain experiment here ran on an ordinary server processor, without a GPU.**
+
+| Question | Large language model | NovoXpertAGI, by design |
+|---|---|---|
+| How does it grow? | Mostly through another training run or a new generation. Notes and search can be added around it | One checked lesson at a time, during use |
+| Where is the knowledge? | Spread over weights that nobody can read one by one | In explicit rules, each with its source, conditions and evidence |
+| What if it is wrong? | The error is hard to locate and to remove | The rule is challenged, repaired or withdrawn, with everything that rests on it |
+| What if it does not know? | It often answers anyway | It abstains, and its trace shows what to ask next |
+| Who holds it? | Usually the operator of the model | The person who earned the lesson. Sharing is a choice |
+| What does growth cost? | GPU time for training, on large clusters | A check and an entry in a graph, on the user's own computer |
+
+## What the brain can already do
+
+These results come from our own controlled tests on synthetic tasks. Each link leads to the plan, the code and the limits.
+
+| Ability | Seen in our tests |
+|---|---|
+| **It learns without retraining** | Eight observations and eight chosen replies raised correct answers from **14 to 52 of 80**, after a restart, with the teacher switched off and not one weight changed. [Brain 01.5](research/records/brain-01.5/README.md) |
+| **It remembers** | The same 36 correct answers needed **8 questions instead of 53**. [LEARN02-B](research/records/learn02b/README.md) |
+| **It doubts** | When a link was cut out of a chain, it abstained in **2,372 of 2,400** decisions instead of inventing the link. [ERGT-R1](https://github.com/jalaljafari2009/ERGT-R1) |
+| **It follows evidence** | In 485 cases one edited fact had to change the answer. **It changed all 485**, and left the other 1,688 answers alone. [ERGT-R1](https://github.com/jalaljafari2009/ERGT-R1) |
+| **It explains itself** | A second solver reproduced the decision and both costs in **all 2,304 replays**. [ERGT-R1](https://github.com/jalaljafari2009/ERGT-R1) |
+| **It corrects itself** | With truthful replies, repair cut wrong answers after half-wrong lessons from **116 to 20**. [Brain 01.9](research/records/brain-01.9/README.md) |
+| **It gives knowledge back** | After a source was withdrawn, **none of 16** rules resting on it survived, even under another name. [Brain 01.5](research/records/brain-01.5/README.md) |
+| **It travels** | A lesson moved between two test workspaces without any source code, and could be recalled. [Transfer 01](research/records/code-readers/transfer-01/README.md) |
+
+> **Where we stand.** This is a research prototype. The abilities above were shown one at a time, mostly on short synthetic family stories, with one reader and simulated teachers. Three proofs come next: a second, independent source of checking, a gain between independent users, and GPU savings measured on real work. General intelligence is the goal. It has not been reached.
+
+## How the brain works
+
+```mermaid
+flowchart LR
+    A[Input] --> B["Reader (ERGT)<br/>builds a geometry<br/>for this input"]
+    B --> C["Facts and rules<br/>in a graph"]
+    C --> D{"Exact solver"}
+    D -->|proof found| E["Answer<br/>with its trace"]
+    D -->|not enough| F["Doubt<br/>what is missing?"]
+    F --> G["One useful question<br/>to a person, a test or a model"]
+    G --> H["Rule with source,<br/>conditions and evidence"]
+    H --> C
+    H -.->|contradicted| I["Challenge, repair<br/>or withdraw"]
+    I -.-> C
+    H -.->|only if the owner agrees| J["Another person's node<br/>tests it again"]
+```
+
+**The engine is new.** [ERGT](https://github.com/jalaljafari2009/ERGT), Executable Relational Geometry and Transport, builds a geometry for every input: directed distances between the words, measured under eight laws at once. Once built, this geometry changes how the input tokens combine and which laws govern them. It decides which tokens may be joined, under which law, and which facts may enter the reasoning. A proposed relation reshapes the distances it was read from. The [formula handbook](https://github.com/jalaljafari2009/ERGT/blob/main/docs/handbook/README.md) gives every formula with its place in the code.
+
+**The memory is a graph of claims, not a pile of text.** Every rule keeps its origin, scope and opposing evidence. Copies of one source count once. Withdrawing a source reaches every rule that rests on it.
+
+**The graph decides what to ask.** Where two explanations predict different answers, one question can settle which of them survives.
+
+## How the brain grew
+
+Every step answered one question and set the next. The failures are part of the record.
+
+| Step | Question | What we learned |
+|---|---|---|
+| [LEARN02](research/records/learn02/README.md) | Can the graph find a missing rule? | Yes. Several checked answers with elimination found 4 of 4 rules and gained 84 of 86 decisions |
+| [Brain 01.1](research/records/brain-01.1/README.md) | Can the brain notice its own reading errors? | A broken reverse relation finds 65 % of them. Errors that agree with each other stay hidden |
+| [Brain 01.2](research/records/brain-01.2T/README.md), [01.3](research/records/brain-01.3/README.md) | Where should it look when questions are few? | Where the decision depends on the answer. A simple list does nearly as well |
+| [Brain 01.4](research/records/brain-01.4/README.md) | Does one question help other families later? | Yes, a net gain of 40 of a possible 58 after a restart. A renamed copy could still keep a withdrawn rule alive |
+| [Brain 01.5](research/records/brain-01.5/README.md) | Can that gap be closed, and does transfer hold again? | Yes on both. Withdrawal now works by origin, and a second panel gained 38 of 63 |
+| [Brain 01.6](research/records/brain-01.6/README.md) | Can it doubt a lesson it already accepted? | One question about the rule raised right minus wrong answers from 22 to 61. Without the lesson it would have been 86, so prevention still beats repair |
+| [Brain 01.7](research/records/brain-01.7/README.md), [01.8](research/records/brain-01.8/README.md) | Can it relearn the wrong half of a lesson? | Yes, from two fresh families, with some new errors. Which policy is best stayed open |
+| [Brain 01.9](research/records/brain-01.9/README.md) | Does a well-chosen third question help? | The panel could not tell. It showed something more important: two checks help only if they are truly independent |
+| **Next** | Two checkers with different mechanisms and different errors | The largest known risk depends on it |
+
+[What we learned](research/FINDINGS.md) tells the whole story by topic, with the claims we later corrected.
+
+## Why this can matter
+
+- **Value accumulates.** A checked lesson remains an asset with an owner, evidence and conditions. It is built to outlive a change of model or provider.
+- **Every user can make it stronger.** More people bring more tests and more counterexamples. The network is designed to gain from its members without collecting their data in one place.
+- **Less demand for GPUs.** A rule that settles a familiar case can replace a call to a large model. How much this saves has not been measured yet.
+- **Trust can be inspected.** Origin, doubt, repair and withdrawal are part of the machinery.
+- **Power is distributed.** People decide what their intelligence learns, what it shares and what it takes back.
 
 > **You paid for the search. Who keeps the discovery?**
 >
 > You ask a language model for a fix. The first answer is plausible. You spend more tokens explaining why it fails, try a second approach and finally write a test that reveals the missing condition. You found the mistake and worked out what makes the answer right. What if you kept that discovery, and the next person could begin where you finished?
 
-The useful result of that work is small: a rule, the conditions under which it holds, the evidence, one counterexample and a check that anyone can repeat. NovoXpertAGI is a design for keeping it. **The lesson stays with the person who earned it, works offline and moves to another tool or another person only when its owner decides.** Someone who cannot contribute compute or data should still benefit.
+**Our ambition is to build a form of intelligence that humanity can develop together, inspect independently and use without permission from a single operator.**
 
-**Our ambition is to build a form of intelligence that humanity can develop together, inspect independently and use without permission from a single operator.** General intelligence is the research horizon. Nothing here has achieved it.
-
-## Design 3.0 in one picture
+## The application: Design 3.0 in one picture
 
 <p align="center"><img src="docs/assets/design-3-loop.svg" width="100%" alt="The decision loop of Design 3.0. Local observations pass through the reader and, together with the public seed, feed a persistent world model. The graph picks one action: use a local skill, check a doubtful relation, or ask a teacher if the owner allows it. An independent check of the result returns a new observation to the loop. With the owner's approval, a lesson goes to a peer."></p>
 
@@ -32,14 +113,14 @@ Read [the full design](docs/DESIGN_3.md) or its [printable PDF](docs/NovoXpertAG
 
 ## What runs today, and what does not
 
-**Current stage: research prototype.** Everything that runs is offline, on invented data or on one file you choose.
+**Current stage: research prototype.** This table is about the application you can install. It runs offline, on invented data or on one file you choose. The brain experiments above are research code, and only parts of them have reached the application.
 
 | Part | Runs today, with tests | Proposed or missing |
 |---|---|---|
 | Reader | The [contract](docs/specifications/reader-port.md), a labelled test double, a small non-learned baseline for code and an adapter for a local [ERGT](https://github.com/jalaljafari2009/ERGT) install | **No ERGT reader for code exists.** A request for it stops with a reason and never falls back to the test double |
 | World model | A local [journal](core/orchestration/world.py) with evidence, corrections and withdrawals | Rebuilding views from real readings |
 | Choosing an action | A [planner and dispatcher](core/orchestration/README.md) that take one permitted step and replan | A learned policy for when to reuse, investigate or stop |
-| Learning | Comparison of fixed rival rules, and a question drafted locally | Inducing new rules. No learning gain has been measured |
+| Learning | Comparison of fixed rival rules, and a question drafted locally | The rule learning of the brain experiments, connected end to end for ordinary users |
 | Seed | Nothing | The starting package and its 100-record audit |
 | Peer exchange | Preview, exact approval, import and withdrawal between local journals | Signatures, transport and any live network |
 | Editor | Three local actions in [VS Code](applications/vscode/README.md), checked on Windows | macOS and Linux checks, and a volunteer pilot |
@@ -141,12 +222,12 @@ To try a deliberate exchange, [follow the two-peer exercise](research/experiment
 
 **Bring one problem from a part of the world this graph cannot yet understand.** Write down the expected outcome, the conditions that matter and one way your explanation could be wrong. Use invented data. Community translations are welcome. Use English in the canonical repository and invented examples for other scripts.
 
-**A first contribution you can make today:** [share one tested solution](https://github.com/jalaljafari2009/NovoXpertAGI/issues/new?template=tested-solution.yml) with one result worth saving from a question that cost you time or tokens. Describe what worked, what failed and how a stranger could test it. If you measured tokens or time, report the original effort and the cost of reuse. Leave out private prompts, credentials and customer data. You need no GPU or programming experience, and you may use public results even if you share nothing. Volunteers can pick a scoped task from the [pinned *Start here* issue](https://github.com/jalaljafari2009/NovoXpertAGI/issues/26).
+**A first contribution you can make today:** [share one tested solution](https://github.com/jalaljafari2009/NovoXpertAGI/issues/new?template=tested-solution.yml) with one result worth saving from a question that cost you time or tokens. Describe what worked, what failed and how a stranger could test it. If you measured tokens or time, report the original effort and the cost of reuse. Leave out private prompts, credentials and customer data. You need no GPU or programming experience, and you may use public results even if you share nothing. Volunteers can ask for a scoped task from the [pinned *Start here* issue](https://github.com/jalaljafari2009/NovoXpertAGI/issues/26).
 
 We invite programmers to build interoperable nodes, researchers to test the hypothesis, linguists to challenge missing distinctions, educators to design transfer tasks, and communities to maintain independent implementations. A finding that disproves an assumption can save everyone years of work. [Choose your first contribution](CONTRIBUTING.md).
 
 *Every question can contribute to knowledge. Every experiment can contribute to understanding. Every computer can contribute to intelligence. Every human should benefit.*
 
-[MIT license](LICENSE) · [Position paper (PDF)](research/papers/global-brain-preprint.pdf) · [Cite this project](CITATION.cff)
+[MIT license](LICENSE) · [Article (PDF)](research/papers/distributed-collective-intelligence.pdf) · [First position paper (PDF)](research/papers/global-brain-preprint.pdf) · [Cite this project](CITATION.cff)
 
 The folder `research/data`, where present, is not under MIT and has its own licence, CC BY-NC 4.0.
