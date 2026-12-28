@@ -1,0 +1,964 @@
+{
+ "cold-clean": {
+  "H": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 23,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 23,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 23,
+    "new_wrong": 0
+   }
+  },
+  "R": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 22,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 22,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 22,
+    "new_wrong": 0
+   }
+  },
+  "admission": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 22,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 22,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 22,
+    "new_wrong": 0
+   }
+  },
+  "forecast": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 22,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 22,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 22,
+    "new_wrong": 0
+   }
+  },
+  "path": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 5,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 5,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 5,
+    "new_wrong": 0
+   }
+  },
+  "q0": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 17,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 17,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 17,
+    "new_wrong": 0
+   }
+  },
+  "q1": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 10,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 10,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 10,
+    "new_wrong": 0
+   }
+  },
+  "q2": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   }
+  },
+  "q3": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 6,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 6,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 6,
+    "new_wrong": 0
+   }
+  },
+  "risk_trace": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 22,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 22,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 22,
+    "new_wrong": 0
+   }
+  },
+  "split": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 23,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 23,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 23,
+    "new_wrong": 0
+   }
+  },
+  "trace": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 22,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 22,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 22,
+    "new_wrong": 0
+   }
+  }
+ },
+ "cold-corrupt": {
+  "H": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 10
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 10
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 10
+   }
+  },
+  "R": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 6
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 6
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 6
+   }
+  },
+  "admission": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 6
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 6
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 6
+   }
+  },
+  "forecast": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 6
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 6
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 6
+   }
+  },
+  "path": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 10
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 10
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 10
+   }
+  },
+  "q0": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 10
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 10
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 10
+   }
+  },
+  "q1": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 3
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 3
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 3
+   }
+  },
+  "q2": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   }
+  },
+  "q3": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 3
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 3
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 3
+   }
+  },
+  "risk_trace": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 6
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 6
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 6
+   }
+  },
+  "split": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 10
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 10
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 10
+   }
+  },
+  "trace": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 6
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 6
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 6
+   }
+  }
+ },
+ "warm-clean": {
+  "H": {
+   "as run": {
+    "answers_changed": 1,
+    "net": 40,
+    "new_wrong": 1
+   },
+   "changed answer withheld": {
+    "answers_changed": 1,
+    "net": 40,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 1,
+    "net": 41,
+    "new_wrong": 0
+   }
+  },
+  "HU": {
+   "as run": {
+    "answers_changed": 1,
+    "net": 40,
+    "new_wrong": 1
+   },
+   "changed answer withheld": {
+    "answers_changed": 1,
+    "net": 40,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 1,
+    "net": 41,
+    "new_wrong": 0
+   }
+  },
+  "R": {
+   "as run": {
+    "answers_changed": 1,
+    "net": 40,
+    "new_wrong": 1
+   },
+   "changed answer withheld": {
+    "answers_changed": 1,
+    "net": 40,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 1,
+    "net": 41,
+    "new_wrong": 0
+   }
+  },
+  "admission": {
+   "as run": {
+    "answers_changed": 1,
+    "net": 40,
+    "new_wrong": 1
+   },
+   "changed answer withheld": {
+    "answers_changed": 1,
+    "net": 40,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 1,
+    "net": 41,
+    "new_wrong": 0
+   }
+  },
+  "forecast": {
+   "as run": {
+    "answers_changed": 1,
+    "net": 40,
+    "new_wrong": 1
+   },
+   "changed answer withheld": {
+    "answers_changed": 1,
+    "net": 40,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 1,
+    "net": 41,
+    "new_wrong": 0
+   }
+  },
+  "none": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   }
+  },
+  "path": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 5,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 5,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 5,
+    "new_wrong": 0
+   }
+  },
+  "q0": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 21,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 21,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 21,
+    "new_wrong": 0
+   }
+  },
+  "q1": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 10,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 10,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 10,
+    "new_wrong": 0
+   }
+  },
+  "q2": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 4,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 4,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 4,
+    "new_wrong": 0
+   }
+  },
+  "q3": {
+   "as run": {
+    "answers_changed": 1,
+    "net": 21,
+    "new_wrong": 1
+   },
+   "changed answer withheld": {
+    "answers_changed": 1,
+    "net": 21,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 1,
+    "net": 22,
+    "new_wrong": 0
+   }
+  },
+  "risk_trace": {
+   "as run": {
+    "answers_changed": 1,
+    "net": 40,
+    "new_wrong": 1
+   },
+   "changed answer withheld": {
+    "answers_changed": 1,
+    "net": 40,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 1,
+    "net": 41,
+    "new_wrong": 0
+   }
+  },
+  "split": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 16,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 16,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 16,
+    "new_wrong": 0
+   }
+  },
+  "trace": {
+   "as run": {
+    "answers_changed": 1,
+    "net": 40,
+    "new_wrong": 1
+   },
+   "changed answer withheld": {
+    "answers_changed": 1,
+    "net": 40,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 1,
+    "net": 41,
+    "new_wrong": 0
+   }
+  }
+ },
+ "warm-clean/gate U": {
+  "none": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   }
+  },
+  "q0": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 21,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 21,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 21,
+    "new_wrong": 0
+   }
+  },
+  "q1": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 21,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 21,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 21,
+    "new_wrong": 0
+   }
+  },
+  "q2": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 14,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 14,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 14,
+    "new_wrong": 0
+   }
+  },
+  "q3": {
+   "as run": {
+    "answers_changed": 1,
+    "net": 24,
+    "new_wrong": 1
+   },
+   "changed answer withheld": {
+    "answers_changed": 1,
+    "net": 24,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 1,
+    "net": 25,
+    "new_wrong": 0
+   }
+  }
+ },
+ "warm-corrupt": {
+  "H": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   }
+  },
+  "HU": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   }
+  },
+  "R": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 4,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 4,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 4,
+    "new_wrong": 0
+   }
+  },
+  "admission": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   }
+  },
+  "forecast": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   }
+  },
+  "path": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 4,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 4,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 4,
+    "new_wrong": 0
+   }
+  },
+  "q0": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 4,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 4,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 4,
+    "new_wrong": 0
+   }
+  },
+  "q1": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   }
+  },
+  "q2": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   }
+  },
+  "q3": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   }
+  },
+  "risk_trace": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   }
+  },
+  "split": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 4,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 4,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 4,
+    "new_wrong": 0
+   }
+  },
+  "trace": {
+   "as run": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "changed answer withheld": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   },
+   "no overwriting": {
+    "answers_changed": 0,
+    "net": 0,
+    "new_wrong": 0
+   }
+  }
+ }
+}
