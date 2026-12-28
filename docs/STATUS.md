@@ -2,7 +2,7 @@
 
 [Contributor start](CONTRIBUTOR_ONE.md) · [Engineering plan](ORCHESTRATION_PLAN.md) · [Editor plan](CLAUDE_VSCODE_PLAN.md) · [Evaluation roadmap](CLAUDE_ROADMAP.md) · [Agent notes](../CLAUDE.md)
 
-**Design 3.0 transition of 23 December 2026.** The canonical target is now [design 3.0](DESIGN_3.md), and [V3.md](V3.md) tracks what is built. The migration branch adds a rehearsal slice and a private reader boundary. All earlier rows below are unchanged.
+**Design 3.0 transition of 23 December 2026.** The canonical target is now [design 3.0](DESIGN_3.md), and [V3.md](V3.md) tracks what is built. The rehearsal slice and the private reader boundary reached `main` on 24 December 2026 through PR #30 (merge `0624372`). The transition itself left the earlier rows unchanged.
 
 **Task board.** Every open and finished task, with its state and what it waits for, is on the [task board](TASKS.md). Start there to see what you can take.
 
@@ -27,7 +27,7 @@
 | | E3 and E4 | Not started | | E3 only if E2 justifies it |
 | [Evaluation](CLAUDE_ROADMAP.md) | Step 1 · frozen development protocol and manifest | Local part done | `c274b5d` | [protocol](../research/benchmarks/skill-transfer-v1/protocol.md), 5 tests |
 | | Step 1 · three independent families | Open, needs a different designer | | [Issue #9](https://github.com/jalaljafari2009/NovoXpertAGI/issues/9) |
-| | Step 2 · mixed-workload, equal-budget baselines | Done on development data, in review. Merge waits for the owner | `23c90e4` on `research/mixed-replay-step2`, [PR #29](https://github.com/jalaljafari2009/NovoXpertAGI/pull/29) | [Mixed replay](../research/experiments/skill-transfer/lab/MIXED_REPLAY.md), 10 tests, [issue #2](https://github.com/jalaljafari2009/NovoXpertAGI/issues/2) |
+| | Step 2 · mixed-workload, equal-budget baselines | Done on development data, in `main` since 24 December 2026. A second reviewer's rerun is open ([T09](TASKS.md)) | `23c90e4`, merged by `97eab65` and `0624372`, [PR #29](https://github.com/jalaljafari2009/NovoXpertAGI/pull/29) | [Mixed replay](../research/experiments/skill-transfer/lab/MIXED_REPLAY.md), 10 tests, [issue #2](https://github.com/jalaljafari2009/NovoXpertAGI/issues/2) |
 | | Step 3 · durable records | Covered by the M1 journal for execution. A claim projection waits for M5 | | |
 | | Steps 4 to 9 | Not started | | |
 
@@ -46,6 +46,8 @@ The integration merge `71736e5` joins the core milestones and the editor. Both s
 | Export approval | **Defect fixed, in review**. The approval digest covered the bytes but not the destination, so an approval could be relabelled. It now binds both, which changes the digest format: approvals made before the change are void | [test_export_approval.py](../tests/privacy/test_export_approval.py) |
 | Causality, revocation, early withdrawal and stale replay | In review, invented data | [test_causality.py](../tests/integration/test_causality.py), [test_v3_service.py](../tests/integration/test_v3_service.py), [test_exchange.py](../tests/integration/test_exchange.py) |
 | Non-learned AST baseline for code | In review. A separate program, never selected as the ERGT reader | [reader-port.md](specifications/reader-port.md#providers) |
+| Evidence-gated readings, data-only lessons and the value-flow reader | In review, invented data. The reader bridge applies the admission to code readings. The service calls none of these modules. The readers are parsers, not ERGT | [evidence-and-flow.md](specifications/evidence-and-flow.md) |
+| Commands on the stored graph: `read`, `confirm`, `teach`, `ask`, `withdraw` | In review, tested with a stub reader and invented stories. No ERGT inference runs in the tests | [reader-port.md](specifications/reader-port.md#confirm-teach-ask-and-withdraw), [test_graph_commands.py](../tests/integration/test_graph_commands.py), [test_real_read.py](../tests/integration/test_real_read.py) |
 | Editor command for the V3 service | **Done in a real Windows host** from the checkout and the rebuilt VSIX: same outcomes as the CLI, fixture label, refused in restricted mode, no reminder writes. The notification's Cancel button was pressed in a real Windows host on 24 December, see T06 above. The full set of host phases predates the approval change above and has not been repeated | [actions.test.cjs](../tests/editor/actions.test.cjs), packaged-runtime test |
 
 ## Measured so far (development evidence only)
@@ -73,7 +75,7 @@ The queue holds the steps that one contributor can run now on a Windows host wit
 
 | # | Step | State | Where | Notes |
 |---:|---|---|---|---|
-| 1 | Submit evaluation step 2 for review | **Done**. Merge waits for the owner | [PR #29](https://github.com/jalaljafari2009/NovoXpertAGI/pull/29), [comment on issue #2](https://github.com/jalaljafari2009/NovoXpertAGI/issues/2#issuecomment-7949899655) | `check.py` passes 156 tests and 705 links. The 5 Node tests pass on Node 24.24.0 |
+| 1 | Submit evaluation step 2 for review | **Done**. In `main` since 24 December 2026 | [PR #29](https://github.com/jalaljafari2009/NovoXpertAGI/pull/29), [comment on issue #2](https://github.com/jalaljafari2009/NovoXpertAGI/issues/2#issuecomment-7949899655) | `check.py` passes 156 tests and 705 links. The 5 Node tests pass on Node 24.24.0 |
 | 2 | Finish E1 on Windows. Build the VSIX, rerun the [host_e1](../tests/editor/host_e1.cjs) phases on VS Code 1.146.0, answer the native Forget modal by hand twice | **Done on 1.145.2**, 23 December 2026 | [Editor plan](CLAUDE_VSCODE_PLAN.md) | 1.146.0 is not installed on this host. The modal was answered through UI Automation |
 | 3 | Family-level paired intervals with a cluster bootstrap | In review ([T10](TASKS.md)) | [Issue #6](https://github.com/jalaljafari2009/NovoXpertAGI/issues/6) | Covers the wrapped suite only, where every task is related. The mixes, on which the rule M4 must beat is defined, still have no intervals ([T32](TASKS.md)) |
 | 4 | M4 design proposal, task C in the [contributor guide](CONTRIBUTOR_ONE.md) | Drafted, waits for the owner | [Proposal](specifications/reuse-policy.md) | Documents only. The owner reviews it |
@@ -105,7 +107,7 @@ Step 2 is done on Windows. Run steps 3 to 8 in order. The [task board](TASKS.md)
 | Evaluation split, held-out M6 comparison, roadmap steps 7 to 9 and M7 | All need sealed independent families |
 | Model track and real-task pilot | Needs model access authorized by the owner, volunteer teams and an isolated environment |
 | Design 3.0 100-record audit ([design 3.0](V3.md)) | Needs a permitted source, 20 independent controls and a second labeller. 0 of 100 reviewed |
-| Merging PR #29 and closing issue #2 | The owner's decision |
+| Closing issue #2 | The owner's decision. The work of PR #29 is in `main` |
 
 ## Decisions that stay with the project owner
 

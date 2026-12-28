@@ -1,0 +1,95 @@
+# Evidence-gated readings and value flow
+
+[Exchange boundary](README.md) · [ReaderPort](reader-port.md) · [Design 3.0](../V3.md) · [Status](../STATUS.md)
+
+**A reading of code is a claim. These modules decide what may depend on it.** They run offline with the standard library. The [reader bridge](../../adapters/readers/world_bridge.py) calls the admission check. The CLI has no code task, and the editor and the design 3.0 service do not call these modules yet.
+
+| Module | Purpose |
+|---|---|
+| [profile.py](../../core/orchestration/profile.py) | Check one reading of a "keep one record per key" function (`py.keyed_filter/2`) and give it a status |
+| [keyed_filter.py](../../adapters/readers/keyed_filter.py) | A parser reader for that profile, and a syntax check for one assertion at a time |
+| [lesson.py](../../core/orchestration/lesson.py) | Validate a lesson that is pure data and apply it to the recipient's own event and facts |
+| [flow.py](../../adapters/readers/flow.py) | Relate definitions and uses of values in one Python function (`py.flow/1`) |
+| [flow_check.py](../../scripts/flow_check.py) | Compare the flow reader with CPython bytecode |
+
+**Neither reader is ERGT.** Both are ordinary, non-learned programs over Python's `ast` module and report the provider `ast-baseline`. This repository contains no ERGT reader for code. The `pure` and `hybrid` routes in `profile.py` are reserved for one. Without it they give `unavailable`.
+
+## Status of a reading
+
+| Status | Meaning | May be used |
+|---|---|---|
+| `admitted` | Syntax confirms every assertion, and the lifetime of the state and the input order are known | Yes |
+| `unresolved` | Well formed, but something is not established or the reader reported alternatives | Only with independent evidence attached |
+| `disputed` | Syntax or observed behaviour contradicts the reading | No |
+| `rejected` | Malformed: wrong source, span, vocabulary or structure | No |
+| `unavailable` | The reader gave no reading. The reason is kept | No |
+
+The syntax check answers `confirmed`, `contradicted` or `silent` for each assertion. `silent` means that syntax does not settle it. It is neither support nor a veto.
+
+Evidence is a set of input rows with the indices that were kept. It must come from a listed origin, match the region and separate the stated rule from its nearest rivals. Weak or malformed evidence changes nothing. Where syntax does not establish how long the state lives, the evidence must also show two calls in a row (`repeat`). Where syntax does not confirm that the named fields are the whole key, it must list every column of a row (`row_fields`), and the cases must vary the others. Contrary evidence can dispute an admitted reading too. The code checks the name of the origin, not whether that process was really independent. An unresolved reading keeps its status after support, so the missing syntax proof stays visible.
+
+## Admission in the world journal
+
+`store_reading` checks every code reading, that is every task whose name starts with `py.` or `python_`, and stores the outcome as one `decision` record. Each relation of the reading names that record.
+
+- All relations are stored and stay visible as proposals, whatever the outcome.
+- `relations(...)` returns them as support only while the reading may be used according to the table above, and only after an independent confirmation. A confirmation does not replace admission.
+- `store_reading(..., evidence=...)` attaches behaviour evidence. It adds a revision. A dispute stays, and reading again does not remove it.
+- `py.flow/1` and `python_duplicate_filter` have no admission check. Their readings are stored as `unresolved` with the reason `no_admission_step` and never support a decision.
+- Kinship and A3 readings get no such record and behave as before.
+
+## Verdict of a lesson
+
+| Verdict | Meaning |
+|---|---|
+| `predicted_defect` | The guard holds for the recipient's facts, and the probe separates the current rule from the intended one. This is a prediction to check, not a verified bug |
+| `inapplicable` | The lesson does not apply here. This does not show that the code is correct |
+| `abstain` | A fact, frame, version or usable event is missing or in conflict. `needs` names the gap when one question could close it |
+
+A missing fact is unknown, never false. A malformed fact also blocks a valid one about the same matter. A lesson contains no code and always arrives as a proposal.
+
+## What the flow reader says
+
+| Relation | Meaning |
+|---|---|
+| `reaches_must` | The analysis finds exactly one definition for this use |
+| `reaches_may` | More than one definition, or an unbound name, is possible |
+| `step_alias`, `step_project`, `step_element`, `step_collect`, `step_operate`, `step_call` | How a value enters the next definition: copied, read from a part, taken as an element, put in a container, computed, or passed through a call |
+| `returned`, `tested` | The use feeds a return value or a condition |
+
+Whatever syntax does not settle is listed under `unresolved`: names from outside the function, captured names, names rebound at an unknown time, annotations, stores into objects, dynamic names, code it did not reach, the implicit receiver of `super()` and names that may be unbound. Most real functions therefore produce a reading marked ambiguous.
+
+`gates` is a separate helper. It finds membership tests that guard an update of the same state and reports `keep_unseen`, `keep_seen` or `unknown`, plus where the state starts (`call`, `iteration`, `caller`, `object`, `outside` or `unknown`). It answers `unknown` whenever the key or the state might have changed between the test and the update.
+
+**Following values is not understanding behaviour.** The reader can say which assignment may reach a line. It cannot say what a called function does, whether a rule is right or what the author intended.
+
+**Wider-than-true answers are expected.** The reader keeps paths that may never happen, for example a context manager that hides an exception. A `wider` result lists extra definitions. A `narrower` result misses one and should be treated as a defect.
+
+## Commands
+
+```sh
+python -B -m unittest discover -s tests/unit -p test_profile.py -v
+python -B -m unittest discover -s tests/unit -p test_flow.py -v
+python -B -m unittest discover -s tests/integration -p test_code_admission.py -v
+python -B scripts/flow_check.py --functions 2000 --seed 1 --strict
+python -B scripts/flow_check.py --fuzz 500 --seed 1 --strict
+```
+
+`flow_check.py` reads functions from the local standard library, or from `--root`, and compiles them. It never runs them. It needs CPython 3.13. Before compiling, each name gets a line of its own, so every occurrence is compared by itself. `--fuzz` checks random functions instead. It prints JSON counts: `agree`, `wider`, `narrower`, `different`, `missing` and `extra`. `--strict` fails on any `narrower`, `different` or `missing` answer. `--show` and `--gates` print file and function names, so review that output before sharing it.
+
+## Evidence so far
+
+| Kind | State |
+|---|---|
+| Local demonstration | Tests in [test_profile.py](../../tests/unit/test_profile.py) and [test_flow.py](../../tests/unit/test_flow.py) |
+| Measured agreement with CPython bytecode | CPython 3.13.10, `--functions 2500 --seed 601`: 21,844 of 21,851 uses agree, 7 are `wider`, none is `narrower`, `different` or `missing`. Development evidence: the reader was repaired against the same kind of sample |
+| Reading quality of a learned reader, transfer or savings | Not measured |
+
+**Evidence in the tests is a declared fixture.** The readings, the kept rows labelled `reviewed-fixture-run` and the owner's facts are invented and written by hand. They show how the rules react to evidence. They are not observations of a real system.
+
+## Limits
+
+- The keyed-filter profile covers one narrow rule with at most four key fields. It read none of 200 functions sampled from the standard library. Its parser refuses other shapes.
+- The flow reader handles one function at a time, reads only the first top-level function of a region and makes no claim across calls. Changes inside an object are not tracked as new definitions, and any call may change its arguments.
+- Agreement with bytecode is agreement about lines and names in one CPython version. It says nothing about behaviour. Value steps, gates and uses inside nested functions are not part of the comparison; unit tests cover them. The check depends on version-specific bytecode, so other Python versions need their own run.
+- The flow reader's output is stored but never admitted, and lessons here are not connected to the exchange module.

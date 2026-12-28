@@ -13,6 +13,9 @@ ALLOWED = {
     "world": set(),
     "exchange": {"world"},
     "learning": {"world"},
+    "composition": {"world"},
+    "profile": {"reader", "world"},
+    "lesson": {"profile", "world"},
     "rehearsal": {"reader"},
     "service": {"reader", "rehearsal", "world"} | M0,
 }

@@ -229,6 +229,13 @@ class World:
                 "SELECT key FROM records WHERE owner=? AND origin=? AND lineage=? "
                 "AND revision<=? ORDER BY key", (owner, origin, lineage, revision)))
 
+    def latest(self, owner, origin, lineage) -> int:
+        """Highest revision ever stored or withdrawn for one lineage, 0 when there is none."""
+        return self._db.execute(
+            "SELECT MAX(COALESCE((SELECT MAX(revision) FROM records WHERE owner=?1 AND origin=?2 "
+            "AND lineage=?3), 0), COALESCE((SELECT revision FROM floors WHERE owner=?1 AND origin=?2 "
+            "AND lineage=?3), 0))", (owner, origin, lineage)).fetchone()[0]
+
     # Projection ------------------------------------------------------------
     def project(self, owner, scope=None) -> dict:
         """Rebuild the active state: highest live revision per lineage, above floors."""

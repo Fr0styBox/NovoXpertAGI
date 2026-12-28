@@ -72,6 +72,15 @@ class ReaderPort(unittest.TestCase):
             self.assertEqual(result.reading.bindings[0],
                              Binding("msg:0", "shop-a", "issued_by", (11, 23), 0.9))
 
+    def test_context_reaches_the_reader_and_is_empty_by_default(self):
+        echo = ("import json,sys\nq=json.load(sys.stdin)\nprint(json.dumps({'schema':'novoxpert.reader.response/1',"
+                "'status':'unavailable','reason':json.dumps(q['context']),'reader':None}))\n")
+        with TemporaryDirectory() as home:
+            reader = self.install(home, None, code=echo)
+            self.assertEqual(reader.read(REGION).reason, "{}")
+            self.assertEqual(json.loads(reader.read(REGION, context={"question": ["a", "b"]}).reason),
+                             {"question": ["a", "b"]})
+
     def test_version_rejection(self):
         with TemporaryDirectory() as home:
             reader = self.install(home, answer())
@@ -122,6 +131,37 @@ class ReaderPort(unittest.TestCase):
         for delta in ({"bindings": {}}, {"alternatives": ""}, {"unresolved": "abc"}):
             result = check_response(dict(answer, reading=dict(reading, **delta)), region)
             self.assertEqual(result.reason, "malformed_reading", delta)
+
+    def test_profile_and_decision_are_validated_when_present(self):
+        profile = {"requested": "OPTIMIZED", "used": "REFERENCE", "reason": "r", "fallback": True,
+                   "error_type": "RuntimeError", "threads": 2, "closure_calls": 0,
+                   "closure_function": None, "steps_executed": None}
+        decision = {"answer": "abstain", "candidate_costs": [None, 2]}
+
+        def check(status="proposed", **reader):
+            return check_response(answer(status, reader={"version": "stub/1", **reader}), REGION)
+        plain = check()
+        self.assertEqual((plain.usable, plain.profile, plain.decision), (True, None, None))
+        full = check(profile=profile, decision=decision)
+        self.assertEqual((full.usable, full.profile, full.decision), (True, profile, decision))
+        self.assertEqual(check("unsupported_task", profile=profile).profile, profile)
+        missing = {k: v for k, v in profile.items() if k != "threads"}
+        for bad in ([], "x", {}, missing, dict(profile, extra=1), dict(profile, fallback=1),
+                    dict(profile, threads=0), dict(profile, threads=True), dict(profile, closure_calls=-1),
+                    dict(profile, closure_calls=None), dict(profile, steps_executed=1.0),
+                    dict(profile, error_type=""), dict(profile, used=None), dict(profile, reason="x" * 201)):
+            with self.subTest(profile=bad):
+                result = check(profile=bad)
+                self.assertEqual((result.usable, result.reason, result.profile),
+                                 (False, "malformed_profile", None))
+        for bad in ([], {}, {"answer": "a"}, dict(decision, answer=""), dict(decision, extra=1),
+                    dict(decision, candidate_costs=[1]), dict(decision, candidate_costs=[1, float("inf")]),
+                    dict(decision, candidate_costs=[1, 10 ** 400]),
+                    dict(decision, candidate_costs=[1, True])):
+            with self.subTest(decision=bad):
+                result = check(profile=profile, decision=bad)
+                self.assertEqual((result.usable, result.reason, result.profile),
+                                 (False, "malformed_decision", profile))
 
     def test_timeout_is_reported(self):
         with TemporaryDirectory() as home:
