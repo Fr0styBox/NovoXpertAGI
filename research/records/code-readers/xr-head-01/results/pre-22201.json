@@ -1,0 +1,64 @@
+{
+ "baseline": {
+  "all": {
+   "n": 768,
+   "correct": 384,
+   "ties": 0,
+   "unseen_calls": 0,
+   "seen_calls": 768,
+   "bce": 0.7377036567401684,
+   "unseen_read_as_seen": 384,
+   "seen_read_as_unseen": 0,
+   "errors_per_cell": {
+    "a0b0": 192,
+    "a1b1": 192
+   }
+  },
+  "insert_key": {
+   "n": 384,
+   "correct": 192,
+   "ties": 0,
+   "unseen_calls": 0,
+   "seen_calls": 384,
+   "bce": 0.7375901810387616,
+   "unseen_read_as_seen": 192,
+   "seen_read_as_unseen": 0,
+   "errors_per_cell": {
+    "a0b0": 96,
+    "a1b1": 96
+   }
+  },
+  "append_record": {
+   "n": 384,
+   "correct": 192,
+   "ties": 0,
+   "unseen_calls": 0,
+   "seen_calls": 384,
+   "bce": 0.7378171324415753,
+   "unseen_read_as_seen": 192,
+   "seen_read_as_unseen": 0,
+   "errors_per_cell": {
+    "a0b0": 96,
+    "a1b1": 96
+   }
+  },
+  "rows_both_links_correct": "192/384"
+ },
+ "other_positive": "2048/2048",
+ "null_links": "13568/13568",
+ "collisions": {
+  "pooled_only": {
+   "groups": 768,
+   "conflicting": 0,
+   "unavoidable_errors": 0,
+   "max_correct": 768
+  },
+  "pooled_plus_margin": {
+   "groups": 768,
+   "conflicting": 0,
+   "unavoidable_errors": 0,
+   "max_correct": 768
+  }
+ },
+ "panel_baseline_reproduced": true
+}

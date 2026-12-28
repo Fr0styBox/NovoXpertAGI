@@ -1,0 +1,24 @@
+{"row":1,"quartet":"add_member-0","kind":"add_member","operator":"in","branch":"else","reference":"absent","answers":{"22201":"present","22202":"present"}}
+{"row":2,"quartet":"add_member-0","kind":"add_member","operator":"in","branch":"then","reference":"present","answers":{"22201":"present","22202":"present"}}
+{"row":3,"quartet":"add_member-0","kind":"add_member","operator":"not in","branch":"else","reference":"present","answers":{"22201":"absent","22202":"absent"}}
+{"row":4,"quartet":"add_member-0","kind":"add_member","operator":"not in","branch":"then","reference":"absent","answers":{"22201":"absent","22202":"absent"}}
+{"row":5,"quartet":"add_member-1","kind":"add_member","operator":"in","branch":"else","reference":"absent","answers":{"22201":"present","22202":"present"}}
+{"row":6,"quartet":"add_member-1","kind":"add_member","operator":"in","branch":"then","reference":"present","answers":{"22201":"present","22202":"present"}}
+{"row":7,"quartet":"add_member-1","kind":"add_member","operator":"not in","branch":"else","reference":"present","answers":{"22201":"absent","22202":"absent"}}
+{"row":8,"quartet":"add_member-1","kind":"add_member","operator":"not in","branch":"then","reference":"absent","answers":{"22201":"absent","22202":"absent"}}
+{"row":9,"quartet":"augment_key-0","kind":"augment_key","operator":"in","branch":"else","reference":"absent","answers":{"22201":"abstain","22202":"abstain"}}
+{"row":10,"quartet":"augment_key-0","kind":"augment_key","operator":"in","branch":"then","reference":"present","answers":{"22201":"abstain","22202":"abstain"}}
+{"row":11,"quartet":"augment_key-0","kind":"augment_key","operator":"not in","branch":"else","reference":"present","answers":{"22201":"abstain","22202":"abstain"}}
+{"row":12,"quartet":"augment_key-0","kind":"augment_key","operator":"not in","branch":"then","reference":"absent","answers":{"22201":"abstain","22202":"abstain"}}
+{"row":13,"quartet":"augment_key-1","kind":"augment_key","operator":"in","branch":"else","reference":"absent","answers":{"22201":"abstain","22202":"abstain"}}
+{"row":14,"quartet":"augment_key-1","kind":"augment_key","operator":"in","branch":"then","reference":"present","answers":{"22201":"abstain","22202":"abstain"}}
+{"row":15,"quartet":"augment_key-1","kind":"augment_key","operator":"not in","branch":"else","reference":"present","answers":{"22201":"abstain","22202":"abstain"}}
+{"row":16,"quartet":"augment_key-1","kind":"augment_key","operator":"not in","branch":"then","reference":"absent","answers":{"22201":"abstain","22202":"abstain"}}
+{"row":17,"quartet":"write_key-0","kind":"write_key","operator":"in","branch":"else","reference":"absent","answers":{"22201":"abstain","22202":"abstain"}}
+{"row":18,"quartet":"write_key-0","kind":"write_key","operator":"in","branch":"then","reference":"present","answers":{"22201":"abstain","22202":"abstain"}}
+{"row":19,"quartet":"write_key-0","kind":"write_key","operator":"not in","branch":"else","reference":"present","answers":{"22201":"abstain","22202":"abstain"}}
+{"row":20,"quartet":"write_key-0","kind":"write_key","operator":"not in","branch":"then","reference":"absent","answers":{"22201":"abstain","22202":"abstain"}}
+{"row":21,"quartet":"write_key-1","kind":"write_key","operator":"in","branch":"else","reference":"absent","answers":{"22201":"abstain","22202":"abstain"}}
+{"row":22,"quartet":"write_key-1","kind":"write_key","operator":"in","branch":"then","reference":"present","answers":{"22201":"abstain","22202":"abstain"}}
+{"row":23,"quartet":"write_key-1","kind":"write_key","operator":"not in","branch":"else","reference":"present","answers":{"22201":"abstain","22202":"abstain"}}
+{"row":24,"quartet":"write_key-1","kind":"write_key","operator":"not in","branch":"then","reference":"absent","answers":{"22201":"abstain","22202":"abstain"}}

@@ -137,6 +137,24 @@ python -B applications/cli/v3.py withdraw --world world.sqlite3 --rule brother d
 - `--by` is recorded as given. Nobody checks that name. `--scope` is `kinship_text` unless you set it.
 - Exit code 0 means done, 1 refused with a `reason`, 2 malformed. `ask` exits 0 for `answered`, `missing` and `conflict` alike.
 
+### Withdraw a story or a reference
+
+```sh
+python -B applications/cli/v3.py withdraw --world world.sqlite3 --story story-1 --by Mina
+```
+
+`confirm` and `teach` bind what they store to the **text** of the story, and not to its name. Two stories with the same text, apart from spacing, have one origin. Withdrawing one of them:
+
+- stops its confirmed relations, those of every renamed copy, and every rule taught on that text;
+- lists the other names in `same_origin` and counts what stopped;
+- is permanent in that scope. A copy that arrives later can be read, but `confirm` and `teach` refuse it with `source_withdrawn`.
+
+`withdraw --reference TEXT` does the same for rules taught from a general reference. A rule keeps the origin of its first teaching. Afterwards it can be taught again on another story.
+
+**Limits.** A reworded or translated copy is a different text, so it counts as another origin. `withdraw --relation` still removes one record only, and a rule taught on that story stays. A story stored before December 28, 2026 has no text digest. Its relations, confirmations and rules are bound when the story is withdrawn, but its renamed copies are not recognized. The first `confirm` or `teach` turns the journal into schema `novoxpert.world.v2`, which older code refuses to open.
+
+### Supplied or transferred
+
 The `use` of a rule tells a supplied answer from a transferred one:
 
 | `use` | Meaning |

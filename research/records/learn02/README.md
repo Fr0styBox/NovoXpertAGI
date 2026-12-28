@@ -12,7 +12,8 @@
 
 ## Files
 - [PREREG.md](PREREG.md), the plan, byte for byte as frozen on 2026-12-27T15:05:57Z. Its hash is in [FROZEN.json](FROZEN.json). It still opens with the privacy notice of that day. The project has since decided to publish the numbers.
-- [RESULTS.md](RESULTS.md), the result note. [results/summary.json](results/summary.json), reduced from the full score file: verdicts, reader comparison, unseen sequences and the rule bank. Per-story decisions are left out.
+- [RESULTS.md](RESULTS.md), the result note. [results/summary.json](results/summary.json), reduced from the full score file: verdicts, reader comparison, unseen sequences and the rule bank. Per-story decisions are left out there.
+- The aliased rows are in [`research/data/learn02`](../../data/README.md) under CC BY-NC 4.0: the readings of 20 checkpoints on 358 stories, every arm with its trace, the decisions before and after each rule, and the rule bank. `python research/data/check_data.py --numbers` computes the 84 of 86, the permuted control, the shares of all 20 checkpoints and the exact p values from them.
 - `prepare.py`, `read.py`, `learn.py`, `eliminate.py`, `journal.py`, `score.py`, `common.py`, `tests/`: the code that ran.
 
 ## Rerun

@@ -1,0 +1,1054 @@
+[
+ {
+  "tag": "p0",
+  "seed": 22201,
+  "variant": "base",
+  "history": "H1",
+  "log": [
+   {
+    "init": "ok",
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ]
+   },
+   {
+    "plan": "committed",
+    "id": "[\"project-owner\",\"planner\",\"private/live/1\",\"d0\",1]",
+    "changed": [
+     1,
+     2
+    ],
+    "spent": 1
+   },
+   {
+    "answer": true,
+    "executed_both": false,
+    "changed": [
+     1,
+     2
+    ]
+   },
+   {
+    "plan": "committed",
+    "id": "[\"project-owner\",\"planner\",\"private/live/1\",\"d1\",1]",
+    "changed": [
+     1
+    ],
+    "spent": 2
+   },
+   {
+    "recovery": "recovered_pending",
+    "same_id": true,
+    "spent_unchanged": true,
+    "oracle_requests_before_answer": 1
+   },
+   {
+    "answer": true,
+    "executed_both": false,
+    "changed": [
+     1
+    ]
+   },
+   {
+    "plan": "committed",
+    "id": "[\"project-owner\",\"planner\",\"private/live/1\",\"d2\",1]",
+    "changed": [
+     2
+    ],
+    "spent": 3
+   },
+   {
+    "answer": false,
+    "executed_both": false,
+    "changed": [
+     2
+    ]
+   },
+   {
+    "plan": "none",
+    "status": "candidate",
+    "spent": 3
+   },
+   {
+    "candidate": 1,
+    "revision": 1
+   }
+  ],
+  "after": {
+   "status": "candidate",
+   "rivals": 2,
+   "candidate_live": true,
+   "missing_role": 1,
+   "supports": 2,
+   "experimental_probe": {
+    "rows_differ_only_in_role": 1,
+    "program_keeps": 1,
+    "requirement_keeps": 2
+   },
+   "normal_consumer": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "namespace_fact_true_in_rivals": [
+    2,
+    4
+   ],
+   "spent": 3,
+   "unrelated_kept": true
+  },
+  "oracle_requests": 3,
+  "before": {
+   "status": "no_verified_failure",
+   "rivals": 7,
+   "candidate_live": false,
+   "missing_role": null,
+   "supports": 0,
+   "experimental_probe": null,
+   "normal_consumer": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "namespace_fact_true_in_rivals": null,
+   "spent": 0,
+   "unrelated_kept": true
+  },
+  "score": {
+   "probe_correct": true,
+   "role_correct": true,
+   "fresh_pairs": 2
+  },
+  "controls": {
+   "decisive_answer_withdrawn": {
+    "withdrawn": 1,
+    "replay": "withdrawn",
+    "status": "budget_exhausted",
+    "live": false,
+    "unrelated_kept": true,
+    "spent": 3,
+    "replan": "held_after_withdrawal",
+    "new_candidate": null,
+    "oracle_requests": 3
+   },
+   "matches_clean_rebuild": true,
+   "non_decisive_answer_withdrawn": {
+    "old_record_live": false,
+    "reissued_live": true,
+    "role": 1,
+    "independent_supports": 1
+   },
+   "contradiction": [
+    "conflict",
+    false,
+    "none"
+   ],
+   "reading_withdrawn": [
+    "blocked_reading",
+    false
+   ],
+   "ergt_relation_removed": [
+    "blocked",
+    "blocked_reading"
+   ],
+   "wrong_project": {
+    "live": false
+   },
+   "edited_source": {
+    "live": false
+   },
+   "new_requirement_version": {
+    "live": false
+   },
+   "unknown_mapping": {
+    "live": false
+   },
+   "decisive_answer_withheld": [
+    "ask",
+    false
+   ]
+  }
+ },
+ {
+  "tag": "p1",
+  "seed": 22201,
+  "variant": "base",
+  "history": "H2",
+  "log": [
+   {
+    "init": "ok",
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ]
+   },
+   {
+    "plan": "committed",
+    "id": "[\"project-owner\",\"planner\",\"private/live/1\",\"d0\",1]",
+    "changed": [
+     1,
+     2
+    ],
+    "spent": 1
+   },
+   {
+    "answer": true,
+    "executed_both": false,
+    "changed": [
+     1,
+     2
+    ]
+   },
+   {
+    "plan": "committed",
+    "id": "[\"project-owner\",\"planner\",\"private/live/1\",\"d1\",1]",
+    "changed": [
+     1
+    ],
+    "spent": 2
+   },
+   {
+    "recovery": "recovered_pending",
+    "same_id": true,
+    "spent_unchanged": true,
+    "oracle_requests_before_answer": 1
+   },
+   {
+    "answer": false,
+    "executed_both": false,
+    "changed": [
+     1
+    ]
+   },
+   {
+    "plan": "none",
+    "status": "candidate",
+    "spent": 2
+   },
+   {
+    "candidate": 2,
+    "revision": 1
+   }
+  ],
+  "after": {
+   "status": "candidate",
+   "rivals": 2,
+   "candidate_live": true,
+   "missing_role": 2,
+   "supports": 1,
+   "experimental_probe": {
+    "rows_differ_only_in_role": 2,
+    "program_keeps": 1,
+    "requirement_keeps": 2
+   },
+   "normal_consumer": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "namespace_fact_true_in_rivals": [
+    2,
+    4
+   ],
+   "spent": 2,
+   "unrelated_kept": true
+  },
+  "oracle_requests": 2,
+  "before": {
+   "status": "no_verified_failure",
+   "rivals": 7,
+   "candidate_live": false,
+   "missing_role": null,
+   "supports": 0,
+   "experimental_probe": null,
+   "normal_consumer": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "namespace_fact_true_in_rivals": null,
+   "spent": 0,
+   "unrelated_kept": true
+  },
+  "score": {
+   "probe_correct": true,
+   "role_correct": true,
+   "fresh_pairs": 2
+  },
+  "controls": {
+   "decisive_answer_withdrawn": {
+    "withdrawn": 1,
+    "replay": "withdrawn",
+    "status": "ask",
+    "live": false,
+    "unrelated_kept": true,
+    "spent": 2,
+    "replan": "held_after_withdrawal",
+    "new_candidate": null,
+    "oracle_requests": 2
+   },
+   "matches_clean_rebuild": true,
+   "contradiction": [
+    "conflict",
+    false,
+    "none"
+   ],
+   "reading_withdrawn": [
+    "blocked_reading",
+    false
+   ],
+   "ergt_relation_removed": [
+    "blocked",
+    "blocked_reading"
+   ],
+   "wrong_project": {
+    "live": false
+   },
+   "edited_source": {
+    "live": false
+   },
+   "new_requirement_version": {
+    "live": false
+   },
+   "unknown_mapping": {
+    "live": false
+   }
+  }
+ },
+ {
+  "tag": "p2",
+  "seed": 22201,
+  "variant": "renamed",
+  "history": "H1",
+  "log": [
+   {
+    "init": "ok",
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ]
+   },
+   {
+    "plan": "committed",
+    "id": "[\"project-owner\",\"planner\",\"private/live/1\",\"d0\",1]",
+    "changed": [
+     1,
+     2
+    ],
+    "spent": 1
+   },
+   {
+    "answer": true,
+    "executed_both": false,
+    "changed": [
+     1,
+     2
+    ]
+   },
+   {
+    "plan": "committed",
+    "id": "[\"project-owner\",\"planner\",\"private/live/1\",\"d1\",1]",
+    "changed": [
+     1
+    ],
+    "spent": 2
+   },
+   {
+    "recovery": "recovered_pending",
+    "same_id": true,
+    "spent_unchanged": true,
+    "oracle_requests_before_answer": 1
+   },
+   {
+    "answer": true,
+    "executed_both": false,
+    "changed": [
+     1
+    ]
+   },
+   {
+    "plan": "committed",
+    "id": "[\"project-owner\",\"planner\",\"private/live/1\",\"d2\",1]",
+    "changed": [
+     2
+    ],
+    "spent": 3
+   },
+   {
+    "answer": false,
+    "executed_both": false,
+    "changed": [
+     2
+    ]
+   },
+   {
+    "plan": "none",
+    "status": "candidate",
+    "spent": 3
+   },
+   {
+    "candidate": 1,
+    "revision": 1
+   }
+  ],
+  "after": {
+   "status": "candidate",
+   "rivals": 2,
+   "candidate_live": true,
+   "missing_role": 1,
+   "supports": 2,
+   "experimental_probe": {
+    "rows_differ_only_in_role": 1,
+    "program_keeps": 1,
+    "requirement_keeps": 2
+   },
+   "normal_consumer": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "namespace_fact_true_in_rivals": [
+    2,
+    4
+   ],
+   "spent": 3,
+   "unrelated_kept": true
+  },
+  "oracle_requests": 3,
+  "score": {
+   "probe_correct": true,
+   "role_correct": true,
+   "fresh_pairs": 2
+  }
+ },
+ {
+  "tag": "p3",
+  "seed": 22201,
+  "variant": "renamed",
+  "history": "H2",
+  "log": [
+   {
+    "init": "ok",
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ]
+   },
+   {
+    "plan": "committed",
+    "id": "[\"project-owner\",\"planner\",\"private/live/1\",\"d0\",1]",
+    "changed": [
+     1,
+     2
+    ],
+    "spent": 1
+   },
+   {
+    "answer": true,
+    "executed_both": false,
+    "changed": [
+     1,
+     2
+    ]
+   },
+   {
+    "plan": "committed",
+    "id": "[\"project-owner\",\"planner\",\"private/live/1\",\"d1\",1]",
+    "changed": [
+     1
+    ],
+    "spent": 2
+   },
+   {
+    "recovery": "recovered_pending",
+    "same_id": true,
+    "spent_unchanged": true,
+    "oracle_requests_before_answer": 1
+   },
+   {
+    "answer": false,
+    "executed_both": false,
+    "changed": [
+     1
+    ]
+   },
+   {
+    "plan": "none",
+    "status": "candidate",
+    "spent": 2
+   },
+   {
+    "candidate": 2,
+    "revision": 1
+   }
+  ],
+  "after": {
+   "status": "candidate",
+   "rivals": 2,
+   "candidate_live": true,
+   "missing_role": 2,
+   "supports": 1,
+   "experimental_probe": {
+    "rows_differ_only_in_role": 2,
+    "program_keeps": 1,
+    "requirement_keeps": 2
+   },
+   "normal_consumer": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "namespace_fact_true_in_rivals": [
+    2,
+    4
+   ],
+   "spent": 2,
+   "unrelated_kept": true
+  },
+  "oracle_requests": 2,
+  "score": {
+   "probe_correct": true,
+   "role_correct": true,
+   "fresh_pairs": 2
+  }
+ },
+ {
+  "tag": "p4",
+  "seed": 22202,
+  "variant": "base",
+  "history": "H1",
+  "log": [
+   {
+    "init": "ok",
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ]
+   },
+   {
+    "plan": "committed",
+    "id": "[\"project-owner\",\"planner\",\"private/live/1\",\"d0\",1]",
+    "changed": [
+     1,
+     2
+    ],
+    "spent": 1
+   },
+   {
+    "answer": true,
+    "executed_both": false,
+    "changed": [
+     1,
+     2
+    ]
+   },
+   {
+    "plan": "committed",
+    "id": "[\"project-owner\",\"planner\",\"private/live/1\",\"d1\",1]",
+    "changed": [
+     1
+    ],
+    "spent": 2
+   },
+   {
+    "recovery": "recovered_pending",
+    "same_id": true,
+    "spent_unchanged": true,
+    "oracle_requests_before_answer": 1
+   },
+   {
+    "answer": true,
+    "executed_both": false,
+    "changed": [
+     1
+    ]
+   },
+   {
+    "plan": "committed",
+    "id": "[\"project-owner\",\"planner\",\"private/live/1\",\"d2\",1]",
+    "changed": [
+     2
+    ],
+    "spent": 3
+   },
+   {
+    "answer": false,
+    "executed_both": false,
+    "changed": [
+     2
+    ]
+   },
+   {
+    "plan": "none",
+    "status": "candidate",
+    "spent": 3
+   },
+   {
+    "candidate": 1,
+    "revision": 1
+   }
+  ],
+  "after": {
+   "status": "candidate",
+   "rivals": 2,
+   "candidate_live": true,
+   "missing_role": 1,
+   "supports": 2,
+   "experimental_probe": {
+    "rows_differ_only_in_role": 1,
+    "program_keeps": 1,
+    "requirement_keeps": 2
+   },
+   "normal_consumer": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "namespace_fact_true_in_rivals": [
+    2,
+    4
+   ],
+   "spent": 3,
+   "unrelated_kept": true
+  },
+  "oracle_requests": 3,
+  "before": {
+   "status": "no_verified_failure",
+   "rivals": 7,
+   "candidate_live": false,
+   "missing_role": null,
+   "supports": 0,
+   "experimental_probe": null,
+   "normal_consumer": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "namespace_fact_true_in_rivals": null,
+   "spent": 0,
+   "unrelated_kept": true
+  },
+  "score": {
+   "probe_correct": true,
+   "role_correct": true,
+   "fresh_pairs": 2
+  },
+  "controls": {
+   "decisive_answer_withdrawn": {
+    "withdrawn": 1,
+    "replay": "withdrawn",
+    "status": "budget_exhausted",
+    "live": false,
+    "unrelated_kept": true,
+    "spent": 3,
+    "replan": "held_after_withdrawal",
+    "new_candidate": null,
+    "oracle_requests": 3
+   },
+   "matches_clean_rebuild": true,
+   "non_decisive_answer_withdrawn": {
+    "old_record_live": false,
+    "reissued_live": true,
+    "role": 1,
+    "independent_supports": 1
+   },
+   "contradiction": [
+    "conflict",
+    false,
+    "none"
+   ],
+   "reading_withdrawn": [
+    "blocked_reading",
+    false
+   ],
+   "ergt_relation_removed": [
+    "blocked",
+    "blocked_reading"
+   ],
+   "wrong_project": {
+    "live": false
+   },
+   "edited_source": {
+    "live": false
+   },
+   "new_requirement_version": {
+    "live": false
+   },
+   "unknown_mapping": {
+    "live": false
+   },
+   "decisive_answer_withheld": [
+    "ask",
+    false
+   ]
+  }
+ },
+ {
+  "tag": "p5",
+  "seed": 22202,
+  "variant": "base",
+  "history": "H2",
+  "log": [
+   {
+    "init": "ok",
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ]
+   },
+   {
+    "plan": "committed",
+    "id": "[\"project-owner\",\"planner\",\"private/live/1\",\"d0\",1]",
+    "changed": [
+     1,
+     2
+    ],
+    "spent": 1
+   },
+   {
+    "answer": true,
+    "executed_both": false,
+    "changed": [
+     1,
+     2
+    ]
+   },
+   {
+    "plan": "committed",
+    "id": "[\"project-owner\",\"planner\",\"private/live/1\",\"d1\",1]",
+    "changed": [
+     1
+    ],
+    "spent": 2
+   },
+   {
+    "recovery": "recovered_pending",
+    "same_id": true,
+    "spent_unchanged": true,
+    "oracle_requests_before_answer": 1
+   },
+   {
+    "answer": false,
+    "executed_both": false,
+    "changed": [
+     1
+    ]
+   },
+   {
+    "plan": "none",
+    "status": "candidate",
+    "spent": 2
+   },
+   {
+    "candidate": 2,
+    "revision": 1
+   }
+  ],
+  "after": {
+   "status": "candidate",
+   "rivals": 2,
+   "candidate_live": true,
+   "missing_role": 2,
+   "supports": 1,
+   "experimental_probe": {
+    "rows_differ_only_in_role": 2,
+    "program_keeps": 1,
+    "requirement_keeps": 2
+   },
+   "normal_consumer": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "namespace_fact_true_in_rivals": [
+    2,
+    4
+   ],
+   "spent": 2,
+   "unrelated_kept": true
+  },
+  "oracle_requests": 2,
+  "before": {
+   "status": "no_verified_failure",
+   "rivals": 7,
+   "candidate_live": false,
+   "missing_role": null,
+   "supports": 0,
+   "experimental_probe": null,
+   "normal_consumer": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "namespace_fact_true_in_rivals": null,
+   "spent": 0,
+   "unrelated_kept": true
+  },
+  "score": {
+   "probe_correct": true,
+   "role_correct": true,
+   "fresh_pairs": 2
+  },
+  "controls": {
+   "decisive_answer_withdrawn": {
+    "withdrawn": 1,
+    "replay": "withdrawn",
+    "status": "ask",
+    "live": false,
+    "unrelated_kept": true,
+    "spent": 2,
+    "replan": "held_after_withdrawal",
+    "new_candidate": null,
+    "oracle_requests": 2
+   },
+   "matches_clean_rebuild": true,
+   "contradiction": [
+    "conflict",
+    false,
+    "none"
+   ],
+   "reading_withdrawn": [
+    "blocked_reading",
+    false
+   ],
+   "ergt_relation_removed": [
+    "blocked",
+    "blocked_reading"
+   ],
+   "wrong_project": {
+    "live": false
+   },
+   "edited_source": {
+    "live": false
+   },
+   "new_requirement_version": {
+    "live": false
+   },
+   "unknown_mapping": {
+    "live": false
+   }
+  }
+ },
+ {
+  "tag": "p6",
+  "seed": 22202,
+  "variant": "renamed",
+  "history": "H1",
+  "log": [
+   {
+    "init": "ok",
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ]
+   },
+   {
+    "plan": "committed",
+    "id": "[\"project-owner\",\"planner\",\"private/live/1\",\"d0\",1]",
+    "changed": [
+     1,
+     2
+    ],
+    "spent": 1
+   },
+   {
+    "answer": true,
+    "executed_both": false,
+    "changed": [
+     1,
+     2
+    ]
+   },
+   {
+    "plan": "committed",
+    "id": "[\"project-owner\",\"planner\",\"private/live/1\",\"d1\",1]",
+    "changed": [
+     1
+    ],
+    "spent": 2
+   },
+   {
+    "recovery": "recovered_pending",
+    "same_id": true,
+    "spent_unchanged": true,
+    "oracle_requests_before_answer": 1
+   },
+   {
+    "answer": true,
+    "executed_both": false,
+    "changed": [
+     1
+    ]
+   },
+   {
+    "plan": "committed",
+    "id": "[\"project-owner\",\"planner\",\"private/live/1\",\"d2\",1]",
+    "changed": [
+     2
+    ],
+    "spent": 3
+   },
+   {
+    "answer": false,
+    "executed_both": false,
+    "changed": [
+     2
+    ]
+   },
+   {
+    "plan": "none",
+    "status": "candidate",
+    "spent": 3
+   },
+   {
+    "candidate": 1,
+    "revision": 1
+   }
+  ],
+  "after": {
+   "status": "candidate",
+   "rivals": 2,
+   "candidate_live": true,
+   "missing_role": 1,
+   "supports": 2,
+   "experimental_probe": {
+    "rows_differ_only_in_role": 1,
+    "program_keeps": 1,
+    "requirement_keeps": 2
+   },
+   "normal_consumer": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "namespace_fact_true_in_rivals": [
+    2,
+    4
+   ],
+   "spent": 3,
+   "unrelated_kept": true
+  },
+  "oracle_requests": 3,
+  "score": {
+   "probe_correct": true,
+   "role_correct": true,
+   "fresh_pairs": 2
+  }
+ },
+ {
+  "tag": "p7",
+  "seed": 22202,
+  "variant": "renamed",
+  "history": "H2",
+  "log": [
+   {
+    "init": "ok",
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ]
+   },
+   {
+    "plan": "committed",
+    "id": "[\"project-owner\",\"planner\",\"private/live/1\",\"d0\",1]",
+    "changed": [
+     1,
+     2
+    ],
+    "spent": 1
+   },
+   {
+    "answer": true,
+    "executed_both": false,
+    "changed": [
+     1,
+     2
+    ]
+   },
+   {
+    "plan": "committed",
+    "id": "[\"project-owner\",\"planner\",\"private/live/1\",\"d1\",1]",
+    "changed": [
+     1
+    ],
+    "spent": 2
+   },
+   {
+    "recovery": "recovered_pending",
+    "same_id": true,
+    "spent_unchanged": true,
+    "oracle_requests_before_answer": 1
+   },
+   {
+    "answer": false,
+    "executed_both": false,
+    "changed": [
+     1
+    ]
+   },
+   {
+    "plan": "none",
+    "status": "candidate",
+    "spent": 2
+   },
+   {
+    "candidate": 2,
+    "revision": 1
+   }
+  ],
+  "after": {
+   "status": "candidate",
+   "rivals": 2,
+   "candidate_live": true,
+   "missing_role": 2,
+   "supports": 1,
+   "experimental_probe": {
+    "rows_differ_only_in_role": 2,
+    "program_keeps": 1,
+    "requirement_keeps": 2
+   },
+   "normal_consumer": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "namespace_fact_true_in_rivals": [
+    2,
+    4
+   ],
+   "spent": 2,
+   "unrelated_kept": true
+  },
+  "oracle_requests": 2,
+  "score": {
+   "probe_correct": true,
+   "role_correct": true,
+   "fresh_pairs": 2
+  }
+ }
+]

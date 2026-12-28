@@ -1,0 +1,1179 @@
+{
+ "experiment": "edge",
+ "elapsed_s": 50.65,
+ "results": [
+  {
+   "row": 48,
+   "gold": "B",
+   "q_tokens": 96,
+   "base_decision": "B",
+   "base_costs": [
+    null,
+    44.0
+   ],
+   "fact_flips": {
+    "D1": "action",
+    "D2": "relation"
+   },
+   "donor_obs_differs": {
+    "D1": true,
+    "D2": true
+   },
+   "states": {
+    "none": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ]
+    },
+    "D1": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.005820616861456074,
+     "weight_max_change": 0.02001774311065674,
+     "weight_cells_changed": 16,
+     "topk_changes": 6,
+     "cone_changes": 0,
+     "program_mask_changes": 1,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.013426780700683594,
+     "q_events_changed": false,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "D2": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.004948782916471828,
+     "weight_max_change": 0.017088115215301514,
+     "weight_cells_changed": 16,
+     "topk_changes": 6,
+     "cone_changes": 0,
+     "program_mask_changes": 1,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.011105239391326904,
+     "q_events_changed": false,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "D1->D2": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.004948782916471828,
+     "weight_max_change": 0.017088115215301514,
+     "weight_cells_changed": 16,
+     "topk_changes": 6,
+     "cone_changes": 0,
+     "program_mask_changes": 1,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.011105239391326904,
+     "q_events_changed": false,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "retract": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ]
+    },
+    "wrong_scope": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ]
+    }
+   }
+  },
+  {
+   "row": 54,
+   "gold": "B",
+   "q_tokens": 87,
+   "base_decision": "B",
+   "base_costs": [
+    null,
+    44.0
+   ],
+   "fact_flips": {
+    "D1": "action",
+    "D2": "relation"
+   },
+   "donor_obs_differs": {
+    "D1": true,
+    "D2": true
+   },
+   "states": {
+    "none": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ]
+    },
+    "D1": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.003530211419274565,
+     "weight_max_change": 0.0119706392288208,
+     "weight_cells_changed": 16,
+     "topk_changes": 8,
+     "cone_changes": 0,
+     "program_mask_changes": 3,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.007879376411437988,
+     "q_events_changed": false,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "D2": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.0036202269911882468,
+     "weight_max_change": 0.012163162231445312,
+     "weight_cells_changed": 16,
+     "topk_changes": 8,
+     "cone_changes": 0,
+     "program_mask_changes": 3,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.008234202861785889,
+     "q_events_changed": false,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "D1->D2": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.0036202269911882468,
+     "weight_max_change": 0.012163162231445312,
+     "weight_cells_changed": 16,
+     "topk_changes": 8,
+     "cone_changes": 0,
+     "program_mask_changes": 3,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.008234202861785889,
+     "q_events_changed": false,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "retract": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ]
+    },
+    "wrong_scope": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ]
+    }
+   }
+  },
+  {
+   "row": 60,
+   "gold": "B",
+   "q_tokens": 69,
+   "base_decision": "B",
+   "base_costs": [
+    null,
+    44.0
+   ],
+   "fact_flips": {
+    "D1": "action",
+    "D2": "relation"
+   },
+   "donor_obs_differs": {
+    "D1": true,
+    "D2": true
+   },
+   "states": {
+    "none": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ]
+    },
+    "D1": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.004957110919349361,
+     "weight_max_change": 0.016885370016098022,
+     "weight_cells_changed": 16,
+     "topk_changes": 4,
+     "cone_changes": 0,
+     "program_mask_changes": 4,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.011976361274719238,
+     "q_events_changed": false,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "D2": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.0056845521212380845,
+     "weight_max_change": 0.01926770806312561,
+     "weight_cells_changed": 16,
+     "topk_changes": 4,
+     "cone_changes": 0,
+     "program_mask_changes": 4,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.013614535331726074,
+     "q_events_changed": false,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "D1->D2": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.0056845521212380845,
+     "weight_max_change": 0.01926770806312561,
+     "weight_cells_changed": 16,
+     "topk_changes": 4,
+     "cone_changes": 0,
+     "program_mask_changes": 4,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.013614535331726074,
+     "q_events_changed": false,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "retract": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ]
+    },
+    "wrong_scope": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ]
+    }
+   }
+  },
+  {
+   "row": 66,
+   "gold": "B",
+   "q_tokens": 87,
+   "base_decision": "B",
+   "base_costs": [
+    null,
+    44.0
+   ],
+   "fact_flips": {
+    "D1": "action",
+    "D2": "relation"
+   },
+   "donor_obs_differs": {
+    "D1": true,
+    "D2": true
+   },
+   "states": {
+    "none": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ]
+    },
+    "D1": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.004127772161155008,
+     "weight_max_change": 0.014171779155731201,
+     "weight_cells_changed": 16,
+     "topk_changes": 4,
+     "cone_changes": 0,
+     "program_mask_changes": 4,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.010319828987121582,
+     "q_events_changed": false,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "D2": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.0033806992432801053,
+     "weight_max_change": 0.011603623628616333,
+     "weight_cells_changed": 16,
+     "topk_changes": 4,
+     "cone_changes": 0,
+     "program_mask_changes": 4,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.008466541767120361,
+     "q_events_changed": false,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "D1->D2": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.0033806992432801053,
+     "weight_max_change": 0.011603623628616333,
+     "weight_cells_changed": 16,
+     "topk_changes": 4,
+     "cone_changes": 0,
+     "program_mask_changes": 4,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.008466541767120361,
+     "q_events_changed": false,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "retract": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ]
+    },
+    "wrong_scope": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ]
+    }
+   }
+  },
+  {
+   "row": 72,
+   "gold": "B",
+   "q_tokens": 87,
+   "base_decision": "B",
+   "base_costs": [
+    null,
+    44.0
+   ],
+   "fact_flips": {
+    "D1": "action",
+    "D2": "relation"
+   },
+   "donor_obs_differs": {
+    "D1": true,
+    "D2": true
+   },
+   "states": {
+    "none": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ]
+    },
+    "D1": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.006142052370705642,
+     "weight_max_change": 0.02083355188369751,
+     "weight_cells_changed": 16,
+     "topk_changes": 10,
+     "cone_changes": 0,
+     "program_mask_changes": 6,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.014441847801208496,
+     "q_events_changed": false,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "D2": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.006296868879871909,
+     "weight_max_change": 0.021503537893295288,
+     "weight_cells_changed": 16,
+     "topk_changes": 10,
+     "cone_changes": 0,
+     "program_mask_changes": 6,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.015168726444244385,
+     "q_events_changed": false,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "D1->D2": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.006296868879871909,
+     "weight_max_change": 0.021503537893295288,
+     "weight_cells_changed": 16,
+     "topk_changes": 10,
+     "cone_changes": 0,
+     "program_mask_changes": 6,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.015168726444244385,
+     "q_events_changed": false,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "retract": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ]
+    },
+    "wrong_scope": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ]
+    }
+   }
+  },
+  {
+   "row": 78,
+   "gold": "B",
+   "q_tokens": 78,
+   "base_decision": "B",
+   "base_costs": [
+    null,
+    44.0
+   ],
+   "fact_flips": {
+    "D1": "action",
+    "D2": "relation"
+   },
+   "donor_obs_differs": {
+    "D1": true,
+    "D2": true
+   },
+   "states": {
+    "none": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ]
+    },
+    "D1": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.005833517338032834,
+     "weight_max_change": 0.01897329092025757,
+     "weight_cells_changed": 16,
+     "topk_changes": 8,
+     "cone_changes": 0,
+     "program_mask_changes": 4,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.012459635734558105,
+     "q_events_changed": false,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "D2": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.006611220727791078,
+     "weight_max_change": 0.021497458219528198,
+     "weight_cells_changed": 16,
+     "topk_changes": 8,
+     "cone_changes": 0,
+     "program_mask_changes": 4,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.013809382915496826,
+     "q_events_changed": false,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "D1->D2": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.006611220727791078,
+     "weight_max_change": 0.021497458219528198,
+     "weight_cells_changed": 16,
+     "topk_changes": 8,
+     "cone_changes": 0,
+     "program_mask_changes": 4,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.013809382915496826,
+     "q_events_changed": false,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "retract": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ]
+    },
+    "wrong_scope": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ]
+    }
+   }
+  },
+  {
+   "row": 84,
+   "gold": "B",
+   "q_tokens": 96,
+   "base_decision": "B",
+   "base_costs": [
+    null,
+    44.0
+   ],
+   "fact_flips": {
+    "D1": "action",
+    "D2": "relation"
+   },
+   "donor_obs_differs": {
+    "D1": true,
+    "D2": true
+   },
+   "states": {
+    "none": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ]
+    },
+    "D1": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.0037722968627349474,
+     "weight_max_change": 0.01257401704788208,
+     "weight_cells_changed": 16,
+     "topk_changes": 6,
+     "cone_changes": 0,
+     "program_mask_changes": 6,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.008529245853424072,
+     "q_events_changed": false,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "D2": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.004406794185342733,
+     "weight_max_change": 0.014509886503219604,
+     "weight_cells_changed": 16,
+     "topk_changes": 8,
+     "cone_changes": 0,
+     "program_mask_changes": 8,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.009741008281707764,
+     "q_events_changed": false,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "D1->D2": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.004406794185342733,
+     "weight_max_change": 0.014509886503219604,
+     "weight_cells_changed": 16,
+     "topk_changes": 8,
+     "cone_changes": 0,
+     "program_mask_changes": 8,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.009741008281707764,
+     "q_events_changed": false,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "retract": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ]
+    },
+    "wrong_scope": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ]
+    }
+   }
+  },
+  {
+   "row": 90,
+   "gold": "B",
+   "q_tokens": 96,
+   "base_decision": "B",
+   "base_costs": [
+    null,
+    44.0
+   ],
+   "fact_flips": {
+    "D1": "action",
+    "D2": "relation"
+   },
+   "donor_obs_differs": {
+    "D1": true,
+    "D2": true
+   },
+   "states": {
+    "none": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ]
+    },
+    "D1": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.005599138385150582,
+     "weight_max_change": 0.01818251609802246,
+     "weight_cells_changed": 16,
+     "topk_changes": 4,
+     "cone_changes": 0,
+     "program_mask_changes": 4,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.012025415897369385,
+     "q_events_changed": false,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "D2": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.005692602881026687,
+     "weight_max_change": 0.01886942982673645,
+     "weight_cells_changed": 16,
+     "topk_changes": 4,
+     "cone_changes": 0,
+     "program_mask_changes": 4,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.012906908988952637,
+     "q_events_changed": false,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "D1->D2": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.005692602881026687,
+     "weight_max_change": 0.01886942982673645,
+     "weight_cells_changed": 16,
+     "topk_changes": 4,
+     "cone_changes": 0,
+     "program_mask_changes": 4,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.012906908988952637,
+     "q_events_changed": false,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "retract": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ]
+    },
+    "wrong_scope": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "B",
+     "costs": [
+      null,
+      44.0
+     ]
+    }
+   }
+  },
+  {
+   "row": 100,
+   "gold": "abstain",
+   "q_tokens": 104,
+   "base_decision": "abstain",
+   "base_costs": [
+    null,
+    null
+   ],
+   "fact_flips": {
+    "D1": "action",
+    "D2": "relation"
+   },
+   "donor_obs_differs": {
+    "D1": true,
+    "D2": true
+   },
+   "states": {
+    "none": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "abstain",
+     "costs": [
+      null,
+      null
+     ]
+    },
+    "D1": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.002701741252167267,
+     "weight_max_change": 0.009375035762786865,
+     "weight_cells_changed": 16,
+     "topk_changes": 4,
+     "cone_changes": 0,
+     "program_mask_changes": 4,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.006470441818237305,
+     "q_events_changed": false,
+     "decision": "abstain",
+     "costs": [
+      null,
+      null
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "D2": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.0026141696434933692,
+     "weight_max_change": 0.009081155061721802,
+     "weight_cells_changed": 16,
+     "topk_changes": 4,
+     "cone_changes": 0,
+     "program_mask_changes": 4,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.006387948989868164,
+     "q_events_changed": false,
+     "decision": "abstain",
+     "costs": [
+      null,
+      null
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "D1->D2": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.0026141696434933692,
+     "weight_max_change": 0.009081155061721802,
+     "weight_cells_changed": 16,
+     "topk_changes": 4,
+     "cone_changes": 0,
+     "program_mask_changes": 4,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.006387948989868164,
+     "q_events_changed": false,
+     "decision": "abstain",
+     "costs": [
+      null,
+      null
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "retract": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "abstain",
+     "costs": [
+      null,
+      null
+     ]
+    },
+    "wrong_scope": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "abstain",
+     "costs": [
+      null,
+      null
+     ]
+    }
+   }
+  },
+  {
+   "row": 110,
+   "gold": "A",
+   "q_tokens": 131,
+   "base_decision": "A",
+   "base_costs": [
+    88.0,
+    null
+   ],
+   "fact_flips": {
+    "D1": "action",
+    "D2": "relation"
+   },
+   "donor_obs_differs": {
+    "D1": true,
+    "D2": true
+   },
+   "states": {
+    "none": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "A",
+     "costs": [
+      88.0,
+      null
+     ]
+    },
+    "D1": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.002798129673465155,
+     "weight_max_change": 0.009634286165237427,
+     "weight_cells_changed": 16,
+     "topk_changes": 4,
+     "cone_changes": 0,
+     "program_mask_changes": 0,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.0066525936126708984,
+     "q_events_changed": false,
+     "decision": "A",
+     "costs": [
+      88.0,
+      null
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "D2": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.0028525669404189102,
+     "weight_max_change": 0.00988239049911499,
+     "weight_cells_changed": 16,
+     "topk_changes": 4,
+     "cone_changes": 0,
+     "program_mask_changes": 0,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.006693601608276367,
+     "q_events_changed": false,
+     "decision": "A",
+     "costs": [
+      88.0,
+      null
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "D1->D2": {
+     "fused": 16,
+     "fused_value_exact": true,
+     "local_value_matches_clean": true,
+     "mean_abs_fused_shift": 0.0028525669404189102,
+     "weight_max_change": 0.00988239049911499,
+     "weight_cells_changed": 16,
+     "topk_changes": 4,
+     "cone_changes": 0,
+     "program_mask_changes": 0,
+     "length_cells_changed": 16,
+     "gate_max_change": 0.0,
+     "presence_max_change": 0.0,
+     "program_weight_max_change": 0.006693601608276367,
+     "q_events_changed": false,
+     "decision": "A",
+     "costs": [
+      88.0,
+      null
+     ],
+     "digest_equals_clean": false,
+     "rebuild_equal": true
+    },
+    "retract": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "A",
+     "costs": [
+      88.0,
+      null
+     ]
+    },
+    "wrong_scope": {
+     "fused": 0,
+     "digest_equals_clean": true,
+     "decision": "A",
+     "costs": [
+      88.0,
+      null
+     ]
+    }
+   }
+  }
+ ],
+ "counters": {
+  "forwards": 0,
+  "pre": 0,
+  "post": 0,
+  "edge_calls": 0,
+  "injected_rows": 0,
+  "fused": 0,
+  "solves": 0,
+  "route_checks": 0,
+  "route_mismatch": 0,
+  "binding_conflicts": 0,
+  "ledger_skipped": 0
+ }
+}

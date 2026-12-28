@@ -14,6 +14,7 @@ import random
 import re
 import sys
 from collections import Counter, defaultdict
+from itertools import combinations
 from math import ceil, floor
 from pathlib import Path
 
@@ -288,11 +289,144 @@ def brain_019():
     expect("E+ against R, two wrong slots", contrast("two wrong", "E+-matched", "R-matched"), [7, -0.086, -0.15, -0.031])
 
 
+def grouped(name, *keys):
+    out = defaultdict(list)
+    for r in rows(name):
+        out[tuple(r[k] for k in keys)].append(r)
+    return out
+
+
+def learn_01():
+    print("LEARN01")
+    for prefix, wording, published, title in (("", "unseen", [50, 68, 52, 68], "fresh stories"), ("legacy-", None, [36, 44, 36, 44], "old stories")):
+        S = {r["story"]: r for r in rows(f"learn01/{prefix}stories.jsonl.gz")}
+        G = {r["story"]: r["value"] for r in rows(f"learn01/{prefix}gold.jsonl.gz")}
+        A = grouped(f"learn01/{prefix}answers.jsonl.gz", "arm", "rule", "state")
+        decision = lambda arm, rule, state: {r["story"]: (r["value"]["status"], r["value"]["relation"]) for r in A[arm, rule, state]}
+        rules = sorted({rule for _, rule, _ in A})
+        right = lambda d, i: G[i]["target"] is not None and d == ("answered", G[i]["target"])
+        won, per, lost, new_wrong, total, plain = Counter(), {}, 0, 0, 0, 0
+        for arm in ("as_read", "gold_graph"):
+            for rule in rules:
+                before = decision(arm, rule, "before")
+                after = decision(arm, rule, "graph-after") or before
+                need = [i for i in before if S[i]["group"] != "donor" and rule in G[i]["need"] and G[i]["target"] is not None and wording in (None, S[i]["wording"])]
+                gained = sum(right(after[i], i) and not right(before[i], i) for i in need)
+                won[arm], won[arm, "n"] = won[arm] + gained, won[arm, "n"] + len(need)
+                if arm == "as_read":
+                    per[rule] = [gained, len(need)]
+                    for i in (i for i in before if S[i]["group"] != "donor"):
+                        total += 1
+                        lost += right(before[i], i) and not right(after[i], i)
+                        wrong = lambda d: d[0] == "answered" and not right(d, i)
+                        new_wrong += wrong(after[i]) and not wrong(before[i])
+                    for r in A[arm, rule, "graph-plain-after"]:
+                        plain += tuple(r["value"]) != after[r["story"]]
+        expect(f"{title}: gained of the decisions that need the removed rule, as read, then with true links", [won["as_read"], won["as_read", "n"], won["gold_graph"], won["gold_graph", "n"]], published)
+        expect(f"{title}: gained for each rule", sorted(per.values()), [[1, 18], [16, 16], [16, 16], [17, 18]] if not prefix else [[0, 8], [6, 6], [15, 15], [15, 15]])
+        if prefix:
+            continue
+        expect("lost, newly wrong, all decisions, decisions where a plain table differs", [lost, new_wrong, total, plain], [0, 0, 448, 0])
+        reads = {r["source"]: r for r in rows("learn01/readings.jsonl.gz")}
+        exact = sum({(b["head"], b["relation"], b["tail"]) for b in reads[i]["reading"]["bindings"]} == {tuple(e) for e in G[i]["edges"]} for i in S if S[i]["group"] != "donor")
+        expect("scored stories read exactly", [exact, sum(s["group"] != "donor" for s in S.values())], [103, 112])
+        picks = [r for r in rows("learn01/choices.jsonl.gz") if r["arm"] == "as_read" and len(r["value"]["candidates"]) > 1 and r["rule"] in G[r["story"]]["need"]]
+        hit = lambda k: sum(r["value"][k] == r["rule"].split("+") for r in picks)
+        expect("first question right: graph, better frequency rule, all", [hit("graph"), max(hit("frequency_story"), hit("frequency_journal")), len(picks)], [30, 37, 71])
+
+
+CHECKPOINTS = ("21101", "22307", "23509", "24733")
+
+
+def learn_02():
+    print("LEARN02")
+    G = {r["story"]: r["value"] for r in rows("learn02/gold.jsonl.gz")}
+    scored = [i for i, g in G.items() if g["group"] != "donor"]
+    primary = ("L05+L16", "L19+L07", "L13+L10", "L11+L05")
+    cells = {(r["reader"], r["rule"]): r for r in rows("learn02/cells.jsonl.gz")}
+    before = {(r["reader"], r["rule"], r["story"]): tuple(r["value"]) for r in rows("learn02/decisions-before.jsonl.gz")}
+    after = {(r["reader"], r["rule"], r["lesson"]): r["after"] for r in rows("learn02/lessons.jsonl.gz")}
+    good = lambda d, i: G[i]["target"] is not None and tuple(d) == ("answered", G[i]["target"])
+    wrong = lambda d, i: d[0] == "answered" and not good(d, i)
+
+    def gains(reader, rule, lesson):
+        """The stories that need the rule and become right with the lesson."""
+        new = after[reader, rule, lesson] if lesson != "nothing" else {}
+        return {i for i in new if rule in G[i]["need"] and good(new[i], i) and not good(before[reader, rule, i], i)}
+
+    name = lambda lesson: "+".join(lesson) if lesson else "nothing"
+    need = {r: [i for i in scored if r in G[i]["need"]] for r in primary}
+    for reader, published in (("ergt_identity-21101", [84, 86, 4, 0, 1, 560]), ("gold", [86, 86, 4, None, None, 560])):
+        count = Counter()
+        for r in primary:
+            c = cells[reader, r]
+            lesson = name(c["arms"]["two"]["lesson"])
+            count["gained"] += len(gains(reader, r, lesson))
+            count["found"] += c["arms"]["two"]["lesson"] == c["truth"]
+            for i, d in (after[reader, r, lesson] if lesson != "nothing" else {}).items():
+                count["lost"] += good(before[reader, r, i], i) and not good(d, i)
+                count["wrong"] += wrong(d, i) and not wrong(before[reader, r, i], i)
+        got = [count["gained"], sum(map(len, need.values())), count["found"], count["lost"], count["wrong"], len(scored) * 4]
+        expect(f"{reader}: gained, needed, rules found, lost, newly wrong, decisions", [g if p is not None else None for g, p in zip(got, published)], published)
+    rate = lambda reader: round(100 * sum(n for r in primary for k, n in cells[reader, r]["orders"]["permuted_two"].items() if k != "nothing") / 800, 1)
+    expect("a rule admitted from permuted answers, % of 800 runs: reader, true links", [rate("ergt_identity-21101"), rate("gold")], [11.6, 12.4])
+
+    def level(reader):
+        """Mean share gained over 200 orders of the donors. Stories count equally inside a rule and rules count equally."""
+        share = []
+        for r in primary:
+            orders = cells[reader, r]["orders"]["two"]
+            share.append(sum(times * len(gains(reader, r, lesson)) for lesson, times in orders.items()) / sum(orders.values()) / len(need[r]))
+        return sum(share) / 4
+
+    levels = {k: [level(f"{k}-{s}") for s in CHECKPOINTS] for k in ("ergt_identity", "ergt_identity_noedge", "ergt", "arm_a_s3", "arm_b")}
+    mean = lambda x: sum(x) / len(x)
+
+    def permutation(a, b):
+        both, seen = a + b, abs(mean(a) - mean(b))
+        split = [abs(mean([both[i] for i in p]) - mean([both[i] for i in range(8) if i not in p])) for p in combinations(range(8), 4)]
+        return round(sum(d >= seen - 1e-12 for d in split) / len(split), 3)
+
+    expect("mean share gained, four seeds: with edges, trained without", [round(mean(levels[k]), 3) for k in ("ergt_identity", "ergt_identity_noedge")], [0.957, 0.748])
+    expect("exact p: with against without edges, against one Transformer reader, against the other", [permutation(levels["ergt_identity"], levels[k]) for k in ("ergt_identity_noedge", "arm_a_s3", "arm_b")], [0.029, 0.371, 0.057])
+    expect("each seed: trained without edges, neighbour transport, Transformer arm_a_s3, Transformer arm_b", [[round(x, 3) for x in levels[k]] for k in ("ergt_identity_noedge", "ergt", "arm_a_s3", "arm_b")],
+           [[0.714, 0.926, 0.872, 0.481], [0.988, 0.964, 0.943, 0.988], [0.942, 0.939, 0.964, 0.939], [0.215, 0.939, 0.321, 0.743]])
+
+
+def learn_02b():
+    print("LEARN02-B")
+    E = grouped("learn02b/episodes.jsonl.gz", "reader")
+    reversal = lambda reader: [r for r in E[reader,] if r["kind"] == "reversal"]
+    hits = lambda arm: sum(r["picks"][arm] == r["wants"] for r in reversal("gold"))
+    stops = lambda arm: sum(r["picks"][arm] is None for r in E["gold",] if r["kind"] != "reversal")
+    expect("true links, question changes with the evidence: state, narrow, of; stops when nothing helps: state, narrow, of",
+           [hits("state"), hits("narrow"), len(reversal("gold")), stops("state"), stops("narrow"), len(E["gold",]) - len(reversal("gold"))], [48, 48, 48, 12, 4, 12])
+    net_gain = lambda reader: sum(r["arms"]["state"]["net"] for r in reversal(reader))
+    expect("net gain of four seeds: own edges, shuffled edges, trained without edges",
+           [[net_gain(f"ergt_identity-{s}") for s in CHECKPOINTS], [net_gain(f"ergt_identity-{s}-shuffled") for s in CHECKPOINTS], [net_gain(f"ergt_identity_noedge-{s}") for s in CHECKPOINTS]],
+           [[228, 204, 228, 180], [0, 0, 0, 0], [228, 198, 210, 132]])
+    J, G = rows("learn02b/journal.jsonl.gz"), {r["story"]: r["value"] for r in rows("learn02b/gold.jsonl.gz")}
+    checks = [v for r in J for e in r["episodes"] for v in e["checks"].values()] + [e["right"] for r in J for e in r["episodes"]]
+    moved = 0
+    for r in J:
+        good = []
+        for e in (e for e in r["episodes"] if e["kind"] == "reversal"):
+            by = defaultdict(list)
+            for i, d in e["answers"].items():
+                by[G[i]["group"]].append(d == ["answered", G[i]["target"]] if G[i]["group"] in ("need", "reverse", "noneed") else d[0] != "answered")
+            good.append(sum(by["need"]) >= 5 and all(v for k, x in by.items() if k != "need" for v in x))
+        moved += bool(good) and all(good)
+    expect("rules that transfer, of; checks of the journal that hold, of", [moved, len(J), sum(checks), len(checks)], [4, 4, 68, 68])
+    T = [r for r in rows("learn02b/stream.jsonl.gz") if r["reader"] == "ergt_identity-21101"]
+    total = lambda mode, k: sum(r.get(k, 0) for r in T if r["mode"] == mode)
+    expect("stream: questions with memory and without, right answers with memory and without", [total("carried", "requests"), total("reset", "requests"), total("carried", "correct"), total("reset", "correct")], [8, 53, 36, 36])
+
+
 def main():
     if "--numbers" not in sys.argv:
         files()
     if "--files" not in sys.argv:
-        for study in (brain_011, brain_012, brain_013, brain_014, brain_015, brain_016, brain_017, brain_018, brain_019):
+        for study in (learn_01, learn_02, learn_02b, brain_011, brain_012, brain_013, brain_014, brain_015, brain_016, brain_017, brain_018, brain_019):
             study()
     print("ALL CHECKS PASSED" if not FAILED else f"{len(FAILED)} CHECKS FAILED")
     return 1 if FAILED else 0

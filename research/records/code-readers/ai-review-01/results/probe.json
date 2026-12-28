@@ -1,0 +1,387 @@
+{
+ "ergt": {
+  "train": {
+   "correct": [
+    384,
+    384
+   ],
+   "quartets": [
+    96,
+    96
+   ]
+  },
+  "near": {
+   "correct": [
+    191,
+    192
+   ],
+   "quartets": [
+    47,
+    48
+   ]
+  },
+  "far": {
+   "correct": [
+    30,
+    48
+   ],
+   "quartets": [
+    0,
+    12
+   ]
+  },
+  "write": {
+   "correct": [
+    32,
+    48
+   ],
+   "quartets": [
+    0,
+    12
+   ]
+  },
+  "augment": {
+   "correct": [
+    27,
+    48
+   ],
+   "quartets": [
+    1,
+    12
+   ]
+  },
+  "fixture": {
+   "correct": [
+    16,
+    24
+   ],
+   "quartets": [
+    0,
+    6
+   ],
+   "by_kind": {
+    "add_member": [
+     6,
+     8
+    ],
+    "write_key": [
+     4,
+     8
+    ],
+    "augment_key": [
+     6,
+     8
+    ]
+   }
+  },
+  "coefficients": 289
+ },
+ "ergt2": {
+  "train": {
+   "correct": [
+    384,
+    384
+   ],
+   "quartets": [
+    96,
+    96
+   ]
+  },
+  "near": {
+   "correct": [
+    190,
+    192
+   ],
+   "quartets": [
+    46,
+    48
+   ]
+  },
+  "far": {
+   "correct": [
+    26,
+    48
+   ],
+   "quartets": [
+    0,
+    12
+   ]
+  },
+  "write": {
+   "correct": [
+    31,
+    48
+   ],
+   "quartets": [
+    1,
+    12
+   ]
+  },
+  "augment": {
+   "correct": [
+    32,
+    48
+   ],
+   "quartets": [
+    2,
+    12
+   ]
+  },
+  "fixture": {
+   "correct": [
+    10,
+    24
+   ],
+   "quartets": [
+    0,
+    6
+   ],
+   "by_kind": {
+    "add_member": [
+     4,
+     8
+    ],
+    "write_key": [
+     2,
+     8
+    ],
+    "augment_key": [
+     4,
+     8
+    ]
+   }
+  },
+  "coefficients": 289
+ },
+ "ergt_perm": {
+  "train": {
+   "correct": [
+    384,
+    384
+   ],
+   "quartets": [
+    96,
+    96
+   ]
+  },
+  "near": {
+   "correct": [
+    182,
+    192
+   ],
+   "quartets": [
+    40,
+    48
+   ]
+  },
+  "far": {
+   "correct": [
+    28,
+    48
+   ],
+   "quartets": [
+    1,
+    12
+   ]
+  },
+  "write": {
+   "correct": [
+    29,
+    48
+   ],
+   "quartets": [
+    1,
+    12
+   ]
+  },
+  "augment": {
+   "correct": [
+    33,
+    48
+   ],
+   "quartets": [
+    3,
+    12
+   ]
+  },
+  "fixture": {
+   "correct": [
+    14,
+    24
+   ],
+   "quartets": [
+    0,
+    6
+   ],
+   "by_kind": {
+    "add_member": [
+     4,
+     8
+    ],
+    "write_key": [
+     4,
+     8
+    ],
+    "augment_key": [
+     6,
+     8
+    ]
+   }
+  },
+  "coefficients": 289
+ },
+ "ergt_random": {
+  "train": {
+   "correct": [
+    384,
+    384
+   ],
+   "quartets": [
+    96,
+    96
+   ]
+  },
+  "near": {
+   "correct": [
+    166,
+    192
+   ],
+   "quartets": [
+    27,
+    48
+   ]
+  },
+  "far": {
+   "correct": [
+    31,
+    48
+   ],
+   "quartets": [
+    1,
+    12
+   ]
+  },
+  "write": {
+   "correct": [
+    35,
+    48
+   ],
+   "quartets": [
+    3,
+    12
+   ]
+  },
+  "augment": {
+   "correct": [
+    35,
+    48
+   ],
+   "quartets": [
+    3,
+    12
+   ]
+  },
+  "fixture": {
+   "correct": [
+    12,
+    24
+   ],
+   "quartets": [
+    0,
+    6
+   ],
+   "by_kind": {
+    "add_member": [
+     4,
+     8
+    ],
+    "write_key": [
+     4,
+     8
+    ],
+    "augment_key": [
+     4,
+     8
+    ]
+   }
+  },
+  "coefficients": 289
+ },
+ "window": {
+  "train": {
+   "correct": [
+    288,
+    384
+   ],
+   "quartets": [
+    48,
+    96
+   ]
+  },
+  "near": {
+   "correct": [
+    144,
+    192
+   ],
+   "quartets": [
+    24,
+    48
+   ]
+  },
+  "far": {
+   "correct": [
+    24,
+    48
+   ],
+   "quartets": [
+    0,
+    12
+   ]
+  },
+  "write": {
+   "correct": [
+    24,
+    48
+   ],
+   "quartets": [
+    0,
+    12
+   ]
+  },
+  "augment": {
+   "correct": [
+    24,
+    48
+   ],
+   "quartets": [
+    0,
+    12
+   ]
+  },
+  "fixture": {
+   "correct": [
+    24,
+    24
+   ],
+   "quartets": [
+    6,
+    6
+   ],
+   "by_kind": {
+    "add_member": [
+     8,
+     8
+    ],
+    "write_key": [
+     8,
+     8
+    ],
+    "augment_key": [
+     8,
+     8
+    ]
+   }
+  },
+  "coefficients": 8
+ }
+}

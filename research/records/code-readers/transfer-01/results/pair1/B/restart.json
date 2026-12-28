@@ -1,0 +1,17 @@
+{
+ "defect": {
+  "preview_present": false,
+  "active_claims": 0,
+  "matches_clean_no_lesson": true
+ },
+ "correct": {
+  "preview_present": false,
+  "active_claims": 0,
+  "matches_clean_no_lesson": true
+ },
+ "intent": {
+  "preview_present": false,
+  "active_claims": 0,
+  "matches_clean_no_lesson": true
+ }
+}

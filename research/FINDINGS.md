@@ -140,7 +140,9 @@ This page collects the lessons of our own experiments, including the failures an
 | Withdrawal was exact in every early test | Those tests had no renamed copy. With one, the rule survived | [Brain 01.4](records/brain-01.4/README.md), repaired in [01.5](records/brain-01.5/README.md) |
 | Two readouts in Brain 01.8 lost no right answer | One case contradicts that | [Corrections of 01.8](records/brain-01.8/corrections/README.md) |
 | Brain 01.9 was a clear negative result | Too few cases could differ, so it is uninformative | [Corrections of 01.9](records/brain-01.9/CORRECTIONS-19.md) |
+| In LEARN02-B one seed trained without edges had a net gain of 120 | The rows give 132. The note had also subtracted 12 new wrong answers. No verdict changes | [LEARN02-B](records/learn02b/README.md) |
 | A rebuild takes 3.5 to 5 times as long as an update | The raw file gives 3.7 to 6.1 | [Persistent geometry](records/persistent-geometry/README.md) |
+| Withdrawing evidence restored the old geometry exactly in 10 of 10 cases | The script compared a stored value and did not run the reader again. Undoing an edit of the text was measured, 5 of 5. The article still says that the change was reversed after withdrawal ("Persistent knowledge" and "Research record"). Read it with this limit until the next edition | [Persistent geometry](records/persistent-geometry/README.md) |
 
 ## How we work now
 

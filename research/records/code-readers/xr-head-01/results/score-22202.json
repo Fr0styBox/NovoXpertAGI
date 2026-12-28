@@ -1,0 +1,382 @@
+{
+ "overlap_rows": 18,
+ "arms": {
+  "F": {
+   "panel": {
+    "counts": {
+     "condition_exact": 24,
+     "effect_exact": 12,
+     "both_exact": 12,
+     "quartets_both_exact": 0,
+     "predicate_pairs_both_exact": 0,
+     "branch_pairs_both_exact": 0,
+     "wrong_effect": 12,
+     "no_effect": 0,
+     "equivalent_spelling_pairs_both_exact": 6
+    },
+    "assigned": 24,
+    "missing_rows": 0,
+    "quartets": 6,
+    "pairs_per_axis": 12,
+    "raw_effects_by_cell": {
+     "a0b0": {
+      "keep_unseen": 6
+     },
+     "a0b1": {
+      "keep_unseen": 6
+     },
+     "a1b0": {
+      "keep_unseen": 6
+     },
+     "a1b1": {
+      "keep_unseen": 6
+     }
+    }
+   },
+   "panel_links": {
+    "insert_correct": 12,
+    "insert_missing": 0,
+    "append_correct": 12,
+    "append_missing": 0,
+    "both_correct": 12,
+    "insert_append_disagree": 0
+   },
+   "panel_by_overlap": {
+    "overlap": {
+     "n": 18,
+     "both_correct": 9
+    },
+    "other": {
+     "n": 6,
+     "both_correct": 3
+    }
+   },
+   "train_graphs": {
+    "n": 384,
+    "exact_graph": 164,
+    "rule_passes_behaviour_checks": 164,
+    "rule_produced_but_wrong": 161,
+    "missing_relations": 443,
+    "extra_relations": 443
+   },
+   "panel_decision_changes": {},
+   "train_decision_changes": {}
+  },
+  "T": {
+   "panel": {
+    "counts": {
+     "condition_exact": 24,
+     "effect_exact": 7,
+     "both_exact": 7,
+     "quartets_both_exact": 0,
+     "predicate_pairs_both_exact": 2,
+     "branch_pairs_both_exact": 0,
+     "wrong_effect": 3,
+     "no_effect": 14,
+     "equivalent_spelling_pairs_both_exact": 2
+    },
+    "assigned": 24,
+    "missing_rows": 0,
+    "quartets": 6,
+    "pairs_per_axis": 12,
+    "raw_effects_by_cell": {
+     "a0b0": {
+      "unknown": 4,
+      "keep_unseen": 2
+     },
+     "a0b1": {
+      "unknown": 4,
+      "keep_seen": 1,
+      "keep_unseen": 1
+     },
+     "a1b0": {
+      "keep_unseen": 2,
+      "keep_seen": 1,
+      "unknown": 3
+     },
+     "a1b1": {
+      "unknown": 3,
+      "keep_unseen": 3
+     }
+    }
+   },
+   "panel_links": {
+    "insert_correct": 14,
+    "insert_missing": 0,
+    "append_correct": 14,
+    "append_missing": 0,
+    "both_correct": 7,
+    "insert_append_disagree": 14
+   },
+   "panel_by_overlap": {
+    "overlap": {
+     "n": 18,
+     "both_correct": 6
+    },
+    "other": {
+     "n": 6,
+     "both_correct": 1
+    }
+   },
+   "train_graphs": {
+    "n": 384,
+    "exact_graph": 124,
+    "rule_passes_behaviour_checks": 124,
+    "rule_produced_but_wrong": 48,
+    "missing_relations": 363,
+    "extra_relations": 363
+   },
+   "panel_decision_changes": {
+    "non_guard_decisions_changed": 0,
+    "guard_decisions_changed": 18,
+    "guard_ties": 0
+   },
+   "train_decision_changes": {
+    "non_guard_decisions_changed": 0,
+    "guard_decisions_changed": 420,
+    "guard_ties": 0
+   }
+  },
+  "T_unconstrained": {
+   "panel": {
+    "counts": {
+     "condition_exact": 24,
+     "effect_exact": 7,
+     "both_exact": 7,
+     "quartets_both_exact": 0,
+     "predicate_pairs_both_exact": 2,
+     "branch_pairs_both_exact": 0,
+     "wrong_effect": 3,
+     "no_effect": 14,
+     "equivalent_spelling_pairs_both_exact": 2
+    },
+    "assigned": 24,
+    "missing_rows": 0,
+    "quartets": 6,
+    "pairs_per_axis": 12,
+    "raw_effects_by_cell": {
+     "a0b0": {
+      "unknown": 4,
+      "keep_unseen": 2
+     },
+     "a0b1": {
+      "unknown": 4,
+      "keep_seen": 1,
+      "keep_unseen": 1
+     },
+     "a1b0": {
+      "keep_unseen": 2,
+      "keep_seen": 1,
+      "unknown": 3
+     },
+     "a1b1": {
+      "unknown": 3,
+      "keep_unseen": 3
+     }
+    }
+   },
+   "panel_links": {
+    "insert_correct": 14,
+    "insert_missing": 0,
+    "append_correct": 14,
+    "append_missing": 0,
+    "both_correct": 7,
+    "insert_append_disagree": 14
+   },
+   "panel_by_overlap": {
+    "overlap": {
+     "n": 18,
+     "both_correct": 6
+    },
+    "other": {
+     "n": 6,
+     "both_correct": 1
+    }
+   },
+   "train_graphs": {
+    "n": 384,
+    "exact_graph": 124,
+    "rule_passes_behaviour_checks": 124,
+    "rule_produced_but_wrong": 48,
+    "missing_relations": 363,
+    "extra_relations": 363
+   },
+   "panel_decision_changes": {
+    "non_guard_decisions_changed": 0,
+    "guard_decisions_changed": 18,
+    "guard_ties": 0
+   },
+   "train_decision_changes": {
+    "non_guard_decisions_changed": 0,
+    "guard_decisions_changed": 420,
+    "guard_ties": 0
+   }
+  },
+  "A": {
+   "panel": {
+    "counts": {
+     "condition_exact": 24,
+     "effect_exact": 23,
+     "both_exact": 23,
+     "quartets_both_exact": 5,
+     "predicate_pairs_both_exact": 11,
+     "branch_pairs_both_exact": 11,
+     "wrong_effect": 1,
+     "no_effect": 0,
+     "equivalent_spelling_pairs_both_exact": 11
+    },
+    "assigned": 24,
+    "missing_rows": 0,
+    "quartets": 6,
+    "pairs_per_axis": 12,
+    "raw_effects_by_cell": {
+     "a0b0": {
+      "keep_unseen": 6
+     },
+     "a0b1": {
+      "keep_seen": 6
+     },
+     "a1b0": {
+      "keep_seen": 6
+     },
+     "a1b1": {
+      "keep_seen": 1,
+      "keep_unseen": 5
+     }
+    }
+   },
+   "panel_links": {
+    "insert_correct": 23,
+    "insert_missing": 0,
+    "append_correct": 23,
+    "append_missing": 0,
+    "both_correct": 23,
+    "insert_append_disagree": 0
+   },
+   "panel_by_overlap": {
+    "overlap": {
+     "n": 18,
+     "both_correct": 17
+    },
+    "other": {
+     "n": 6,
+     "both_correct": 6
+    }
+   },
+   "train_graphs": {
+    "n": 384,
+    "exact_graph": 325,
+    "rule_passes_behaviour_checks": 325,
+    "rule_produced_but_wrong": 0,
+    "missing_relations": 59,
+    "extra_relations": 59
+   },
+   "panel_decision_changes": {
+    "non_guard_decisions_changed": 0,
+    "guard_decisions_changed": 26,
+    "guard_ties": 0
+   },
+   "train_decision_changes": {
+    "non_guard_decisions_changed": 0,
+    "guard_decisions_changed": 384,
+    "guard_ties": 0
+   }
+  },
+  "J": {
+   "panel": {
+    "counts": {
+     "condition_exact": 24,
+     "effect_exact": 24,
+     "both_exact": 24,
+     "quartets_both_exact": 6,
+     "predicate_pairs_both_exact": 12,
+     "branch_pairs_both_exact": 12,
+     "wrong_effect": 0,
+     "no_effect": 0,
+     "equivalent_spelling_pairs_both_exact": 12
+    },
+    "assigned": 24,
+    "missing_rows": 0,
+    "quartets": 6,
+    "pairs_per_axis": 12,
+    "raw_effects_by_cell": {
+     "a0b0": {
+      "keep_unseen": 6
+     },
+     "a0b1": {
+      "keep_seen": 6
+     },
+     "a1b0": {
+      "keep_seen": 6
+     },
+     "a1b1": {
+      "keep_unseen": 6
+     }
+    }
+   },
+   "panel_links": {
+    "insert_correct": 24,
+    "insert_missing": 0,
+    "append_correct": 24,
+    "append_missing": 0,
+    "both_correct": 24,
+    "insert_append_disagree": 0
+   },
+   "panel_by_overlap": {
+    "overlap": {
+     "n": 18,
+     "both_correct": 18
+    },
+    "other": {
+     "n": 6,
+     "both_correct": 6
+    }
+   },
+   "train_graphs": {
+    "n": 384,
+    "exact_graph": 325,
+    "rule_passes_behaviour_checks": 325,
+    "rule_produced_but_wrong": 0,
+    "missing_relations": 59,
+    "extra_relations": 59
+   },
+   "panel_decision_changes": {
+    "non_guard_decisions_changed": 0,
+    "guard_decisions_changed": 24,
+    "guard_ties": 0
+   },
+   "train_decision_changes": {
+    "non_guard_decisions_changed": 0,
+    "guard_decisions_changed": 384,
+    "guard_ties": 0
+   }
+  }
+ },
+ "oracle_endpoint_probe": {
+  "F": {
+   "links_correct": 24,
+   "rows_both_correct": 12,
+   "links_n": 48
+  },
+  "T": {
+   "links_correct": 28,
+   "rows_both_correct": 7,
+   "links_n": 48
+  },
+  "T_unconstrained": {
+   "links_correct": 28,
+   "rows_both_correct": 7,
+   "links_n": 48
+  },
+  "A": {
+   "links_correct": 46,
+   "rows_both_correct": 23,
+   "links_n": 48
+  },
+  "J": {
+   "links_correct": 48,
+   "rows_both_correct": 24,
+   "links_n": 48
+  }
+ }
+}

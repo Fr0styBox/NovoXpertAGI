@@ -627,3 +627,314 @@ Plan and verdict: [record](../records/brain-01.9/README.md). `code/` is the code
 | `claims` | release files only: all positive scores `[token, slot, from, to, label, score, ties]` |
 | `edges` `sharp` `margins` `evidence` `scores` | release files only: links of A and of S, margins and evidence per link, and `[from][to][20 scores]` with columns in `score_order` |
 | `decode_agrees` `rebuilt_error` | release files only: rebuilt links equal the original ones, largest numeric difference |
+
+## learn01
+
+Plan and verdict: [record](../records/learn01/README.md). Files that begin with `legacy-` are the second panel of 67 old stories.
+
+| File | Rows | Content |
+|---|---:|---|
+| `answers.jsonl.gz` | 12462 | every decision in every state, with the facts and rules it used |
+| `checker.jsonl.gz` | 24 | what the simulated checker knows |
+| `choices.jsonl.gz` | 331 | every donor considered: candidate pairs and the pick of each policy |
+| `gold.jsonl.gz` | 136 | true links [from, label, to], answer, needed rule |
+| `lessons.jsonl.gz` | 24 | what was asked and learned, one row per arm, rule and file |
+| `readings.jsonl.gz` | 136 | the stored reading of every story |
+| `stories.jsonl.gz` | 136 | stories without text |
+| `legacy-answers.jsonl.gz` | 4773 | every decision in every state, with the facts and rules it used |
+| `legacy-checker.jsonl.gz` | 24 | what the simulated checker knows |
+| `legacy-choices.jsonl.gz` | 191 | every donor considered: candidate pairs and the pick of each policy |
+| `legacy-gold.jsonl.gz` | 67 | true links [from, label, to], answer, needed rule |
+| `legacy-lessons.jsonl.gz` | 24 | what was asked and learned, one row per arm, rule and file |
+| `legacy-readings.jsonl.gz` | 67 | the stored reading of every story |
+| `legacy-stories.jsonl.gz` | 67 | stories without text |
+
+| Field | Meaning |
+|---|---|
+| `affects` | the two people of the open question |
+| `already_seen` | already stored |
+| `alternatives` | stored alternatives (count) |
+| `answer` | the true answer, or the answer given |
+| `answers` | number of checked answers used, or the decision on every target as [status, label] |
+| `arm` | policy name, see the plan |
+| `asked` | number of questions asked, or the list of them |
+| `assigned` | lesson assigned by the harness |
+| `basis` | basis of the answer |
+| `bindings` | links |
+| `candidates` | possible pairs, or their number |
+| `cases` | bank: number of cases; LEARN01: the occurrences of the pair in the donor |
+| `chain_in_training` | the sequence occurs in training |
+| `check` | story to check |
+| `closure_calls` | solver calls |
+| `closure_function` | solver function |
+| `confirmed_by` | who accepted the record |
+| `conflict` | conflicts |
+| `decision` | decision of the request, null here |
+| `donor` | donor story |
+| `donors_that_could_ask` | donors with an open question |
+| `edges` | links [from, label, to] |
+| `episodes` | the episodes |
+| `error_type` | error type or null |
+| `facts` | records the answer used |
+| `fallback` | fallback used |
+| `file` | source file kind |
+| `fingerprint` | alias of the request hash |
+| `frequency_journal` | pair by frequency over the journal |
+| `frequency_story` | pair by frequency in the story |
+| `gender` | form alias `a` or `b` of the made-up person, needed for the inverse label |
+| `graph` | pair by the graph's question rule |
+| `group` | role of the story: donor, scored, legacy, need, noneed, reverse, trap or scope |
+| `head` | from |
+| `imported` | stored |
+| `k` | number of relations stated in the story |
+| `lesson` | admitted rule [first, second, result] or null |
+| `missing` | missing links; in LEARN decisions the label pairs that no rule covers |
+| `need` | withheld rules that the decision needs |
+| `none` | no rule, or share of random questions without a result |
+| `ok` | the request succeeded |
+| `op` | operation |
+| `origin` | who asked |
+| `other` | expected share of other rules |
+| `pair` | [first, second] label pair |
+| `people` | people of the story in stored order |
+| `persisted` | written to disk |
+| `person` | p0, p1 and so on |
+| `plain` | true for the plain table, whose value is [status, label] |
+| `predicted_answer` | answer the story would get for each possible label |
+| `profile` | run settings |
+| `profile_note` | note |
+| `proposal` | suggested answer |
+| `provider` | reader provider |
+| `question` | [head, tail]: what is `tail` to `head` |
+| `random` | expected result of a random question |
+| `reader` | reader and seed. `gold` means the true links |
+| `reading` | links read |
+| `reason` | reason text |
+| `record` | record alias, or in choices the stored question |
+| `reference` | source note of the rule table |
+| `relation` | [from, label, to] in facts, else a label |
+| `requested` | requested setting |
+| `result` | checker's reply or null |
+| `right` | the admitted rule or chosen question is the expected one |
+| `rivals` | labels compared |
+| `rule` | withheld rule as first+second label, or its index in LEARN02-B |
+| `rules` | rules the answer used |
+| `scope` | name of the scope |
+| `score` | score |
+| `source` | alias of the story a record comes from |
+| `span` | token span |
+| `state` | LEARN01: the saved state. LEARN02-B: the selector of the original brief |
+| `status` | status of a decision or request |
+| `steps_executed` | steps |
+| `stored` | result of storing |
+| `story` | story alias, one per story content in all studies |
+| `tail` | to |
+| `target` | the true answer label, null when none exists |
+| `task` | task name |
+| `taught_by` | source of the rule |
+| `threads` | threads |
+| `unresolved` | links left open |
+| `usable` | reading usable |
+| `use` | general rule or reused lesson |
+| `used` | used setting or records |
+| `v` | format version |
+| `value` | the source record, unchanged apart from aliases |
+| `via` | warm or single process |
+| `withdrawn` | withdrawn records |
+| `wording` | wording set |
+
+## learn02
+
+Plan and verdict: [record](../records/learn02/README.md).
+
+| File | Rows | Content |
+|---|---:|---|
+| `bank-chains.jsonl.gz` | 2885 | bank used only to score admitted rules |
+| `bank-pairs.jsonl.gz` | 338 | how often a pair gives each label in the generator's trees |
+| `cells.jsonl.gz` | 105 | one row per reader and withheld rule: every arm with its trace, 200 donor orders |
+| `checker.jsonl.gz` | 218 | what the simulated checker knows about each donor family |
+| `decisions-before.jsonl.gz` | 14700 | decision on every scored story without the rule |
+| `gold.jsonl.gz` | 358 | true links [from, label, to], answer, needed rule |
+| `journal.jsonl.gz` | 5 | the primary arm repeated through the graph journal |
+| `lessons.jsonl.gz` | 1300 | for every rule that any arm admitted: decisions that changed, right or not, bank score |
+| `readings.jsonl.gz` | 7160 | links read by 20 checkpoints on every story |
+| `stories.jsonl.gz` | 358 | 358 stories without text: 218 donors, 140 scored |
+
+| Field | Meaning |
+|---|---|
+| `after` | decisions that differ with the rule (journal: all checked decisions) |
+| `alive` | rules still possible |
+| `answer` | the true answer, or the answer given |
+| `answers` | number of checked answers used, or the decision on every target as [status, label] |
+| `answers_per_order` | mean number of checked answers |
+| `arms` | one record per arm |
+| `asks` | donors with a usable question |
+| `bank` | score of the rule on other families |
+| `before` | decisions without the rule |
+| `cases` | bank: number of cases; LEARN01: the occurrences of the pair in the donor |
+| `chain_in_training` | the sequence occurs in training |
+| `chains` | bank chains |
+| `changes` | changes on the bank; the empty key counts no change |
+| `donor` | donor story |
+| `donors` | how many donors the graph would ask about |
+| `edges` | links [from, label, to] |
+| `end` | why the search ended: a rule was admitted or the budget was spent |
+| `explained` | rules that explain this donor |
+| `family` | alias of a family, or all its true relations as {person: {person: label or null}} |
+| `frequency` | frequent-pair question |
+| `gained` | answers that became correct |
+| `gender` | form alias `a` or `b` of the made-up person, needed for the inverse label |
+| `group` | role of the story: donor, scored, legacy, need, noneed, reverse, trap or scope |
+| `has an answer or a conflict` | donors without need |
+| `k` | number of relations stated in the story |
+| `lesson` | admitted rule [first, second, result] or null |
+| `links` | links [from, label, to] |
+| `lost` | correct answers lost |
+| `need` | withheld rules that the decision needs |
+| `new wrong` | answers that became wrong |
+| `no single rule can help` | donors that one rule cannot complete |
+| `no word` | pair without a relation word |
+| `none` | no rule, or share of random questions without a result |
+| `nothing` | no rule admitted |
+| `one` | one supporting donor needed |
+| `orders` | how often each rule was admitted over 200 donor orders |
+| `pair` | [first, second] label pair |
+| `people` | people of the story in stored order |
+| `permuted_one` | control with permuted answers, one |
+| `permuted_two` | control with permuted answers, two |
+| `person` | p0, p1 and so on |
+| `question` | [head, tail]: what is `tail` to `head` |
+| `reader` | reader and seed. `gold` means the true links |
+| `right` | the admitted rule or chosen question is the expected one |
+| `rule` | withheld rule as first+second label, or its index in LEARN02-B |
+| `seen_in` | earlier sets that contain the same relation sequence |
+| `story` | story alias, one per story content in all studies |
+| `strict_one` | plain intersection, one |
+| `strict_two` | plain intersection, two |
+| `support` | stories that support the rule, or their number |
+| `target` | the true answer label, null when none exists |
+| `told` | the rule is given |
+| `trace` | one entry per checked answer |
+| `trap_for` | rules for which the story is a trap |
+| `tree_agrees` | share of bank cases that agree with the rule |
+| `truth` | the withheld rule [first, second, result] |
+| `two` | two supporting donors needed (primary) |
+| `value` | the source record, unchanged apart from aliases |
+
+## learn02b
+
+Plan and verdict: [record](../records/learn02b/README.md). Files that begin with `design-trial-` come from the trial of the panel before the plan was frozen. They are no result.
+
+| File | Rows | Content |
+|---|---:|---|
+| `bank-chains.jsonl.gz` | 1967 | bank used only to score admitted rules |
+| `bank-pairs.jsonl.gz` | 338 | labels each pair gives in the bank |
+| `checker.jsonl.gz` | 28 | what the simulated checker knows |
+| `episodes.jsonl.gz` | 1020 | every episode: picks, scores and result of every arm |
+| `gold.jsonl.gz` | 84 | true links [from, label, to], group, answer |
+| `journal.jsonl.gz` | 4 | episodes through the graph journal in separate processes, with checks |
+| `menu-stories.jsonl.gz` | 24000 | natural-menu stories as links only; people were numbers already in the source |
+| `panel-summary.json` |  | stories read exactly, misread stories, usable questions |
+| `panel.json` |  | design of the 60 episodes |
+| `readings.jsonl.gz` | 1344 | links read by every checkpoint; -shuffled means its edge weights were shuffled |
+| `stories.jsonl.gz` | 84 | 84 stories without text |
+| `stream.jsonl.gz` | 48 | requests and answers per mode, in order |
+| `design-trial-bank-chains.jsonl.gz` | 1901 | bank used only to score admitted rules |
+| `design-trial-bank-pairs.jsonl.gz` | 338 | labels each pair gives in the bank |
+| `design-trial-checker.jsonl.gz` | 28 | what the simulated checker knows |
+| `design-trial-episodes.jsonl.gz` | 540 | every episode: picks, scores and result of every arm |
+| `design-trial-gold.jsonl.gz` | 84 | true links [from, label, to], group, answer |
+| `design-trial-journal.jsonl.gz` | 1 | episodes through the graph journal in separate processes, with checks |
+| `design-trial-menu-stories.jsonl.gz` | 6000 | natural-menu stories as links only; people were numbers already in the source |
+| `design-trial-panel-summary.json` |  | stories read exactly, misread stories, usable questions |
+| `design-trial-panel.json` |  | design of the 60 episodes |
+| `design-trial-readings.jsonl.gz` | 840 | links read by every checkpoint; -shuffled means its edge weights were shuffled |
+| `design-trial-stories.jsonl.gz` | 84 | 84 stories without text |
+| `design-trial-stream.jsonl.gz` | 48 | requests and answers per mode, in order |
+
+| Field | Meaning |
+|---|---|
+| `abstained` | no answer |
+| `accepted_after` | answers given after learning |
+| `answer` | the true answer, or the answer given |
+| `answers` | number of checked answers used, or the decision on every target as [status, label] |
+| `answers equal a clean rebuild` | check |
+| `arms` | one record per arm |
+| `asked` | number of questions asked, or the list of them |
+| `blind` | arm: separation without evidence |
+| `checks` | journal checks of the episode |
+| `correct` | correct answers |
+| `episode` | episode number |
+| `episodes` | the episodes |
+| `equal to the plain list` | check |
+| `family` | alias of a family, or all its true relations as {person: {person: label or null}} |
+| `freq` | arm: most frequent unknown pair |
+| `freq_native` | arm: LEARN01's direct question |
+| `gained` | answers that became correct |
+| `gender` | form alias `a` or `b` of the made-up person, needed for the inverse label |
+| `group` | role of the story: donor, scored, legacy, need, noneed, reverse, trap or scope |
+| `groups` | group of each target in order |
+| `independent support survives` | a rule with other support survives one withdrawal |
+| `k` | number of relations stated in the story |
+| `kind` | type of case, episode or menu |
+| `lesson` | admitted rule [first, second, result] or null |
+| `links` | links [from, label, to] |
+| `lost` | correct answers lost |
+| `matrix` | counts by group, state before and state after |
+| `mode` | memory mode of the stream |
+| `narrow` | arm: expected share of rules removed |
+| `need abstained abstained` | count by group, state before, state after |
+| `need abstained correct` | count by group, state before, state after |
+| `need abstained wrong` | count by group, state before, state after |
+| `need correct correct` | count by group, state before, state after |
+| `need wrong abstained` | count by group, state before, state after |
+| `need wrong wrong` | count by group, state before, state after |
+| `net` | gained minus lost |
+| `newly_wrong` | answers that became wrong |
+| `no word` | pair without a relation word |
+| `noneed abstained abstained` | count by group, state before, state after |
+| `noneed correct correct` | count by group, state before, state after |
+| `noneed wrong wrong` | count by group, state before, state after |
+| `nothing else changed` | check |
+| `pair` | [first, second] label pair |
+| `people` | people of the story in stored order |
+| `person` | p0, p1 and so on |
+| `picks` | donor chosen by every arm |
+| `prefix` | running totals after each target |
+| `processes` | separate processes used |
+| `question` | [head, tail]: what is `tail` to `head` |
+| `random` | expected result of a random question |
+| `reader` | reader and seed. `gold` means the true links |
+| `relations` | links [from, label, to] |
+| `requests` | questions asked |
+| `requests_on_unsupported` | questions on targets without an answer |
+| `reverse abstained abstained` | count by group, state before, state after |
+| `reverse correct correct` | count by group, state before, state after |
+| `reverse wrong wrong` | count by group, state before, state after |
+| `right` | the admitted rule or chosen question is the expected one |
+| `rule` | withheld rule as first+second label, or its index in LEARN02-B |
+| `rule gone after withdrawal` | check |
+| `same question after a restart` | check |
+| `scope` | name of the scope |
+| `scope abstained abstained` | count by group, state before, state after |
+| `scope wrong wrong` | count by group, state before, state after |
+| `scores` | score of every donor on the menu |
+| `seen_in` | earlier sets that contain the same relation sequence |
+| `sequence` | labels along the path |
+| `side` | evidence state |
+| `stale answer refused` | check |
+| `state` | LEARN01: the saved state. LEARN02-B: the selector of the original brief |
+| `story` | story alias, one per story content in all studies |
+| `target` | the true answer label, null when none exists |
+| `told` | the rule is given |
+| `trap abstained abstained` | count by group, state before, state after |
+| `trap wrong wrong` | count by group, state before, state after |
+| `turn` | menu order |
+| `unsupported` | targets without a right answer in scope |
+| `unsupported_answered` | of these, answered |
+| `value` | the source record, unchanged apart from aliases |
+| `wants` | donor that settles the episode, null in controls |
+| `why` | reason for asking or stopping |
+| `wrong` | wrong answers |
+| `wrong_after` | wrong answers after learning |
+| `zero` | arm without a question |

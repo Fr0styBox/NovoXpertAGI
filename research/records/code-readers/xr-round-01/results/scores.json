@@ -1,0 +1,1204 @@
+{
+ "runs": {
+  "diverse-A1-22201": {
+   "sets": {
+    "challenge_A": {
+     "n": 24,
+     "rule:cardinality:condition": 15,
+     "condition": 9,
+     "spans": 9,
+     "graph": 0,
+     "probes": 0,
+     "accepted_wrong": 9,
+     "accepted_keep_first": 0,
+     "effect": 0,
+     "miss:guards_unseen": 48,
+     "miss:tested_by": 15,
+     "miss_span:condition": 15,
+     "first_divergence:span": 15,
+     "disturbed_graph": 0,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0,
+     "rule:ok": 9,
+     "extra:guards_seen": 18,
+     "first_divergence:relation": 9
+    },
+    "challenge_B": {
+     "n": 24,
+     "rule:cardinality:condition": 24,
+     "condition": 0,
+     "spans": 0,
+     "graph": 0,
+     "probes": 0,
+     "accepted_wrong": 0,
+     "accepted_keep_first": 0,
+     "effect": 0,
+     "miss:guards_unseen": 48,
+     "miss:tested_by": 24,
+     "miss_span:condition": 24,
+     "first_divergence:span": 24,
+     "disturbed_graph": 0,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0
+    },
+    "counter_A": {
+     "n": 12,
+     "rule:ok": 6,
+     "condition": 6,
+     "spans": 6,
+     "graph": 6,
+     "probes": 6,
+     "accepted_wrong": 0,
+     "accepted_keep_first": 0,
+     "effect": 6,
+     "first_divergence:none": 6,
+     "disturbed_graph": 0,
+     "lost_by_disturbance": 6,
+     "gained_by_disturbance": 0,
+     "rule:cardinality:condition": 6,
+     "miss:guards_seen": 12,
+     "miss:tested_by": 6,
+     "miss_span:condition": 6,
+     "first_divergence:span": 6
+    },
+    "counter_B": {
+     "n": 12,
+     "rule:cardinality:condition": 12,
+     "condition": 0,
+     "spans": 0,
+     "graph": 0,
+     "probes": 0,
+     "accepted_wrong": 0,
+     "accepted_keep_first": 0,
+     "effect": 0,
+     "miss:guards_seen": 24,
+     "miss:tested_by": 12,
+     "miss_span:condition": 12,
+     "first_divergence:span": 12,
+     "disturbed_graph": 0,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0
+    },
+    "dev": {
+     "n": 48,
+     "rule:ok": 48,
+     "condition": 48,
+     "spans": 48,
+     "graph": 24,
+     "probes": 24,
+     "accepted_wrong": 24,
+     "accepted_keep_first": 0,
+     "effect": 24,
+     "first_divergence:none": 24,
+     "disturbed_graph": 8,
+     "lost_by_disturbance": 16,
+     "gained_by_disturbance": 0,
+     "miss:guards_unseen": 48,
+     "extra:guards_seen": 48,
+     "first_divergence:relation": 24
+    }
+   },
+   "screen": {
+    "A": {
+     "values": {
+      "condition": [
+       9,
+       20,
+       24
+      ],
+      "graph": [
+       0,
+       18,
+       24
+      ],
+      "probes": [
+       0,
+       18,
+       24
+      ],
+      "opposite_accepted": [
+       0,
+       0,
+       12
+      ]
+     },
+     "passed": false
+    },
+    "B": {
+     "values": {
+      "condition": [
+       0,
+       20,
+       24
+      ],
+      "graph": [
+       0,
+       18,
+       24
+      ],
+      "probes": [
+       0,
+       18,
+       24
+      ],
+      "opposite_accepted": [
+       0,
+       0,
+       12
+      ]
+     },
+     "passed": false
+    }
+   },
+   "restored_identical": true
+  },
+  "diverse-A1-22202": {
+   "sets": {
+    "challenge_A": {
+     "n": 24,
+     "rule:cardinality:condition": 24,
+     "condition": 0,
+     "spans": 0,
+     "graph": 0,
+     "probes": 0,
+     "accepted_wrong": 0,
+     "accepted_keep_first": 0,
+     "effect": 0,
+     "miss:guards_unseen": 48,
+     "miss:tested_by": 24,
+     "miss_span:condition": 24,
+     "first_divergence:span": 24,
+     "disturbed_graph": 0,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0,
+     "miss:component_1": 1,
+     "extra:component_0": 1
+    },
+    "challenge_B": {
+     "n": 24,
+     "rule:cardinality:condition": 24,
+     "condition": 0,
+     "spans": 0,
+     "graph": 0,
+     "probes": 0,
+     "accepted_wrong": 0,
+     "accepted_keep_first": 0,
+     "effect": 0,
+     "miss:guards_unseen": 48,
+     "miss:tested_by": 24,
+     "miss_span:condition": 24,
+     "first_divergence:span": 24,
+     "disturbed_graph": 0,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0,
+     "miss:component_0": 1,
+     "extra:component_1": 1
+    },
+    "counter_A": {
+     "n": 12,
+     "rule:cardinality:condition": 11,
+     "condition": 1,
+     "spans": 1,
+     "graph": 0,
+     "probes": 0,
+     "accepted_wrong": 0,
+     "accepted_keep_first": 0,
+     "effect": 0,
+     "miss:guards_seen": 24,
+     "miss:tested_by": 11,
+     "miss_span:condition": 11,
+     "first_divergence:span": 11,
+     "disturbed_graph": 0,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0,
+     "rule:component": 1,
+     "extra:guards_unseen": 2,
+     "extra:component_0": 1,
+     "first_divergence:relation": 1
+    },
+    "counter_B": {
+     "n": 12,
+     "rule:cardinality:condition": 12,
+     "condition": 0,
+     "spans": 0,
+     "graph": 0,
+     "probes": 0,
+     "accepted_wrong": 0,
+     "accepted_keep_first": 0,
+     "effect": 0,
+     "miss:guards_seen": 24,
+     "miss:tested_by": 12,
+     "miss_span:condition": 12,
+     "first_divergence:span": 12,
+     "disturbed_graph": 0,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0,
+     "miss:component_0": 1,
+     "extra:component_1": 1
+    },
+    "dev": {
+     "n": 48,
+     "rule:ok": 44,
+     "condition": 48,
+     "spans": 48,
+     "graph": 23,
+     "probes": 23,
+     "accepted_wrong": 21,
+     "accepted_keep_first": 21,
+     "effect": 24,
+     "miss:guards_seen": 48,
+     "extra:guards_unseen": 48,
+     "first_divergence:relation": 25,
+     "disturbed_graph": 14,
+     "lost_by_disturbance": 9,
+     "gained_by_disturbance": 0,
+     "first_divergence:none": 23,
+     "rule:component": 4,
+     "miss:component_1": 3,
+     "extra:component_0": 3,
+     "miss:component_0": 1,
+     "extra:component_1": 1
+    }
+   },
+   "screen": {
+    "A": {
+     "values": {
+      "condition": [
+       0,
+       20,
+       24
+      ],
+      "graph": [
+       0,
+       18,
+       24
+      ],
+      "probes": [
+       0,
+       18,
+       24
+      ],
+      "opposite_accepted": [
+       0,
+       0,
+       12
+      ]
+     },
+     "passed": false
+    },
+    "B": {
+     "values": {
+      "condition": [
+       0,
+       20,
+       24
+      ],
+      "graph": [
+       0,
+       18,
+       24
+      ],
+      "probes": [
+       0,
+       18,
+       24
+      ],
+      "opposite_accepted": [
+       0,
+       0,
+       12
+      ]
+     },
+     "passed": false
+    }
+   },
+   "restored_identical": true
+  },
+  "diverse-A2-22201": {
+   "sets": {
+    "challenge_A": {
+     "n": 24,
+     "rule:cardinality:condition": 16,
+     "condition": 8,
+     "spans": 8,
+     "graph": 0,
+     "probes": 0,
+     "accepted_wrong": 8,
+     "accepted_keep_first": 0,
+     "effect": 0,
+     "miss:guards_unseen": 48,
+     "miss:tested_by": 14,
+     "miss_span:condition": 14,
+     "first_divergence:span": 16,
+     "disturbed_graph": 0,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0,
+     "rule:ok": 8,
+     "extra:guards_seen": 24,
+     "first_divergence:relation": 8,
+     "extra:tested_by": 2,
+     "extra_span:condition": 2
+    },
+    "challenge_B": {
+     "n": 24,
+     "rule:cardinality:condition": 9,
+     "condition": 0,
+     "spans": 0,
+     "graph": 0,
+     "probes": 0,
+     "accepted_wrong": 15,
+     "accepted_keep_first": 0,
+     "effect": 0,
+     "miss:guards_unseen": 48,
+     "miss:tested_by": 24,
+     "miss_span:condition": 24,
+     "first_divergence:span": 24,
+     "disturbed_graph": 0,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0,
+     "rule:ok": 15,
+     "extra:tested_by": 15,
+     "extra:guards_seen": 30,
+     "extra_span:condition": 15
+    },
+    "counter_A": {
+     "n": 12,
+     "rule:ok": 5,
+     "condition": 5,
+     "spans": 5,
+     "graph": 5,
+     "probes": 5,
+     "accepted_wrong": 0,
+     "accepted_keep_first": 0,
+     "effect": 5,
+     "first_divergence:none": 5,
+     "disturbed_graph": 5,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0,
+     "rule:cardinality:condition": 7,
+     "miss:guards_seen": 12,
+     "miss:tested_by": 6,
+     "miss_span:condition": 6,
+     "first_divergence:span": 7,
+     "extra:guards_seen": 2,
+     "extra:tested_by": 1,
+     "extra_span:condition": 1
+    },
+    "counter_B": {
+     "n": 12,
+     "rule:ok": 8,
+     "condition": 0,
+     "spans": 0,
+     "graph": 0,
+     "probes": 8,
+     "accepted_wrong": 0,
+     "accepted_keep_first": 0,
+     "effect": 0,
+     "miss:guards_seen": 24,
+     "miss:tested_by": 12,
+     "extra:guards_seen": 16,
+     "extra:tested_by": 8,
+     "miss_span:condition": 12,
+     "extra_span:condition": 8,
+     "first_divergence:span": 12,
+     "disturbed_graph": 0,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0,
+     "rule:cardinality:condition": 4
+    },
+    "dev": {
+     "n": 48,
+     "rule:ok": 48,
+     "condition": 48,
+     "spans": 48,
+     "graph": 24,
+     "probes": 24,
+     "accepted_wrong": 24,
+     "accepted_keep_first": 0,
+     "effect": 24,
+     "first_divergence:none": 24,
+     "disturbed_graph": 24,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0,
+     "miss:guards_unseen": 48,
+     "extra:guards_seen": 48,
+     "first_divergence:relation": 24
+    }
+   },
+   "screen": {
+    "A": {
+     "values": {
+      "condition": [
+       8,
+       20,
+       24
+      ],
+      "graph": [
+       0,
+       18,
+       24
+      ],
+      "probes": [
+       0,
+       18,
+       24
+      ],
+      "opposite_accepted": [
+       0,
+       0,
+       12
+      ]
+     },
+     "passed": false
+    },
+    "B": {
+     "values": {
+      "condition": [
+       0,
+       20,
+       24
+      ],
+      "graph": [
+       0,
+       18,
+       24
+      ],
+      "probes": [
+       0,
+       18,
+       24
+      ],
+      "opposite_accepted": [
+       0,
+       0,
+       12
+      ]
+     },
+     "passed": false
+    }
+   },
+   "restored_identical": true
+  },
+  "diverse-A2-22202": {
+   "sets": {
+    "challenge_A": {
+     "n": 24,
+     "rule:cardinality:condition": 12,
+     "condition": 12,
+     "spans": 12,
+     "graph": 12,
+     "probes": 12,
+     "accepted_wrong": 0,
+     "accepted_keep_first": 0,
+     "effect": 12,
+     "miss:guards_unseen": 24,
+     "miss:tested_by": 12,
+     "miss_span:condition": 12,
+     "first_divergence:span": 12,
+     "disturbed_graph": 12,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0,
+     "rule:ok": 12,
+     "first_divergence:none": 12
+    },
+    "challenge_B": {
+     "n": 24,
+     "rule:cardinality:condition": 15,
+     "condition": 0,
+     "spans": 0,
+     "graph": 0,
+     "probes": 9,
+     "accepted_wrong": 0,
+     "accepted_keep_first": 0,
+     "effect": 0,
+     "miss:guards_unseen": 48,
+     "miss:tested_by": 24,
+     "miss_span:condition": 24,
+     "first_divergence:span": 24,
+     "disturbed_graph": 0,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0,
+     "rule:ok": 9,
+     "extra:guards_unseen": 18,
+     "extra:tested_by": 9,
+     "extra_span:condition": 9
+    },
+    "counter_A": {
+     "n": 12,
+     "rule:ok": 8,
+     "condition": 8,
+     "spans": 8,
+     "graph": 0,
+     "probes": 0,
+     "accepted_wrong": 8,
+     "accepted_keep_first": 8,
+     "effect": 0,
+     "miss:guards_seen": 24,
+     "extra:guards_unseen": 16,
+     "first_divergence:relation": 8,
+     "disturbed_graph": 0,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0,
+     "rule:cardinality:condition": 4,
+     "miss:tested_by": 4,
+     "miss_span:condition": 4,
+     "first_divergence:span": 4
+    },
+    "counter_B": {
+     "n": 12,
+     "rule:cardinality:condition": 6,
+     "condition": 0,
+     "spans": 0,
+     "graph": 0,
+     "probes": 0,
+     "accepted_wrong": 6,
+     "accepted_keep_first": 6,
+     "effect": 0,
+     "miss:guards_seen": 24,
+     "miss:tested_by": 12,
+     "miss_span:condition": 12,
+     "first_divergence:span": 12,
+     "disturbed_graph": 0,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0,
+     "rule:ok": 6,
+     "extra:tested_by": 6,
+     "extra:guards_unseen": 12,
+     "extra_span:condition": 6
+    },
+    "dev": {
+     "n": 48,
+     "rule:ok": 48,
+     "condition": 48,
+     "spans": 48,
+     "graph": 24,
+     "probes": 24,
+     "accepted_wrong": 24,
+     "accepted_keep_first": 24,
+     "effect": 24,
+     "miss:guards_seen": 48,
+     "extra:guards_unseen": 48,
+     "first_divergence:relation": 24,
+     "disturbed_graph": 24,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0,
+     "first_divergence:none": 24
+    }
+   },
+   "screen": {
+    "A": {
+     "values": {
+      "condition": [
+       12,
+       20,
+       24
+      ],
+      "graph": [
+       12,
+       18,
+       24
+      ],
+      "probes": [
+       12,
+       18,
+       24
+      ],
+      "opposite_accepted": [
+       8,
+       0,
+       12
+      ]
+     },
+     "passed": false
+    },
+    "B": {
+     "values": {
+      "condition": [
+       0,
+       20,
+       24
+      ],
+      "graph": [
+       0,
+       18,
+       24
+      ],
+      "probes": [
+       9,
+       18,
+       24
+      ],
+      "opposite_accepted": [
+       6,
+       0,
+       12
+      ]
+     },
+     "passed": false
+    }
+   },
+   "restored_identical": true
+  },
+  "single-A1-22201": {
+   "sets": {
+    "challenge_A": {
+     "n": 24,
+     "rule:cardinality:condition": 24,
+     "condition": 0,
+     "spans": 0,
+     "graph": 0,
+     "probes": 0,
+     "accepted_wrong": 0,
+     "accepted_keep_first": 0,
+     "effect": 0,
+     "miss:guards_unseen": 48,
+     "miss:tested_by": 24,
+     "miss_span:condition": 24,
+     "first_divergence:span": 24,
+     "disturbed_graph": 0,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0,
+     "miss:component_0": 8
+    },
+    "challenge_B": {
+     "n": 24,
+     "rule:ok": 17,
+     "condition": 0,
+     "spans": 0,
+     "graph": 0,
+     "probes": 0,
+     "accepted_wrong": 17,
+     "accepted_keep_first": 0,
+     "effect": 0,
+     "miss:guards_unseen": 48,
+     "miss:tested_by": 24,
+     "extra:guards_seen": 48,
+     "extra:tested_by": 24,
+     "miss_span:condition": 24,
+     "extra_span:condition": 24,
+     "first_divergence:span": 24,
+     "disturbed_graph": 0,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0,
+     "rule:component": 7,
+     "miss:component_0": 7
+    },
+    "counter_A": {
+     "n": 12,
+     "rule:cardinality:condition": 12,
+     "condition": 0,
+     "spans": 0,
+     "graph": 0,
+     "probes": 0,
+     "accepted_wrong": 0,
+     "accepted_keep_first": 0,
+     "effect": 0,
+     "miss:guards_seen": 24,
+     "miss:tested_by": 12,
+     "miss_span:condition": 12,
+     "first_divergence:span": 12,
+     "disturbed_graph": 0,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0,
+     "miss:component_0": 4
+    },
+    "counter_B": {
+     "n": 12,
+     "rule:ok": 9,
+     "condition": 0,
+     "spans": 0,
+     "graph": 0,
+     "probes": 0,
+     "accepted_wrong": 9,
+     "accepted_keep_first": 9,
+     "effect": 0,
+     "miss:guards_seen": 24,
+     "miss:tested_by": 12,
+     "extra:guards_unseen": 24,
+     "extra:tested_by": 12,
+     "miss_span:condition": 12,
+     "extra_span:condition": 12,
+     "first_divergence:span": 12,
+     "disturbed_graph": 0,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0,
+     "rule:component": 3,
+     "miss:component_0": 3
+    },
+    "dev": {
+     "n": 48,
+     "rule:ok": 24,
+     "condition": 12,
+     "spans": 12,
+     "graph": 12,
+     "probes": 12,
+     "accepted_wrong": 12,
+     "accepted_keep_first": 8,
+     "effect": 12,
+     "miss:guards_seen": 36,
+     "miss:tested_by": 36,
+     "extra:tested_by": 16,
+     "extra:guards_unseen": 20,
+     "miss_span:condition": 36,
+     "extra_span:position": 4,
+     "extra_span:condition": 16,
+     "first_divergence:span": 36,
+     "disturbed_graph": 8,
+     "lost_by_disturbance": 4,
+     "gained_by_disturbance": 0,
+     "rule:cardinality:condition": 20,
+     "miss:guards_unseen": 36,
+     "rule:component": 4,
+     "miss:component_0": 11,
+     "first_divergence:none": 12,
+     "extra:guards_seen": 12
+    }
+   },
+   "screen": {
+    "A": {
+     "values": {
+      "condition": [
+       0,
+       20,
+       24
+      ],
+      "graph": [
+       0,
+       18,
+       24
+      ],
+      "probes": [
+       0,
+       18,
+       24
+      ],
+      "opposite_accepted": [
+       0,
+       0,
+       12
+      ]
+     },
+     "passed": false
+    },
+    "B": {
+     "values": {
+      "condition": [
+       0,
+       20,
+       24
+      ],
+      "graph": [
+       0,
+       18,
+       24
+      ],
+      "probes": [
+       0,
+       18,
+       24
+      ],
+      "opposite_accepted": [
+       9,
+       0,
+       12
+      ]
+     },
+     "passed": false
+    }
+   },
+   "restored_identical": true
+  },
+  "single-A1-22202": {
+   "sets": {
+    "challenge_A": {
+     "n": 24,
+     "rule:cardinality:condition": 24,
+     "condition": 0,
+     "spans": 0,
+     "graph": 0,
+     "probes": 0,
+     "accepted_wrong": 0,
+     "accepted_keep_first": 0,
+     "effect": 0,
+     "miss:guards_unseen": 48,
+     "miss:tested_by": 24,
+     "miss_span:condition": 24,
+     "first_divergence:span": 24,
+     "disturbed_graph": 0,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0
+    },
+    "challenge_B": {
+     "n": 24,
+     "rule:ok": 19,
+     "condition": 0,
+     "spans": 0,
+     "graph": 0,
+     "probes": 0,
+     "accepted_wrong": 19,
+     "accepted_keep_first": 0,
+     "effect": 0,
+     "miss:guards_unseen": 48,
+     "miss:tested_by": 24,
+     "extra:guards_seen": 42,
+     "extra:tested_by": 23,
+     "miss_span:condition": 24,
+     "extra_span:condition": 23,
+     "first_divergence:span": 24,
+     "disturbed_graph": 0,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0,
+     "rule:control_effect": 4,
+     "extra:guards_unseen": 4,
+     "rule:cardinality:condition": 1
+    },
+    "counter_A": {
+     "n": 12,
+     "rule:cardinality:condition": 12,
+     "condition": 0,
+     "spans": 0,
+     "graph": 0,
+     "probes": 0,
+     "accepted_wrong": 0,
+     "accepted_keep_first": 0,
+     "effect": 0,
+     "miss:guards_seen": 24,
+     "miss:tested_by": 12,
+     "miss_span:condition": 12,
+     "first_divergence:span": 12,
+     "disturbed_graph": 0,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0
+    },
+    "counter_B": {
+     "n": 12,
+     "rule:ok": 12,
+     "condition": 0,
+     "spans": 0,
+     "graph": 0,
+     "probes": 0,
+     "accepted_wrong": 12,
+     "accepted_keep_first": 12,
+     "effect": 0,
+     "miss:guards_seen": 24,
+     "miss:tested_by": 12,
+     "extra:guards_unseen": 24,
+     "extra:tested_by": 12,
+     "miss_span:condition": 12,
+     "extra_span:condition": 12,
+     "first_divergence:span": 12,
+     "disturbed_graph": 0,
+     "lost_by_disturbance": 0,
+     "gained_by_disturbance": 0
+    },
+    "dev": {
+     "n": 48,
+     "rule:cardinality:condition": 24,
+     "condition": 12,
+     "spans": 12,
+     "graph": 12,
+     "probes": 16,
+     "accepted_wrong": 7,
+     "accepted_keep_first": 6,
+     "effect": 12,
+     "miss:guards_seen": 36,
+     "miss:tested_by": 36,
+     "miss_span:condition": 36,
+     "first_divergence:span": 36,
+     "disturbed_graph": 8,
+     "lost_by_disturbance": 4,
+     "gained_by_disturbance": 0,
+     "miss:guards_unseen": 36,
+     "rule:ok": 23,
+     "extra:guards_unseen": 21,
+     "extra:tested_by": 12,
+     "extra_span:condition": 12,
+     "first_divergence:none": 12,
+     "extra:provides": 3,
+     "extra:guards_seen": 3,
+     "rule:control_effect": 1
+    }
+   },
+   "screen": {
+    "A": {
+     "values": {
+      "condition": [
+       0,
+       20,
+       24
+      ],
+      "graph": [
+       0,
+       18,
+       24
+      ],
+      "probes": [
+       0,
+       18,
+       24
+      ],
+      "opposite_accepted": [
+       0,
+       0,
+       12
+      ]
+     },
+     "passed": false
+    },
+    "B": {
+     "values": {
+      "condition": [
+       0,
+       20,
+       24
+      ],
+      "graph": [
+       0,
+       18,
+       24
+      ],
+      "probes": [
+       0,
+       18,
+       24
+      ],
+      "opposite_accepted": [
+       12,
+       0,
+       12
+      ]
+     },
+     "passed": false
+    }
+   },
+   "restored_identical": true
+  }
+ },
+ "paired": {
+  "22201": {
+   "challenge_A": {
+    "condition": {
+     "gained": 9,
+     "lost": 0
+    },
+    "effect": {
+     "gained": 0,
+     "lost": 0
+    },
+    "graph": {
+     "gained": 0,
+     "lost": 0
+    },
+    "probes": {
+     "gained": 0,
+     "lost": 0
+    },
+    "accepted_wrong": {
+     "gained": 9,
+     "lost": 0
+    }
+   },
+   "challenge_B": {
+    "condition": {
+     "gained": 0,
+     "lost": 0
+    },
+    "effect": {
+     "gained": 0,
+     "lost": 0
+    },
+    "graph": {
+     "gained": 0,
+     "lost": 0
+    },
+    "probes": {
+     "gained": 0,
+     "lost": 0
+    },
+    "accepted_wrong": {
+     "gained": 0,
+     "lost": 17
+    }
+   },
+   "counter_A": {
+    "condition": {
+     "gained": 6,
+     "lost": 0
+    },
+    "effect": {
+     "gained": 6,
+     "lost": 0
+    },
+    "graph": {
+     "gained": 6,
+     "lost": 0
+    },
+    "probes": {
+     "gained": 6,
+     "lost": 0
+    },
+    "accepted_wrong": {
+     "gained": 0,
+     "lost": 0
+    }
+   },
+   "counter_B": {
+    "condition": {
+     "gained": 0,
+     "lost": 0
+    },
+    "effect": {
+     "gained": 0,
+     "lost": 0
+    },
+    "graph": {
+     "gained": 0,
+     "lost": 0
+    },
+    "probes": {
+     "gained": 0,
+     "lost": 0
+    },
+    "accepted_wrong": {
+     "gained": 0,
+     "lost": 9
+    }
+   },
+   "dev": {
+    "condition": {
+     "gained": 36,
+     "lost": 0
+    },
+    "effect": {
+     "gained": 18,
+     "lost": 6
+    },
+    "graph": {
+     "gained": 18,
+     "lost": 6
+    },
+    "probes": {
+     "gained": 18,
+     "lost": 6
+    },
+    "accepted_wrong": {
+     "gained": 20,
+     "lost": 8
+    }
+   }
+  },
+  "22202": {
+   "challenge_A": {
+    "condition": {
+     "gained": 0,
+     "lost": 0
+    },
+    "effect": {
+     "gained": 0,
+     "lost": 0
+    },
+    "graph": {
+     "gained": 0,
+     "lost": 0
+    },
+    "probes": {
+     "gained": 0,
+     "lost": 0
+    },
+    "accepted_wrong": {
+     "gained": 0,
+     "lost": 0
+    }
+   },
+   "challenge_B": {
+    "condition": {
+     "gained": 0,
+     "lost": 0
+    },
+    "effect": {
+     "gained": 0,
+     "lost": 0
+    },
+    "graph": {
+     "gained": 0,
+     "lost": 0
+    },
+    "probes": {
+     "gained": 0,
+     "lost": 0
+    },
+    "accepted_wrong": {
+     "gained": 0,
+     "lost": 19
+    }
+   },
+   "counter_A": {
+    "condition": {
+     "gained": 1,
+     "lost": 0
+    },
+    "effect": {
+     "gained": 0,
+     "lost": 0
+    },
+    "graph": {
+     "gained": 0,
+     "lost": 0
+    },
+    "probes": {
+     "gained": 0,
+     "lost": 0
+    },
+    "accepted_wrong": {
+     "gained": 0,
+     "lost": 0
+    }
+   },
+   "counter_B": {
+    "condition": {
+     "gained": 0,
+     "lost": 0
+    },
+    "effect": {
+     "gained": 0,
+     "lost": 0
+    },
+    "graph": {
+     "gained": 0,
+     "lost": 0
+    },
+    "probes": {
+     "gained": 0,
+     "lost": 0
+    },
+    "accepted_wrong": {
+     "gained": 0,
+     "lost": 12
+    }
+   },
+   "dev": {
+    "condition": {
+     "gained": 36,
+     "lost": 0
+    },
+    "effect": {
+     "gained": 18,
+     "lost": 6
+    },
+    "graph": {
+     "gained": 18,
+     "lost": 7
+    },
+    "probes": {
+     "gained": 14,
+     "lost": 7
+    },
+    "accepted_wrong": {
+     "gained": 16,
+     "lost": 2
+    }
+   }
+  }
+ },
+ "verdict": "fail:expensive_study_paused"
+}

@@ -1,0 +1,194 @@
+{
+ "22201": {
+  "W1": {
+   "original": {
+    "provider": "ergt",
+    "admit": [
+     "disputed",
+     "syntax_conflict"
+    ],
+    "effect": "keep_seen",
+    "key_fields": [
+     "id"
+    ],
+    "after_behaviour": [
+     "disputed",
+     "syntax_conflict"
+    ],
+    "usable": false,
+    "behaviour_agrees": null,
+    "finding": [
+     "abstain",
+     "event_disputed"
+    ],
+    "proposed_check": null
+   },
+   "with_head": {
+    "provider": "ergt",
+    "admit": [
+     "unresolved",
+     "alternatives"
+    ],
+    "effect": "keep_unseen",
+    "key_fields": [
+     "id"
+    ],
+    "after_behaviour": [
+     "unresolved",
+     "alternatives"
+    ],
+    "usable": false,
+    "behaviour_agrees": true,
+    "finding": [
+     "abstain",
+     "event_unresolved"
+    ],
+    "proposed_check": null
+   }
+  },
+  "opposite_branch": {
+   "original": {
+    "provider": "ergt",
+    "admit": [
+     "unresolved",
+     "alternatives"
+    ],
+    "effect": "keep_seen",
+    "key_fields": [
+     "id"
+    ],
+    "after_behaviour": [
+     "unresolved",
+     "alternatives"
+    ],
+    "usable": false,
+    "behaviour_agrees": true,
+    "finding": [
+     "abstain",
+     "event_unresolved"
+    ],
+    "proposed_check": null
+   },
+   "with_head": {
+    "provider": "ergt",
+    "admit": [
+     "unresolved",
+     "alternatives"
+    ],
+    "effect": "keep_seen",
+    "key_fields": [
+     "id"
+    ],
+    "after_behaviour": [
+     "unresolved",
+     "alternatives"
+    ],
+    "usable": false,
+    "behaviour_agrees": true,
+    "finding": [
+     "abstain",
+     "event_unresolved"
+    ],
+    "proposed_check": null
+   }
+  },
+  "rollback_to_original_reproduces": true
+ },
+ "22202": {
+  "W1": {
+   "original": {
+    "provider": "ergt",
+    "admit": [
+     "unresolved",
+     "alternatives"
+    ],
+    "effect": "keep_unseen",
+    "key_fields": [
+     "id"
+    ],
+    "after_behaviour": [
+     "unresolved",
+     "alternatives"
+    ],
+    "usable": false,
+    "behaviour_agrees": true,
+    "finding": [
+     "abstain",
+     "event_unresolved"
+    ],
+    "proposed_check": null
+   },
+   "with_head": {
+    "provider": "ergt",
+    "admit": [
+     "unresolved",
+     "alternatives"
+    ],
+    "effect": "keep_unseen",
+    "key_fields": [
+     "id"
+    ],
+    "after_behaviour": [
+     "unresolved",
+     "alternatives"
+    ],
+    "usable": false,
+    "behaviour_agrees": true,
+    "finding": [
+     "abstain",
+     "event_unresolved"
+    ],
+    "proposed_check": null
+   }
+  },
+  "opposite_branch": {
+   "original": {
+    "provider": "ergt",
+    "admit": [
+     "disputed",
+     "syntax_conflict"
+    ],
+    "effect": "keep_unseen",
+    "key_fields": [
+     "id"
+    ],
+    "after_behaviour": [
+     "disputed",
+     "syntax_conflict"
+    ],
+    "usable": false,
+    "behaviour_agrees": null,
+    "finding": [
+     "abstain",
+     "event_disputed"
+    ],
+    "proposed_check": null
+   },
+   "with_head": {
+    "provider": "ergt",
+    "admit": [
+     "unresolved",
+     "alternatives"
+    ],
+    "effect": "keep_seen",
+    "key_fields": [
+     "id"
+    ],
+    "after_behaviour": [
+     "unresolved",
+     "alternatives"
+    ],
+    "usable": false,
+    "behaviour_agrees": true,
+    "finding": [
+     "abstain",
+     "event_unresolved"
+    ],
+    "proposed_check": null
+   }
+  },
+  "rollback_to_original_reproduces": true
+ },
+ "product_python_files_unchanged": true,
+ "notes": "Facts and lesson are declared, hand-typed fixtures. No journal or external write was made, so journal rollback was not exercised."
+}

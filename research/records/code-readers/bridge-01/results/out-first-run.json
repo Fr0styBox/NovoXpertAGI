@@ -1,0 +1,612 @@
+{
+ "table": [
+  {
+   "seed": "22201",
+   "source": "W1",
+   "arm": "F",
+   "policy": "unchanged",
+   "proof": "proven",
+   "effect": "keep_seen",
+   "proof_applied": false,
+   "remaining_blockers": [
+    "unlinked:position:57:60"
+   ],
+   "admission": [
+    "disputed",
+    "syntax_conflict"
+   ],
+   "support_check": "skipped_unverified",
+   "support_result": [
+    "disputed",
+    "syntax_conflict"
+   ],
+   "rule_matches_execution": false,
+   "state_update_line_ran": 4,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_disputed"
+   ],
+   "eligible_preview": null
+  },
+  {
+   "seed": "22201",
+   "source": "W1",
+   "arm": "F",
+   "policy": "candidate",
+   "proof": "proven",
+   "effect": "keep_seen",
+   "proof_applied": true,
+   "remaining_blockers": [],
+   "admission": [
+    "disputed",
+    "syntax_conflict"
+   ],
+   "support_check": "skipped_unverified",
+   "support_result": [
+    "disputed",
+    "syntax_conflict"
+   ],
+   "rule_matches_execution": false,
+   "state_update_line_ran": 4,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_disputed"
+   ],
+   "eligible_preview": null
+  },
+  {
+   "seed": "22201",
+   "source": "W1",
+   "arm": "J",
+   "policy": "unchanged",
+   "proof": "proven",
+   "effect": "keep_unseen",
+   "proof_applied": false,
+   "remaining_blockers": [
+    "unlinked:position:57:60"
+   ],
+   "admission": [
+    "unresolved",
+    "alternatives"
+   ],
+   "support_check": "skipped_unverified",
+   "support_result": [
+    "unresolved",
+    "alternatives"
+   ],
+   "rule_matches_execution": true,
+   "state_update_line_ran": 4,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_unresolved"
+   ],
+   "eligible_preview": null
+  },
+  {
+   "seed": "22201",
+   "source": "W1",
+   "arm": "J",
+   "policy": "candidate",
+   "proof": "proven",
+   "effect": "keep_unseen",
+   "proof_applied": true,
+   "remaining_blockers": [],
+   "admission": [
+    "admitted",
+    "syntax_established"
+   ],
+   "support_check": "ran",
+   "support_result": [
+    "admitted",
+    "syntax_established"
+   ],
+   "rule_matches_execution": true,
+   "state_update_line_ran": 4,
+   "usable_binding": true,
+   "finding": [
+    "predicted_defect",
+    "guard_holds"
+   ],
+   "eligible_preview": {
+    "rows": [
+     {
+      "id": "v",
+      "shop": "g1"
+     },
+     {
+      "id": "v",
+      "shop": "g2"
+     }
+    ],
+    "observed": [
+     0
+    ],
+    "intended": [
+     0,
+     1
+    ],
+    "about": "intent",
+    "source": "n"
+   },
+   "preview_validated_by_execution": true
+  },
+  {
+   "seed": "22201",
+   "source": "opposite",
+   "arm": "F",
+   "policy": "unchanged",
+   "proof": "proven",
+   "effect": "keep_seen",
+   "proof_applied": false,
+   "remaining_blockers": [
+    "unlinked:position:57:60"
+   ],
+   "admission": [
+    "unresolved",
+    "alternatives"
+   ],
+   "support_check": "skipped_unverified",
+   "support_result": [
+    "unresolved",
+    "alternatives"
+   ],
+   "rule_matches_execution": true,
+   "state_update_line_ran": 0,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_unresolved"
+   ],
+   "eligible_preview": null
+  },
+  {
+   "seed": "22201",
+   "source": "opposite",
+   "arm": "F",
+   "policy": "candidate",
+   "proof": "proven",
+   "effect": "keep_seen",
+   "proof_applied": true,
+   "remaining_blockers": [],
+   "admission": [
+    "unresolved",
+    "not_established"
+   ],
+   "support_check": "ran",
+   "support_result": [
+    "unresolved",
+    "not_established"
+   ],
+   "rule_matches_execution": true,
+   "state_update_line_ran": 0,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_unresolved"
+   ],
+   "eligible_preview": null
+  },
+  {
+   "seed": "22201",
+   "source": "opposite",
+   "arm": "J",
+   "policy": "unchanged",
+   "proof": "proven",
+   "effect": "keep_seen",
+   "proof_applied": false,
+   "remaining_blockers": [
+    "unlinked:position:57:60"
+   ],
+   "admission": [
+    "unresolved",
+    "alternatives"
+   ],
+   "support_check": "skipped_unverified",
+   "support_result": [
+    "unresolved",
+    "alternatives"
+   ],
+   "rule_matches_execution": true,
+   "state_update_line_ran": 0,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_unresolved"
+   ],
+   "eligible_preview": null
+  },
+  {
+   "seed": "22201",
+   "source": "opposite",
+   "arm": "J",
+   "policy": "candidate",
+   "proof": "proven",
+   "effect": "keep_seen",
+   "proof_applied": true,
+   "remaining_blockers": [],
+   "admission": [
+    "unresolved",
+    "not_established"
+   ],
+   "support_check": "ran",
+   "support_result": [
+    "unresolved",
+    "not_established"
+   ],
+   "rule_matches_execution": true,
+   "state_update_line_ran": 0,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_unresolved"
+   ],
+   "eligible_preview": null
+  },
+  {
+   "seed": "22202",
+   "source": "W1",
+   "arm": "F",
+   "policy": "unchanged",
+   "proof": "proven",
+   "effect": "keep_unseen",
+   "proof_applied": false,
+   "remaining_blockers": [
+    "unlinked:position:57:60"
+   ],
+   "admission": [
+    "unresolved",
+    "alternatives"
+   ],
+   "support_check": "skipped_unverified",
+   "support_result": [
+    "unresolved",
+    "alternatives"
+   ],
+   "rule_matches_execution": true,
+   "state_update_line_ran": 4,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_unresolved"
+   ],
+   "eligible_preview": null
+  },
+  {
+   "seed": "22202",
+   "source": "W1",
+   "arm": "F",
+   "policy": "candidate",
+   "proof": "proven",
+   "effect": "keep_unseen",
+   "proof_applied": true,
+   "remaining_blockers": [],
+   "admission": [
+    "admitted",
+    "syntax_established"
+   ],
+   "support_check": "ran",
+   "support_result": [
+    "admitted",
+    "syntax_established"
+   ],
+   "rule_matches_execution": true,
+   "state_update_line_ran": 4,
+   "usable_binding": true,
+   "finding": [
+    "predicted_defect",
+    "guard_holds"
+   ],
+   "eligible_preview": {
+    "rows": [
+     {
+      "id": "v",
+      "shop": "g1"
+     },
+     {
+      "id": "v",
+      "shop": "g2"
+     }
+    ],
+    "observed": [
+     0
+    ],
+    "intended": [
+     0,
+     1
+    ],
+    "about": "intent",
+    "source": "n"
+   },
+   "preview_validated_by_execution": true
+  },
+  {
+   "seed": "22202",
+   "source": "W1",
+   "arm": "J",
+   "policy": "unchanged",
+   "proof": "proven",
+   "effect": "keep_unseen",
+   "proof_applied": false,
+   "remaining_blockers": [
+    "unlinked:position:57:60"
+   ],
+   "admission": [
+    "unresolved",
+    "alternatives"
+   ],
+   "support_check": "skipped_unverified",
+   "support_result": [
+    "unresolved",
+    "alternatives"
+   ],
+   "rule_matches_execution": true,
+   "state_update_line_ran": 4,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_unresolved"
+   ],
+   "eligible_preview": null
+  },
+  {
+   "seed": "22202",
+   "source": "W1",
+   "arm": "J",
+   "policy": "candidate",
+   "proof": "proven",
+   "effect": "keep_unseen",
+   "proof_applied": true,
+   "remaining_blockers": [],
+   "admission": [
+    "admitted",
+    "syntax_established"
+   ],
+   "support_check": "ran",
+   "support_result": [
+    "admitted",
+    "syntax_established"
+   ],
+   "rule_matches_execution": true,
+   "state_update_line_ran": 4,
+   "usable_binding": true,
+   "finding": [
+    "predicted_defect",
+    "guard_holds"
+   ],
+   "eligible_preview": {
+    "rows": [
+     {
+      "id": "v",
+      "shop": "g1"
+     },
+     {
+      "id": "v",
+      "shop": "g2"
+     }
+    ],
+    "observed": [
+     0
+    ],
+    "intended": [
+     0,
+     1
+    ],
+    "about": "intent",
+    "source": "n"
+   },
+   "preview_validated_by_execution": true
+  },
+  {
+   "seed": "22202",
+   "source": "opposite",
+   "arm": "F",
+   "policy": "unchanged",
+   "proof": "proven",
+   "effect": "keep_unseen",
+   "proof_applied": false,
+   "remaining_blockers": [
+    "unlinked:position:57:60"
+   ],
+   "admission": [
+    "disputed",
+    "syntax_conflict"
+   ],
+   "support_check": "skipped_unverified",
+   "support_result": [
+    "disputed",
+    "syntax_conflict"
+   ],
+   "rule_matches_execution": false,
+   "state_update_line_ran": 0,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_disputed"
+   ],
+   "eligible_preview": null
+  },
+  {
+   "seed": "22202",
+   "source": "opposite",
+   "arm": "F",
+   "policy": "candidate",
+   "proof": "proven",
+   "effect": "keep_unseen",
+   "proof_applied": true,
+   "remaining_blockers": [],
+   "admission": [
+    "disputed",
+    "syntax_conflict"
+   ],
+   "support_check": "skipped_unverified",
+   "support_result": [
+    "disputed",
+    "syntax_conflict"
+   ],
+   "rule_matches_execution": false,
+   "state_update_line_ran": 0,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_disputed"
+   ],
+   "eligible_preview": null
+  },
+  {
+   "seed": "22202",
+   "source": "opposite",
+   "arm": "J",
+   "policy": "unchanged",
+   "proof": "proven",
+   "effect": "keep_seen",
+   "proof_applied": false,
+   "remaining_blockers": [
+    "unlinked:position:57:60"
+   ],
+   "admission": [
+    "unresolved",
+    "alternatives"
+   ],
+   "support_check": "skipped_unverified",
+   "support_result": [
+    "unresolved",
+    "alternatives"
+   ],
+   "rule_matches_execution": true,
+   "state_update_line_ran": 0,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_unresolved"
+   ],
+   "eligible_preview": null
+  },
+  {
+   "seed": "22202",
+   "source": "opposite",
+   "arm": "J",
+   "policy": "candidate",
+   "proof": "proven",
+   "effect": "keep_seen",
+   "proof_applied": true,
+   "remaining_blockers": [],
+   "admission": [
+    "unresolved",
+    "not_established"
+   ],
+   "support_check": "ran",
+   "support_result": [
+    "unresolved",
+    "not_established"
+   ],
+   "rule_matches_execution": true,
+   "state_update_line_ran": 0,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_unresolved"
+   ],
+   "eligible_preview": null
+  }
+ ],
+ "controls": {
+  "unused_index": {
+   "expected": "exempt",
+   "observed": "exempt",
+   "pass": true
+  },
+  "renamed_unused_index": {
+   "expected": "exempt",
+   "observed": "exempt",
+   "pass": true
+  },
+  "read_index_link_removed": {
+   "expected": "declined",
+   "observed": "required_structure:pattern",
+   "pass": true
+  },
+  "index_read_elsewhere": {
+   "expected": "declined",
+   "observed": "index_is_used_or_rebound",
+   "pass": true
+  },
+  "missing_required_link": {
+   "expected": "declined",
+   "observed": "required_structure:pattern",
+   "pass": true
+  },
+  "incomplete_scope_no_return": {
+   "expected": "declined",
+   "observed": "shape",
+   "pass": true
+  },
+  "incomplete_scope_fragment": {
+   "expected": "declined",
+   "observed": "declined_spans_outside_text",
+   "pass": true
+  },
+  "reassigned_index": {
+   "expected": "declined",
+   "observed": "index_is_used_or_rebound",
+   "pass": true
+  },
+  "shadowed_enumerate": {
+   "expected": "declined",
+   "observed": "shadowed_builtin",
+   "pass": true
+  },
+  "dynamic_access": {
+   "expected": "declined",
+   "observed": "call_or_dynamic_access",
+   "pass": true
+  },
+  "open_alternative": {
+   "expected": "declined",
+   "observed": "alternatives",
+   "pass": true
+  },
+  "stale_proof_after_edit": {
+   "expected": "unchanged",
+   "observed": "unchanged",
+   "pass": true
+  },
+  "unrelated_blocker_kept": {
+   "expected": "unlinked:field:102:106",
+   "observed": "unlinked:field:102:106",
+   "pass": true
+  },
+  "wrong_prediction_fails_fixture": {
+   "expected": "fails",
+   "observed": "fails",
+   "pass": true
+  },
+  "contradiction_survives_policy": {
+   "expected": "disputed",
+   "observed": "disputed",
+   "pass": true
+  }
+ },
+ "rollback": {
+  "22201": {
+   "withdrawn_proof_restores_J_abstention": true,
+   "restored_proof_reproduces": true,
+   "journal_active_records_before_after_withdrawal": [
+    1,
+    1
+   ],
+   "matches_clean_journal": false
+  },
+  "22202": {
+   "withdrawn_proof_restores_J_abstention": true,
+   "restored_proof_reproduces": true,
+   "journal_active_records_before_after_withdrawal": [
+    1,
+    1
+   ],
+   "matches_clean_journal": false
+  }
+ }
+}

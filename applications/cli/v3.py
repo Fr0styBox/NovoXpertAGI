@@ -63,7 +63,7 @@ GRAPH_SCOPE = "kinship_text"                 # The scope that "read kinship_text
 TAUGHT = "novoxpert.taught-rule/1"
 _GRAPH = {"v", "op", "world", "scope"}
 _TARGET = {"by", "note", "relation", "source", "record"}
-GRAPH_FIELDS = {"confirm": _GRAPH | _TARGET, "withdraw": _GRAPH | _TARGET | {"rule"},
+GRAPH_FIELDS = {"confirm": _GRAPH | _TARGET, "withdraw": _GRAPH | _TARGET | {"rule", "story", "reference"},
                 "teach": _GRAPH | {"by", "note", "rule", "story", "reference"},
                 "ask": _GRAPH | {"question", "source"}}
 
@@ -294,10 +294,13 @@ def _rule_view(records, rule):
 
 
 def _confirm(world, scope, request):
+    from adapters.readers.origins import bind_origins, revoked, root_of
     by = request["by"]
     record, blocked, refusal = _find_relation(world, scope, request)
     if refusal:
         return refusal
+    if root_of(world, record) in revoked(world, OWNER, scope):
+        return _refused("source_withdrawn", target=_relation_view(record))
     if blocked:                    # A confirmation cannot settle a rival reading or replace admission.
         return _refused(blocked, target=_relation_view(record))
     target = Key(*json.loads(record["key"]))
@@ -310,16 +313,23 @@ def _confirm(world, scope, request):
         state = "confirmed"
     if record["state"] != "supported":
         world.promote(target, seen)
+    bind_origins(world, OWNER, scope, TAUGHT)     # Also completes a command that was interrupted here.
     return {"ok": True, "status": state, "confirmed_by": by,
             "target": dict(_relation_view(record), state="supported")}
 
 
 def _teach(world, scope, request):
+    from adapters.readers.origins import bind_origins, reference_root, revoked, story_roots
     from adapters.readers.world_bridge import graph
     from core.orchestration.composition import learn_rule, rules
     by, story, (first, second, result) = request["by"], request.get("story"), request["rule"]
     if story is not None and story not in {r["payload"].get("source") for r, _ in graph(world, OWNER, scope)}:
         return _refused("unknown_story")          # A misspelled story would look like a reused rule.
+    roots = story_roots(world, OWNER, scope, story) if story is not None else {
+        reference_root(request["reference"])}
+    if roots & revoked(world, OWNER, scope):
+        return _refused("source_withdrawn")
+    bind_origins(world, OWNER, scope, TAUGHT)
     live = _live_rule(world, scope, (first, second))
     if live is not None and live["state"] != "proposed":
         records = {r["key"]: r for r in world.project(OWNER, scope)["records"]}
@@ -334,6 +344,7 @@ def _teach(world, scope, request):
     key = learn_rule(world, OWNER, scope, (first, second), result, label, by, revision=revision)
     if rules(world, OWNER, scope).get((first, second)) != {result: key.text}:
         return _refused("conflicting_record")
+    bind_origins(world, OWNER, scope, TAUGHT)
     return {"ok": True, "status": "taught", "rule": label["rule"], "taught_by": by, "story": story,
             "reference": label["reference"]}
 
@@ -369,6 +380,12 @@ def _ask(world, scope, request):
 
 def _withdraw(world, scope, request):
     by = request["by"]
+    for kind in ("story", "reference"):
+        if request.get(kind) is not None:         # The origin goes, and everything that rests on it.
+            from adapters.readers.origins import withdraw_origin
+            view = withdraw_origin(world, OWNER, scope, kind, request[kind], by, request.get("note"), TAUGHT)
+            return _refused("not_found") if view is None else {
+                "ok": True, "status": "withdrawn", "withdrawn_by": by, "target": view}
     if request.get("rule") is not None:
         record = _live_rule(world, scope, request["rule"])
         if record is None:
@@ -405,15 +422,15 @@ def stored_graph(request):
             raise ValueError("A question names two different people")
     elif op == "teach" and ("story" in request) == ("reference" in request):
         raise ValueError("Name the story the rule comes from, or a general reference, not both")
-    elif op == "withdraw" and ("rule" in request) == ("relation" in request):
-        raise ValueError("Withdraw one rule or one relation")
+    elif op == "withdraw" and len({"rule", "relation", "story", "reference"} & set(request)) != 1:
+        raise ValueError("Withdraw one rule, one relation, one story or one reference")
     if "rule" in request or op == "teach":
         if any("/" in w for w in _words(request.get("rule"), 3 if op == "teach" else 2, "rule")):
             raise ValueError("A relation name in a rule cannot hold a slash")
     if "relation" in request or op == "confirm":
         _words(request.get("relation"), 3, "relation")
     elif op == "withdraw" and set(request) & {"source", "record"}:
-        raise ValueError("A source or a record selects a relation, not a rule")
+        raise ValueError("A source or a record selects a relation, not a rule, story or reference")
     path = request.get("world")
     if not isinstance(path, str) or not Path(path).is_absolute():
         raise ValueError("The world journal needs an absolute path")
@@ -531,7 +548,7 @@ def graph_main(op, argv):
     """One command on the stored graph. Its own parser, so no rehearsal or reader option applies."""
     about = {"confirm": "Confirm one stored relation.", "teach": "Teach one composition rule.",
              "ask": "Ask a question of the confirmed relations and taught rules.",
-             "withdraw": "Withdraw one rule or one relation."}
+             "withdraw": "Withdraw one rule, one relation, or one story or reference with all that rests on it."}
     parser = argparse.ArgumentParser(prog="v3.py " + op, allow_abbrev=False, description=about[op])
     parser.add_argument("--world", required=True, help="Existing world journal file")
     parser.add_argument("--scope", help=f"Scope of the records. Default: {GRAPH_SCOPE}")
@@ -551,6 +568,8 @@ def graph_main(op, argv):
         target.add_argument("--relation", nargs=3, metavar=("HEAD", "RELATION", "TAIL"))
         if op == "withdraw":
             target.add_argument("--rule", nargs=2, metavar=("FIRST", "SECOND"))
+            target.add_argument("--story", help="A story, with its renamed copies and the rules taught on it")
+            target.add_argument("--reference", help="A general reference, with the rules taught from it")
         parser.add_argument("--source", help="Story of the relation, when several hold it")
         parser.add_argument("--record", help="Record name, when several readers reported it")
     args = vars(parser.parse_args(argv))

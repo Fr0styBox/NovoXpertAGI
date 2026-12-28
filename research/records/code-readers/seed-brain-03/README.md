@@ -17,4 +17,6 @@ A reader could score almost perfectly without learning what the guard does. Cont
 
 **Limits.** This is agreement with syntax and not model accuracy. One keyword signal of one shard. No training, inference or execution.
 
+**Files.** `results/counts.json` has the counts with and without the new kind. No code and no row is included. **Check.** `python -B ../recount.py --check` recomputes the numbers of this page from the rows.
+
 **Rerun.** Not possible from here.

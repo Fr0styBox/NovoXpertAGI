@@ -6,7 +6,17 @@
 
 **Task board.** Every open and finished task, with its state and what it waits for, is on the [task board](TASKS.md). Start there to see what you can take.
 
-**Snapshot of 22 December 2026.** This page records what is finished, what was measured, what is still unproven and what comes next, in dependency order. Update it in the same pull request whenever a milestone or gate changes. Everything below runs offline on invented data.
+**State of 28 December 2026.** This page records what is finished, what was measured, what is still unproven and what comes next, in dependency order. Update it in the same pull request whenever a milestone or gate changes. Rows with an earlier date keep the result of that day.
+
+## Research and application
+
+| Area | State | Where |
+|---|---|---|
+| Brain studies 01.1 to 01.9, LEARN01 to LEARN02-B, code readers, engine speed | Recorded with plans, code and results, failures included | [Records](../research/records/README.md), [what we learned](../research/FINDINGS.md) |
+| Rows behind the brain studies | Published. A script recomputes the main numbers without a model or a network. Three large files of 01.9 are in a release | [Row data](../research/data/README.md), [release](https://github.com/jalaljafari2009/NovoXpertAGI/releases/tag/data-brain-01.9) |
+| Article | Published as PDF and source | [Distributed Collective Intelligence](../research/papers/distributed-collective-intelligence.pdf) |
+| Connection to the application | Partial. Memory, traceable answers and withdrawal by origin run. Learning, questions, repair and sharing are partly connected or missing | [From research to the application](RESEARCH_TO_PRODUCT.md) |
+| Latest brain result | Brain 01.9 showed **no gain and is uninformative**: too few cases could differ | [Brain 01.9](../research/records/brain-01.9/README.md) |
 
 ## Where the three plans stand
 
@@ -21,7 +31,7 @@
 | [Editor](CLAUDE_VSCODE_PLAN.md) | Three-action VS Code preview | Done | `b819608` | 5 Node tests, worker and review tests |
 | | E1 · real Extension Development Host | **Done on Windows**, two defects fixed | `8dfbdca` | [host_e1.cjs](../tests/editor/host_e1.cjs), record in the editor plan |
 | | Native Forget modal, cancel and confirm | **Done on Windows**, 23 December 2026, answered through UI Automation outside test mode | | `forget` phase in [host_e1.cjs](../tests/editor/host_e1.cjs), record in the editor plan |
-| | Progress Cancel button of the V3 rehearsal | **Met on Windows**, 24 December 2026, [T06](TASKS.md), in review. The cancellation step passed in all 12 recorded runs, the whole phase in 8 | | `cancel` phase in [host_e1.cjs](../tests/editor/host_e1.cjs), record in the editor plan |
+| | Progress Cancel button of the V3 rehearsal | **Met on Windows**, 24 December 2026, [T06](TASKS.md). The cancellation step passed in all 12 recorded runs, the whole phase in 8 | | `cancel` phase in [host_e1.cjs](../tests/editor/host_e1.cjs), record in the editor plan |
 | | E1 on macOS and Linux | Open, [T04 and T05](TASKS.md) | | |
 | | E2 · pilot with 12 volunteers | Open, needs people | | |
 | | E3 and E4 | Not started | | E3 only if E2 justifies it |
@@ -41,14 +51,14 @@ The integration merge `71736e5` joins the core milestones and the editor. Both s
 | Real ERGT reader for code | **Unavailable**. The engine is public in the [ERGT repository](https://github.com/jalaljafari2009/ERGT) since December 2026, without checkpoints. Its readers cover A3 and NT3 kinship text only. NT3 inference also needs PyTorch, absent on the migration host | The owner's local wrapper answers `unsupported_task` for code |
 | Rehearsal: receipt case 800 / 900 / 883, relay, revocation, version sets | Done with the fixture provider | [test_v3_service.py](../tests/integration/test_v3_service.py) |
 | World journal sidecar, shadow import, rollback drill | Done on invented data | [test_world.py](../tests/integration/test_world.py) |
-| Withdrawal by origin | In review, invented data. A renamed copy no longer keeps a rule alive when the records are bound to their origins. The commands do not bind yet | [evidence-and-flow.md](specifications/evidence-and-flow.md#withdrawal-by-origin), [test_world_roots.py](../tests/integration/test_world_roots.py) |
+| Withdrawal by origin | Done for invented data. `confirm` and `teach` bind what they store to the text of the story, and `withdraw --story` takes renamed copies and taught rules with it. A reworded copy is not recognized | [reader-port.md](specifications/reader-port.md#withdraw-a-story-or-a-reference), [test_world_roots.py](../tests/integration/test_world_roots.py), [test_command_origins.py](../tests/integration/test_command_origins.py) |
 | Data-only exchange and withdrawal | Done in a local journal. No signatures or transport | [test_exchange.py](../tests/integration/test_exchange.py) |
 | 100-record audit | **Open**. 0 reviewed, 100 missing | [V3 study](../research/benchmarks/v3-transfer-v1/protocol.md) |
-| Export approval | **Defect fixed, in review**. The approval digest covered the bytes but not the destination, so an approval could be relabelled. It now binds both, which changes the digest format: approvals made before the change are void | [test_export_approval.py](../tests/privacy/test_export_approval.py) |
-| Causality, revocation, early withdrawal and stale replay | In review, invented data | [test_causality.py](../tests/integration/test_causality.py), [test_v3_service.py](../tests/integration/test_v3_service.py), [test_exchange.py](../tests/integration/test_exchange.py) |
-| Non-learned AST baseline for code | In review. A separate program, never selected as the ERGT reader | [reader-port.md](specifications/reader-port.md#providers) |
-| Evidence-gated readings, data-only lessons and the value-flow reader | In review, invented data. The reader bridge applies the admission to code readings. The service calls none of these modules. The readers are parsers, not ERGT | [evidence-and-flow.md](specifications/evidence-and-flow.md) |
-| Commands on the stored graph: `read`, `confirm`, `teach`, `ask`, `withdraw` | In review, tested with a stub reader and invented stories. No ERGT inference runs in the tests | [reader-port.md](specifications/reader-port.md#confirm-teach-ask-and-withdraw), [test_graph_commands.py](../tests/integration/test_graph_commands.py), [test_real_read.py](../tests/integration/test_real_read.py) |
+| Export approval | **Defect fixed**. The approval digest covered the bytes but not the destination, so an approval could be relabelled. It now binds both, which changes the digest format: approvals made before the change are void | [test_export_approval.py](../tests/privacy/test_export_approval.py) |
+| Causality, revocation, early withdrawal and stale replay | Done, invented data | [test_causality.py](../tests/integration/test_causality.py), [test_v3_service.py](../tests/integration/test_v3_service.py), [test_exchange.py](../tests/integration/test_exchange.py) |
+| Non-learned AST baseline for code | Done. A separate program, never selected as the ERGT reader | [reader-port.md](specifications/reader-port.md#providers) |
+| Evidence-gated readings, data-only lessons and the value-flow reader | Done, invented data. The reader bridge applies the admission to code readings. The service calls none of these modules. The readers are parsers, not ERGT | [evidence-and-flow.md](specifications/evidence-and-flow.md) |
+| Commands on the stored graph: `read`, `confirm`, `teach`, `ask`, `withdraw` | Done, tested with a stub reader and invented stories. No ERGT inference runs in the tests | [reader-port.md](specifications/reader-port.md#confirm-teach-ask-and-withdraw), [test_graph_commands.py](../tests/integration/test_graph_commands.py), [test_real_read.py](../tests/integration/test_real_read.py) |
 | Editor command for the V3 service | **Done in a real Windows host** from the checkout and the rebuilt VSIX: same outcomes as the CLI, fixture label, refused in restricted mode, no reminder writes. The notification's Cancel button was pressed in a real Windows host on 24 December, see T06 above. The full set of host phases predates the approval change above and has not been repeated | [actions.test.cjs](../tests/editor/actions.test.cjs), packaged-runtime test |
 
 ## Measured so far (development evidence only)
@@ -78,7 +88,7 @@ The queue holds the steps that one contributor can run now on a Windows host wit
 |---:|---|---|---|---|
 | 1 | Submit evaluation step 2 for review | **Done**. In `main` since 24 December 2026 | [PR #29](https://github.com/jalaljafari2009/NovoXpertAGI/pull/29), [comment on issue #2](https://github.com/jalaljafari2009/NovoXpertAGI/issues/2#issuecomment-7949899655) | `check.py` passes 156 tests and 705 links. The 5 Node tests pass on Node 24.24.0 |
 | 2 | Finish E1 on Windows. Build the VSIX, rerun the [host_e1](../tests/editor/host_e1.cjs) phases on VS Code 1.146.0, answer the native Forget modal by hand twice | **Done on 1.145.2**, 23 December 2026 | [Editor plan](CLAUDE_VSCODE_PLAN.md) | 1.146.0 is not installed on this host. The modal was answered through UI Automation |
-| 3 | Family-level paired intervals with a cluster bootstrap | In review ([T10](TASKS.md)) | [Issue #6](https://github.com/jalaljafari2009/NovoXpertAGI/issues/6) | Covers the wrapped suite only, where every task is related. The mixes, on which the rule M4 must beat is defined, still have no intervals ([T32](TASKS.md)) |
+| 3 | Family-level paired intervals with a cluster bootstrap | Done ([T10](TASKS.md)) | [Issue #6](https://github.com/jalaljafari2009/NovoXpertAGI/issues/6) | Covers the wrapped suite only, where every task is related. The mixes, on which the rule M4 must beat is defined, still have no intervals ([T32](TASKS.md)) |
 | 4 | M4 design proposal, task C in the [contributor guide](CONTRIBUTOR_ONE.md) | Drafted, waits for the owner | [Proposal](specifications/reuse-policy.md) | Documents only. The owner reviews it |
 | 5 | M4 policy table on development data | Not started | | Waits for an approved step 4 |
 | 6 | M5 exchange proposal: claim format and privacy tests | Drafted, waits for the owner | [Proposal](specifications/exchange-claim.md) | Documents only. The owner reviews it |
@@ -132,4 +142,4 @@ python -B applications/cli/v3.py status
 git diff --check
 ```
 
-At this snapshot the run gives 156 Python tests in seven suites, 5 Node tests and about 700 resolved local links. The VSIX is not stored in the repository. Build it with a locally reviewed `@vscode/vsce` 4.1.1 as the editor plan describes. With design 3.0 integrated the same run gives 242 Python tests in seven suites, 7 Node tests and 1229 resolved local links.
+At this snapshot the run gives 156 Python tests in seven suites, 5 Node tests and about 700 resolved local links. The VSIX is not stored in the repository. Build it with a locally reviewed `@vscode/vsce` 4.1.1 as the editor plan describes. With design 3.0 integrated the same run gives 242 Python tests in seven suites, 7 Node tests and 1229 resolved local links. On 28 December 2026 it gives 368 Python tests, 7 Node tests and about 1,690 links.

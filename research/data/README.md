@@ -1,14 +1,14 @@
-# The rows behind the brain studies
+# The rows behind the LEARN and brain studies
 
 **This folder is not under the MIT licence of the repository. Data: CC BY-NC 4.0. Code files in this folder: MIT.** Details and credit to CLUTRR are in [NOTICE.md](NOTICE.md).
 
-The [records](../records/README.md) tell what happened in Brain 01.1 to 01.9. This folder lets you check it. Every link the reader found, every question, every simulated reply and every answer is here, together with code that computes the published numbers again. You need Python and nothing else.
+The [records](../records/README.md) tell what happened in LEARN01, LEARN02, LEARN02-B and Brain 01.1 to 01.9. This folder lets you check it. Every link the reader found, every question, every simulated reply and every answer is here, together with code that computes the published numbers again. You need Python and nothing else.
 
 ## Check a number in three commands
 
 ```sh
 cd research/data
-python check_data.py                 # digests, fields, and one or more headline numbers of all nine studies
+python check_data.py                 # digests, fields, and one or more headline numbers of all twelve studies
 python replay_study.py brain-01.8    # the whole decision chain of one study, from readings to verdict
 ```
 
@@ -28,6 +28,9 @@ Intervals and p values are given where the records have them.
 
 | Study | Question | Size | Main result | Verdict as recorded |
 |---|---|---|---|---|
+| [LEARN01](../records/learn01/README.md) | Can the graph learn a missing rule from a checked answer? | 136 fresh and 67 old stories, 4 rules | 50 of 68 decisions gained, 0 lost of 448. First question right in 30 of 71, frequency rule 37 | Partial, 75 % needed |
+| [LEARN02](../records/learn02/README.md) | Can elimination find the rule? Do edges matter? | 358 stories, 20 trained readers, 5 rules | 84 of 86 decisions gained, 1 newly wrong of 560. Mean share .957 with edges, .748 trained without, p = 0.029 | Supported. No difference shown against one Transformer reader |
+| [LEARN02-B](../records/learn02b/README.md) | Are the chosen questions more useful? | 84 stories, 60 episodes, 17 readers or variants | Net gains 228, 204, 228, 180, and 0 with shuffled edges. 8 questions instead of 53 | No, 5 of 8 rules. Transfer yes, 4 of 4 |
 | [01.1](../records/brain-01.1/README.md) | Does remembered experience repair readings? | 900 scored stories | 0 repairs. A missing or incompatible inverse link flags misreadings: precision 75 %, recall 65 % | Utility gate failed, memory loop passes |
 | [01.2T](../records/brain-01.2T/README.md) | Ask where the decision depends on it? | 400 stories, 50 questions per 200 | Right answers: 371 with no question, 382 when asking the most suspicious link, 393 when asking the decision path. 12 stories to 1, p = 0.003 | Answer gain at graph cost, no promotion |
 | [01.3](../records/brain-01.3/README.md) | What should one fallible check buy? | 400 stories, 5 % false replies, 10 repeats | 374 with no question, 378.6 suspicious link, 387.1 decision path | Value of the probe unresolved, reserve for later not supported |
@@ -75,6 +78,7 @@ This is one case that went well. The table above says how often it did.
 
 | Path | Content |
 |---|---|
+| `learn01`, `learn02`, `learn02b` | rows, one file per kind |
 | `brain-01.1` to `brain-01.6` | rows, one file per kind |
 | `brain-01.7` to `brain-01.9` | `data/` with the rows, and `code/` as it ran |
 | [FIELDS.md](FIELDS.md) | every file and every field |
@@ -103,16 +107,16 @@ python replay_study.py brain-01.9 --main --assets FOLDER     # primary route fro
 
 - **Synthetic stories.** Families and stories were generated from templates. Nothing here is about real people.
 - **Simulated checkers.** Every reply comes from a program that knows the reference, with errors added on purpose. No human or outside service was asked.
-- **Mostly one reader seed.** Only Brain 01.9 has three. Stories and lessons repeat inside episodes, so rows are not independent. Use the episode or the twin pair as the unit.
+- **Mostly one reader seed.** Brain 01.9 has three, LEARN02 and LEARN02-B have four for each compared reader. Stories and lessons repeat inside episodes, so rows are not independent. Use the episode or the twin pair as the unit.
 - **Closed panels.** The answers are public now. These stories are [no longer valid as a blind test](../records/CLOSED-PANELS.md). For a new claim, make new stories.
 - **Aliases are not secrecy.** The rules of family relations are well known, so the aliases can probably be decoded. They keep rows free of words and are not a protection.
 - **No story text.** You can check everything after the reading, but not the reading itself. The reader's weights and word vectors are not here.
 - Checks and replays use our own code and rules. That is a recount, not an independent replication.
 
-The rows of LEARN01, LEARN02 and LEARN02-B are not in this folder.
+The LEARN rows leave out the total score files, the step logs and the manifests, because the [records](../records/README.md) already hold the totals.
 
 ## How to cite
 
-> NovoXpertAGI contributors (2026). *Rows of Brain 01.1 to 01.9: checked questions, learned rules and their repair on synthetic kinship graphs.* NovoXpertAGI repository, folder research/data. https://github.com/jalaljafari2009/NovoXpertAGI. CC BY-NC 4.0.
+> NovoXpertAGI contributors (2026). *Rows of LEARN01 to LEARN02-B and Brain 01.1 to 01.9: checked questions, learned rules and their repair on synthetic kinship graphs.* NovoXpertAGI repository, folder research/data. https://github.com/jalaljafari2009/NovoXpertAGI. CC BY-NC 4.0.
 
 Add the commit you used, and please cite CLUTRR too (Sinha and others, EMNLP 2019, full reference in [NOTICE.md](NOTICE.md)).

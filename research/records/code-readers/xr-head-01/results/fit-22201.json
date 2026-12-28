@@ -1,0 +1,200 @@
+{
+ "T": {
+  "train": {
+   "all": {
+    "n": 768,
+    "correct": 436,
+    "ties": 0,
+    "unseen_calls": 388,
+    "seen_calls": 380,
+    "bce": 0.6640137794320691,
+    "unseen_read_as_seen": 164,
+    "seen_read_as_unseen": 168,
+    "errors_per_cell": {
+     "a0b0": 106,
+     "a0b1": 92,
+     "a1b0": 76,
+     "a1b1": 58
+    }
+   },
+   "insert_key": {
+    "n": 384,
+    "correct": 213,
+    "ties": 0,
+    "unseen_calls": 167,
+    "seen_calls": 217,
+    "bce": 0.6640668131055426,
+    "unseen_read_as_seen": 98,
+    "seen_read_as_unseen": 73,
+    "errors_per_cell": {
+     "a0b0": 62,
+     "a0b1": 41,
+     "a1b0": 32,
+     "a1b1": 36
+    }
+   },
+   "append_record": {
+    "n": 384,
+    "correct": 223,
+    "ties": 0,
+    "unseen_calls": 221,
+    "seen_calls": 163,
+    "bce": 0.6639607457585955,
+    "unseen_read_as_seen": 66,
+    "seen_read_as_unseen": 95,
+    "errors_per_cell": {
+     "a0b1": 51,
+     "a0b0": 44,
+     "a1b0": 44,
+     "a1b1": 22
+    }
+   },
+   "rows_both_links_correct": "191/384"
+  },
+  "n_params": 258,
+  "bce_at_update": {
+   "0": {
+    "all": 0.7377036564710574,
+    "insert_key": 0.7375901817647369,
+    "append_record": 0.7378171311773783
+   },
+   "32": {
+    "all": 0.6894344638333018,
+    "insert_key": 0.6896774329837178,
+    "append_record": 0.6891914946828855
+   },
+   "128": {
+    "all": 0.675687588203581,
+    "insert_key": 0.67569645043988,
+    "append_record": 0.6756787259672818
+   },
+   "320": {
+    "all": 0.6640137794320691,
+    "insert_key": 0.6640668131055426,
+    "append_record": 0.6639607457585955
+   }
+  }
+ },
+ "A": {
+  "train": {
+   "all": {
+    "n": 768,
+    "correct": 768,
+    "ties": 0,
+    "unseen_calls": 384,
+    "seen_calls": 384,
+    "bce": 0.001573481285958866,
+    "unseen_read_as_seen": 0,
+    "seen_read_as_unseen": 0,
+    "errors_per_cell": {}
+   },
+   "insert_key": {
+    "n": 384,
+    "correct": 384,
+    "ties": 0,
+    "unseen_calls": 192,
+    "seen_calls": 192,
+    "bce": 0.0015335018956830284,
+    "unseen_read_as_seen": 0,
+    "seen_read_as_unseen": 0,
+    "errors_per_cell": {}
+   },
+   "append_record": {
+    "n": 384,
+    "correct": 384,
+    "ties": 0,
+    "unseen_calls": 192,
+    "seen_calls": 192,
+    "bce": 0.0016134606762347034,
+    "unseen_read_as_seen": 0,
+    "seen_read_as_unseen": 0,
+    "errors_per_cell": {}
+   },
+   "rows_both_links_correct": "384/384"
+  },
+  "n_params": 4161,
+  "bce_at_update": {
+   "0": {
+    "all": 0.7377036567401684,
+    "insert_key": 0.7375901810387616,
+    "append_record": 0.7378171324415753
+   },
+   "32": {
+    "all": 0.3136230312637363,
+    "insert_key": 0.31055776348505515,
+    "append_record": 0.3166882990424175
+   },
+   "128": {
+    "all": 0.007568850029713251,
+    "insert_key": 0.007249927788414749,
+    "append_record": 0.00788777227101175
+   },
+   "320": {
+    "all": 0.001573481285958866,
+    "insert_key": 0.0015335018956830284,
+    "append_record": 0.0016134606762347034
+   }
+  }
+ },
+ "J": {
+  "train": {
+   "all": {
+    "n": 768,
+    "correct": 768,
+    "ties": 0,
+    "unseen_calls": 384,
+    "seen_calls": 384,
+    "bce": 0.0005528154141595728,
+    "unseen_read_as_seen": 0,
+    "seen_read_as_unseen": 0,
+    "errors_per_cell": {}
+   },
+   "insert_key": {
+    "n": 384,
+    "correct": 384,
+    "ties": 0,
+    "unseen_calls": 192,
+    "seen_calls": 192,
+    "bce": 0.0005476233971408347,
+    "unseen_read_as_seen": 0,
+    "seen_read_as_unseen": 0,
+    "errors_per_cell": {}
+   },
+   "append_record": {
+    "n": 384,
+    "correct": 384,
+    "ties": 0,
+    "unseen_calls": 192,
+    "seen_calls": 192,
+    "bce": 0.0005580074311783107,
+    "unseen_read_as_seen": 0,
+    "seen_read_as_unseen": 0,
+    "errors_per_cell": {}
+   },
+   "rows_both_links_correct": "384/384"
+  },
+  "n_params": 4161,
+  "bce_at_update": {
+   "0": {
+    "all": 0.7377036567401684,
+    "insert_key": 0.7375901810387616,
+    "append_record": 0.7378171324415753
+   },
+   "32": {
+    "all": 0.12302556948229888,
+    "insert_key": 0.12413906965512411,
+    "append_record": 0.12191206930947367
+   },
+   "128": {
+    "all": 0.002238990094409097,
+    "insert_key": 0.0022377920920476375,
+    "append_record": 0.002240188096770557
+   },
+   "320": {
+    "all": 0.0005528154141595728,
+    "insert_key": 0.0005476233971408347,
+    "append_record": 0.0005580074311783107
+   }
+  }
+ }
+}

@@ -274,6 +274,11 @@ class World:
             "AND lineage=?3), 0), COALESCE((SELECT revision FROM floors WHERE owner=?1 AND origin=?2 "
             "AND lineage=?3), 0))", (owner, origin, lineage)).fetchone()[0]
 
+    def provenance(self, key) -> dict:
+        """The provenance stored with one record, by key text. Empty when there is no such record."""
+        row = self._db.execute("SELECT provenance FROM records WHERE key=?", (key,)).fetchone()
+        return json.loads(row[0]) if row else {}
+
     # Evidence roots ----------------------------------------------------------
     @property
     def rooted(self):

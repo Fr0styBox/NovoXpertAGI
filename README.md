@@ -1,4 +1,6 @@
-<p align="center"><a href="https://github.com/jalaljafari2009/NovoXpertAGI/issues/new?template=tested-solution.yml"><img src="docs/assets/banner.png" width="100%" alt="You paid for the tokens. Who keeps the knowledge? Share one tested solution."></a></p>
+<p align="center"><a href="research/papers/distributed-collective-intelligence.pdf"><img src="docs/assets/hero.png" width="100%" alt="NovoXpertAGI. Intelligence that grows while it works. It learns from one checked experience. It doubts, asks and corrects itself. It can give knowledge back. The picture shows a brain made of a graph: checked lessons arrive from three people, one node holds a question, one rule has been withdrawn."></a></p>
+
+*The goal in one picture. Orange ticks are checked lessons that people bring in. The question mark is a doubt that becomes a question. The dashed circle is a rule that was withdrawn with its source.*
 
 # NovoXpertAGI
 
@@ -141,7 +143,7 @@ Read [the full design](docs/DESIGN_3.md) or its [printable PDF](docs/NovoXpertAG
 | Peer exchange | Preview, exact approval, import and withdrawal between local journals | Signatures, transport and any live network |
 | Editor | Three local actions in [VS Code](applications/vscode/README.md), checked on Windows | macOS and Linux checks, and a volunteer pilot |
 
-The [status page](docs/STATUS.md) links the evidence for each row. Transfer between people and cost savings are unproven.
+The [status page](docs/STATUS.md) links the evidence for each row, and [From research to the application](docs/RESEARCH_TO_PRODUCT.md) shows which experiment stands behind each part and which task comes next. Transfer between people and cost savings are unproven.
 
 ## Follow one fix through the loop
 
