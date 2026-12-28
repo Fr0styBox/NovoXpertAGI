@@ -2,13 +2,14 @@
 
 [Project](README.md) · [Contribute](CONTRIBUTING.md)
 
-**Proposed rules for the founding phase.** People with write access can merge changes to this repository. That ability gives them no authority over a person's graph, the criteria a community uses to trust evidence, or an independent release. No elected council or global voting system is assumed.
+**Proposed rules for the founding phase.** The project owner assigns development tasks from the plan and is the only person who can merge into `main`. Members with write access can push topic branches and review. The ability to merge gives no authority over a person's graph, the criteria a community uses to trust evidence, or an independent release. No elected council or global voting system is assumed.
 
 ## Who decides what?
 
 | Decision | Proposed process |
 |---|---|
 | Accept an action or a skill on a device | The owner sets permissions, chooses sources and may refuse an update. Popularity cannot grant permission. |
+| Start development work | The project owner assigns an issue that names a task from the [task board](docs/TASKS.md). Ideas outside the plan begin as a proposal. |
 | Change code or a research result | Publish a focused change and its tests. Seek review from someone other than the author. Keep negative findings available. |
 | Change an exchange format, access default or governance rule | Publish a proposal with alternatives, migration steps, privacy implications and a way to opt out. Seek two independent reviews from different groups. |
 | Release a seed, a reader or a trust default | Publish the source manifest, build recipe, evaluation summary and rollback reference. Make the defaults replaceable. Each owner chooses whether to install it. |

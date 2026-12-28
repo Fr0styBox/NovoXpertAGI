@@ -2,17 +2,17 @@
 
 [Status](STATUS.md) · [Collaboration guide](COLLABORATION.md) · [First contributor](CONTRIBUTOR_ONE.md) · [Design 3.0](V3.md) · [Migration record](MIGRATION.md)
 
-**Start here.** This is the single list of project work. Every task has a stable ID, a state, what it waits for and a check that says when it is done. Anyone, anywhere, can pick a `ready` task and finish it alone with one checkout, offline, on invented data. You do not need to ask first. The [status page](STATUS.md) keeps the evidence and history behind each row. The [collaboration guide](COLLABORATION.md) explains lanes, contracts and the task fields.
+**Start here.** This is the single list of project work. Every task has a stable ID, a state, what it waits for and a check that says when it is done. Anyone, anywhere, can ask for a `ready` task and finish it alone with one checkout, offline, on invented data. **The project owner assigns each task before work starts.** The [status page](STATUS.md) keeps the evidence and history behind each row. The [collaboration guide](COLLABORATION.md) explains lanes, contracts and the task fields.
 
 [test_task_board.py](../tests/reproducibility/test_task_board.py) checks this page: IDs are unique, states are known, every `done` row links its evidence and every `ready` row has a done-when check.
 
 ## How to take a task
 
 1. Check this page and the open pull requests for the task ID. If a draft pull request already names it, join that pull request instead of starting a second implementation.
-2. Claim it with a draft pull request or an issue comment whose title starts with the task ID, for example `T07: family-level intervals`. A claim coordinates work. It is not ownership. A claim with no update for 14 days is open again.
+2. Ask for it in an issue whose title starts with the task ID, for example `T07: family-level intervals`. The project owner assigns the issue to you. That assignment is the go-ahead. It coordinates work and is not ownership. An assignment with no update for 14 days is open again.
 3. Work on a topic branch from the latest `main`. Change one lane, through its contract. Run `python -B scripts/check.py` and the task's own check.
 4. In the pull request, fill the [task fields](COLLABORATION.md#tracking-a-task-proposed): what changed, the exact commands, what failed, what you skipped and the next step. Change this row's state to `in review` in the same pull request.
-5. A different person reviews. Only a maintainer marks a row `done`, after checking the landed change, and moves your evidence link into it. If you stop, write the last passing revision and the next action in the pull request. Your credit stays.
+5. A different person reviews, and only the project owner merges into `main`. Only a maintainer marks a row `done`, after checking the landed change, and moves your evidence link into it. If you stop, write the last passing revision and the next action in the pull request. Your credit stays.
 
 ## States
 

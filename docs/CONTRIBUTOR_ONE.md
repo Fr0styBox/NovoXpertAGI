@@ -28,7 +28,7 @@ You need Python 3.10+ with SQLite, Git and Node 22+. Desktop VS Code is needed f
 
 ## 3. Your first three tasks
 
-Pick any `ready` row on the [task board](TASKS.md) instead if it suits you better. The board is the current list.
+Ask for any `ready` row on the [task board](TASKS.md) instead if it suits you better. The project owner assigns it before you start. The board is the current list.
 
 **Task A · Finish E1 on your machine (first pull request, small).** Done on Windows, including the Forget modal. Still open on macOS ([T04](TASKS.md)) and Linux ([T05](TASKS.md)).
 - Build the VSIX as the editor plan describes, using a locally reviewed `@vscode/vsce` 4.1.1 in a temporary folder.
