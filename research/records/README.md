@@ -2,6 +2,8 @@
 
 These are the records of our own experiments from 23 to 28 December 2026: plans, code, results, mistakes and corrections. Failures and open results are kept next to gains.
 
+**New here?** [What we learned](../FINDINGS.md) tells the whole story in plain English, by topic, with a link to the study behind each lesson.
+
 **Read this first.** Every study here is an internal test on synthetic data, mostly with one reader seed. "Checker", "teacher" and "reply" mean a simulated source that knows the reference, unless a page says otherwise. A recount by a second agent is a check and not an independent replication. None of this shows general intelligence, a network between users, or a reader for real program code.
 
 ## Learning rules from checked answers
@@ -21,24 +23,36 @@ The brain studies use [ERGT](../../docs/specifications/reader-port.md) as a read
 | [Brain 01.6](brain-01.6/README.md) | Can one question stop a wrong lesson? | Supported by the registered rule, direction largely built in. Two other questions open |
 | [Brain 01.7](brain-01.7/README.md) | Can half a wrong lesson be repaired? | Do not expand: two new wrong answers |
 | [Brain 01.8](brain-01.8/README.md) | Reread the fact or repair the rule? | Inconclusive |
+| [Brain 01.9](brain-01.9/README.md) | Does choosing the third question help? | No gain shown, and uninformative: a third question was allowed in 2 of 17 mixed histories. Deployment blocked |
+
+## Before the brain studies: memory, reading and plumbing
+
+Summaries only.
+
+| Study | Question | Verdict as recorded |
+|---|---|---|
+| [Kinship text and Test 2](kinship-reading/README.md) | Do edges help reading? Can a lesson cross domains? | Edges help on kinship text. Lessons found by structure cross domains, underpowered |
+| [Persistent geometry](persistent-geometry/README.md) | Does memory inside the geometry change answers? | Geometry changed in 30 of 30 cases, no decision changed. Importing stored events did |
+| [Reader in the application](reader-integration/README.md) | Does a real reader work inside the evidence graph? | Plumbing works. No learning shown by it |
 
 ## Engine
 
 | Study | Question | Verdict as recorded |
 |---|---|---|
 | [Engine optimization](engine-optimization/README.md) | The same output in less time? | One method adopted: 34 to 41 % less model time on long inputs, outputs equal on 77 of 77 |
+| [Earlier engine pilots](engine-optimization/EARLIER-PILOTS.md) | Less memory, reuse between requests? | Leads only. Reuse rejected |
 
 ## Reading program code
 
 | Study | Verdict as recorded |
 |---|---|
-| [Fifteen earlier studies](code-readers/README.md): Seed, XR, branch readers and others | No usable code reader. Several failures to fit, and shortcuts found in our own test |
+| [Sixteen earlier studies](code-readers/README.md): Seed, XR, branch readers and others | No usable code reader. Several failures to fit, and shortcuts found in our own test |
 
 ## How to check these records
 
 - [PROVENANCE.md](PROVENANCE.md): where every file comes from, and what the hashes can and cannot prove about "plan first, result later".
 - [CLOSED-PANELS.md](CLOSED-PANELS.md): finished test sets. **Never use them again as blind tests.**
-- [DATA.md](DATA.md): row files that are not here, with size and digest.
+- [DATA.md](DATA.md): the row files, which carry their own licence, with size and digest.
 - `SOURCES.json`: the source, digest and edits of every copied file.
 - `python -B research/records/check_public.py` looks for private content. With `--self-test` it first proves that it finds planted examples.
 
@@ -60,4 +74,4 @@ The first two test the rules on synthetic fixtures. The third recomputes a study
 - Task briefs, chat messages, review material for human annotators, model weights and databases are not here.
 - `L..`, `T..` and `S..` in the brain studies are aliases for relation words, types and rule slots. The list that decodes them is not published.
 - Notes say "private", "the owner" or "not pushed" in places. That describes the state on the day they were written.
-- Brain 01.9 is not finished and not included.
+- Of the persistent-geometry, reader-integration, kinship-text, crossed-reading and Seed Brain studies only summaries are here. Their original notes mix results with material that is not public.

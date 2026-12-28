@@ -1,10 +1,16 @@
 # Row files that are not in this folder
 
-Git holds notes, code and small results. The files below stay in the private archive. Names of the studies' own folders are kept, so the notes can be followed.
+Records hold notes, code and small results. The row-by-row data of Brain 01.3 to 01.9 are kept apart, because they carry another licence.
 
-**Open question before any release.** The rows of Brain 01.3 to 01.8 use aliases instead of words and people. They still derive from stories made with CLUTRR-based templates (CC BY-NC 4.0). The aliases can probably be decoded, because the rules of family relations are well known. The project has to decide whether these files may be released, and under which licence. Until then this is a list of candidates and not a promise.
+**Where they are.** The rows are published in `research/data` of this repository under CC BY-NC 4.0. If that folder is not there yet, its pull request has not been merged. Files too large for git are attached to a GitHub release of this repository. If a file is in neither place, it has not been released.
 
-## Larger than 1 MB: candidates for a release file
+**Why another licence.** The stories behind these rows were made with templates derived from [CLUTRR](https://github.com/facebookresearch/clutrr) (Sinha and others, 2019), which is licensed CC BY-NC 4.0. That licence lets anyone share adapted material for **noncommercial** use, with credit to the source and a note of what was changed. The MIT licence of this project does not cover the rows.
+
+**What they contain.** Aliases instead of words and people. The aliases can probably be decoded, because the rules of family relations are well known, so treat them as a convenience and not as secrecy. Panels in these files are closed: see [CLOSED-PANELS.md](CLOSED-PANELS.md).
+
+**What this list is for.** It gives the size and SHA-256 of each file as it left the experiment. Compare them after a download. If a file was prepared again for publication, its digest differs and `research/data` should say so.
+
+## Larger than 1 MB
 
 | Study | File | Bytes | SHA-256 |
 |---|---|---:|---|
@@ -14,10 +20,35 @@ Git holds notes, code and small results. The files below stay in the private arc
 | 01.8 | `package/audit-brain-01-8.json` | 1,227,153 | `c98c1a90966b5b92331d4bb351e605a005096c6a311c817185905c0afd6b6bbf` |
 | 01.8 | `package/data/panel.jsonl` | 9,876,459 | `f36d969cd704bca1d729e57ec41a2abdaa227df8b6cfa073bccbe32a9cc24952` |
 | 01.8 | `package/data/tables.jsonl` | 1,671,431 | `4195746f3976efc561810b2986f723e95ce31c082a01da97fca82d49f07d161e` |
+| 01.9 | `data/evaluator/answers.json` | 7,837,154 | `31ee1fd9e11a83b769bd9283717db0550f21bc40d7e6f8a278a716207bbf73ab` |
+| 01.9 | `data/evaluator/gold.json` | 2,789,511 | `4585fbf4ca19d7d2a3556ffa55bd113c322f1a8d8cca0fbffcc54ac2318b1c3d` |
+| 01.9 | `data/items.json` | 1,111,521 | `c4b98c9bf96b9536c09486e487d5b3f7b06bc98f3980ebd90b8f449182ef9d56` |
+| 01.9 | `data/locked-21101-A.json` | 8,406,951 | `fdeb2c60d6b8b8ba74770d9ab319127c88a0f1238d2c5d538b6ee6d59da9c278` |
+| 01.9 | `data/locked-21101-B.json` | 22,559,227 | `28e60b0fbc3149a5e8da88473cb663f6d653b4a4709c24a2eda299773ce0f9ed` |
+| 01.9 | `data/locked-21101-S.json` | 8,414,462 | `f1b26c906d16a673c34ec5168932eea78d38ea04e348b00826c8657605b0e13a` |
+| 01.9 | `data/locked-22307-B.json` | 7,634,913 | `0a6c38d1edbb9591fa0d5d9fb192a036785bdb204e69dfdce728b26a56410a05` |
+| 01.9 | `data/look-ups.json` | 1,391,702 | `535d632c700a4b3e100d999e40463b917767016fd2bc0c76e550c315645f74b2` |
+| 01.9 | `data/metrics.json` | 4,827,367 | `803d7c6c318a8bf5810ac09d7478726a7ad4a82194fb9d007332a14dd7505797` |
+| 01.9 | `data/outcome.json` | 8,381,015 | `6efdc7494daaa972f6a4151469f89574daac78f42912e1c5e98d9fb9ad6a9094` |
+| 01.9 | `data/panel-21101.jsonl` | 68,963,524 | `2434acb73928481ff5128ba09be1b4a5e987e7643e180ce42cd257769035c485` |
+| 01.9 | `data/panel-22307.jsonl` | 68,672,302 | `3ec1ec4ad610c73aca1008c9352d8c2308b50aa37db30517aa3b580871e46a5d` |
+| 01.9 | `data/panel-23509.jsonl` | 68,400,323 | `6699d64bc73bb4f062493dbf406f729afe07246994cc48ccab8a4ca89a3b1cd2` |
+| 01.9 | `data/tables-21101.0.jsonl` | 1,273,380 | `542491a691e41ff30e31b0601a5213b8584a30067e4e50d3041827300f725c50` |
+| 01.9 | `data/tables-21101.1.jsonl` | 1,273,173 | `408e33016e809711011ffa7b3d87834743a070add1586fc5c4dcd2065ab303c2` |
+| 01.9 | `data/tables-21101.2.jsonl` | 1,023,276 | `d77b461e44c1d28b5cbeebcb10b83b3ca931c40f9f4b389c5859a35c57026fbd` |
+| 01.9 | `data/tables-21101.3.jsonl` | 1,022,626 | `4f48795c5784bde67a4086d40c407f7092e46530e294257e715236cf8f4e3fb1` |
+| 01.9 | `data/tables-22307.0.jsonl` | 1,269,802 | `8e09b132b68431a8508504fa66a35b23a086e8065b6d62ae8821a6b3fe8993b5` |
+| 01.9 | `data/tables-22307.1.jsonl` | 1,269,831 | `65dc3ba5169a0d7604cea868af188567fc12db546f68857d79735f18aa0c6ab7` |
+| 01.9 | `data/tables-22307.2.jsonl` | 1,020,434 | `44df8efef1ee8be80c87f8e7e3c2fe6e934834e908025b7ff65b9cd73f577111` |
+| 01.9 | `data/tables-22307.3.jsonl` | 1,020,051 | `eb26db8e78d52856a00f683de823c95c5864c295044ca39e53475ef0162fe17d` |
+| 01.9 | `data/tables-23509.0.jsonl` | 1,266,204 | `a9ce9f33309663000d641f31605dd1d8297ee2e27fecd58faa377311255afffa` |
+| 01.9 | `data/tables-23509.1.jsonl` | 1,266,607 | `6377217e2345d0d4c90ec3e6ee80eabf6e4db34b81e97285e12ecc87fa63a51c` |
+| 01.9 | `data/tables-23509.2.jsonl` | 1,017,190 | `a216a868b4ad559745810cff08364cf05f894ef74f74792a5bdb8737cfdd7962` |
+| 01.9 | `data/tables-23509.3.jsonl` | 1,017,897 | `0e9b62a12f13f7b67fabb2618b7dcbe3acc505276b4ebd5f6b4e5f77e0aadf18` |
 
 The complete return of Brain 01.8, `NovoXpertAGI-Brain-01-8-Return.zip`, has 4,123,138 bytes and SHA-256 `9e4f39780dcaa7c43d93a21617a326d622294f0b72cfc5e3940d37fbdac933c5`. It also holds rows with reference answers. The two archived JSON files `MANIFEST.json` and `audit-brain-01-8.json` differ from the copies in that return in line endings only.
 
-## Smaller row files, same open question
+## Smaller row files
 
 | Study | File | Bytes | SHA-256 |
 |---|---|---:|---|
@@ -113,9 +144,43 @@ The complete return of Brain 01.8, `NovoXpertAGI-Brain-01-8-Return.zip`, has 4,1
 | 01.8 | `package/data/end-to-end/B/tables.jsonl` | 702,579 | `90c355d40c6b8540acf02938522b583f1006aa9f224170bf5bd6ae9bea5c53c4` |
 | 01.8 | `package/data/end-to-end/B-fixed/tables.jsonl` | 702,579 | `90c355d40c6b8540acf02938522b583f1006aa9f224170bf5bd6ae9bea5c53c4` |
 | 01.8 | `package/data/end-to-end/J/tables.jsonl` | 702,633 | `28f3a75980f29d07bdd101655dec31544075b6d689858f519ad6a38f3968d3ef` |
+| 01.9 | `data/episodes.json` | 59,798 | `f913e4d6698f6ef616901defaff9b66218ba4fd25f76178ccd1eefc8378d3827` |
+| 01.9 | `data/evaluator/search.json` | 8,040 | `2cfb2d9a27b8a7605b5f6213e378340074b32f8a90545ca2d19606280cddeaff` |
+| 01.9 | `data/histories-21101-A.0.jsonl` | 428,732 | `ee3f9ef3f56416844b88a757c8d0249c60f15bda3c27227f9dc30d517b28cd45` |
+| 01.9 | `data/histories-21101-A.1.jsonl` | 671,756 | `0452a8361d8a0f006b68249c0eac8bbcffc9748bcac0e66500ef4afab40553aa` |
+| 01.9 | `data/histories-21101-A.2.jsonl` | 373,382 | `d9e02daa7957dd688e83f0621d2b21a00c9531f8496e6b78ea42941196fc477e` |
+| 01.9 | `data/histories-21101-A.3.jsonl` | 505,260 | `e86699c861eaf98dd192c3de8256fb5ffc526ccc3dccffa1bea880e135975394` |
+| 01.9 | `data/histories-21101-B.0.jsonl` | 797,103 | `ca3ce48b185a3fca99124fd163c3e8b64ef175e81bed141ea7101d6706d39151` |
+| 01.9 | `data/histories-21101-B.1.jsonl` | 986,027 | `670a0cb503a94563b07548a7dd218ec2dd37c0b8716138ecdc9dcad9bf6befc3` |
+| 01.9 | `data/histories-21101-B.2.jsonl` | 567,566 | `edfae8a1d587a9929107217b360185cba30265b62a62d649ee21ec4153cba6f0` |
+| 01.9 | `data/histories-21101-B.3.jsonl` | 884,197 | `53a4a30f47fcbcb5055f17661998c6c08468f474437f8305766739229ed5259a` |
+| 01.9 | `data/histories-21101-S.0.jsonl` | 483,021 | `2f80305f6b20e9fced636cf5361c39951e0cc5ddc6b692133c33ed52933635e5` |
+| 01.9 | `data/histories-21101-S.1.jsonl` | 671,756 | `be82ab9b2f0ad36bbb7363ce4ff302e6ae5f47a8df24e7dbc00fb702b2da3344` |
+| 01.9 | `data/histories-21101-S.2.jsonl` | 361,400 | `98e009246ebb200ee997690a3c7de7a0ee6e6166e08df097bfa76755f3b1489a` |
+| 01.9 | `data/histories-21101-S.3.jsonl` | 505,450 | `846a666b0cb7da3466ce6957a19e0373c7e0536fade35c5edaaa7591d0dcea33` |
+| 01.9 | `data/histories-22307-B.0.jsonl` | 372,458 | `d8755e0875e33963b0c79485870e6d0c7fb33f2afe6ac456aa0bcd8524c802e3` |
+| 01.9 | `data/histories-22307-B.1.jsonl` | 546,462 | `fde34bf3f778b5165251bdd7b0e0f21fdd622131c9b2479cfe646e6e3af26e58` |
+| 01.9 | `data/histories-22307-B.2.jsonl` | 294,334 | `f15eeda8e9865118f43761cf87a34a4ec4c189b8ff874a77f8e6f7a6c2a672ce` |
+| 01.9 | `data/histories-22307-B.3.jsonl` | 364,131 | `4d7d0c34fe1f41d5a6b064944ad95a62a2c5a7128ae16428a68bf977e1fccc3c` |
+| 01.9 | `data/jobs.json` | 332,903 | `0ce425466c2f2ec0feeee43f35b917275320dc5cc5c56bbe450ec6f63658911b` |
+| 01.9 | `data/pairs.0.jsonl` | 3,559 | `1a79d3f090c946c725afc1d9b8d45ea2c799a3c1983ff20bcd4322e0e6b9196b` |
+| 01.9 | `data/pairs.1.jsonl` | 3,290 | `a5777851deffba51567f0c3b3ba59015dd3861e79c59fe7bab8e83322fdd1ac9` |
+| 01.9 | `data/pairs.2.jsonl` | 3,183 | `6a692bb1137c46919ff5233b8a3e19a7140839b3d4d58cf872d284b0bd9f8d5c` |
+| 01.9 | `data/pairs.3.jsonl` | 3,183 | `134dcfc92ea2e72ac6d21d115d9083e0ed109fe1514a99eac07a850d61e003b8` |
+| 01.9 | `data/proofs.0.jsonl` | 241,181 | `3e026f6433e2961abe2975ca1c543d59fcc4cb1f10d1f3bf1f821da9b8c6ac60` |
+| 01.9 | `data/proofs.1.jsonl` | 196,933 | `3bf6afdae27fe47385780a49c1372d0027bd5dc1de237774c73e4ecf6cb02bff` |
+| 01.9 | `data/proofs.2.jsonl` | 261,166 | `64398cd76ae9009cf495b8b7fc106149041b63e22f9175d2c48a4f9920d1cd26` |
+| 01.9 | `data/proofs.3.jsonl` | 250,214 | `d7d53811d0361c74faa7bf148c2b1dd2277f8ed2274e960529ae196208ff33b5` |
+| 01.9 | `data/recheck.jsonl` | 182,702 | `40d62d6775e7b27763ac80ce373db316e58396bc8f3c6c869cac1439f976973a` |
+| 01.9 | `data/registry.json` | 142,402 | `daca5da4fd294e466d992869539e4af9cf604956f242d4a1eed38f66adbbab81` |
+| 01.9 | `data/siblings.json` | 110,402 | `1f9101c225526838cd3aa4bc978adb7dbc6026214b5ccde89a3b93e8e05c9d1f` |
+| 01.9 | `data/store-about.json` | 290,086 | `83efc4116d9e6ed832b2673fb83105201fc1b11fd7719ea02056af48508429c4` |
+| 01.9 | `data/store-checks.json` | 331,894 | `793873e7bd712ec9e35f1fb2778177763808d366745ad9eb51b77f88f9c0d07a` |
+| 01.9 | `data/strata.json` | 7,459 | `936a999da4820766a28e4af653e31374420ac86bebc81c463536560c3532ebbc` |
+| 01.9 | `data/vocabulary-aliases.json` | 1,791 | `f06f30517e051335e535db506181fbdc97c2d13a6530d53378fe9adcc3480b0e` |
 
-`gold.json` and `answers.json` of Brain 01.7 are answer keys. `vocabulary-aliases.json` lists the aliases and their rule table.
+`gold.json` and `answers.json` of Brain 01.7 and 01.9 are answer keys. `vocabulary-aliases.json` lists the aliases and their rule table.
 
-## Not candidates
+## Never part of the data
 
 Files with real relation words, names or story text, sealed keys in plain words, databases, reader states and checkpoints. They cannot be released in this form.

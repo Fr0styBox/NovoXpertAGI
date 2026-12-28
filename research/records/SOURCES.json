@@ -2762,6 +2762,434 @@
    "edited": []
   },
   {
+   "path": "brain-01.9/CORRECTIONS-19.md",
+   "source": "brain019/return/out/records/CORRECTIONS-19.md",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "12dcb39052d6676f034f05e06a9b7da793354ee5d00861ff62f28a3c38b51b25",
+   "sha256": "12dcb39052d6676f034f05e06a9b7da793354ee5d00861ff62f28a3c38b51b25",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/CRITIQUE-19.md",
+   "source": "brain019/return/out/records/CRITIQUE-19.md",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "a58934a9e28c7a88f124c05479d24d2aba466a40b6f2d69933c2063159a62de4",
+   "sha256": "a58934a9e28c7a88f124c05479d24d2aba466a40b6f2d69933c2063159a62de4",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/DEV-LOG.md",
+   "source": "brain019/return/out/records/DEV-LOG.md",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "dc8d1a01e6ad3889dc3d9be07d98975a43b1600d18ac57bcf966cd8d956889aa",
+   "sha256": "dc8d1a01e6ad3889dc3d9be07d98975a43b1600d18ac57bcf966cd8d956889aa",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/DRAFT-19.md",
+   "source": "brain019/return/out/records/DRAFT-19.md",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "97b6b1f1fdd9ff1461e19adc589ae6fc2cb1c78a62c6e7aabe4873ec7bb4e5d8",
+   "sha256": "97b6b1f1fdd9ff1461e19adc589ae6fc2cb1c78a62c6e7aabe4873ec7bb4e5d8",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/LEDGER.jsonl",
+   "source": "brain019/return/out/records/LEDGER.jsonl",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "d1996883c04cdd565ff55a2ae8226f6cdbf5d5507d96cc3a10a7411681a48181",
+   "sha256": "d1996883c04cdd565ff55a2ae8226f6cdbf5d5507d96cc3a10a7411681a48181",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/NOTE.md",
+   "source": "brain019/return/out/NOTE-01-9.md",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "e5f50e338700547c553bd1a336530075864245721320a98af8f8232abcd79d02",
+   "sha256": "e5f50e338700547c553bd1a336530075864245721320a98af8f8232abcd79d02",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/PLAN-19.md",
+   "source": "brain019/return/out/records/PLAN-19.md",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "b32b982c3ace8336e8fb0ca6fca6bf8a90fe26d851238a063fa71cace616f611",
+   "sha256": "b32b982c3ace8336e8fb0ca6fca6bf8a90fe26d851238a063fa71cace616f611",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/USAGE.jsonl",
+   "source": "brain019/return/out/records/USAGE.jsonl",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "a10ad3dfc80029d6f197644306822979066722baa89d379d47fecaf967742816",
+   "sha256": "a10ad3dfc80029d6f197644306822979066722baa89d379d47fecaf967742816",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/export/REPLACED-LINES.json",
+   "source": "brain019/return/out/code/REPLACED-LINES.json",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "ff4c4868e6340c197cab3a6f35c22f01bd722a4d8c641573f017185175c904fb",
+   "sha256": "ff4c4868e6340c197cab3a6f35c22f01bd722a4d8c641573f017185175c904fb",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/export/common19.py",
+   "source": "brain019/return/out/code/common19.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "cb7568f60043c26098fc5e005980880754b964cad0a42c3858d84407b4d3cbc8",
+   "sha256": "cb7568f60043c26098fc5e005980880754b964cad0a42c3858d84407b4d3cbc8",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/export/replay.py",
+   "source": "brain019/return/out/code/replay.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "e8692a5c682bdf59fbdd02c66429affe2d8b80f931e6c8d3ef46e9901b816892",
+   "sha256": "e8692a5c682bdf59fbdd02c66429affe2d8b80f931e6c8d3ef46e9901b816892",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/results/check-apart.json",
+   "source": "brain019/return/out/data/check-apart.json",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "70e2f0bca44aaedb2fe7492dacd5c468185d221cbdcfd85face900765087aa68",
+   "sha256": "70e2f0bca44aaedb2fe7492dacd5c468185d221cbdcfd85face900765087aa68",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/results/check-numbers.json",
+   "source": "brain019/return/out/data/check-numbers.json",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "2f8ec34b476d98314897e084fea177fcb2211b53411a86007ad8d4910f31deac",
+   "sha256": "2f8ec34b476d98314897e084fea177fcb2211b53411a86007ad8d4910f31deac",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/results/check-solver.json",
+   "source": "brain019/return/out/data/check-solver.json",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "7992e957507326efaa653c13deb243bb7b389e6f33cc732883ef9a64bf47bd78",
+   "sha256": "7992e957507326efaa653c13deb243bb7b389e6f33cc732883ef9a64bf47bd78",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/results/decision.json",
+   "source": "brain019/return/out/data/decision.json",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "1da2d09cffcb6f7c454f6685abc68ef2cc3a37a008f9d6f6714da10ad08e35af",
+   "sha256": "1da2d09cffcb6f7c454f6685abc68ef2cc3a37a008f9d6f6714da10ad08e35af",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/results/explore.json",
+   "source": "brain019/return/out/data/explore.json",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "23fda741cd709b94906a19c6c5a8b9c9e502d757f5fee0a41eba2d8cb1fea155",
+   "sha256": "23fda741cd709b94906a19c6c5a8b9c9e502d757f5fee0a41eba2d8cb1fea155",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/results/metrics.json",
+   "source": "brain019/return/out/data/metrics.json",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "803d7c6c318a8bf5810ac09d7478726a7ad4a82194fb9d007332a14dd7505797",
+   "sha256": "08ef1b88a78b217d300b08e8059ddddc945d6fdc87d5a9370307ac7717611e2d",
+   "edited": [
+    "reduced"
+   ]
+  },
+  {
+   "path": "brain-01.9/results/safety.json",
+   "source": "brain019/return/out/data/safety.json",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "6984e091cdc2b39b44be762f3b157fcf6272d7e0623f70cac55145a9571df058",
+   "sha256": "6984e091cdc2b39b44be762f3b157fcf6272d7e0623f70cac55145a9571df058",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/results/store-checks.json",
+   "source": "brain019/return/out/data/store-checks.json",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "793873e7bd712ec9e35f1fb2778177763808d366745ad9eb51b77f88f9c0d07a",
+   "sha256": "117feb79f15c3ae86aaa25a644a38e8f312bba651b0308d4c47be0e0d95dd645",
+   "edited": [
+    "reduced"
+   ]
+  },
+  {
+   "path": "brain-01.9/review/RECOUNT.md",
+   "source": "brain019/review/RECOUNT.md",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "633b08c588ad6abd8bf6b03cd4049b5f5699ffe7c461d1dd46041ad06be28b9b",
+   "sha256": "633b08c588ad6abd8bf6b03cd4049b5f5699ffe7c461d1dd46041ad06be28b9b",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/review/join.py",
+   "source": "brain019/return/out/code/private-only/review-join.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "2ba6302746353097b9ba67190c58235e2c052c21b9ce65b1019627b4e043b536",
+   "sha256": "2ba6302746353097b9ba67190c58235e2c052c21b9ce65b1019627b4e043b536",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/review/leak.json",
+   "source": "brain019/return/out/records/review-leak.json",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "f31068474cf2d13e8d4d4a3de0d52e18640990b29d40f329e6391912a0f02c5e",
+   "sha256": "f31068474cf2d13e8d4d4a3de0d52e18640990b29d40f329e6391912a0f02c5e",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/review/leak.py",
+   "source": "brain019/return/out/code/private-only/review-leak.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "2149b04da132b0c0f1b2da7ae8f0fc6ff72d2cc63873d337179524b83505be08",
+   "sha256": "2149b04da132b0c0f1b2da7ae8f0fc6ff72d2cc63873d337179524b83505be08",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/review/own.py",
+   "source": "brain019/return/out/code/private-only/review-own.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "80741a101b4c1717ac9b9dc25ef9511e00041255d587b66339de994322d63e67",
+   "sha256": "80741a101b4c1717ac9b9dc25ef9511e00041255d587b66339de994322d63e67",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/review/recount.json",
+   "source": "brain019/return/out/records/review-recount.json",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "e4c10be902b8049064c6666fe4c0cdc9c187f08d20ff100cbe740ee6f60ed034",
+   "sha256": "e4c10be902b8049064c6666fe4c0cdc9c187f08d20ff100cbe740ee6f60ed034",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/review/recount.py",
+   "source": "brain019/return/out/code/private-only/review-recount.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "542a770b5d6a89a618ed17ee6c06c5091fc15c23008decd2f032cf4eb748a52f",
+   "sha256": "542a770b5d6a89a618ed17ee6c06c5091fc15c23008decd2f032cf4eb748a52f",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/FROZEN-CHECK.json",
+   "source": "brain019/return/out/records/FROZEN-CHECK.json",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "ed189d07d50aab74b3b58fd650f3fdaa0c432c435408ee477404abf06f09e766",
+   "sha256": "ed189d07d50aab74b3b58fd650f3fdaa0c432c435408ee477404abf06f09e766",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/FROZEN.json",
+   "source": "brain019/return/out/records/FROZEN.json",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "179e73a3837eccf40c66cd40ce43e86523419b7ba628f12f44812443694d6b51",
+   "sha256": "179e73a3837eccf40c66cd40ce43e86523419b7ba628f12f44812443694d6b51",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/ask19.py",
+   "source": "brain019/return/out/code/ask19.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "a06f22fc28543db7f9c34ee55c2f03755eecb2ac122b875b6dd770b13ca223e7",
+   "sha256": "a06f22fc28543db7f9c34ee55c2f03755eecb2ac122b875b6dd770b13ca223e7",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/check19.py",
+   "source": "brain019/return/out/code/check19.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "30d87b02e707e532ffe4e17eb0781464a3865f15cf78de53308eca4a228d45dd",
+   "sha256": "30d87b02e707e532ffe4e17eb0781464a3865f15cf78de53308eca4a228d45dd",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/clock.py",
+   "source": "brain019/return/out/code/private-only/clock.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "cecb76caaed36641a00dcb7d0d2a3db197adfd03dff635a5619ddeca2c1f1ff9",
+   "sha256": "cecb76caaed36641a00dcb7d0d2a3db197adfd03dff635a5619ddeca2c1f1ff9",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/common19.py",
+   "source": "brain019/return/out/code/private-only/common19.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "6f9b6d6fdba1794e7c69ceeeaec8459869d35d287e4e745c7ce8d7a82b219a22",
+   "sha256": "6f9b6d6fdba1794e7c69ceeeaec8459869d35d287e4e745c7ce8d7a82b219a22",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/core17.py",
+   "source": "brain019/return/out/code/core17.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "948820a768c74bc2744ff5e28290be5b6bf1e695ff98b38a1fad54c9d59d188c",
+   "sha256": "948820a768c74bc2744ff5e28290be5b6bf1e695ff98b38a1fad54c9d59d188c",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/disputes.py",
+   "source": "brain019/return/out/code/disputes.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "82b4907d5e571c27efd252fc5acfa807adaa8f6d38e2367883127495ac74c96c",
+   "sha256": "82b4907d5e571c27efd252fc5acfa807adaa8f6d38e2367883127495ac74c96c",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/explore19.py",
+   "source": "brain019/return/out/code/explore19.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "40bbd1a16daf9d02176a0c605a72de66a676cb280bdd07ba267adecd0fd20146",
+   "sha256": "40bbd1a16daf9d02176a0c605a72de66a676cb280bdd07ba267adecd0fd20146",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/freeze19.py",
+   "source": "brain019/return/out/code/private-only/freeze19.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "77f0881de60d0c68691a3520c23deab6ccdf3a5b1406fbc801986671de735a4c",
+   "sha256": "77f0881de60d0c68691a3520c23deab6ccdf3a5b1406fbc801986671de735a4c",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/lock19.py",
+   "source": "brain019/return/out/code/lock19.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "771bd36d8990661b482184926e2eb91da08a53dfbdb91c33e3147bd19be269d9",
+   "sha256": "771bd36d8990661b482184926e2eb91da08a53dfbdb91c33e3147bd19be269d9",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/make19.py",
+   "source": "brain019/return/out/code/private-only/make19.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "3a95d22773318a584aad9b9ec9823d94bf2f6af5c28e57ea8b8e7225058bc02d",
+   "sha256": "3a95d22773318a584aad9b9ec9823d94bf2f6af5c28e57ea8b8e7225058bc02d",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/metrics19.py",
+   "source": "brain019/return/out/code/metrics19.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "15d903617f5d8f5d8a49f55e0f68a68558fcaf01b3d01cb1760a7734f4718d04",
+   "sha256": "15d903617f5d8f5d8a49f55e0f68a68558fcaf01b3d01cb1760a7734f4718d04",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/mini_kin.py",
+   "source": "brain019/return/out/code/mini_kin.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "e50109945ddbff5bac6e86ddd4b9ce13ac4670779d88cf550a7cb12c50d952ff",
+   "sha256": "e50109945ddbff5bac6e86ddd4b9ce13ac4670779d88cf550a7cb12c50d952ff",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/pair19.py",
+   "source": "brain019/return/out/code/pair19.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "c45a1e8080b8abd9db52032cb6c9736ec6566ee32100029650d6434db5630811",
+   "sha256": "c45a1e8080b8abd9db52032cb6c9736ec6566ee32100029650d6434db5630811",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/plan.json",
+   "source": "brain019/return/out/records/plan.json",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "e3da4bc7f3708adc60bae5ddc60682cb44f266a1fdb891022b232e809614a6a1",
+   "sha256": "e3da4bc7f3708adc60bae5ddc60682cb44f266a1fdb891022b232e809614a6a1",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/policy18.py",
+   "source": "brain019/return/out/code/policy18.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "f2922a45f5ea374b3ee968cf6d3691accab934a7ec35e221402da2f2a75b9a31",
+   "sha256": "f2922a45f5ea374b3ee968cf6d3691accab934a7ec35e221402da2f2a75b9a31",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/proofs19.py",
+   "source": "brain019/return/out/code/proofs19.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "9706aec57fe1b8e4f9089b883092ad5d7af3c5fe839944c74056431097d6e13d",
+   "sha256": "9706aec57fe1b8e4f9089b883092ad5d7af3c5fe839944c74056431097d6e13d",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/read19.py",
+   "source": "brain019/return/out/code/private-only/read19.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "f87f3f824d56b8ee67e0e2b12ba3e4041a45b015b7696b08227aeaace4f7f8ad",
+   "sha256": "f87f3f824d56b8ee67e0e2b12ba3e4041a45b015b7696b08227aeaace4f7f8ad",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/readouts.py",
+   "source": "brain019/return/out/code/readouts.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "c7a410648159e70cd05189df9c7d6fe8987034f1ba2c28d4e7d73963eff4a018",
+   "sha256": "c7a410648159e70cd05189df9c7d6fe8987034f1ba2c28d4e7d73963eff4a018",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/run19.py",
+   "source": "brain019/return/out/code/run19.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "48c2ac8b33a71ee10a88989e6ce132c6e8385de2d36cec04274ebb20ea282841",
+   "sha256": "48c2ac8b33a71ee10a88989e6ce132c6e8385de2d36cec04274ebb20ea282841",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/safety19.py",
+   "source": "brain019/return/out/code/safety19.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "3496ae7363a22888093dbfb5d79762784bf790ad86074aba7f67606de2dc1b2a",
+   "sha256": "3496ae7363a22888093dbfb5d79762784bf790ad86074aba7f67606de2dc1b2a",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/score19.py",
+   "source": "brain019/return/out/code/score19.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "e4dfcbb718b4a294c0006d1ae7ec2c34d2f32282fbae6d436fa0179ffe6471db",
+   "sha256": "e4dfcbb718b4a294c0006d1ae7ec2c34d2f32282fbae6d436fa0179ffe6471db",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/steps.sh",
+   "source": "brain019/return/out/code/private-only/steps.sh",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "3ff647a2db96b1b25747f55872bd0350d41408ca6ebeb81f5de5d8507788dda4",
+   "sha256": "3ff647a2db96b1b25747f55872bd0350d41408ca6ebeb81f5de5d8507788dda4",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/store19.py",
+   "source": "brain019/return/out/code/store19.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "2a774bb5093f38c8a5398c0a866e06e08c7520d93941e6febf326b839f45a041",
+   "sha256": "2a774bb5093f38c8a5398c0a866e06e08c7520d93941e6febf326b839f45a041",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/test19.py",
+   "source": "brain019/return/out/code/test19.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "e5d4f451ea091101c771175f6590aed408b5a8d1b10dccf086b18e17e62345e4",
+   "sha256": "e5d4f451ea091101c771175f6590aed408b5a8d1b10dccf086b18e17e62345e4",
+   "edited": []
+  },
+  {
+   "path": "brain-01.9/run/tree19.py",
+   "source": "brain019/return/out/code/tree19.py",
+   "commit": "local package, 2026-12-28",
+   "source_sha256": "a0300326203a0f797f8e117305af013ce31ff1884cba43c1073a4892e47ed06c",
+   "sha256": "a0300326203a0f797f8e117305af013ce31ff1884cba43c1073a4892e47ed06c",
+   "edited": []
+  },
+  {
    "path": "code-readers/ai-review-01/NOTE.md",
    "source": "research/record/earlier-runs/aireview01/NOTE.md",
    "commit": "dbd1dd0",

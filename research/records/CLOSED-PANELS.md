@@ -20,7 +20,7 @@ Original synthetic program code, made by this project. The keys may be read and 
 
 ## Closed panels whose keys are not here
 
-Their stories come from a generator whose sentence templates derive from CLUTRR (CC BY-NC 4.0). Whether even the aliased rows may be published is undecided, see [DATA.md](DATA.md).
+Their stories come from a generator whose sentence templates derive from CLUTRR (CC BY-NC 4.0). The rows are published apart from this folder, under that licence. [DATA.md](DATA.md) says where. A key that is published there is as closed as the ones above.
 
 | Panel | Seed | Digest of the key |
 |---|---|---|
@@ -35,6 +35,7 @@ Their stories come from a generator whose sentence templates derive from CLUTRR 
 | Brain 01.6 | 74300016 | as 01.4. The natural stories of 01.5 were used again as old indexes: their key is in `run/FROZEN.json` |
 | Brain 01.7 | `brain-017/panel` | listed in [DATA.md](DATA.md) |
 | Brain 01.8 | `brain-018/panel` | not published, see the digest of the complete return in [DATA.md](DATA.md) |
+| Brain 01.9 | `brain-019` | `gold.json` and `answers.json` in [DATA.md](DATA.md) |
 | Seed 01, Seed 02, XR | 22101, 22102 (Seed 02) | keys were not in the source record |
 | Branch Reader 03 | in `gen_branch3.py` | hashes in `code-readers/branch-reader-03/FROZEN.sha256` |
 
