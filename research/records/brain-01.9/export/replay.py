@@ -25,24 +25,45 @@ def go(*jobs):
     return [o for o, _ in out], [e for _, e in out]
 
 
-def norm(x):
+def norm(x, digits=9):
     """Lists whose order followed the private words are compared as sets."""
     if isinstance(x, dict):
-        return {k: sorted((norm(i) for i in v), key=lambda i: json.dumps(i, sort_keys=True)) if k in ("flow", "terms", "branches", "kinds", "rules", "options", "candidates") and isinstance(v, list) else norm(v) for k, v in x.items()}
-    return [norm(i) for i in x] if isinstance(x, list) else round(x, 9) if isinstance(x, float) else x
+        return {k: sorted((norm(i, digits) for i in v), key=lambda i: json.dumps(norm(i), sort_keys=True)) if k in ("flow", "terms", "branches", "kinds", "rules", "options", "candidates") and isinstance(v, list) else norm(v, digits) for k, v in x.items()}
+    return [norm(i, digits) for i in x] if isinstance(x, list) else round(x, digits) if isinstance(x, float) else x
 
 
-def same(a, b):
-    """Equal structure and words; numbers may differ by at most 2e-9, because sums run in another order under aliases."""
+SIGNS = ("up", "down", "zero")
+
+
+def signs_fit(d):
+    """The three sign counts of a contrast must follow from its own values per pair."""
+    v = list(d["by_pair"].values())
+    return [d.get(k) for k in SIGNS] == [sum(x > 0 for x in v), sum(x < 0 for x in v), sum(x == 0 for x in v)]
+
+
+def same(a, b, sums=False):
+    """Equal structure and words. Numbers may differ by at most 2e-9, because sums run in another order under aliases.
+    Two consequences of that order are handled openly:
+    - Sums printed with six decimals (under "arms" and "counts") may differ by one unit of the last printed decimal, when the exact sum lies on a rounding border.
+    - Probabilities are stored with twelve decimals, so a pair whose difference is zero can show as -1e-12 and be counted as "down". The values per pair are
+      compared as numbers, and the counts up, down and zero are checked against the values of their own file instead of against each other."""
     if isinstance(a, dict):
-        return isinstance(b, dict) and a.keys() == b.keys() and all(same(a[k], b[k]) for k in a)
+        if not isinstance(b, dict) or a.keys() != b.keys():
+            return False
+        signed = "by_pair" in a and "up" in a
+        if signed and not (signs_fit(a) and signs_fit(b)):
+            return False
+        return all(same(a[k], b[k], (sums or k in ("arms", "counts")) and k != "utility") for k in a if not (signed and k in SIGNS))
     if isinstance(a, list):
-        return isinstance(b, list) and len(a) == len(b) and all(map(same, a, b))
+        return isinstance(b, list) and len(a) == len(b) and all(same(x, y, sums) for x, y in zip(a, b))
     if isinstance(a, float) or isinstance(b, float):
-        return all(isinstance(x, (int, float)) and not isinstance(x, bool) for x in (a, b)) and abs(a - b) <= 2e-9
+        if not all(isinstance(x, (int, float)) and not isinstance(x, bool) for x in (a, b)):
+            return False
+        return abs(a - b) <= 2e-9 or (sums and abs(a - b) <= 1.001e-6 and all(round(x, 6) == x for x in (a, b)))
     return a == b
 
 
+raw = lambda x: norm(x, 15)
 load = lambda p: json.loads(Path(p).read_text(encoding="utf-8"))
 line = lambda p: [json.dumps(norm(json.loads(l)), sort_keys=True) for l in open(p, encoding="utf-8")]
 
@@ -72,11 +93,11 @@ def main():
             result[f"histories {r}"] = rows(f"histories-{r}.*.jsonl")
         go(["metrics19.py", work, sealed, ",".join(routes)])
         a, b = load(work / "metrics.json"), load(DATA / "metrics.json")
-        result["metrics"] = all(same(norm(a[r]), norm(b[r])) for r in routes)
-        result["decision"] = same(norm(load(work / "decision.json")), norm(load(DATA / "decision.json")))
-        go(["safety19.py", work, sealed]); result["safety arms"] = same(norm(load(work / "safety.json")), norm(load(DATA / "safety.json"))) and rows("recheck.jsonl")
+        result["metrics"] = all(same(raw(a[r]), raw(b[r])) for r in routes)
+        result["decision"] = same(raw(load(work / "decision.json")), raw(load(DATA / "decision.json")))
+        go(["safety19.py", work, sealed]); result["safety arms"] = same(raw(load(work / "safety.json")), raw(load(DATA / "safety.json"))) and rows("recheck.jsonl")
         go(*[["explore19.py", work, sealed, k, N] for k in range(N)]); go(["explore19.py", work, sealed, "join", N])
-        result["planned pair"] = same(norm(load(work / "explore.json")), norm(load(DATA / "explore.json")))
+        result["planned pair"] = same(raw(load(work / "explore.json")), raw(load(DATA / "explore.json")))
         go(*[["proofs19.py", work, sealed, k, N] for k in range(N)]); result["proofs"] = rows("proofs.*.jsonl")
         go(["check19.py", "numbers", work, sealed], ["check19.py", "solver", work, sealed])
         c = load(work / "check-numbers.json")
