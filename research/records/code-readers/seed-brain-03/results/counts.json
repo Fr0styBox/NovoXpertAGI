@@ -1,0 +1,208 @@
+{
+ "units": {
+  "functions": 1791,
+  "groups": 1421
+ },
+ "legacy": {
+  "rows": 145,
+  "groups": 127,
+  "pairs": 153,
+  "endpoints_identical": true
+ },
+ "add_and_write": {
+  "rows": 0,
+  "groups": 1
+ },
+ "augmentation": {
+  "strict_rows": 66,
+  "strict_groups": 55,
+  "add_only_rows": 66,
+  "add_only_groups": 55,
+  "exploratory_rows": 66,
+  "exploratory_groups": 55,
+  "row_sets_equal": true,
+  "overlap_legacy_rows": 66,
+  "overlap_legacy_groups": 55,
+  "net_new_rows": 0,
+  "net_new_groups": 0,
+  "union_rows": 145,
+  "union_groups": 127,
+  "same_condition_rows": 66,
+  "same_condition_groups": 55
+ },
+ "aggregate": {
+  "rows": {
+   "absent": 145,
+   "add_member": 24,
+   "add_member_absent": 24,
+   "augment_key": 66,
+   "augment_key_present": 66,
+   "complex_expression": 17,
+   "different_store_name": 20,
+   "direct_same_names": 145,
+   "else": 76,
+   "intervening_statement": 32,
+   "membership_if": 417,
+   "nested_or_unresolved": 63,
+   "no_recognized_update": 65,
+   "outside_direct_branch": 63,
+   "present": 67,
+   "scanned": 1791,
+   "then": 136,
+   "total": 1791,
+   "unsupported_condition": 85,
+   "write_key": 121,
+   "write_key_absent": 121,
+   "write_key_present": 1
+  },
+  "groups": {
+   "absent": 127,
+   "add_member": 22,
+   "add_member_absent": 22,
+   "augment_key": 55,
+   "augment_key_present": 55,
+   "complex_expression": 16,
+   "different_store_name": 19,
+   "direct_same_names": 127,
+   "else": 64,
+   "intervening_statement": 30,
+   "membership_if": 359,
+   "nested_or_unresolved": 59,
+   "no_recognized_update": 61,
+   "outside_direct_branch": 52,
+   "present": 56,
+   "scanned": 1421,
+   "then": 119,
+   "total": 1421,
+   "unsupported_condition": 78,
+   "write_key": 106,
+   "write_key_absent": 106,
+   "write_key_present": 1
+  },
+  "groups_with_both_kinds": 1,
+  "candidate_slots": {
+   "complex_expression": 18,
+   "different_store_name": 20,
+   "direct_same_names": 220,
+   "intervening_statement": 34,
+   "nested_or_unresolved": 108,
+   "no_recognized_update": 74,
+   "outside_direct_branch": 67
+  },
+  "membership_conditions": 468,
+  "unsupported_conditions": 87,
+  "legacy_by_group": {
+   "strict_total": 127,
+   "legacy": 127,
+   "augmented": 0,
+   "legacy_and_augmented": 0,
+   "new_with_augmentation": 0,
+   "add_and_write": 1,
+   "absent_only": 126,
+   "present_only": 0,
+   "mixed": 1,
+   "by_kind_and_polarity": {
+    "add_member_absent": 22,
+    "add_member_present": 0,
+    "write_key_absent": 106,
+    "write_key_present": 1,
+    "augment_key_absent": 0,
+    "augment_key_present": 0
+   }
+  },
+  "legacy_by_row": {
+   "strict_total": 145,
+   "legacy": 145,
+   "augmented": 0,
+   "legacy_and_augmented": 0,
+   "new_with_augmentation": 0,
+   "add_and_write": 0,
+   "absent_only": 144,
+   "present_only": 0,
+   "mixed": 1,
+   "by_kind_and_polarity": {
+    "add_member_absent": 24,
+    "add_member_present": 0,
+    "write_key_absent": 121,
+    "write_key_present": 1,
+    "augment_key_absent": 0,
+    "augment_key_present": 0
+   }
+  },
+  "expanded_by_group": {
+   "strict_total": 127,
+   "legacy": 127,
+   "augmented": 55,
+   "legacy_and_augmented": 55,
+   "new_with_augmentation": 0,
+   "add_and_write": 1,
+   "absent_only": 71,
+   "present_only": 0,
+   "mixed": 56,
+   "by_kind_and_polarity": {
+    "add_member_absent": 22,
+    "add_member_present": 0,
+    "write_key_absent": 106,
+    "write_key_present": 1,
+    "augment_key_absent": 0,
+    "augment_key_present": 55
+   }
+  },
+  "expanded_by_row": {
+   "strict_total": 145,
+   "legacy": 145,
+   "augmented": 66,
+   "legacy_and_augmented": 66,
+   "new_with_augmentation": 0,
+   "add_and_write": 0,
+   "absent_only": 78,
+   "present_only": 0,
+   "mixed": 67,
+   "by_kind_and_polarity": {
+    "add_member_absent": 24,
+    "add_member_present": 0,
+    "write_key_absent": 121,
+    "write_key_present": 1,
+    "augment_key_absent": 0,
+    "augment_key_present": 66
+   }
+  },
+  "direct_pairs": {
+   "add_member_absent": 25,
+   "add_member_present": 0,
+   "write_key_absent": 127,
+   "write_key_present": 1,
+   "augment_key_absent": 0,
+   "augment_key_present": 67
+  },
+  "augmentation_operators": {
+   "Add_present": 67
+  },
+  "syntactic_agreement": {
+   "constant_absent": {
+    "pairs": {
+     "matching": 152,
+     "total": 220,
+     "fraction": 0.6909090909090909
+    },
+    "all_pairs_in_group": {
+     "matching": 71,
+     "total": 127,
+     "fraction": 0.5590551181102362
+    }
+   },
+   "kind_only": {
+    "pairs": {
+     "matching": 219,
+     "total": 220,
+     "fraction": 0.9954545454545455
+    },
+    "all_pairs_in_group": {
+     "matching": 126,
+     "total": 127,
+     "fraction": 0.9921259842519685
+    }
+   }
+  }
+ }
+}

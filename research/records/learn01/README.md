@@ -14,6 +14,7 @@
 - [PREREG.md](PREREG.md), the plan. [FROZEN.json](FROZEN.json) holds the hashes, taken at 2026-12-24T21:01:15Z before any reading.
 - [RESULTS.md](RESULTS.md), the result note. [results/score-main.txt](results/score-main.txt) and [results/score-old-stories.txt](results/score-old-stories.txt), the scorer's output.
 - [results/summary-main.json](results/summary-main.json) and [results/summary-old-stories.json](results/summary-old-stories.json), reduced from the full score files. The full files name people from the stories and are not here.
+- The aliased rows are in [`research/data/learn01`](../../data/README.md) under CC BY-NC 4.0: stories without text, readings, true links and all 17,235 stored decisions of both panels. `python research/data/check_data.py --numbers` computes the 50 of 68, the counts for each rule, the 30 of 71 against 37 and the old-story numbers from them.
 - `prepare.py`, `read.py`, `run.py`, `score.py`, `score_legacy.py`, `common.py`, `warm_*.py`, `tests/`: the code that ran. `score_legacy.py` was written after the main result.
 
 ## Rerun

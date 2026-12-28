@@ -3250,6 +3250,34 @@
    "edited": []
   },
   {
+   "path": "code-readers/ai-review-01/results/contrast-rows.jsonl",
+   "source": "aireview01/run01/contrast/scorer/gold.jsonl + aireview01/work/contrast-22201.jsonl + aireview01/work/contrast-22202.jsonl",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "d75f555707c27d733b1b77b261cd2ccd2d03ec799c1318ca2399b3bcb2b4c972",
+   "sha256": "c38f760f5dc7f6ab92791fa0d24a335c16ff0408f20b16c167c13f0eb88ece87",
+   "edited": [
+    "reduced"
+   ]
+  },
+  {
+   "path": "code-readers/ai-review-01/results/curriculum-rows.jsonl",
+   "source": "aireview01/run01/curriculum/dev_length.gold.jsonl + aireview01/run01/ergt/dev_length.pred.jsonl + aireview01/run01/ergt_perm/dev_length.pred.jsonl + aireview01/run01/ergt_random/dev_length.pred.jsonl + aireview01/run01/control/dev_length.pred.jsonl + aireview01/run01/abstract_control/dev_length.pred.jsonl + aireview01/run01/ergt_head_on_perm/dev_length.pred.jsonl + aireview01/run01/curriculum/test_length.gold.jsonl + aireview01/run01/ergt/test_length.pred.jsonl + aireview01/run01/ergt_perm/test_length.pred.jsonl + aireview01/run01/ergt_random/test_length.pred.jsonl + aireview01/run01/control/test_length.pred.jsonl + aireview01/run01/abstract_control/test_length.pred.jsonl + aireview01/run01/ergt_head_on_perm/test_length.pred.jsonl + aireview01/run01/curriculum/test_topology.gold.jsonl + aireview01/run01/ergt/test_topology.pred.jsonl + aireview01/run01/ergt_perm/test_topology.pred.jsonl + aireview01/run01/ergt_random/test_topology.pred.jsonl + aireview01/run01/control/test_topology.pred.jsonl + aireview01/run01/abstract_control/test_topology.pred.jsonl + aireview01/run01/ergt_head_on_perm/test_topology.pred.jsonl + aireview01/run01/curriculum/test_syntax.gold.jsonl + aireview01/run01/ergt/test_syntax.pred.jsonl + aireview01/run01/ergt_perm/test_syntax.pred.jsonl + aireview01/run01/ergt_random/test_syntax.pred.jsonl + aireview01/run01/control/test_syntax.pred.jsonl + aireview01/run01/abstract_control/test_syntax.pred.jsonl + aireview01/run01/ergt_head_on_perm/test_syntax.pred.jsonl",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "b5a9f284154b411dc599671557e861e14db6f906d1ff8893e98b5367533108e9",
+   "sha256": "89888405e0b2288971b7f1915f4f59773c970a88c5642056fd3e88da0a9df796",
+   "edited": [
+    "reduced"
+   ]
+  },
+  {
+   "path": "code-readers/ai-review-01/results/probe.json",
+   "source": "aireview01/work/probe.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "883685164e32e39e8bd320318de85537f7db4d29429827b19b19376bc42e6853",
+   "sha256": "883685164e32e39e8bd320318de85537f7db4d29429827b19b19376bc42e6853",
+   "edited": []
+  },
+  {
    "path": "code-readers/branch-reader-01/AMENDMENT-1.md",
    "source": "research/record/plans/BRANCH-READER-01-AMENDMENT.md",
    "commit": "dbd1dd0",
@@ -4551,6 +4579,86 @@
    "edited": []
   },
   {
+   "path": "code-readers/bridge-01/results/out-first-run.json",
+   "source": "bridge01/out-first-run.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "92e60b4810d0da416730a2a0b3c4bed5f2458a4f24c35bb5c15805e854b09dff",
+   "sha256": "92e60b4810d0da416730a2a0b3c4bed5f2458a4f24c35bb5c15805e854b09dff",
+   "edited": []
+  },
+  {
+   "path": "code-readers/bridge-01/results/out.json",
+   "source": "bridge01/out.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "f1aad11adb1a8d350056a0c0a9f8025c707b7515722eab30801e2e9990ea4bc4",
+   "sha256": "f1aad11adb1a8d350056a0c0a9f8025c707b7515722eab30801e2e9990ea4bc4",
+   "edited": []
+  },
+  {
+   "path": "code-readers/bridge-01/results/raw/22201-F-W1.json",
+   "source": "bridge01/raw/22201-F-W1.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "47d7cca58301deac40564bdbaf41c4dc2b37be41f71636a34cf692ca60df063d",
+   "sha256": "47d7cca58301deac40564bdbaf41c4dc2b37be41f71636a34cf692ca60df063d",
+   "edited": []
+  },
+  {
+   "path": "code-readers/bridge-01/results/raw/22201-F-opposite.json",
+   "source": "bridge01/raw/22201-F-opposite.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "5948c12a46c7f0051b9d095d14700afdb4041048f72393ded390c53b3651b12d",
+   "sha256": "5948c12a46c7f0051b9d095d14700afdb4041048f72393ded390c53b3651b12d",
+   "edited": []
+  },
+  {
+   "path": "code-readers/bridge-01/results/raw/22201-J-W1.json",
+   "source": "bridge01/raw/22201-J-W1.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "4177925c374fd8aee3ea8929a7c5ce6de8b6b3c9ca4b9d83413e7dbe3c6da932",
+   "sha256": "4177925c374fd8aee3ea8929a7c5ce6de8b6b3c9ca4b9d83413e7dbe3c6da932",
+   "edited": []
+  },
+  {
+   "path": "code-readers/bridge-01/results/raw/22201-J-opposite.json",
+   "source": "bridge01/raw/22201-J-opposite.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "fd3e8f1e94a4f3c685ad917a223956419ed0a39b7b9b5f09580ca2b5d8bb7608",
+   "sha256": "fd3e8f1e94a4f3c685ad917a223956419ed0a39b7b9b5f09580ca2b5d8bb7608",
+   "edited": []
+  },
+  {
+   "path": "code-readers/bridge-01/results/raw/22202-F-W1.json",
+   "source": "bridge01/raw/22202-F-W1.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "cc7fcffe742746982d9084119bc46bc08863929e9e1c52dffccaf341179fd532",
+   "sha256": "cc7fcffe742746982d9084119bc46bc08863929e9e1c52dffccaf341179fd532",
+   "edited": []
+  },
+  {
+   "path": "code-readers/bridge-01/results/raw/22202-F-opposite.json",
+   "source": "bridge01/raw/22202-F-opposite.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "e60fd75cc980fdb08bb1c2028461ca85ffcdcf109b7c4c9f9ed99cc14035c73d",
+   "sha256": "e60fd75cc980fdb08bb1c2028461ca85ffcdcf109b7c4c9f9ed99cc14035c73d",
+   "edited": []
+  },
+  {
+   "path": "code-readers/bridge-01/results/raw/22202-J-W1.json",
+   "source": "bridge01/raw/22202-J-W1.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "7fab5fb4ce13977a04173dbb4be1e342cd14721f89b8cab7721edef98fee9e8f",
+   "sha256": "7fab5fb4ce13977a04173dbb4be1e342cd14721f89b8cab7721edef98fee9e8f",
+   "edited": []
+  },
+  {
+   "path": "code-readers/bridge-01/results/raw/22202-J-opposite.json",
+   "source": "bridge01/raw/22202-J-opposite.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "a10677dd5d3c93185b2550d7931c3d68b2db7a9d230203cb270d4313a93d1df9",
+   "sha256": "a10677dd5d3c93185b2550d7931c3d68b2db7a9d230203cb270d4313a93d1df9",
+   "edited": []
+  },
+  {
    "path": "code-readers/induce-01/NOTE.md",
    "source": "research/record/earlier-runs/induce01/NOTE.md",
    "commit": "dbd1dd0",
@@ -4608,6 +4716,22 @@
    "commit": "dbd1dd0",
    "source_sha256": "5e3e6a4a71c9d52c3bc7abe4fa8c0b401fc9704e91d2551c63c3fc00a63aa72d",
    "sha256": "5e3e6a4a71c9d52c3bc7abe4fa8c0b401fc9704e91d2551c63c3fc00a63aa72d",
+   "edited": []
+  },
+  {
+   "path": "code-readers/induce-01/results/readings.json",
+   "source": "induce01/readings.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "8d40d3022563c8d3e8cf3edec6fbf8ff48dd2d9c6420db10ae647f4f7e2b1911",
+   "sha256": "8d40d3022563c8d3e8cf3edec6fbf8ff48dd2d9c6420db10ae647f4f7e2b1911",
+   "edited": []
+  },
+  {
+   "path": "code-readers/induce-01/results/runs.json",
+   "source": "induce01/runs.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "aaa888f9ea9309a08d37756546be669f6b6629c0cea002a14e47fa7c64ab6c8d",
+   "sha256": "aaa888f9ea9309a08d37756546be669f6b6629c0cea002a14e47fa7c64ab6c8d",
    "edited": []
   },
   {
@@ -4711,6 +4835,22 @@
    "edited": []
   },
   {
+   "path": "code-readers/live-fact-01/results/previews.json",
+   "source": "livefact01/previews.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "bb2b1b0a78339a29e32bd1e88779f3d68446ef1ec90b3a2d4777b96bd039706d",
+   "sha256": "bb2b1b0a78339a29e32bd1e88779f3d68446ef1ec90b3a2d4777b96bd039706d",
+   "edited": []
+  },
+  {
+   "path": "code-readers/live-fact-01/results/result.json",
+   "source": "livefact01/result.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "d8b572bee909b7223c5192ebcbce6cef3b50554b8ba817fcf5e3723d44796230",
+   "sha256": "d8b572bee909b7223c5192ebcbce6cef3b50554b8ba817fcf5e3723d44796230",
+   "edited": []
+  },
+  {
    "path": "code-readers/seed-01/NOTE.md",
    "source": "research/record/earlier-runs/seed01/SEED_REPORT.md",
    "commit": "dbd1dd0",
@@ -4755,6 +4895,42 @@
    "source_sha256": "2990893ec51f031f2d58e396bfbafe38571491864330091d700866a51ac2c984",
    "sha256": "2990893ec51f031f2d58e396bfbafe38571491864330091d700866a51ac2c984",
    "edited": []
+  },
+  {
+   "path": "code-readers/seed-02/results/scores-complete.json",
+   "source": "seed02/job/scores-complete.json",
+   "commit": "local study folder, 2026-12-23",
+   "source_sha256": "643f286a4f6592122e79a6901937a6f8707f2befe574f2860a581fcca29eee62",
+   "sha256": "643f286a4f6592122e79a6901937a6f8707f2befe574f2860a581fcca29eee62",
+   "edited": []
+  },
+  {
+   "path": "code-readers/seed-02/results/scores.json",
+   "source": "seed02/job/scores.json",
+   "commit": "local study folder, 2026-12-23",
+   "source_sha256": "33da8ce89878e7c4d8667b4802bb79c0760d093af67c4217fa6726e4bb168f6d",
+   "sha256": "33da8ce89878e7c4d8667b4802bb79c0760d093af67c4217fa6726e4bb168f6d",
+   "edited": []
+  },
+  {
+   "path": "code-readers/seed-brain-02/results/counts.json",
+   "source": "seedbrain02/private/aggregate.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "5c8987c364330b1509e6b9fe5b5802ef86923de470a44bc7c1f1a2523874425b",
+   "sha256": "617aeef68be575a71c97a3cfa9b15920e243d2afe40925be13fe2f65026c079d",
+   "edited": [
+    "reduced"
+   ]
+  },
+  {
+   "path": "code-readers/seed-brain-03/results/counts.json",
+   "source": "seedbrain03/private/aggregate.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "bafbfc9f6478f6e168d8669ef3f0cfe4c784516325ef38b63a47c2b0299f3e4f",
+   "sha256": "8b11d0d42e27f61ccf222db6a06c4d78c0698f7181f83fecbca1a950a44052ae",
+   "edited": [
+    "reduced"
+   ]
   },
   {
    "path": "code-readers/shared-code/codereader2.py",
@@ -4913,6 +5089,174 @@
    "edited": []
   },
   {
+   "path": "code-readers/transfer-01/results/pair1/A/a-withdraw.json",
+   "source": "transfer01/pair1/A/a-withdraw.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "e5fd4c69cfdf0f705b726e5c2f0a315ebfad6daaf3cbb6c9ccab4189389531f7",
+   "sha256": "e5fd4c69cfdf0f705b726e5c2f0a315ebfad6daaf3cbb6c9ccab4189389531f7",
+   "edited": []
+  },
+  {
+   "path": "code-readers/transfer-01/results/pair1/A/a.json",
+   "source": "transfer01/pair1/A/a.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "b688cec4c0eebc2d82c271d807a1b6b55b0a0cc6cdb0c34fbc1dbcfc3794704d",
+   "sha256": "b688cec4c0eebc2d82c271d807a1b6b55b0a0cc6cdb0c34fbc1dbcfc3794704d",
+   "edited": []
+  },
+  {
+   "path": "code-readers/transfer-01/results/pair1/A/outbox.json",
+   "source": "transfer01/pair1/A/outbox.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "f87327add17e31dd1e11144b6dfefa7cdb06480f2cb3f895f58bc8ac8f26d938",
+   "sha256": "f87327add17e31dd1e11144b6dfefa7cdb06480f2cb3f895f58bc8ac8f26d938",
+   "edited": []
+  },
+  {
+   "path": "code-readers/transfer-01/results/pair1/A/reading.json",
+   "source": "transfer01/pair1/A/reading.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "63b54528cc997c83091c2d5f92a9ede2ed0282d642dcbfa48fe8b2098ef27f2e",
+   "sha256": "63b54528cc997c83091c2d5f92a9ede2ed0282d642dcbfa48fe8b2098ef27f2e",
+   "edited": []
+  },
+  {
+   "path": "code-readers/transfer-01/results/pair1/A/withdrawal.json",
+   "source": "transfer01/pair1/A/withdrawal.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "838e6f47d07380fb7e10ca0454acffacdcee55545ae4c30d9b54f0c41e99011f",
+   "sha256": "838e6f47d07380fb7e10ca0454acffacdcee55545ae4c30d9b54f0c41e99011f",
+   "edited": []
+  },
+  {
+   "path": "code-readers/transfer-01/results/pair1/B/decisions.json",
+   "source": "transfer01/pair1/B/decisions.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "fb408139ee61b409b9988cfbb80de08b2cdcbafa478e53bf0db4e1e5454f55ba",
+   "sha256": "fb408139ee61b409b9988cfbb80de08b2cdcbafa478e53bf0db4e1e5454f55ba",
+   "edited": []
+  },
+  {
+   "path": "code-readers/transfer-01/results/pair1/B/dependency.json",
+   "source": "transfer01/pair1/B/dependency.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "8a5cc44676f68cf39ec11952924a69c9cb7dd6ce1e28adcf477e497bfa9dc388",
+   "sha256": "8a5cc44676f68cf39ec11952924a69c9cb7dd6ce1e28adcf477e497bfa9dc388",
+   "edited": []
+  },
+  {
+   "path": "code-readers/transfer-01/results/pair1/B/readings.json",
+   "source": "transfer01/pair1/B/readings.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "5794a5a0b3f5e522ca75e280b7ff05c49217fb6bb264096e2536fef36e4f7654",
+   "sha256": "5794a5a0b3f5e522ca75e280b7ff05c49217fb6bb264096e2536fef36e4f7654",
+   "edited": []
+  },
+  {
+   "path": "code-readers/transfer-01/results/pair1/B/restart.json",
+   "source": "transfer01/pair1/B/restart.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "63056cbe1557978933b543cf57452e580b6cadcb0a20daf0e4bd518ac0be5535",
+   "sha256": "63056cbe1557978933b543cf57452e580b6cadcb0a20daf0e4bd518ac0be5535",
+   "edited": []
+  },
+  {
+   "path": "code-readers/transfer-01/results/pair1/B/withdraw.json",
+   "source": "transfer01/pair1/B/withdraw.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "3c9c001496aae4c3f01c3beb49f7b383fe213574f772e5e726142e7667a75e24",
+   "sha256": "3c9c001496aae4c3f01c3beb49f7b383fe213574f772e5e726142e7667a75e24",
+   "edited": []
+  },
+  {
+   "path": "code-readers/transfer-01/results/pair2/A/a-withdraw.json",
+   "source": "transfer01/pair2/A/a-withdraw.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "e5fd4c69cfdf0f705b726e5c2f0a315ebfad6daaf3cbb6c9ccab4189389531f7",
+   "sha256": "e5fd4c69cfdf0f705b726e5c2f0a315ebfad6daaf3cbb6c9ccab4189389531f7",
+   "edited": []
+  },
+  {
+   "path": "code-readers/transfer-01/results/pair2/A/a.json",
+   "source": "transfer01/pair2/A/a.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "b688cec4c0eebc2d82c271d807a1b6b55b0a0cc6cdb0c34fbc1dbcfc3794704d",
+   "sha256": "b688cec4c0eebc2d82c271d807a1b6b55b0a0cc6cdb0c34fbc1dbcfc3794704d",
+   "edited": []
+  },
+  {
+   "path": "code-readers/transfer-01/results/pair2/A/outbox.json",
+   "source": "transfer01/pair2/A/outbox.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "4e814488b8b8064779c00da0d012b9314743758e70274a7badcd7e0c6b754796",
+   "sha256": "4e814488b8b8064779c00da0d012b9314743758e70274a7badcd7e0c6b754796",
+   "edited": []
+  },
+  {
+   "path": "code-readers/transfer-01/results/pair2/A/reading.json",
+   "source": "transfer01/pair2/A/reading.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "974c3cbc37ab639681770afbbf54df99fc7cf0813345422ac8cdbd2b1eeec1c6",
+   "sha256": "974c3cbc37ab639681770afbbf54df99fc7cf0813345422ac8cdbd2b1eeec1c6",
+   "edited": []
+  },
+  {
+   "path": "code-readers/transfer-01/results/pair2/A/withdrawal.json",
+   "source": "transfer01/pair2/A/withdrawal.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "838e6f47d07380fb7e10ca0454acffacdcee55545ae4c30d9b54f0c41e99011f",
+   "sha256": "838e6f47d07380fb7e10ca0454acffacdcee55545ae4c30d9b54f0c41e99011f",
+   "edited": []
+  },
+  {
+   "path": "code-readers/transfer-01/results/pair2/B/decisions.json",
+   "source": "transfer01/pair2/B/decisions.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "fb408139ee61b409b9988cfbb80de08b2cdcbafa478e53bf0db4e1e5454f55ba",
+   "sha256": "fb408139ee61b409b9988cfbb80de08b2cdcbafa478e53bf0db4e1e5454f55ba",
+   "edited": []
+  },
+  {
+   "path": "code-readers/transfer-01/results/pair2/B/dependency.json",
+   "source": "transfer01/pair2/B/dependency.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "8a5cc44676f68cf39ec11952924a69c9cb7dd6ce1e28adcf477e497bfa9dc388",
+   "sha256": "8a5cc44676f68cf39ec11952924a69c9cb7dd6ce1e28adcf477e497bfa9dc388",
+   "edited": []
+  },
+  {
+   "path": "code-readers/transfer-01/results/pair2/B/readings.json",
+   "source": "transfer01/pair2/B/readings.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "0ca572a18f4c1483466f76b1550058115d136e02642155f1113b2d70c3410396",
+   "sha256": "0ca572a18f4c1483466f76b1550058115d136e02642155f1113b2d70c3410396",
+   "edited": []
+  },
+  {
+   "path": "code-readers/transfer-01/results/pair2/B/restart.json",
+   "source": "transfer01/pair2/B/restart.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "63056cbe1557978933b543cf57452e580b6cadcb0a20daf0e4bd518ac0be5535",
+   "sha256": "63056cbe1557978933b543cf57452e580b6cadcb0a20daf0e4bd518ac0be5535",
+   "edited": []
+  },
+  {
+   "path": "code-readers/transfer-01/results/pair2/B/withdraw.json",
+   "source": "transfer01/pair2/B/withdraw.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "3c9c001496aae4c3f01c3beb49f7b383fe213574f772e5e726142e7667a75e24",
+   "sha256": "3c9c001496aae4c3f01c3beb49f7b383fe213574f772e5e726142e7667a75e24",
+   "edited": []
+  },
+  {
+   "path": "code-readers/transfer-01/results/score.json",
+   "source": "transfer01/score.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "de822c7c31bcf9c4d4f2d98dd1fab96a879cee34e4a081b7c517ee06ae3337ae",
+   "sha256": "de822c7c31bcf9c4d4f2d98dd1fab96a879cee34e4a081b7c517ee06ae3337ae",
+   "edited": []
+  },
+  {
    "path": "code-readers/transfer-01/score.py",
    "source": "research/record/earlier-runs/transfer01/score.py",
    "commit": "dbd1dd0",
@@ -4975,11 +5319,115 @@
    "edited": []
   },
   {
+   "path": "code-readers/xr-head-01/results/bridge-first-run.json",
+   "source": "head01/out/bridge-first-run.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "3ed15b7ee176d274d59175d586090ceaa7e855c8423a6ca2b787de230e57047d",
+   "sha256": "3ed15b7ee176d274d59175d586090ceaa7e855c8423a6ca2b787de230e57047d",
+   "edited": []
+  },
+  {
+   "path": "code-readers/xr-head-01/results/bridge.json",
+   "source": "head01/out/bridge.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "5f560472fa3b15be48a21069a3b85f50620e4c4a3292bca6d10228d2fea17111",
+   "sha256": "5f560472fa3b15be48a21069a3b85f50620e4c4a3292bca6d10228d2fea17111",
+   "edited": []
+  },
+  {
+   "path": "code-readers/xr-head-01/results/fit-22201.json",
+   "source": "head01/out/fit-22201.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "109f609f7db3eb92d7c16ed428e2e700acf16f3b354a03f6481d6e5bab6abc70",
+   "sha256": "109f609f7db3eb92d7c16ed428e2e700acf16f3b354a03f6481d6e5bab6abc70",
+   "edited": []
+  },
+  {
+   "path": "code-readers/xr-head-01/results/fit-22202.json",
+   "source": "head01/out/fit-22202.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "c5e6b1ae3489d5456036a32ed3c94ef74dd0b9ad4bbbd35b52df01d570e5c59b",
+   "sha256": "c5e6b1ae3489d5456036a32ed3c94ef74dd0b9ad4bbbd35b52df01d570e5c59b",
+   "edited": []
+  },
+  {
+   "path": "code-readers/xr-head-01/results/panel-rows.jsonl",
+   "source": "head01/panel/evaluator_only.jsonl + head01/out/panel-export-F-22201.jsonl + head01/out/panel-export-T-22201.jsonl + head01/out/panel-export-T_unconstrained-22201.jsonl + head01/out/panel-export-A-22201.jsonl + head01/out/panel-export-J-22201.jsonl + head01/out/panel-export-F-22202.jsonl + head01/out/panel-export-T-22202.jsonl + head01/out/panel-export-T_unconstrained-22202.jsonl + head01/out/panel-export-A-22202.jsonl + head01/out/panel-export-J-22202.jsonl",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "aa15f3fbd270a5a70cbadbd4348d2c8c4ac7e2fc78ecb5fb4833ce5ea83176a2",
+   "sha256": "b38fe84819d2cf70d90a0b3e6a55486ae0e0b329f1acce5f35745e1b9ae87631",
+   "edited": [
+    "reduced"
+   ]
+  },
+  {
+   "path": "code-readers/xr-head-01/results/pre-22201.json",
+   "source": "head01/out/pre-22201.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "f6ad18622d6c249d4e478089b50de16a963d1aec95aa7d7341722bc953ed11b1",
+   "sha256": "f6ad18622d6c249d4e478089b50de16a963d1aec95aa7d7341722bc953ed11b1",
+   "edited": []
+  },
+  {
+   "path": "code-readers/xr-head-01/results/pre-22202.json",
+   "source": "head01/out/pre-22202.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "d7e7ff9805485d953dc7960d6b34d4600c21ce50d45dcafa9d07c00ca23116b5",
+   "sha256": "d7e7ff9805485d953dc7960d6b34d4600c21ce50d45dcafa9d07c00ca23116b5",
+   "edited": []
+  },
+  {
+   "path": "code-readers/xr-head-01/results/score-22201.json",
+   "source": "head01/out/score-22201.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "be8730d974c5821b8b91fe334463ed2914af75bca1cc4cbc378ae1373011dc75",
+   "sha256": "47545af2c156939a9569dffb552267569a1e61ab5de8f8e38a6ddcc04adc7123",
+   "edited": [
+    "reduced"
+   ]
+  },
+  {
+   "path": "code-readers/xr-head-01/results/score-22202.json",
+   "source": "head01/out/score-22202.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "ac277fb102d7c032ddff011748e511904ff16a8d30be69687b57737f0d4d6f23",
+   "sha256": "7fab6df70cca7528795b920c1ff73e301b00c20a7ac2c21f2059b75f097e6741",
+   "edited": [
+    "reduced"
+   ]
+  },
+  {
+   "path": "code-readers/xr-head-01/results/training-rows.jsonl",
+   "source": "review01/xr/job/data/diverse/train-targets.jsonl + head01/out/train-F-22201.jsonl + head01/out/train-T-22201.jsonl + head01/out/train-T_unconstrained-22201.jsonl + head01/out/train-A-22201.jsonl + head01/out/train-J-22201.jsonl + head01/out/train-F-22202.jsonl + head01/out/train-T-22202.jsonl + head01/out/train-T_unconstrained-22202.jsonl + head01/out/train-A-22202.jsonl + head01/out/train-J-22202.jsonl",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "9c1ccf7a48b4e0ace588d7873258631f23051c0c633a017a6b039120b6722761",
+   "sha256": "cb23b6b1ce435b924770cfbced4a528afd58b4922758f46b8586117aa54c1bbf",
+   "edited": [
+    "reduced"
+   ]
+  },
+  {
    "path": "code-readers/xr-head-01/run.py",
    "source": "research/record/earlier-runs/head01/run.py",
    "commit": "dbd1dd0",
    "source_sha256": "936d12efc680426be6a4cb7822419cd0e7501004d5a8c81d70db511ee3a918f3",
    "sha256": "936d12efc680426be6a4cb7822419cd0e7501004d5a8c81d70db511ee3a918f3",
+   "edited": []
+  },
+  {
+   "path": "code-readers/xr-round-01/results/scores.json",
+   "source": "review01/xr/job/scores.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "af2067925057b3c935eaf1fd9d58a69e0d1ef3d8bbcdcc18a3ec62d1753092cf",
+   "sha256": "af2067925057b3c935eaf1fd9d58a69e0d1ef3d8bbcdcc18a3ec62d1753092cf",
+   "edited": []
+  },
+  {
+   "path": "code-readers/xr-round-01/results/scores.rows.json",
+   "source": "review01/xr/job/scores.rows.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "8ab08e3cb874a54d906037f5637da8d246381aad53cb4d532ebe867f74056206",
+   "sha256": "8ab08e3cb874a54d906037f5637da8d246381aad53cb4d532ebe867f74056206",
    "edited": []
   },
   {
@@ -5293,6 +5741,112 @@
    "commit": "2e3a2e8",
    "source_sha256": "74f55571b7ec2ea94ad7439e60cbaf34157c4cb96a56b8c0203d66f3fe960279",
    "sha256": "74f55571b7ec2ea94ad7439e60cbaf34157c4cb96a56b8c0203d66f3fe960279",
+   "edited": []
+  },
+  {
+   "path": "kinship-reading/one-rule/totals.json",
+   "source": "h1/run/out/post.json + h2/t1/test1.json + h1/run/out/post2.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "721939404270e8428ad4101d99d3478b49a07bc563d4b5a22fba4b2f9d7becd1",
+   "sha256": "21ff00898b0572afd885948349e9128554c1d9f138d2fa4341c4cbb6fbbb3ead",
+   "edited": [
+    "reduced"
+   ]
+  },
+  {
+   "path": "kinship-reading/test-2/PROTOCOL_T2.sha256",
+   "source": "h2/PROTOCOL_T2.sha256",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "9406de17905819235bc3567fe74bc57bf57f3757ce7a3ba72432d22c0a7f79b3",
+   "sha256": "9406de17905819235bc3567fe74bc57bf57f3757ce7a3ba72432d22c0a7f79b3",
+   "edited": []
+  },
+  {
+   "path": "kinship-reading/test-2/PROTOCOL_T2_AMENDMENT.md",
+   "source": "h2/PROTOCOL_T2_AMENDMENT.md",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "057fbb9bc0ddb040cc5f0829d8d6f56e4b1788c9fac24ba1cc9f5f3128ead050",
+   "sha256": "057fbb9bc0ddb040cc5f0829d8d6f56e4b1788c9fac24ba1cc9f5f3128ead050",
+   "edited": []
+  },
+  {
+   "path": "kinship-reading/test-2/PROTOCOL_T2_FROZEN.md",
+   "source": "h2/PROTOCOL_T2_FROZEN.md",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "51d038f88708b06832adccc6029d9571378f2483253c7ad7b6e425bb5109def9",
+   "sha256": "51d038f88708b06832adccc6029d9571378f2483253c7ad7b6e425bb5109def9",
+   "edited": []
+  },
+  {
+   "path": "kinship-reading/test-2/analyse_t2.py",
+   "source": "h2/analyse_t2.py",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "d02304dd2c19b53082ec90fe0ceface5e61df1e3b80d88e10a7e67dffee9411e",
+   "sha256": "d02304dd2c19b53082ec90fe0ceface5e61df1e3b80d88e10a7e67dffee9411e",
+   "edited": []
+  },
+  {
+   "path": "kinship-reading/test-2/runs/ergt_s11/result.json",
+   "source": "h2/runs/ergt_s11/result.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "e607209a928c6b2dcfa692c1dafc7f2d3509e659f4025a0062a9557b62837ca2",
+   "sha256": "e607209a928c6b2dcfa692c1dafc7f2d3509e659f4025a0062a9557b62837ca2",
+   "edited": []
+  },
+  {
+   "path": "kinship-reading/test-2/runs/ergt_s22/result.json",
+   "source": "h2/runs/ergt_s22/result.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "ee9284338bbd9e013d28a1112b9cc9ee7573109f6e0c916acbf58df099b58046",
+   "sha256": "ee9284338bbd9e013d28a1112b9cc9ee7573109f6e0c916acbf58df099b58046",
+   "edited": []
+  },
+  {
+   "path": "kinship-reading/test-2/runs/ergt_s33/result.json",
+   "source": "h2/runs/ergt_s33/result.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "45ba953c01c8343678b22c3a6410812f2874b1c477ca451296a97cf8fc4ec52b",
+   "sha256": "45ba953c01c8343678b22c3a6410812f2874b1c477ca451296a97cf8fc4ec52b",
+   "edited": []
+  },
+  {
+   "path": "kinship-reading/test-2/runs/tf_s11/result.json",
+   "source": "h2/runs/tf_s11/result.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "e86bfc4b1e7560139351346879b7ba7558951af92ca0b039e0aa70d296bb316d",
+   "sha256": "e86bfc4b1e7560139351346879b7ba7558951af92ca0b039e0aa70d296bb316d",
+   "edited": []
+  },
+  {
+   "path": "kinship-reading/test-2/runs/tf_s22/result.json",
+   "source": "h2/runs/tf_s22/result.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "68e4fb1f7b7d6984575224041aa263cf17c2cd967c1b46ae61fe28a2e30e9343",
+   "sha256": "68e4fb1f7b7d6984575224041aa263cf17c2cd967c1b46ae61fe28a2e30e9343",
+   "edited": []
+  },
+  {
+   "path": "kinship-reading/test-2/runs/tf_s33/result.json",
+   "source": "h2/runs/tf_s33/result.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "4e3401c8023d56a901bcc6363dbb8675e51fb3a94d51aca822c326b4bd85b749",
+   "sha256": "4e3401c8023d56a901bcc6363dbb8675e51fb3a94d51aca822c326b4bd85b749",
+   "edited": []
+  },
+  {
+   "path": "kinship-reading/test-2/t2.py",
+   "source": "h2/t2.py",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "e5b93eca7173578947b6f0e874818357e9b7813a464c4ed765ce17e507c83ef8",
+   "sha256": "e5b93eca7173578947b6f0e874818357e9b7813a464c4ed765ce17e507c83ef8",
+   "edited": []
+  },
+  {
+   "path": "kinship-reading/test-2/t2_summary.json",
+   "source": "h2/t2_summary.json",
+   "commit": "local study folder, 2026-12-24",
+   "source_sha256": "f67c689ee6ad58f358c1ca3018c9650de094d558955023c765072c1da085230c",
+   "sha256": "f67c689ee6ad58f358c1ca3018c9650de094d558955023c765072c1da085230c",
    "edited": []
   },
   {

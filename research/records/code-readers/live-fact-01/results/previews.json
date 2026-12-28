@@ -1,0 +1,226 @@
+[
+ {
+  "tag": "p0",
+  "after": {
+   "status": "candidate",
+   "rivals": 2,
+   "candidate_live": true,
+   "missing_role": 1,
+   "supports": 2,
+   "experimental_probe": {
+    "rows_differ_only_in_role": 1,
+    "program_keeps": 1,
+    "requirement_keeps": 2
+   },
+   "normal_consumer": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "namespace_fact_true_in_rivals": [
+    2,
+    4
+   ],
+   "spent": 3,
+   "unrelated_kept": true
+  }
+ },
+ {
+  "tag": "p1",
+  "after": {
+   "status": "candidate",
+   "rivals": 2,
+   "candidate_live": true,
+   "missing_role": 2,
+   "supports": 1,
+   "experimental_probe": {
+    "rows_differ_only_in_role": 2,
+    "program_keeps": 1,
+    "requirement_keeps": 2
+   },
+   "normal_consumer": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "namespace_fact_true_in_rivals": [
+    2,
+    4
+   ],
+   "spent": 2,
+   "unrelated_kept": true
+  }
+ },
+ {
+  "tag": "p2",
+  "after": {
+   "status": "candidate",
+   "rivals": 2,
+   "candidate_live": true,
+   "missing_role": 1,
+   "supports": 2,
+   "experimental_probe": {
+    "rows_differ_only_in_role": 1,
+    "program_keeps": 1,
+    "requirement_keeps": 2
+   },
+   "normal_consumer": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "namespace_fact_true_in_rivals": [
+    2,
+    4
+   ],
+   "spent": 3,
+   "unrelated_kept": true
+  }
+ },
+ {
+  "tag": "p3",
+  "after": {
+   "status": "candidate",
+   "rivals": 2,
+   "candidate_live": true,
+   "missing_role": 2,
+   "supports": 1,
+   "experimental_probe": {
+    "rows_differ_only_in_role": 2,
+    "program_keeps": 1,
+    "requirement_keeps": 2
+   },
+   "normal_consumer": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "namespace_fact_true_in_rivals": [
+    2,
+    4
+   ],
+   "spent": 2,
+   "unrelated_kept": true
+  }
+ },
+ {
+  "tag": "p4",
+  "after": {
+   "status": "candidate",
+   "rivals": 2,
+   "candidate_live": true,
+   "missing_role": 1,
+   "supports": 2,
+   "experimental_probe": {
+    "rows_differ_only_in_role": 1,
+    "program_keeps": 1,
+    "requirement_keeps": 2
+   },
+   "normal_consumer": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "namespace_fact_true_in_rivals": [
+    2,
+    4
+   ],
+   "spent": 3,
+   "unrelated_kept": true
+  }
+ },
+ {
+  "tag": "p5",
+  "after": {
+   "status": "candidate",
+   "rivals": 2,
+   "candidate_live": true,
+   "missing_role": 2,
+   "supports": 1,
+   "experimental_probe": {
+    "rows_differ_only_in_role": 2,
+    "program_keeps": 1,
+    "requirement_keeps": 2
+   },
+   "normal_consumer": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "namespace_fact_true_in_rivals": [
+    2,
+    4
+   ],
+   "spent": 2,
+   "unrelated_kept": true
+  }
+ },
+ {
+  "tag": "p6",
+  "after": {
+   "status": "candidate",
+   "rivals": 2,
+   "candidate_live": true,
+   "missing_role": 1,
+   "supports": 2,
+   "experimental_probe": {
+    "rows_differ_only_in_role": 1,
+    "program_keeps": 1,
+    "requirement_keeps": 2
+   },
+   "normal_consumer": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "namespace_fact_true_in_rivals": [
+    2,
+    4
+   ],
+   "spent": 3,
+   "unrelated_kept": true
+  }
+ },
+ {
+  "tag": "p7",
+  "after": {
+   "status": "candidate",
+   "rivals": 2,
+   "candidate_live": true,
+   "missing_role": 2,
+   "supports": 1,
+   "experimental_probe": {
+    "rows_differ_only_in_role": 2,
+    "program_keeps": 1,
+    "requirement_keeps": 2
+   },
+   "normal_consumer": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "namespace_fact_true_in_rivals": [
+    2,
+    4
+   ],
+   "spent": 2,
+   "unrelated_kept": true
+  }
+ }
+]

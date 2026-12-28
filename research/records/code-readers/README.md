@@ -26,3 +26,7 @@ All readers here are new networks built on the geometric substrate of ERGT and t
 [shared-code](shared-code/README.md) holds the reader, generators and scorers that several studies use.
 
 **Lesson for the next attempt.** Test every simple cue before training: position, counts, distance and update kind. In Branch Reader 01 the token gap modulo 6 predicted the label perfectly, and nobody saw it until later.
+
+## Check the numbers
+
+`python -B recount.py --check` recomputes the numbers of ten pages from the rows in their `results/` folders. `python -B rerun.py` runs Induce 01, Live Fact 01, Bridge 01 and Transfer 01 again from the stored readings of the reader and compares every result. Both work offline and need no model. `rerun.py` uses the application code of this repository, so it can also fail because that code has changed.

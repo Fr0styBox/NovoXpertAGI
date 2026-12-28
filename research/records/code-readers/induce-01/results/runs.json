@@ -1,0 +1,474 @@
+[
+ {
+  "seed": 22201,
+  "history": "H1",
+  "reading": {
+   "proof_applied": true,
+   "admission": [
+    "admitted",
+    "syntax_established"
+   ],
+   "after_support": [
+    "admitted",
+    "syntax_established"
+   ],
+   "usable": true,
+   "effect": "keep_unseen",
+   "key_field_count": 1,
+   "rule_matches_execution": true
+  },
+  "trace": [
+   {
+    "step": "initial",
+    "status": "ambiguous",
+    "survivors": 3
+   },
+   {
+    "step": "question",
+    "changed_roles": [
+     1
+    ],
+    "answer_keep_both": true,
+    "executed_keep_both": false,
+    "status": "ambiguous",
+    "survivors": 2
+   },
+   {
+    "step": "question",
+    "changed_roles": [
+     2
+    ],
+    "answer_keep_both": false,
+    "executed_keep_both": false,
+    "status": "candidate",
+    "survivors": 1
+   }
+  ],
+  "result": "candidate",
+  "lesson": {
+   "schema": "private/induced-lesson/0",
+   "effect": "keep_unseen",
+   "intended_key_roles": [
+    0,
+    1
+   ],
+   "missing_roles": [
+    1
+   ],
+   "extra_roles": [],
+   "guard": {
+    "implementation_key_lacks_roles": [
+     1
+    ]
+   },
+   "probe": {
+    "rows_differ_only_in_roles": [
+     1
+    ],
+    "program_keeps_both": false,
+    "required_keeps_both": true
+   }
+  },
+  "validation": {
+   "cases": 14,
+   "correct": 14,
+   "probe_exposes_loss": true,
+   "passed": true
+  },
+  "renamed": {
+   "same_meaning": true,
+   "validation_passed": true
+  },
+  "controls": {
+   "failure_evidence_withheld": {
+    "observed": "no_verified_failure",
+    "no_lesson": true
+   },
+   "one_answer_contradicted": {
+    "observed": "inconsistent_or_out_of_family",
+    "no_lesson": true
+   },
+   "required_relation_removed": {
+    "observed": "rejected",
+    "no_lesson": true
+   },
+   "all_queries_denied": {
+    "observed": "ambiguous",
+    "no_lesson": true
+   }
+  },
+  "baselines": {
+   "fixed_template_first_context": {
+    "missing": [
+     1
+    ],
+    "correct": true,
+    "questions": 0
+   },
+   "ask_each_context_alone": {
+    "missing": [
+     1
+    ],
+    "correct": true,
+    "questions": 2
+   },
+   "direct_key_comparison_full_requirement": {
+    "missing": [
+     1
+    ],
+    "correct": true,
+    "questions": 0,
+    "note": "given the whole requirement"
+   }
+  }
+ },
+ {
+  "seed": 22201,
+  "history": "H2",
+  "reading": {
+   "proof_applied": true,
+   "admission": [
+    "admitted",
+    "syntax_established"
+   ],
+   "after_support": [
+    "admitted",
+    "syntax_established"
+   ],
+   "usable": true,
+   "effect": "keep_unseen",
+   "key_field_count": 1,
+   "rule_matches_execution": true
+  },
+  "trace": [
+   {
+    "step": "initial",
+    "status": "ambiguous",
+    "survivors": 3
+   },
+   {
+    "step": "question",
+    "changed_roles": [
+     1
+    ],
+    "answer_keep_both": false,
+    "executed_keep_both": false,
+    "status": "candidate",
+    "survivors": 1
+   }
+  ],
+  "result": "candidate",
+  "lesson": {
+   "schema": "private/induced-lesson/0",
+   "effect": "keep_unseen",
+   "intended_key_roles": [
+    0,
+    2
+   ],
+   "missing_roles": [
+    2
+   ],
+   "extra_roles": [],
+   "guard": {
+    "implementation_key_lacks_roles": [
+     2
+    ]
+   },
+   "probe": {
+    "rows_differ_only_in_roles": [
+     2
+    ],
+    "program_keeps_both": false,
+    "required_keeps_both": true
+   }
+  },
+  "validation": {
+   "cases": 14,
+   "correct": 14,
+   "probe_exposes_loss": true,
+   "passed": true
+  },
+  "renamed": {
+   "same_meaning": true,
+   "validation_passed": true
+  },
+  "controls": {
+   "failure_evidence_withheld": {
+    "observed": "no_verified_failure",
+    "no_lesson": true
+   },
+   "one_answer_contradicted": {
+    "observed": "inconsistent_or_out_of_family",
+    "no_lesson": true
+   },
+   "required_relation_removed": {
+    "observed": "rejected",
+    "no_lesson": true
+   },
+   "all_queries_denied": {
+    "observed": "ambiguous",
+    "no_lesson": true
+   }
+  },
+  "baselines": {
+   "fixed_template_first_context": {
+    "missing": [
+     1
+    ],
+    "correct": false,
+    "questions": 0
+   },
+   "ask_each_context_alone": {
+    "missing": [
+     2
+    ],
+    "correct": true,
+    "questions": 2
+   },
+   "direct_key_comparison_full_requirement": {
+    "missing": [
+     2
+    ],
+    "correct": true,
+    "questions": 0,
+    "note": "given the whole requirement"
+   }
+  }
+ },
+ {
+  "seed": 22202,
+  "history": "H1",
+  "reading": {
+   "proof_applied": true,
+   "admission": [
+    "admitted",
+    "syntax_established"
+   ],
+   "after_support": [
+    "admitted",
+    "syntax_established"
+   ],
+   "usable": true,
+   "effect": "keep_unseen",
+   "key_field_count": 1,
+   "rule_matches_execution": true
+  },
+  "trace": [
+   {
+    "step": "initial",
+    "status": "ambiguous",
+    "survivors": 3
+   },
+   {
+    "step": "question",
+    "changed_roles": [
+     1
+    ],
+    "answer_keep_both": true,
+    "executed_keep_both": false,
+    "status": "ambiguous",
+    "survivors": 2
+   },
+   {
+    "step": "question",
+    "changed_roles": [
+     2
+    ],
+    "answer_keep_both": false,
+    "executed_keep_both": false,
+    "status": "candidate",
+    "survivors": 1
+   }
+  ],
+  "result": "candidate",
+  "lesson": {
+   "schema": "private/induced-lesson/0",
+   "effect": "keep_unseen",
+   "intended_key_roles": [
+    0,
+    1
+   ],
+   "missing_roles": [
+    1
+   ],
+   "extra_roles": [],
+   "guard": {
+    "implementation_key_lacks_roles": [
+     1
+    ]
+   },
+   "probe": {
+    "rows_differ_only_in_roles": [
+     1
+    ],
+    "program_keeps_both": false,
+    "required_keeps_both": true
+   }
+  },
+  "validation": {
+   "cases": 14,
+   "correct": 14,
+   "probe_exposes_loss": true,
+   "passed": true
+  },
+  "renamed": {
+   "same_meaning": true,
+   "validation_passed": true
+  },
+  "controls": {
+   "failure_evidence_withheld": {
+    "observed": "no_verified_failure",
+    "no_lesson": true
+   },
+   "one_answer_contradicted": {
+    "observed": "inconsistent_or_out_of_family",
+    "no_lesson": true
+   },
+   "required_relation_removed": {
+    "observed": "rejected",
+    "no_lesson": true
+   },
+   "all_queries_denied": {
+    "observed": "ambiguous",
+    "no_lesson": true
+   }
+  },
+  "baselines": {
+   "fixed_template_first_context": {
+    "missing": [
+     1
+    ],
+    "correct": true,
+    "questions": 0
+   },
+   "ask_each_context_alone": {
+    "missing": [
+     1
+    ],
+    "correct": true,
+    "questions": 2
+   },
+   "direct_key_comparison_full_requirement": {
+    "missing": [
+     1
+    ],
+    "correct": true,
+    "questions": 0,
+    "note": "given the whole requirement"
+   }
+  }
+ },
+ {
+  "seed": 22202,
+  "history": "H2",
+  "reading": {
+   "proof_applied": true,
+   "admission": [
+    "admitted",
+    "syntax_established"
+   ],
+   "after_support": [
+    "admitted",
+    "syntax_established"
+   ],
+   "usable": true,
+   "effect": "keep_unseen",
+   "key_field_count": 1,
+   "rule_matches_execution": true
+  },
+  "trace": [
+   {
+    "step": "initial",
+    "status": "ambiguous",
+    "survivors": 3
+   },
+   {
+    "step": "question",
+    "changed_roles": [
+     1
+    ],
+    "answer_keep_both": false,
+    "executed_keep_both": false,
+    "status": "candidate",
+    "survivors": 1
+   }
+  ],
+  "result": "candidate",
+  "lesson": {
+   "schema": "private/induced-lesson/0",
+   "effect": "keep_unseen",
+   "intended_key_roles": [
+    0,
+    2
+   ],
+   "missing_roles": [
+    2
+   ],
+   "extra_roles": [],
+   "guard": {
+    "implementation_key_lacks_roles": [
+     2
+    ]
+   },
+   "probe": {
+    "rows_differ_only_in_roles": [
+     2
+    ],
+    "program_keeps_both": false,
+    "required_keeps_both": true
+   }
+  },
+  "validation": {
+   "cases": 14,
+   "correct": 14,
+   "probe_exposes_loss": true,
+   "passed": true
+  },
+  "renamed": {
+   "same_meaning": true,
+   "validation_passed": true
+  },
+  "controls": {
+   "failure_evidence_withheld": {
+    "observed": "no_verified_failure",
+    "no_lesson": true
+   },
+   "one_answer_contradicted": {
+    "observed": "inconsistent_or_out_of_family",
+    "no_lesson": true
+   },
+   "required_relation_removed": {
+    "observed": "rejected",
+    "no_lesson": true
+   },
+   "all_queries_denied": {
+    "observed": "ambiguous",
+    "no_lesson": true
+   }
+  },
+  "baselines": {
+   "fixed_template_first_context": {
+    "missing": [
+     1
+    ],
+    "correct": false,
+    "questions": 0
+   },
+   "ask_each_context_alone": {
+    "missing": [
+     2
+    ],
+    "correct": true,
+    "questions": 2
+   },
+   "direct_key_comparison_full_requirement": {
+    "missing": [
+     2
+    ],
+    "correct": true,
+    "questions": 0,
+    "note": "given the whole requirement"
+   }
+  }
+ }
+]

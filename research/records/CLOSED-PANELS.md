@@ -37,6 +37,7 @@ Their stories come from a generator whose sentence templates derive from CLUTRR 
 | Brain 01.8 | `brain-018/panel` | not published, see the digest of the complete return in [DATA.md](DATA.md) |
 | Brain 01.9 | `brain-019` | `gold.json` and `answers.json` in [DATA.md](DATA.md) |
 | Seed 01, Seed 02, XR | 22101, 22102 (Seed 02) | keys were not in the source record |
+| XR Head 01, AI Review 01 | made by a task kit | reference answers, without the code, in `results/` of [xr-head-01](code-readers/xr-head-01/README.md) and [ai-review-01](code-readers/ai-review-01/README.md) |
 | Branch Reader 03 | in `gen_branch3.py` | hashes in `code-readers/branch-reader-03/FROZEN.sha256` |
 
 A set of corpus items reserved for a blind human review is **not** closed. Nothing about its content is published here.

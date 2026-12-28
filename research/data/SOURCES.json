@@ -2050,6 +2050,390 @@
    "change": "compressed"
   },
   {
+   "file": "learn01/answers.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn01/answers.jsonl.gz",
+   "member_sha256": "702566f44e0198680a00ef82c6128fad5b3264606a3a683fc365b74bba695c83",
+   "content_sha256": "fbd684d3bd28a660877ef7879e3193d448ae753dbfc45b310403ef406f7cc904",
+   "change": "none"
+  },
+  {
+   "file": "learn01/checker.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn01/checker.jsonl.gz",
+   "member_sha256": "5d732be687511e861e2f17a729d2a7da3bef5856761fd3630e3db5fe05533fb9",
+   "content_sha256": "cbb54b3b1aaa2a2080def47a4eb5b981857ef43a3f7b0660e6865a77d659a188",
+   "change": "none"
+  },
+  {
+   "file": "learn01/choices.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn01/choices.jsonl.gz",
+   "member_sha256": "6375b43b5ac28738299115cd4d93db848c36153e2807501abf95ade3deafb326",
+   "content_sha256": "62d175a9973825221c8e9d15cb57572d95df83baeaeec4e40cdb6ee34df92ea2",
+   "change": "none"
+  },
+  {
+   "file": "learn01/gold.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn01/gold.jsonl.gz",
+   "member_sha256": "2a145410d443b9b7c9154925559afb2e08ce763fdf9118073e9035ee33e7f2e5",
+   "content_sha256": "d5ab9b8c434ff6001bfe4c954065a49563d84a5a651bc144b7a8bde03f40a1b1",
+   "change": "none"
+  },
+  {
+   "file": "learn01/legacy-answers.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn01/legacy-answers.jsonl.gz",
+   "member_sha256": "a80704c5968000173af7c649b928beb3420c8eeea4294f6b007a8ee687cd15fb",
+   "content_sha256": "cf6f209d945b9a6c885cebdc391f4f3f91227501968e4f83a2312bec88cb99dc",
+   "change": "none"
+  },
+  {
+   "file": "learn01/legacy-checker.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn01/legacy-checker.jsonl.gz",
+   "member_sha256": "44bfb99d64f89e66848233609dad19a9ce4c6dfe5ebfc346c771229028ac1aa1",
+   "content_sha256": "4ab1c96ffec56fd2ba27f65d903b48a9e0ecc7a78fce19ed99048d9f5e40d290",
+   "change": "none"
+  },
+  {
+   "file": "learn01/legacy-choices.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn01/legacy-choices.jsonl.gz",
+   "member_sha256": "8151ef3225971bbde318c28f0d6f8ed82e4baf9b3d90f449017699eaf2f2af8e",
+   "content_sha256": "08c806fb238b79ab135947589ac2cc6f396e91c4868ec4859c9314d281f2869f",
+   "change": "none"
+  },
+  {
+   "file": "learn01/legacy-gold.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn01/legacy-gold.jsonl.gz",
+   "member_sha256": "1d47730307475d01b39581fc8f22f1a5f0909c83d46234b6c2312b9c54c68d49",
+   "content_sha256": "f92199dad486355f84e01acfac3eb1e47d6a79b2db20af0e4bd987cfee415984",
+   "change": "none"
+  },
+  {
+   "file": "learn01/legacy-lessons.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn01/legacy-lessons.jsonl.gz",
+   "member_sha256": "61de966baf660598f1d6df27e617c1918ef686376cd338beb430ffaa801a31ef",
+   "content_sha256": "64090121799cebed3f1d2d44663c5c6aa3c03bf8638d068fad8861b6091bda9b",
+   "change": "none"
+  },
+  {
+   "file": "learn01/legacy-readings.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn01/legacy-readings.jsonl.gz",
+   "member_sha256": "d525a1e3f822534f5782fba3dda5a17cd4863ad4e630dd3d7145a8857c9c7288",
+   "content_sha256": "9b8b1d5ad5954f907568816f12bed07c447c7bb75c15a1b70b859cba59f9fddd",
+   "change": "none"
+  },
+  {
+   "file": "learn01/legacy-stories.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn01/legacy-stories.jsonl.gz",
+   "member_sha256": "42b8d8c60d6baee5186479df6e81b7303a48f6dacedff6e7278be250d0ea239c",
+   "content_sha256": "1c597842742a5e1e8b33dc64c949675f9279e8704ff021fe7da4aadf78e909a0",
+   "change": "gender words replaced by the aliases a and b"
+  },
+  {
+   "file": "learn01/lessons.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn01/lessons.jsonl.gz",
+   "member_sha256": "3a550c5c7033539abc71adef333b27a86f747cfbe34dbe7f5c9652ad7a196c6e",
+   "content_sha256": "3b5bb28342c5535a8c3153b3f35a19638ecdd67f834e9ad38a72ef705da68fa7",
+   "change": "none"
+  },
+  {
+   "file": "learn01/readings.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn01/readings.jsonl.gz",
+   "member_sha256": "33740848549d8d65905a61946c6f004120c06b1b986a7537ad9544fe6e0e0558",
+   "content_sha256": "dbbeffc60105533a8dcf516296811a5223a2aedf076da1e53d588758d3443e00",
+   "change": "none"
+  },
+  {
+   "file": "learn01/stories.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn01/stories.jsonl.gz",
+   "member_sha256": "9dc4040b983c82a674a31ad381d893fb09f81ce7e66bdd8439b8035d2ab64ea2",
+   "content_sha256": "2d32d1f2ad34e7839c93b273b0e5d9d616a8a355d8053d640c950a0171f03006",
+   "change": "gender words replaced by the aliases a and b"
+  },
+  {
+   "file": "learn02/bank-chains.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02/bank-chains.jsonl.gz",
+   "member_sha256": "3f8b621cbd1358eec1320db52722e72f493884cd3e995ca188e6d54e29cd1cd4",
+   "content_sha256": "25a27fbff302cdadb9f102af6bdee963851f1c820c4466a98d854a5f9ca55ee5",
+   "change": "none"
+  },
+  {
+   "file": "learn02/bank-pairs.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02/bank-pairs.jsonl.gz",
+   "member_sha256": "cd34d3766ceaa621f119f82a28af1365d16960996abd22b95b1e6eeeb537e6a5",
+   "content_sha256": "80bc1923c7f5c64c81484db4cfb9d5246c16e09674f3c242954733d1a10cb326",
+   "change": "none"
+  },
+  {
+   "file": "learn02/cells.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02/cells.jsonl.gz",
+   "member_sha256": "9856816fc8ede88cf1527fadeca2c94647bb489986468fdc0d9b7ebbb1a2050d",
+   "content_sha256": "d71616b7c34a3abab36d83e2d673251729eac421b2f61ca316b973db36b8d193",
+   "change": "none"
+  },
+  {
+   "file": "learn02/checker.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02/checker.jsonl.gz",
+   "member_sha256": "23e4d768b551fc4578e6a4800a9e187fcb884e645a8469aa60bb41d5fb62b1ec",
+   "content_sha256": "c5028d22e45ef969abf90874ae3a82f1465d0e74f004310756e7aae7006ff92b",
+   "change": "none"
+  },
+  {
+   "file": "learn02/decisions-before.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02/decisions-before.jsonl.gz",
+   "member_sha256": "99d5f449fc43228c82d6506cfeb7a12db2726f84b28eba463ac01dc39adad17b",
+   "content_sha256": "2072c2ac14b9119f1cfbef472970a670b44dc871b41bd4f941a702e74d33fe3b",
+   "change": "none"
+  },
+  {
+   "file": "learn02/gold.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02/gold.jsonl.gz",
+   "member_sha256": "284418d4c1f033fce4e164864ef6c8b041943f6832e6ca30114c15a1562d2b47",
+   "content_sha256": "4ad053ae22991fc96bae55ab35a3b3da114979b14248c5c9e88f1cbc55d81344",
+   "change": "none"
+  },
+  {
+   "file": "learn02/journal.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02/journal.jsonl.gz",
+   "member_sha256": "fb04b82daa383c44b96f052a2fb4be6fd297f4f72a85d55f40fdcde79bba357f",
+   "content_sha256": "fe6577cfbab4a5d1b9ce00da5336dc4c59777f587e82f8b3c70cb9e41c661eef",
+   "change": "none"
+  },
+  {
+   "file": "learn02/lessons.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02/lessons.jsonl.gz",
+   "member_sha256": "cbb44eafcce92cc2c60d494eab3f1bae73e4f8025db5a50ed981702d76e5f74d",
+   "content_sha256": "67fb47050c1883e3763c2b581536e3b4c695e1e27277e3710ea3e8b53e16dd60",
+   "change": "none"
+  },
+  {
+   "file": "learn02/readings.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02/readings.jsonl.gz",
+   "member_sha256": "923387f80cb41b9073f3060cd9f5f19ee1c22204596ac01437f1c2fc58e2a40d",
+   "content_sha256": "f891ed263e372a11702da73e87b428a99a1d6425a383ebb032886304c12dcb2d",
+   "change": "none"
+  },
+  {
+   "file": "learn02/stories.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02/stories.jsonl.gz",
+   "member_sha256": "4f0656ef313c73283e468095e07f9aa38e82845c43858ddb253275da305d3b70",
+   "content_sha256": "fbd864781be352f79010501fc7ceb27536a086d1536da39d093baef7b1cc1c0a",
+   "change": "gender words replaced by the aliases a and b"
+  },
+  {
+   "file": "learn02b/bank-chains.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02b/bank-chains.jsonl.gz",
+   "member_sha256": "b78f5d126d145320b7cc6fab87382b255c78ce91ed84a940c6ee02b4cc4262df",
+   "content_sha256": "e8030eb547975ae102d81643af4fb67484e17f2c0d8680a6a9d42d01e46bb026",
+   "change": "none"
+  },
+  {
+   "file": "learn02b/bank-pairs.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02b/bank-pairs.jsonl.gz",
+   "member_sha256": "6d77086cbc22c1f59bc3089d02a4b5e797cf51816b8ec6286584aa510bfe21a3",
+   "content_sha256": "24d392bea8e1243a81ca1e0804fff95f1b5c674526199f04a2c24e7d049250f6",
+   "change": "none"
+  },
+  {
+   "file": "learn02b/checker.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02b/checker.jsonl.gz",
+   "member_sha256": "f8d904c2b669aee87a2e5f2f2c8d8546d9cb85e41f0249415e403765eee2036c",
+   "content_sha256": "f4da86fd063b18fa51618010f021472e114a7e919a444e2799bb4f438ce7b07d",
+   "change": "none"
+  },
+  {
+   "file": "learn02b/design-trial-bank-chains.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02b/design-trial-bank-chains.jsonl.gz",
+   "member_sha256": "a8f1e7446d738ee2aa6dc2104c40c4b10715c5c06a02e9222685bb72c1916282",
+   "content_sha256": "6aca3ee318e08d57ed476d682d07b5eb7fe7aca6c41ecc8f2077a414989442f8",
+   "change": "none"
+  },
+  {
+   "file": "learn02b/design-trial-bank-pairs.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02b/design-trial-bank-pairs.jsonl.gz",
+   "member_sha256": "4165fccb905e28fb8987db24ca6dcde7458797b19251254a004e52b3bbdf7e04",
+   "content_sha256": "f2fe58b5fc9a0de19fc5e368399b2c845656e1a05d97a6aae1a8822f72854059",
+   "change": "none"
+  },
+  {
+   "file": "learn02b/design-trial-checker.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02b/design-trial-checker.jsonl.gz",
+   "member_sha256": "571d776da74b38772d5a57d55160556cf407e43d40dd8f5481392ea59e0b60cc",
+   "content_sha256": "e9683c0cd45f9e1d7ac3ca665ead75b4b79b6e380b2ee945936d359607906b30",
+   "change": "none"
+  },
+  {
+   "file": "learn02b/design-trial-episodes.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02b/design-trial-episodes.jsonl.gz",
+   "member_sha256": "4ffd8889b2b0a3597a716c3bc657e4883d0ed18fcde1e50aa2b42116b6be8635",
+   "content_sha256": "a75027ac326e4bec8ca3eb4ef77416827a8d44274f11dc03ac43be2b540490d6",
+   "change": "none"
+  },
+  {
+   "file": "learn02b/design-trial-gold.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02b/design-trial-gold.jsonl.gz",
+   "member_sha256": "421bd75bd5680f5ad17e911915b7c9bfb64e6cded72e134be2d883e06a9bffee",
+   "content_sha256": "f2a16d6c352b1c73435feeeb42f645d74dd880b848dfd5c8162a3ac56599ef90",
+   "change": "none"
+  },
+  {
+   "file": "learn02b/design-trial-journal.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02b/design-trial-journal.jsonl.gz",
+   "member_sha256": "508b720b23486f59284cf56b67267c21498adf00812319caae3a18e51b5e460b",
+   "content_sha256": "6b2f68123895980091fc90b3d471329c8112407ac2ff010454711eaaf1213fd8",
+   "change": "none"
+  },
+  {
+   "file": "learn02b/design-trial-menu-stories.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02b/design-trial-menu-stories.jsonl.gz",
+   "member_sha256": "a05305754d17b2993ed4cb4290b678393ec6f3c1dfde99619cdcb4bca7388ab7",
+   "content_sha256": "6847da82f5f323258879dfaa470b7f5d637e88b825239717d0def17ccd3a1bfd",
+   "change": "none"
+  },
+  {
+   "file": "learn02b/design-trial-panel-summary.json",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02b/design-trial-panel-summary.json",
+   "member_sha256": "1650ecd6fbbc61a1702536712de0c361c96e156074437f83b3af3b045f067a02",
+   "content_sha256": "1650ecd6fbbc61a1702536712de0c361c96e156074437f83b3af3b045f067a02",
+   "change": "none"
+  },
+  {
+   "file": "learn02b/design-trial-panel.json",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02b/design-trial-panel.json",
+   "member_sha256": "4cfd8074a21ccc7452d6d468a49a2a9ed665c5fce4a0a96f9cd0e9082c4ee28e",
+   "content_sha256": "4cfd8074a21ccc7452d6d468a49a2a9ed665c5fce4a0a96f9cd0e9082c4ee28e",
+   "change": "none"
+  },
+  {
+   "file": "learn02b/design-trial-readings.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02b/design-trial-readings.jsonl.gz",
+   "member_sha256": "ab63f4a26159609fa8a830d727e0bc4f21570ce072bddf3039dc30aaa78faa50",
+   "content_sha256": "a43f61e0e90bbd300166d570d2af39999583cb6bb1d3c7333c541246d3b3a04c",
+   "change": "none"
+  },
+  {
+   "file": "learn02b/design-trial-stories.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02b/design-trial-stories.jsonl.gz",
+   "member_sha256": "c7a4695f0ac4ce6d7df3efba5113373087c0a77ff0cad0045f60c00ca851af5e",
+   "content_sha256": "eba2edd817d5853a75e575d9cdeb805dc9ef14c36d1433321073f6eb4d162bb6",
+   "change": "gender words replaced by the aliases a and b"
+  },
+  {
+   "file": "learn02b/design-trial-stream.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02b/design-trial-stream.jsonl.gz",
+   "member_sha256": "13a72a091b52ea298024a6f76808c3683c5a1d506f37af6e63d2183ab0cae36e",
+   "content_sha256": "ef3d8473e9088c3d6927b81f4495a94df8cf527a8a6c8a530df6f26b0ec2883b",
+   "change": "none"
+  },
+  {
+   "file": "learn02b/episodes.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02b/episodes.jsonl.gz",
+   "member_sha256": "5c97e726f8318bfdca49be4cba8ca02702fc5aec94431f80a4867c360819bb90",
+   "content_sha256": "a29d4f6c3553a0b4888ea94031ef7bc1ece2a2b4abafbc1823868a7fe82d75f9",
+   "change": "none"
+  },
+  {
+   "file": "learn02b/gold.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02b/gold.jsonl.gz",
+   "member_sha256": "fa4eb4057cbfd8d16e09d83041a06c0398f245283e6a374d674ea577b7417741",
+   "content_sha256": "5044fd8658c8a091bc11af04d24564c2b8886c92360451c6484d6c9dc4e2e07a",
+   "change": "none"
+  },
+  {
+   "file": "learn02b/journal.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02b/journal.jsonl.gz",
+   "member_sha256": "7d854fedf1765700f278a51d367c1fa352b632022c835d63135d64c936094148",
+   "content_sha256": "1e89b279997c0a25f57981c9307dd373fcd2ed40172a66cc9c90a7a6bcd9368b",
+   "change": "none"
+  },
+  {
+   "file": "learn02b/menu-stories.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02b/menu-stories.jsonl.gz",
+   "member_sha256": "ceedb44e8aac5c15e5f33c5962d6d4158823cf3cd053c8a5e13b4a929775c1bc",
+   "content_sha256": "24261c399311d1ddc2327424795c1b2b81b57f70d91210be7542719639671818",
+   "change": "none"
+  },
+  {
+   "file": "learn02b/panel-summary.json",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02b/panel-summary.json",
+   "member_sha256": "30e94f47f1bb9064df5c1aaece9b98b7a64859bd96a0fb8771fb57b30ae592e9",
+   "content_sha256": "30e94f47f1bb9064df5c1aaece9b98b7a64859bd96a0fb8771fb57b30ae592e9",
+   "change": "none"
+  },
+  {
+   "file": "learn02b/panel.json",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02b/panel.json",
+   "member_sha256": "b55da8ecda6fea9c71ea148835f0b20b78dab9dbf4ca9488b531b42d264d49ed",
+   "content_sha256": "b55da8ecda6fea9c71ea148835f0b20b78dab9dbf4ca9488b531b42d264d49ed",
+   "change": "none"
+  },
+  {
+   "file": "learn02b/readings.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02b/readings.jsonl.gz",
+   "member_sha256": "6a207c950a48e1c0cda5444cc074a6f2bafb198765385b8438aec5755407ea39",
+   "content_sha256": "1dff37e72afe2003cfc2a98898cc496c5fd0c6258c363041e7e4b2dcf6879976",
+   "change": "none"
+  },
+  {
+   "file": "learn02b/stories.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02b/stories.jsonl.gz",
+   "member_sha256": "343afc12252b839850e1636ffce61242a44ea676e26ec14b77b603f444a56878",
+   "content_sha256": "78256293570d5ea51c8bda071c52f46bf99e32f872469d4baa39a57ca2f33921",
+   "change": "gender words replaced by the aliases a and b"
+  },
+  {
+   "file": "learn02b/stream.jsonl.gz",
+   "package": "01.4R",
+   "member": "earlier-studies/learn02b/stream.jsonl.gz",
+   "member_sha256": "4eb682abac5480e459d6e458676cc65a025cac15c20b4fff4a467502041fb25b",
+   "content_sha256": "84d848cedb1c75006c2d5ab65ff378f3c97a3c6558048e3a4f22c81043e21f8e",
+   "change": "none"
+  },
+  {
    "file": "release asset: brain-01.9-panel-21101.jsonl.gz",
    "package": "01.9",
    "member": "data/panel-21101.jsonl",

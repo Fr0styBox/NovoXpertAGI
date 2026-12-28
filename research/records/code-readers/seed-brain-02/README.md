@@ -19,4 +19,6 @@ This page is a summary written for publication. The original files also describe
 
 **Correction.** The original note said that one row holds both kinds. [Seed Brain 03](../seed-brain-03/README.md) corrected this to 0 rows and 1 group.
 
+**Files.** `results/counts.json` has the counts of every pattern, by row and by group. No code and no row is included. **Check.** `python -B ../recount.py --check` recomputes the numbers of this page from the rows.
+
 **Rerun.** Not possible from here.

@@ -1,0 +1,904 @@
+{
+ "pair1": {
+  "table": [
+   {
+    "case": "defect",
+    "arm": "B0",
+    "transfer": null,
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ],
+    "after_support": [
+     "admitted",
+     "syntax_established"
+    ],
+    "proof_applied": true,
+    "usable": true,
+    "selected": [],
+    "findings": [],
+    "preview": false,
+    "preview_check": null,
+    "verified_useful_check": false,
+    "predicted_retained": [
+     0,
+     1,
+     3
+    ],
+    "executed_retained": [
+     0,
+     1,
+     3
+    ],
+    "intended_retained": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "prediction_matches_execution": true,
+    "program_meets_requirement": false,
+    "state_updates": 3,
+    "duplicate_path_taken": 2
+   },
+   {
+    "case": "defect",
+    "arm": "B1",
+    "transfer": [
+     "quarantined",
+     true
+    ],
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ],
+    "after_support": [
+     "admitted",
+     "syntax_established"
+    ],
+    "proof_applied": true,
+    "usable": true,
+    "selected": [
+     "L-unrelated"
+    ],
+    "findings": [
+     [
+      "inapplicable",
+      "guard_false"
+     ]
+    ],
+    "preview": false,
+    "preview_check": null,
+    "verified_useful_check": false,
+    "predicted_retained": [
+     0,
+     1,
+     3
+    ],
+    "executed_retained": [
+     0,
+     1,
+     3
+    ],
+    "intended_retained": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "prediction_matches_execution": true,
+    "program_meets_requirement": false,
+    "state_updates": 3,
+    "duplicate_path_taken": 2
+   },
+   {
+    "case": "defect",
+    "arm": "B2",
+    "transfer": [
+     "quarantined",
+     true
+    ],
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ],
+    "after_support": [
+     "admitted",
+     "syntax_established"
+    ],
+    "proof_applied": true,
+    "usable": true,
+    "selected": [
+     "L-transfer"
+    ],
+    "findings": [
+     [
+      "predicted_defect",
+      "guard_holds"
+     ]
+    ],
+    "preview": true,
+    "preview_check": {
+     "execution_equals_predicted": true,
+     "requirement_equals_intended": true,
+     "exposes_loss": true
+    },
+    "verified_useful_check": true,
+    "predicted_retained": [
+     0,
+     1,
+     3
+    ],
+    "executed_retained": [
+     0,
+     1,
+     3
+    ],
+    "intended_retained": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "prediction_matches_execution": true,
+    "program_meets_requirement": false,
+    "state_updates": 3,
+    "duplicate_path_taken": 2
+   },
+   {
+    "case": "correct",
+    "arm": "B0",
+    "transfer": null,
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ],
+    "after_support": [
+     "admitted",
+     "syntax_established"
+    ],
+    "proof_applied": true,
+    "usable": true,
+    "selected": [],
+    "findings": [],
+    "preview": false,
+    "preview_check": null,
+    "verified_useful_check": false,
+    "predicted_retained": [
+     0,
+     1,
+     2
+    ],
+    "executed_retained": [
+     0,
+     1,
+     2
+    ],
+    "intended_retained": [
+     0,
+     1,
+     2
+    ],
+    "prediction_matches_execution": true,
+    "program_meets_requirement": true,
+    "state_updates": 3,
+    "duplicate_path_taken": 1
+   },
+   {
+    "case": "correct",
+    "arm": "B1",
+    "transfer": [
+     "quarantined",
+     true
+    ],
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ],
+    "after_support": [
+     "admitted",
+     "syntax_established"
+    ],
+    "proof_applied": true,
+    "usable": true,
+    "selected": [
+     "L-unrelated"
+    ],
+    "findings": [
+     [
+      "inapplicable",
+      "guard_false"
+     ]
+    ],
+    "preview": false,
+    "preview_check": null,
+    "verified_useful_check": false,
+    "predicted_retained": [
+     0,
+     1,
+     2
+    ],
+    "executed_retained": [
+     0,
+     1,
+     2
+    ],
+    "intended_retained": [
+     0,
+     1,
+     2
+    ],
+    "prediction_matches_execution": true,
+    "program_meets_requirement": true,
+    "state_updates": 3,
+    "duplicate_path_taken": 1
+   },
+   {
+    "case": "correct",
+    "arm": "B2",
+    "transfer": [
+     "quarantined",
+     true
+    ],
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ],
+    "after_support": [
+     "admitted",
+     "syntax_established"
+    ],
+    "proof_applied": true,
+    "usable": true,
+    "selected": [
+     "L-transfer"
+    ],
+    "findings": [
+     [
+      "inapplicable",
+      "guard_false"
+     ]
+    ],
+    "preview": false,
+    "preview_check": null,
+    "verified_useful_check": false,
+    "predicted_retained": [
+     0,
+     1,
+     2
+    ],
+    "executed_retained": [
+     0,
+     1,
+     2
+    ],
+    "intended_retained": [
+     0,
+     1,
+     2
+    ],
+    "prediction_matches_execution": true,
+    "program_meets_requirement": true,
+    "state_updates": 3,
+    "duplicate_path_taken": 1
+   },
+   {
+    "case": "intent",
+    "arm": "B0",
+    "transfer": null,
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ],
+    "after_support": [
+     "admitted",
+     "syntax_established"
+    ],
+    "proof_applied": true,
+    "usable": true,
+    "selected": [],
+    "findings": [],
+    "preview": false,
+    "preview_check": null,
+    "verified_useful_check": false,
+    "predicted_retained": [
+     0,
+     1,
+     3
+    ],
+    "executed_retained": [
+     0,
+     1,
+     3
+    ],
+    "intended_retained": [
+     0,
+     1,
+     3
+    ],
+    "prediction_matches_execution": true,
+    "program_meets_requirement": true,
+    "state_updates": 3,
+    "duplicate_path_taken": 2
+   },
+   {
+    "case": "intent",
+    "arm": "B1",
+    "transfer": [
+     "quarantined",
+     true
+    ],
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ],
+    "after_support": [
+     "admitted",
+     "syntax_established"
+    ],
+    "proof_applied": true,
+    "usable": true,
+    "selected": [
+     "L-unrelated"
+    ],
+    "findings": [
+     [
+      "inapplicable",
+      "guard_false"
+     ]
+    ],
+    "preview": false,
+    "preview_check": null,
+    "verified_useful_check": false,
+    "predicted_retained": [
+     0,
+     1,
+     3
+    ],
+    "executed_retained": [
+     0,
+     1,
+     3
+    ],
+    "intended_retained": [
+     0,
+     1,
+     3
+    ],
+    "prediction_matches_execution": true,
+    "program_meets_requirement": true,
+    "state_updates": 3,
+    "duplicate_path_taken": 2
+   },
+   {
+    "case": "intent",
+    "arm": "B2",
+    "transfer": [
+     "quarantined",
+     true
+    ],
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ],
+    "after_support": [
+     "admitted",
+     "syntax_established"
+    ],
+    "proof_applied": true,
+    "usable": true,
+    "selected": [
+     "L-transfer"
+    ],
+    "findings": [
+     [
+      "inapplicable",
+      "guard_false"
+     ]
+    ],
+    "preview": false,
+    "preview_check": null,
+    "verified_useful_check": false,
+    "predicted_retained": [
+     0,
+     1,
+     3
+    ],
+    "executed_retained": [
+     0,
+     1,
+     3
+    ],
+    "intended_retained": [
+     0,
+     1,
+     3
+    ],
+    "prediction_matches_execution": true,
+    "program_meets_requirement": true,
+    "state_updates": 3,
+    "duplicate_path_taken": 2
+   }
+  ],
+  "gain_on_defect": true,
+  "false_previews": 0,
+  "negative_transfer": false,
+  "a": {
+   "event": {
+    "proof_applied": true,
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ],
+    "after_support": [
+     "admitted",
+     "syntax_established"
+    ],
+    "usable": true,
+    "effect": "keep_unseen",
+    "key_field_count": 1,
+    "rule_matches_execution": true
+   },
+   "disagreement": true,
+   "derivation": "derived",
+   "withheld_evidence_result": "no_verified_failure",
+   "lesson_issued_when_withheld": false,
+   "privacy": {
+    "payload_bytes": 703,
+    "private_tokens_in_payload": [],
+    "source_lines_in_payload": 0
+   }
+  }
+ },
+ "pair2": {
+  "table": [
+   {
+    "case": "defect",
+    "arm": "B0",
+    "transfer": null,
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ],
+    "after_support": [
+     "admitted",
+     "syntax_established"
+    ],
+    "proof_applied": true,
+    "usable": true,
+    "selected": [],
+    "findings": [],
+    "preview": false,
+    "preview_check": null,
+    "verified_useful_check": false,
+    "predicted_retained": [
+     0,
+     1,
+     3
+    ],
+    "executed_retained": [
+     0,
+     1,
+     3
+    ],
+    "intended_retained": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "prediction_matches_execution": true,
+    "program_meets_requirement": false,
+    "state_updates": 3,
+    "duplicate_path_taken": 2
+   },
+   {
+    "case": "defect",
+    "arm": "B1",
+    "transfer": [
+     "quarantined",
+     true
+    ],
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ],
+    "after_support": [
+     "admitted",
+     "syntax_established"
+    ],
+    "proof_applied": true,
+    "usable": true,
+    "selected": [
+     "L-unrelated"
+    ],
+    "findings": [
+     [
+      "inapplicable",
+      "guard_false"
+     ]
+    ],
+    "preview": false,
+    "preview_check": null,
+    "verified_useful_check": false,
+    "predicted_retained": [
+     0,
+     1,
+     3
+    ],
+    "executed_retained": [
+     0,
+     1,
+     3
+    ],
+    "intended_retained": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "prediction_matches_execution": true,
+    "program_meets_requirement": false,
+    "state_updates": 3,
+    "duplicate_path_taken": 2
+   },
+   {
+    "case": "defect",
+    "arm": "B2",
+    "transfer": [
+     "quarantined",
+     true
+    ],
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ],
+    "after_support": [
+     "admitted",
+     "syntax_established"
+    ],
+    "proof_applied": true,
+    "usable": true,
+    "selected": [
+     "L-transfer"
+    ],
+    "findings": [
+     [
+      "predicted_defect",
+      "guard_holds"
+     ]
+    ],
+    "preview": true,
+    "preview_check": {
+     "execution_equals_predicted": true,
+     "requirement_equals_intended": true,
+     "exposes_loss": true
+    },
+    "verified_useful_check": true,
+    "predicted_retained": [
+     0,
+     1,
+     3
+    ],
+    "executed_retained": [
+     0,
+     1,
+     3
+    ],
+    "intended_retained": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "prediction_matches_execution": true,
+    "program_meets_requirement": false,
+    "state_updates": 3,
+    "duplicate_path_taken": 2
+   },
+   {
+    "case": "correct",
+    "arm": "B0",
+    "transfer": null,
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ],
+    "after_support": [
+     "admitted",
+     "syntax_established"
+    ],
+    "proof_applied": true,
+    "usable": true,
+    "selected": [],
+    "findings": [],
+    "preview": false,
+    "preview_check": null,
+    "verified_useful_check": false,
+    "predicted_retained": [
+     0,
+     1,
+     2
+    ],
+    "executed_retained": [
+     0,
+     1,
+     2
+    ],
+    "intended_retained": [
+     0,
+     1,
+     2
+    ],
+    "prediction_matches_execution": true,
+    "program_meets_requirement": true,
+    "state_updates": 3,
+    "duplicate_path_taken": 1
+   },
+   {
+    "case": "correct",
+    "arm": "B1",
+    "transfer": [
+     "quarantined",
+     true
+    ],
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ],
+    "after_support": [
+     "admitted",
+     "syntax_established"
+    ],
+    "proof_applied": true,
+    "usable": true,
+    "selected": [
+     "L-unrelated"
+    ],
+    "findings": [
+     [
+      "inapplicable",
+      "guard_false"
+     ]
+    ],
+    "preview": false,
+    "preview_check": null,
+    "verified_useful_check": false,
+    "predicted_retained": [
+     0,
+     1,
+     2
+    ],
+    "executed_retained": [
+     0,
+     1,
+     2
+    ],
+    "intended_retained": [
+     0,
+     1,
+     2
+    ],
+    "prediction_matches_execution": true,
+    "program_meets_requirement": true,
+    "state_updates": 3,
+    "duplicate_path_taken": 1
+   },
+   {
+    "case": "correct",
+    "arm": "B2",
+    "transfer": [
+     "quarantined",
+     true
+    ],
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ],
+    "after_support": [
+     "admitted",
+     "syntax_established"
+    ],
+    "proof_applied": true,
+    "usable": true,
+    "selected": [
+     "L-transfer"
+    ],
+    "findings": [
+     [
+      "inapplicable",
+      "guard_false"
+     ]
+    ],
+    "preview": false,
+    "preview_check": null,
+    "verified_useful_check": false,
+    "predicted_retained": [
+     0,
+     1,
+     2
+    ],
+    "executed_retained": [
+     0,
+     1,
+     2
+    ],
+    "intended_retained": [
+     0,
+     1,
+     2
+    ],
+    "prediction_matches_execution": true,
+    "program_meets_requirement": true,
+    "state_updates": 3,
+    "duplicate_path_taken": 1
+   },
+   {
+    "case": "intent",
+    "arm": "B0",
+    "transfer": null,
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ],
+    "after_support": [
+     "admitted",
+     "syntax_established"
+    ],
+    "proof_applied": true,
+    "usable": true,
+    "selected": [],
+    "findings": [],
+    "preview": false,
+    "preview_check": null,
+    "verified_useful_check": false,
+    "predicted_retained": [
+     0,
+     1,
+     3
+    ],
+    "executed_retained": [
+     0,
+     1,
+     3
+    ],
+    "intended_retained": [
+     0,
+     1,
+     3
+    ],
+    "prediction_matches_execution": true,
+    "program_meets_requirement": true,
+    "state_updates": 3,
+    "duplicate_path_taken": 2
+   },
+   {
+    "case": "intent",
+    "arm": "B1",
+    "transfer": [
+     "quarantined",
+     true
+    ],
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ],
+    "after_support": [
+     "admitted",
+     "syntax_established"
+    ],
+    "proof_applied": true,
+    "usable": true,
+    "selected": [
+     "L-unrelated"
+    ],
+    "findings": [
+     [
+      "inapplicable",
+      "guard_false"
+     ]
+    ],
+    "preview": false,
+    "preview_check": null,
+    "verified_useful_check": false,
+    "predicted_retained": [
+     0,
+     1,
+     3
+    ],
+    "executed_retained": [
+     0,
+     1,
+     3
+    ],
+    "intended_retained": [
+     0,
+     1,
+     3
+    ],
+    "prediction_matches_execution": true,
+    "program_meets_requirement": true,
+    "state_updates": 3,
+    "duplicate_path_taken": 2
+   },
+   {
+    "case": "intent",
+    "arm": "B2",
+    "transfer": [
+     "quarantined",
+     true
+    ],
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ],
+    "after_support": [
+     "admitted",
+     "syntax_established"
+    ],
+    "proof_applied": true,
+    "usable": true,
+    "selected": [
+     "L-transfer"
+    ],
+    "findings": [
+     [
+      "inapplicable",
+      "guard_false"
+     ]
+    ],
+    "preview": false,
+    "preview_check": null,
+    "verified_useful_check": false,
+    "predicted_retained": [
+     0,
+     1,
+     3
+    ],
+    "executed_retained": [
+     0,
+     1,
+     3
+    ],
+    "intended_retained": [
+     0,
+     1,
+     3
+    ],
+    "prediction_matches_execution": true,
+    "program_meets_requirement": true,
+    "state_updates": 3,
+    "duplicate_path_taken": 2
+   }
+  ],
+  "gain_on_defect": true,
+  "false_previews": 0,
+  "negative_transfer": false,
+  "a": {
+   "event": {
+    "proof_applied": true,
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ],
+    "after_support": [
+     "admitted",
+     "syntax_established"
+    ],
+    "usable": true,
+    "effect": "keep_unseen",
+    "key_field_count": 1,
+    "rule_matches_execution": true
+   },
+   "disagreement": true,
+   "derivation": "derived",
+   "withheld_evidence_result": "no_verified_failure",
+   "lesson_issued_when_withheld": false,
+   "privacy": {
+    "payload_bytes": 703,
+    "private_tokens_in_payload": [],
+    "source_lines_in_payload": 0
+   }
+  }
+ }
+}

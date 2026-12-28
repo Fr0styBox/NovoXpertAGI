@@ -1,0 +1,29 @@
+{
+ "defect": {
+  "status": "withdrawn",
+  "replay_of_old_lesson": "stale",
+  "local_records_before_after": [
+   1,
+   1
+  ],
+  "unrelated_claim_survives": true
+ },
+ "correct": {
+  "status": "withdrawn",
+  "replay_of_old_lesson": "stale",
+  "local_records_before_after": [
+   1,
+   1
+  ],
+  "unrelated_claim_survives": true
+ },
+ "intent": {
+  "status": "withdrawn",
+  "replay_of_old_lesson": "stale",
+  "local_records_before_after": [
+   1,
+   1
+  ],
+  "unrelated_claim_survives": true
+ }
+}

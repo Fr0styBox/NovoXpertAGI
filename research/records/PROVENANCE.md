@@ -16,9 +16,10 @@ Times are the commit times, UTC+03:30.
 | `4534e46` | 2026-12-28 03:35:53 | Brain 01.7 | [brain-01.7](brain-01.7/README.md) |
 | `2e3a2e8` | 2026-12-28 11:03:42 | Brain 01.8 | [brain-01.8](brain-01.8/README.md) |
 | none | package finished on 2026-12-28 | Brain 01.9 | [brain-01.9](brain-01.9/README.md) |
+| none | study folders, 2026-12-23 and 24 | Rows and results of ten code-reader studies, Test 2 and the restored rule | [code-readers](code-readers/README.md), [kinship-reading](kinship-reading/README.md) |
 | none | pilot folder, 2026-12-23 | Persistent geometry | [persistent-geometry](persistent-geometry/README.md) |
 
-Brain 01.9 was copied from its finished local package and was not in a private commit at that time. `SOURCES.json` marks it `local package, 2026-12-28`. The files of the persistent-geometry pilots were copied from their local folders and are marked `local pilot folder, 2026-12-23`, the day of the runs. No plan was frozen by hash for them.
+Brain 01.9 was copied from its finished local package and was not in a private commit at that time. `SOURCES.json` marks it `local package, 2026-12-28`. The files of the persistent-geometry pilots were copied from their local folders and are marked `local pilot folder, 2026-12-23`, the day of the runs. No plan was frozen by hash for them. Later the rows and results of older studies were added from their local folders, marked `local study folder` with the day of the runs. Where one public file was made from several, `source` names all of them and `source_sha256` is the digest of their list, one line `digest  path` for each.
 
 All other files were copied from `2e3a2e8` (branch `records/brain-sessions`) and `dbd1dd0` (branch `main`). A bundle of the whole private repository is kept offline. Its SHA-256 is `2adcadd3bcd13fe48935ed910bf510414aba022abc3f58afbe0ef30dd38ef79e`. The commit and bundle identifiers let the project show an unchanged history later. They are not proof for an outsider today.
 

@@ -1,0 +1,26 @@
+{
+ "event": {
+  "proof_applied": true,
+  "admission": [
+   "admitted",
+   "syntax_established"
+  ],
+  "after_support": [
+   "admitted",
+   "syntax_established"
+  ],
+  "usable": true,
+  "effect": "keep_unseen",
+  "key_field_count": 1,
+  "rule_matches_execution": true
+ },
+ "disagreement": true,
+ "derivation": "derived",
+ "withheld_evidence_result": "no_verified_failure",
+ "lesson_issued_when_withheld": false,
+ "privacy": {
+  "payload_bytes": 703,
+  "private_tokens_in_payload": [],
+  "source_lines_in_payload": 0
+ }
+}

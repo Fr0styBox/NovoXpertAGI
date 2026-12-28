@@ -1,0 +1,328 @@
+[
+ {
+  "arm": "B0",
+  "transfer": null,
+  "case": "defect",
+  "proof_applied": true,
+  "admission": [
+   "admitted",
+   "syntax_established"
+  ],
+  "after_support": [
+   "admitted",
+   "syntax_established"
+  ],
+  "usable": true,
+  "effect": "keep_unseen",
+  "key_field_count": 1,
+  "rule_matches_execution": true,
+  "selected": [],
+  "findings": [],
+  "preview": null,
+  "bindings": null,
+  "predicted_retained": [
+   0,
+   1,
+   3
+  ]
+ },
+ {
+  "arm": "B1",
+  "transfer": [
+   "quarantined",
+   true
+  ],
+  "case": "defect",
+  "proof_applied": true,
+  "admission": [
+   "admitted",
+   "syntax_established"
+  ],
+  "after_support": [
+   "admitted",
+   "syntax_established"
+  ],
+  "usable": true,
+  "effect": "keep_unseen",
+  "key_field_count": 1,
+  "rule_matches_execution": true,
+  "selected": [
+   "L-unrelated"
+  ],
+  "findings": [
+   [
+    "inapplicable",
+    "guard_false"
+   ]
+  ],
+  "preview": null,
+  "bindings": null,
+  "predicted_retained": [
+   0,
+   1,
+   3
+  ]
+ },
+ {
+  "arm": "B2",
+  "transfer": [
+   "quarantined",
+   true
+  ],
+  "case": "defect",
+  "proof_applied": true,
+  "admission": [
+   "admitted",
+   "syntax_established"
+  ],
+  "after_support": [
+   "admitted",
+   "syntax_established"
+  ],
+  "usable": true,
+  "effect": "keep_unseen",
+  "key_field_count": 1,
+  "rule_matches_execution": true,
+  "selected": [
+   "L-transfer"
+  ],
+  "findings": [
+   [
+    "predicted_defect",
+    "guard_holds"
+   ]
+  ],
+  "preview": {
+   "rows": [
+    {
+     "ticket": "v",
+     "tenant": "g1"
+    },
+    {
+     "ticket": "v",
+     "tenant": "g2"
+    }
+   ],
+   "observed": [
+    0
+   ],
+   "intended": [
+    0,
+    1
+   ],
+   "about": "intent",
+   "source": "b"
+  },
+  "bindings": {
+   "$g": "tenant",
+   "$f": "ticket"
+  },
+  "predicted_retained": [
+   0,
+   1,
+   3
+  ]
+ },
+ {
+  "arm": "B0",
+  "transfer": null,
+  "case": "correct",
+  "proof_applied": true,
+  "admission": [
+   "admitted",
+   "syntax_established"
+  ],
+  "after_support": [
+   "admitted",
+   "syntax_established"
+  ],
+  "usable": true,
+  "effect": "keep_unseen",
+  "key_field_count": 2,
+  "rule_matches_execution": true,
+  "selected": [],
+  "findings": [],
+  "preview": null,
+  "bindings": null,
+  "predicted_retained": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "arm": "B1",
+  "transfer": [
+   "quarantined",
+   true
+  ],
+  "case": "correct",
+  "proof_applied": true,
+  "admission": [
+   "admitted",
+   "syntax_established"
+  ],
+  "after_support": [
+   "admitted",
+   "syntax_established"
+  ],
+  "usable": true,
+  "effect": "keep_unseen",
+  "key_field_count": 2,
+  "rule_matches_execution": true,
+  "selected": [
+   "L-unrelated"
+  ],
+  "findings": [
+   [
+    "inapplicable",
+    "guard_false"
+   ]
+  ],
+  "preview": null,
+  "bindings": null,
+  "predicted_retained": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "arm": "B2",
+  "transfer": [
+   "quarantined",
+   true
+  ],
+  "case": "correct",
+  "proof_applied": true,
+  "admission": [
+   "admitted",
+   "syntax_established"
+  ],
+  "after_support": [
+   "admitted",
+   "syntax_established"
+  ],
+  "usable": true,
+  "effect": "keep_unseen",
+  "key_field_count": 2,
+  "rule_matches_execution": true,
+  "selected": [
+   "L-transfer"
+  ],
+  "findings": [
+   [
+    "inapplicable",
+    "guard_false"
+   ]
+  ],
+  "preview": null,
+  "bindings": null,
+  "predicted_retained": [
+   0,
+   1,
+   2
+  ]
+ },
+ {
+  "arm": "B0",
+  "transfer": null,
+  "case": "intent",
+  "proof_applied": true,
+  "admission": [
+   "admitted",
+   "syntax_established"
+  ],
+  "after_support": [
+   "admitted",
+   "syntax_established"
+  ],
+  "usable": true,
+  "effect": "keep_unseen",
+  "key_field_count": 1,
+  "rule_matches_execution": true,
+  "selected": [],
+  "findings": [],
+  "preview": null,
+  "bindings": null,
+  "predicted_retained": [
+   0,
+   1,
+   3
+  ]
+ },
+ {
+  "arm": "B1",
+  "transfer": [
+   "quarantined",
+   true
+  ],
+  "case": "intent",
+  "proof_applied": true,
+  "admission": [
+   "admitted",
+   "syntax_established"
+  ],
+  "after_support": [
+   "admitted",
+   "syntax_established"
+  ],
+  "usable": true,
+  "effect": "keep_unseen",
+  "key_field_count": 1,
+  "rule_matches_execution": true,
+  "selected": [
+   "L-unrelated"
+  ],
+  "findings": [
+   [
+    "inapplicable",
+    "guard_false"
+   ]
+  ],
+  "preview": null,
+  "bindings": null,
+  "predicted_retained": [
+   0,
+   1,
+   3
+  ]
+ },
+ {
+  "arm": "B2",
+  "transfer": [
+   "quarantined",
+   true
+  ],
+  "case": "intent",
+  "proof_applied": true,
+  "admission": [
+   "admitted",
+   "syntax_established"
+  ],
+  "after_support": [
+   "admitted",
+   "syntax_established"
+  ],
+  "usable": true,
+  "effect": "keep_unseen",
+  "key_field_count": 1,
+  "rule_matches_execution": true,
+  "selected": [
+   "L-transfer"
+  ],
+  "findings": [
+   [
+    "inapplicable",
+    "guard_false"
+   ]
+  ],
+  "preview": null,
+  "bindings": null,
+  "predicted_retained": [
+   0,
+   1,
+   3
+  ]
+ }
+]
