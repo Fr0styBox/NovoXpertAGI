@@ -1,0 +1,17 @@
+{
+ "counts": {
+  "alert": [
+   31,
+   127
+  ],
+  "plain": [
+   2,
+   273
+  ]
+ },
+ "risk": {
+  "alert": 0.24806201550387597,
+  "plain": 0.01090909090909091
+ },
+ "source": "400 stories of 01.3, all links checked against the family records, disjoint from this panel"
+}

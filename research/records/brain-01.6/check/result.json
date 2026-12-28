@@ -1,0 +1,13 @@
+{
+ "banks.json": true,
+ "checker.json": true,
+ "donors.json": true,
+ "episodes.json": true,
+ "gold.json": true,
+ "indexes.json": true,
+ "infeasible.json": true,
+ "items.json": true,
+ "receipts.json": true,
+ "registry.json": true,
+ "siblings.json": true
+}
