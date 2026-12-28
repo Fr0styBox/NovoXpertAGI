@@ -56,7 +56,7 @@ A plain record is withdrawn by its name. If the same receipt was stored a second
 
 **Limits.**
 
-- Protection is opt-in. Plain `admit` binds nothing, and the `confirm`, `teach` and `withdraw` commands do not bind yet. For them a renamed copy still keeps a rule alive.
+- Protection is opt-in for programs. Plain `admit` binds nothing. The [commands](reader-port.md#withdraw-a-story-or-a-reference) bind for you, through [origins.py](../../adapters/readers/origins.py).
 - The store cannot detect a source that claims to be two origins, or a copy that hides where it came from.
 - A bound observation counts as evidence whether its state is `proposed` or `supported`. The caller decides what to bind.
 - Withdrawing a name before its first arrival blocks that name only. Use `revoke_root` for the origin.

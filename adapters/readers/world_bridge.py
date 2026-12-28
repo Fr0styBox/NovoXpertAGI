@@ -109,6 +109,12 @@ def _payload(binding, region, choice, contested):
             "choice": choice, "contested": contested}
 
 
+def _text_digest(region):
+    """Identity of the text without its name. Line breaks and spacing matter in code only."""
+    code = region.task.startswith(CODE_TASKS)
+    return digest([region.task, region.text if code else " ".join(region.text.split())])
+
+
 def store_reading(world: World, owner, scope, region: Region, result: ReadResult, *, revision=1,
                   evidence=None) -> Stored:
     """Store every relation of a usable result as a proposal. Never fall back.
@@ -132,7 +138,8 @@ def store_reading(world: World, owner, scope, region: Region, result: ReadResult
              if (b.head, b.relation, b.tail) not in main}
     provenance = {"provider": result.provider, "reader": result.reader,
                   "fingerprint": result.fingerprint, "verifier": None, "profile": result.profile,
-                  "depends_on": [region.digest], "unresolved": list(reading.unresolved)}
+                  "depends_on": [region.digest], "unresolved": list(reading.unresolved),
+                  "text_digest": _text_digest(region)}
     store = f"{result.provider}:{result.reader or 'unversioned'}"
     code, judged = region.task.startswith(CODE_TASKS), None
     if code:

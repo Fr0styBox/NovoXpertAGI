@@ -35,8 +35,8 @@
 | T03 | E1 on Windows, including the native Forget modal and the design 3.0 rehearsal command | `done` | | All [host_e1](../tests/editor/host_e1.cjs) phases pass from the rebuilt VSIX | [E1 records](CLAUDE_VSCODE_PLAN.md#e1--first-review-prove-the-installed-experience) |
 | T04 | E1 on macOS | `ready` | A macOS desktop | Phases `first`, `other`, `restart`, `limits`, `restricted`, `v3` and `forget` pass from the rebuilt VSIX; one record row added | [Editor plan](CLAUDE_VSCODE_PLAN.md) |
 | T05 | E1 on Linux | `ready` | A Linux desktop | The same phases pass; one record row added | [Editor plan](CLAUDE_VSCODE_PLAN.md) |
-| T06 | Press the progress Cancel button of the V3 rehearsal in a real host | `in review` | | A slowed worker is cancelled from the notification and no draft opens. Met on Windows; the longer test phase passed 8 of 12 runs | [E1 records](CLAUDE_VSCODE_PLAN.md#e1--first-review-prove-the-installed-experience), [host_e1](../tests/editor/host_e1.cjs) |
-| T17 | E2 preparation: a volunteer instruction page and an opt-in coarse-count sheet | `in review` | | Two documents in a pull request; nobody is contacted | [Volunteer guide](E2_VOLUNTEER_GUIDE.md), [count sheet](E2_COUNT_SHEET.md) |
+| T06 | Press the progress Cancel button of the V3 rehearsal in a real host | `done` | | A slowed worker is cancelled from the notification and no draft opens. Met on Windows; the longer test phase passed 8 of 12 runs | [E1 records](CLAUDE_VSCODE_PLAN.md#e1--first-review-prove-the-installed-experience), [host_e1](../tests/editor/host_e1.cjs) |
+| T17 | E2 preparation: a volunteer instruction page and an opt-in coarse-count sheet | `done` | | Two documents in a pull request; nobody is contacted | [Volunteer guide](E2_VOLUNTEER_GUIDE.md), [count sheet](E2_COUNT_SHEET.md) |
 | T18 | E2 pilot with 12 volunteers | `owner` | T17 | The owner recruits and records consent | [Status](STATUS.md#blocked-now-and-why) |
 | T19 | E3 and E4: wider release, Marketplace, signing | `blocked` | T18 shows a reason | Owner decisions recorded | [Status](STATUS.md#decisions-that-stay-with-the-project-owner) |
 
@@ -47,7 +47,7 @@
 | T07 | Evaluation step 1: frozen development protocol and manifest | `done` | | `python -B research/benchmarks/skill-transfer-v1/generate.py --check` | [Protocol](../research/benchmarks/skill-transfer-v1/protocol.md) |
 | T08 | Evaluation step 2: mixed replay at equal budget, by its PR #29 author | `done` | | `python -B research/experiments/skill-transfer/lab/mixed_replay.py --check` | [Mixed replay](../research/experiments/skill-transfer/lab/MIXED_REPLAY.md), [PR #29](https://github.com/jalaljafari2009/NovoXpertAGI/pull/29) |
 | T09 | Second reviewer reruns the step 2 replay on a clean checkout | `ready` | A person other than the author | Byte-identical `--check` and a short report of command, revision and result | [Mixed replay](../research/experiments/skill-transfer/lab/MIXED_REPLAY.md), [automated rerun, not a substitute](../research/reproductions/2026-12-24-b1f1003-t09-t22.md) |
-| T10 | Step 3: family-level paired intervals with a cluster bootstrap | `in review` | | A script with `--check` and a test; one interval per policy and cap on the wrapped suite, counts per family | [Intervals](../research/experiments/skill-transfer/lab/STRATEGY_REPLAY.md), [Issue #6](https://github.com/jalaljafari2009/NovoXpertAGI/issues/6) |
+| T10 | Step 3: family-level paired intervals with a cluster bootstrap | `done` | | A script with `--check` and a test; one interval per policy and cap on the wrapped suite, counts per family | [Intervals](../research/experiments/skill-transfer/lab/STRATEGY_REPLAY.md), [Issue #6](https://github.com/jalaljafari2009/NovoXpertAGI/issues/6) |
 | T32 | Step 3, second part: intervals for the five frozen mixes, including unrelated tasks | `ready` | | A script with `--check` and a test; the text says how nested mixes and few clusters limit the intervals | [Mixed replay](../research/experiments/skill-transfer/lab/MIXED_REPLAY.md) |
 | T11 | Three independent task families | `reserved` | Someone who did not design the policies | Families committed with sealed digests and a manifest test | [Issue #9](https://github.com/jalaljafari2009/NovoXpertAGI/issues/9) |
 | T12 | M4 design proposal, documents only | `in review` | | The owner approves the proposal | [Proposed reuse policy](specifications/reuse-policy.md) |
@@ -56,8 +56,8 @@
 | T15 | M5 exchange between simulated owners | `waiting` | T14 approved | Withdrawal and replay tests pass with no transport | [Exchange](../core/orchestration/exchange.py) |
 | T16 | M6 harness checks with the study labelled pending; M7 | `blocked` | T11, T13, T15 | Harness tests only; no held-out claim | [Roadmap](CLAUDE_ROADMAP.md) |
 | T20 | Design 3.0 100-record audit | `blocked` | A source the owner permits, a second labeller, 20 controls | 100 records labelled twice with agreement reported | [V3 study](../research/benchmarks/v3-transfer-v1/protocol.md) |
-| T21 | A software reader that reads code through the ReaderPort JSON contract, in any language | `in review` | | Its responses validate against the contract and it reports `unavailable` honestly | [ReaderPort](specifications/reader-port.md), [test_ast_reader.py](../tests/unit/test_ast_reader.py) |
-| T22 | Reproduce one public case of the papers on a clean checkout | `in review` | | Command, revision, limitation and any failure recorded | [Rerun record](../research/reproductions/2026-12-24-b1f1003-t09-t22.md) |
+| T21 | A software reader that reads code through the ReaderPort JSON contract, in any language | `done` | | Its responses validate against the contract and it reports `unavailable` honestly | [ReaderPort](specifications/reader-port.md), [test_ast_reader.py](../tests/unit/test_ast_reader.py) |
+| T22 | Reproduce one public case of the papers on a clean checkout | `done` | | Command, revision, limitation and any failure recorded | [Rerun record](../research/reproductions/2026-12-24-b1f1003-t09-t22.md) |
 
 ## Design 3.0 lanes
 
@@ -66,15 +66,27 @@ Each lane already has a rehearsal on invented data. The next useful step is a ne
 | ID | Task | State | Needs first | Done when | Links |
 |---|---|---|---|---|---|
 | T23 | Reader boundary, world journal, exchange, learning and service rehearsal | `done` | | `python -B applications/cli/v3.py status` and the seven suites | [Design 3.0](V3.md) |
-| T24 | Causality: hold the rule fixed and change one binding, then the converse | `in review` | | A test records changed and unchanged decisions | [test_causality.py](../tests/integration/test_causality.py) |
-| T25 | Agents: revoke authority after planning, zero dispatches, reject a late reply | `in review` | | A failing-then-passing test in the service suite | [test_v3_service.py](../tests/integration/test_v3_service.py) |
-| T26 | Network: withdrawal delivered before its lesson, stale replay after restart | `in review` | | A new case in the exchange tests | [test_exchange.py](../tests/integration/test_exchange.py) |
-| T27 | Privacy: changing bytes or destination voids export approval, in the editor handoff too | `in review` | | A test per route | [test_export_approval.py](../tests/privacy/test_export_approval.py), [actions.test.cjs](../tests/editor/actions.test.cjs) |
-| T33 | Code-reading admission, data-only lessons, value-flow reader, and the commands `read`, `confirm`, `teach`, `ask` and `withdraw` | `in review` | | The seven suites pass, and `python -B scripts/flow_check.py --functions 2000 --seed 1 --strict` on CPython 3.13 | [Evidence and flow](specifications/evidence-and-flow.md), [ReaderPort](specifications/reader-port.md#confirm-teach-ask-and-withdraw) |
-| T34 | Withdrawal by origin in the world journal: a source takes its copies and the rules that rest on them with it | `in review` | | `python -B -m unittest discover -s tests/integration -p test_world_roots.py` | [Withdrawal by origin](specifications/evidence-and-flow.md#withdrawal-by-origin) |
-| T35 | Bind the records of `confirm` and `teach` to their origins, so that `withdraw` uses T34 | `waiting` | T34 | A renamed copy stops keeping a taught rule alive, shown through the command line | [ReaderPort](specifications/reader-port.md#confirm-teach-ask-and-withdraw) |
+| T24 | Causality: hold the rule fixed and change one binding, then the converse | `done` | | A test records changed and unchanged decisions | [test_causality.py](../tests/integration/test_causality.py) |
+| T25 | Agents: revoke authority after planning, zero dispatches, reject a late reply | `done` | | A failing-then-passing test in the service suite | [test_v3_service.py](../tests/integration/test_v3_service.py) |
+| T26 | Network: withdrawal delivered before its lesson, stale replay after restart | `done` | | A new case in the exchange tests | [test_exchange.py](../tests/integration/test_exchange.py) |
+| T27 | Privacy: changing bytes or destination voids export approval, in the editor handoff too | `done` | | A test per route | [test_export_approval.py](../tests/privacy/test_export_approval.py), [actions.test.cjs](../tests/editor/actions.test.cjs) |
+| T33 | Code-reading admission, data-only lessons, value-flow reader, and the commands `read`, `confirm`, `teach`, `ask` and `withdraw` | `done` | | The seven suites pass, and `python -B scripts/flow_check.py --functions 2000 --seed 1 --strict` on CPython 3.13 | [Evidence and flow](specifications/evidence-and-flow.md), [ReaderPort](specifications/reader-port.md#confirm-teach-ask-and-withdraw) |
+| T34 | Withdrawal by origin in the world journal: a source takes its copies and the rules that rest on them with it | `done` | | `python -B -m unittest discover -s tests/integration -p test_world_roots.py` | [Withdrawal by origin](specifications/evidence-and-flow.md#withdrawal-by-origin) |
+| T35 | Bind the records of `confirm` and `teach` to their origins, so that `withdraw` uses T34 | `in review` | | `python -B -m unittest discover -s tests/integration -p test_command_origins.py` | [Withdraw a story](specifications/reader-port.md#withdraw-a-story-or-a-reference) |
 | T28 | A real ERGT reader behind `NOVOX_ERGT_HOME` | `blocked` | Work in the [ERGT repository](https://github.com/jalaljafari2009/ERGT); the current readers read kinship and A3 text only | `v3.py read kinship_text` gives a stored reading with its version and profile | [ReaderPort](specifications/reader-port.md) |
 | T29 | B13 to B20 | `blocked` | A source that names them | Each block mapped by its real title | [Design 3.0](V3.md) |
+
+## Bringing the brain research into the application
+
+Each row connects one tested result. The [research-to-product page](RESEARCH_TO_PRODUCT.md) gives the study, its limits and the rules for such a change.
+
+| ID | Task | State | Needs first | Done when | Links |
+|---|---|---|---|---|---|
+| T36 | A command that drafts the missing question: the missing rule, rival results and a stored story that could settle it | `ready` | | A test through the command line; the draft names no answer, and a plain frequency choice is reported beside it | [composition.py](../core/orchestration/composition.py), [LEARN02-B](../research/records/learn02b/README.md) |
+| T37 | A rule taught on one origin is marked provisional. A second independent origin confirms it | `waiting` | T35 | A renamed copy does not count as the second origin, a false single reply cannot confirm a rule, and withdrawing one origin makes it provisional again | [Brain 01.4](../research/records/brain-01.4/README.md), [origins](specifications/evidence-and-flow.md#withdrawal-by-origin) |
+| T38 | A `challenge` command: hold a rule under doubt, store a refutation and keep the old version | `waiting` | T37 | The case where one false checker answers everything is in the test and overwrites nothing | [Brain 01.6](../research/records/brain-01.6/README.md), [Brain 01.9](../research/records/brain-01.9/README.md) |
+| T39 | The planner uses the stored graph: answer, ask, or stop with a reason | `waiting` | T36 | One goal runs over several restarts within its budget, and a withdrawal in between changes the plan | [Orchestration](../core/orchestration/README.md) |
+| T40 | A starting package of rules with origins, limits and counterexamples | `waiting` | T37, T38 | It installs offline, every rule can be withdrawn, and its effect is measured against an empty journal | [Design 3.0](DESIGN_3.md) |
 
 ## Owner decisions
 

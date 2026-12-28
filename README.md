@@ -141,7 +141,7 @@ Read [the full design](docs/DESIGN_3.md) or its [printable PDF](docs/NovoXpertAG
 | Peer exchange | Preview, exact approval, import and withdrawal between local journals | Signatures, transport and any live network |
 | Editor | Three local actions in [VS Code](applications/vscode/README.md), checked on Windows | macOS and Linux checks, and a volunteer pilot |
 
-The [status page](docs/STATUS.md) links the evidence for each row. Transfer between people and cost savings are unproven.
+The [status page](docs/STATUS.md) links the evidence for each row, and [From research to the application](docs/RESEARCH_TO_PRODUCT.md) shows which experiment stands behind each part and which task comes next. Transfer between people and cost savings are unproven.
 
 ## Follow one fix through the loop
 
