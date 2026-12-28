@@ -1,0 +1,102 @@
+[
+ {
+  "test": "integration.test_world",
+  "exit": 0,
+  "seconds": 3.6,
+  "tail": [
+   "Ran 7 tests in 3.161s",
+   "",
+   "OK"
+  ]
+ },
+ {
+  "test": "integration.test_world_roots",
+  "exit": 0,
+  "seconds": 45.8,
+  "tail": [
+   "Ran 16 tests in 45.369s",
+   "",
+   "OK"
+  ]
+ },
+ {
+  "test": "integration.test_exchange",
+  "exit": 0,
+  "seconds": 0.8,
+  "tail": [
+   "Ran 7 tests in 0.434s",
+   "",
+   "OK"
+  ]
+ },
+ {
+  "test": "integration.test_fact_loop",
+  "exit": 0,
+  "seconds": 3.4,
+  "tail": [
+   "Ran 10 tests in 2.879s",
+   "",
+   "OK"
+  ]
+ },
+ {
+  "test": "integration.test_graph_commands",
+  "exit": 0,
+  "seconds": 39.2,
+  "tail": [
+   "Ran 10 tests in 38.551s",
+   "",
+   "OK"
+  ]
+ },
+ {
+  "test": "integration.test_guard",
+  "exit": 0,
+  "seconds": 31.2,
+  "tail": [
+   "Ran 25 tests in 30.632s",
+   "",
+   "OK"
+  ]
+ },
+ {
+  "test": "integration.test_v3_service",
+  "exit": 0,
+  "seconds": 1.6,
+  "tail": [
+   "Ran 19 tests in 1.202s",
+   "",
+   "OK"
+  ]
+ },
+ {
+  "test": "integration.test_code_admission",
+  "exit": 0,
+  "seconds": 1.4,
+  "tail": [
+   "Ran 9 tests in 1.065s",
+   "",
+   "OK"
+  ]
+ },
+ {
+  "test": "integration.test_real_read",
+  "exit": 0,
+  "seconds": 15.5,
+  "tail": [
+   "Ran 22 tests in 14.920s",
+   "",
+   "OK"
+  ]
+ },
+ {
+  "test": "privacy.test_exchange_privacy",
+  "exit": 0,
+  "seconds": 0.7,
+  "tail": [
+   "Ran 10 tests in 0.315s",
+   "",
+   "OK"
+  ]
+ }
+]

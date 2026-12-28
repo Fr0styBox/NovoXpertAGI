@@ -1,0 +1,120 @@
+{"group": "decoy1", "type": "octet", "op": "in", "neg": 0, "branch": "then", "d": 3, "p": 2, "b": 2, "kind": "write", "label": 1, "x": 1, "y": 0, "id": "00fea69200fb877e79b00f54", "marker_gap": 15}
+{"group": "decoy10", "type": "octet", "op": "not in", "neg": 1, "branch": "else", "d": 2, "p": 2, "b": 1, "kind": "add", "label": -1, "x": 1, "y": 1, "id": "06e846b0f2fa9e9760c7979a", "marker_gap": 2}
+{"group": "decoy10", "type": "octet", "op": "in", "neg": 1, "branch": "then", "d": 2, "p": 2, "b": 1, "kind": "add", "label": -1, "x": 0, "y": 0, "id": "10416190d15bc7d268107ad2", "marker_gap": 9}
+{"group": "decoy11", "type": "octet", "op": "not in", "neg": 1, "branch": "else", "d": 3, "p": 2, "b": 1, "kind": "write", "label": -1, "x": 1, "y": 1, "id": "17daa02aa90cb53b45ee792d", "marker_gap": 8}
+{"group": "decoy7", "type": "octet", "op": "in", "neg": 0, "branch": "then", "d": 2, "p": 2, "b": 1, "kind": "write", "label": 1, "x": 1, "y": 0, "id": "17f9054d6ef552792d0c49e1", "marker_gap": 9}
+{"group": "decoy2", "type": "other", "op": "not in", "neg": 1, "branch": "then", "d": 2, "p": 2, "b": 2, "kind": "write", "label": 0, "x": 1, "y": 0, "id": "19b2dd5f16fd8eb2a50a33fb", "marker_gap": 14}
+{"group": "decoy10", "type": "octet", "op": "in", "neg": 0, "branch": "then", "d": 2, "p": 2, "b": 1, "kind": "add", "label": 1, "x": 1, "y": 0, "id": "1c1ac54a6781d3ed22984124", "marker_gap": 9}
+{"group": "decoy5", "type": "octet", "op": "in", "neg": 1, "branch": "then", "d": 1, "p": 1, "b": 2, "kind": "write", "label": -1, "x": 0, "y": 0, "id": "1d295f320c8654d335eba6dd", "marker_gap": 8}
+{"group": "decoy7", "type": "octet", "op": "in", "neg": 1, "branch": "then", "d": 2, "p": 2, "b": 1, "kind": "write", "label": -1, "x": 0, "y": 0, "id": "1e2093bf817ff264d4da153e", "marker_gap": 9}
+{"group": "decoy11", "type": "octet", "op": "not in", "neg": 0, "branch": "else", "d": 3, "p": 2, "b": 1, "kind": "write", "label": 1, "x": 0, "y": 1, "id": "1fabeb30adccafd648748e61", "marker_gap": 8}
+{"group": "decoy2", "type": "octet", "op": "in", "neg": 0, "branch": "else", "d": 2, "p": 2, "b": 2, "kind": "write", "label": -1, "x": 1, "y": 1, "id": "218c225eb7960edaac4e58a9", "marker_gap": 2}
+{"group": "decoy0", "type": "octet", "op": "in", "neg": 1, "branch": "else", "d": 3, "p": 2, "b": 2, "kind": "write", "label": 1, "x": 0, "y": 1, "id": "21c4b48b45e5590970ace69a", "marker_gap": 8}
+{"group": "decoy6", "type": "octet", "op": "not in", "neg": 1, "branch": "else", "d": 1, "p": 1, "b": 1, "kind": "add", "label": -1, "x": 1, "y": 1, "id": "22d33ca050e2d67ccf5ddabb", "marker_gap": 2}
+{"group": "decoy4", "type": "octet", "op": "in", "neg": 1, "branch": "else", "d": 1, "p": 1, "b": 2, "kind": "add", "label": 1, "x": 0, "y": 1, "id": "238aa1a7253dbab8f764417c", "marker_gap": 2}
+{"group": "decoy0", "type": "octet", "op": "not in", "neg": 0, "branch": "then", "d": 3, "p": 2, "b": 2, "kind": "write", "label": -1, "x": 0, "y": 0, "id": "26f66602883408ba8fbb4239", "marker_gap": 15}
+{"group": "decoy10", "type": "octet", "op": "in", "neg": 0, "branch": "else", "d": 2, "p": 2, "b": 1, "kind": "add", "label": -1, "x": 1, "y": 1, "id": "2979911b3251114110bcd300", "marker_gap": 2}
+{"group": "decoy7", "type": "octet", "op": "in", "neg": 1, "branch": "else", "d": 2, "p": 2, "b": 1, "kind": "write", "label": 1, "x": 0, "y": 1, "id": "2d37c405b8d7ac297c2ec7c6", "marker_gap": 2}
+{"group": "decoy11", "type": "other", "op": "not in", "neg": 1, "branch": "then", "d": 3, "p": 2, "b": 1, "kind": "write", "label": 0, "x": 1, "y": 0, "id": "2d3d3b405eb576ba57c84b91", "marker_gap": 9}
+{"group": "decoy8", "type": "octet", "op": "not in", "neg": 1, "branch": "else", "d": 3, "p": 2, "b": 2, "kind": "write", "label": -1, "x": 1, "y": 1, "id": "2dd40100b6036e3502db36a4", "marker_gap": 8}
+{"group": "decoy10", "type": "octet", "op": "in", "neg": 1, "branch": "else", "d": 2, "p": 2, "b": 1, "kind": "add", "label": 1, "x": 0, "y": 1, "id": "31bd254549f701728eec230d", "marker_gap": 2}
+{"group": "decoy8", "type": "octet", "op": "in", "neg": 0, "branch": "then", "d": 3, "p": 2, "b": 2, "kind": "write", "label": 1, "x": 1, "y": 0, "id": "32ac0d2d4feb2aabba4ec5a1", "marker_gap": 15}
+{"group": "decoy2", "type": "octet", "op": "in", "neg": 1, "branch": "else", "d": 2, "p": 2, "b": 2, "kind": "write", "label": 1, "x": 0, "y": 1, "id": "34ca7d5f55fd131807872b6f", "marker_gap": 2}
+{"group": "decoy8", "type": "octet", "op": "not in", "neg": 1, "branch": "then", "d": 3, "p": 2, "b": 2, "kind": "write", "label": 1, "x": 1, "y": 0, "id": "356adf136db9e859b4a19784", "marker_gap": 15}
+{"group": "decoy11", "type": "octet", "op": "in", "neg": 1, "branch": "then", "d": 3, "p": 2, "b": 1, "kind": "write", "label": -1, "x": 0, "y": 0, "id": "35aaf32326236abc7af5881c", "marker_gap": 9}
+{"group": "decoy8", "type": "octet", "op": "in", "neg": 1, "branch": "then", "d": 3, "p": 2, "b": 2, "kind": "write", "label": -1, "x": 0, "y": 0, "id": "36854ea70d3b69f59c1bad8a", "marker_gap": 15}
+{"group": "decoy7", "type": "octet", "op": "not in", "neg": 1, "branch": "then", "d": 2, "p": 2, "b": 1, "kind": "write", "label": 1, "x": 1, "y": 0, "id": "3aca0c022c9d65516b723c44", "marker_gap": 9}
+{"group": "decoy6", "type": "octet", "op": "in", "neg": 1, "branch": "then", "d": 1, "p": 1, "b": 1, "kind": "add", "label": -1, "x": 0, "y": 0, "id": "3b0ae4c5fc5ac7ace5261c27", "marker_gap": 8}
+{"group": "decoy11", "type": "octet", "op": "not in", "neg": 1, "branch": "then", "d": 3, "p": 2, "b": 1, "kind": "write", "label": 1, "x": 1, "y": 0, "id": "3b0c0e5e55cf0f03ca94cd3c", "marker_gap": 9}
+{"group": "decoy11", "type": "octet", "op": "in", "neg": 0, "branch": "then", "d": 3, "p": 2, "b": 1, "kind": "write", "label": 1, "x": 1, "y": 0, "id": "3f39851e1de935db6be69434", "marker_gap": 9}
+{"group": "decoy7", "type": "octet", "op": "not in", "neg": 0, "branch": "else", "d": 2, "p": 2, "b": 1, "kind": "write", "label": 1, "x": 0, "y": 1, "id": "3f3e5906ca0bf0a3a9530a1c", "marker_gap": 2}
+{"group": "decoy5", "type": "octet", "op": "not in", "neg": 0, "branch": "then", "d": 1, "p": 1, "b": 2, "kind": "write", "label": -1, "x": 0, "y": 0, "id": "3fcc9f36895ee51884cf6613", "marker_gap": 8}
+{"group": "decoy9", "type": "octet", "op": "in", "neg": 0, "branch": "else", "d": 1, "p": 1, "b": 2, "kind": "add", "label": -1, "x": 1, "y": 1, "id": "424812a8d2ac9b825e69a2fd", "marker_gap": 2}
+{"group": "decoy0", "type": "after", "op": "in", "neg": 0, "branch": "after", "d": 3, "p": 2, "b": 2, "kind": "write", "label": 0, "x": 1, "y": 2, "id": "44de3af72cedc8e3672160e9", "marker_gap": 23}
+{"group": "decoy5", "type": "after", "op": "not in", "neg": 1, "branch": "after", "d": 1, "p": 1, "b": 2, "kind": "write", "label": 0, "x": 1, "y": 2, "id": "45c9ae86ddd688d6d59efff5", "marker_gap": 11}
+{"group": "decoy9", "type": "octet", "op": "in", "neg": 0, "branch": "then", "d": 1, "p": 1, "b": 2, "kind": "add", "label": 1, "x": 1, "y": 0, "id": "4718cd35723fa7d5b0ff1631", "marker_gap": 8}
+{"group": "decoy11", "type": "octet", "op": "in", "neg": 0, "branch": "else", "d": 3, "p": 2, "b": 1, "kind": "write", "label": -1, "x": 1, "y": 1, "id": "491fc325a3698916b2289bbd", "marker_gap": 8}
+{"group": "decoy6", "type": "octet", "op": "in", "neg": 0, "branch": "else", "d": 1, "p": 1, "b": 1, "kind": "add", "label": -1, "x": 1, "y": 1, "id": "4ae2a0443abe50ca260cbb0c", "marker_gap": 2}
+{"group": "decoy1", "type": "octet", "op": "not in", "neg": 0, "branch": "then", "d": 3, "p": 2, "b": 2, "kind": "write", "label": -1, "x": 0, "y": 0, "id": "4d039670f22f8ec45dccdff9", "marker_gap": 15}
+{"group": "decoy9", "type": "octet", "op": "in", "neg": 1, "branch": "else", "d": 1, "p": 1, "b": 2, "kind": "add", "label": 1, "x": 0, "y": 1, "id": "4e8220519d9c25412ba39efe", "marker_gap": 2}
+{"group": "decoy0", "type": "octet", "op": "in", "neg": 0, "branch": "else", "d": 3, "p": 2, "b": 2, "kind": "write", "label": -1, "x": 1, "y": 1, "id": "503d0ef689983f88ae910119", "marker_gap": 8}
+{"group": "decoy7", "type": "octet", "op": "not in", "neg": 0, "branch": "then", "d": 2, "p": 2, "b": 1, "kind": "write", "label": -1, "x": 0, "y": 0, "id": "5176f395f440f0b289d7a64c", "marker_gap": 9}
+{"group": "decoy8", "type": "octet", "op": "in", "neg": 0, "branch": "else", "d": 3, "p": 2, "b": 2, "kind": "write", "label": -1, "x": 1, "y": 1, "id": "5236d526b889004c7ba8fd37", "marker_gap": 8}
+{"group": "decoy1", "type": "octet", "op": "in", "neg": 1, "branch": "then", "d": 3, "p": 2, "b": 2, "kind": "write", "label": -1, "x": 0, "y": 0, "id": "5265cf1849a41479101db38c", "marker_gap": 15}
+{"group": "decoy8", "type": "octet", "op": "not in", "neg": 0, "branch": "then", "d": 3, "p": 2, "b": 2, "kind": "write", "label": -1, "x": 0, "y": 0, "id": "52a7730615554cb1c7d53552", "marker_gap": 15}
+{"group": "decoy2", "type": "octet", "op": "not in", "neg": 1, "branch": "else", "d": 2, "p": 2, "b": 2, "kind": "write", "label": -1, "x": 1, "y": 1, "id": "573dff9a8d6ec089857eded9", "marker_gap": 2}
+{"group": "decoy3", "type": "octet", "op": "in", "neg": 0, "branch": "then", "d": 1, "p": 1, "b": 2, "kind": "write", "label": 1, "x": 1, "y": 0, "id": "60a42178c61b4011f3a74ff7", "marker_gap": 8}
+{"group": "decoy4", "type": "octet", "op": "not in", "neg": 1, "branch": "then", "d": 1, "p": 1, "b": 2, "kind": "add", "label": 1, "x": 1, "y": 0, "id": "61a37f07821ea5bcf137d661", "marker_gap": 8}
+{"group": "decoy7", "type": "octet", "op": "not in", "neg": 1, "branch": "else", "d": 2, "p": 2, "b": 1, "kind": "write", "label": -1, "x": 1, "y": 1, "id": "63c543cd42f303055c1b12ce", "marker_gap": 2}
+{"group": "decoy5", "type": "octet", "op": "not in", "neg": 1, "branch": "else", "d": 1, "p": 1, "b": 2, "kind": "write", "label": -1, "x": 1, "y": 1, "id": "63e3e57a8ee12f63b72f8d44", "marker_gap": 2}
+{"group": "decoy11", "type": "octet", "op": "not in", "neg": 0, "branch": "then", "d": 3, "p": 2, "b": 1, "kind": "write", "label": -1, "x": 0, "y": 0, "id": "6414588a8235bcd339ab2d50", "marker_gap": 9}
+{"group": "decoy6", "type": "octet", "op": "not in", "neg": 0, "branch": "then", "d": 1, "p": 1, "b": 1, "kind": "add", "label": -1, "x": 0, "y": 0, "id": "64177de042509bb3e137594d", "marker_gap": 8}
+{"group": "decoy7", "type": "other", "op": "in", "neg": 1, "branch": "then", "d": 2, "p": 2, "b": 1, "kind": "write", "label": 0, "x": 0, "y": 0, "id": "666b72a4c27c9ed6a56f9594", "marker_gap": 9}
+{"group": "decoy2", "type": "octet", "op": "in", "neg": 1, "branch": "then", "d": 2, "p": 2, "b": 2, "kind": "write", "label": -1, "x": 0, "y": 0, "id": "6712a709327670a1890c4974", "marker_gap": 14}
+{"group": "decoy3", "type": "octet", "op": "in", "neg": 1, "branch": "then", "d": 1, "p": 1, "b": 2, "kind": "write", "label": -1, "x": 0, "y": 0, "id": "6776e5bdb127010f6956cd06", "marker_gap": 8}
+{"group": "decoy9", "type": "after", "op": "in", "neg": 0, "branch": "after", "d": 1, "p": 1, "b": 2, "kind": "add", "label": 0, "x": 1, "y": 2, "id": "6850eb8a1e14956d828d6b4c", "marker_gap": 11}
+{"group": "decoy10", "type": "octet", "op": "not in", "neg": 0, "branch": "then", "d": 2, "p": 2, "b": 1, "kind": "add", "label": -1, "x": 0, "y": 0, "id": "6a74d9a7c3b2673ddf6837fd", "marker_gap": 9}
+{"group": "decoy6", "type": "octet", "op": "in", "neg": 1, "branch": "else", "d": 1, "p": 1, "b": 1, "kind": "add", "label": 1, "x": 0, "y": 1, "id": "6ab6981d651e82289a36437d", "marker_gap": 2}
+{"group": "decoy0", "type": "octet", "op": "not in", "neg": 1, "branch": "else", "d": 3, "p": 2, "b": 2, "kind": "write", "label": -1, "x": 1, "y": 1, "id": "6e8f018a90b7bd5a9e0208c2", "marker_gap": 8}
+{"group": "decoy0", "type": "octet", "op": "in", "neg": 1, "branch": "then", "d": 3, "p": 2, "b": 2, "kind": "write", "label": -1, "x": 0, "y": 0, "id": "6f05df6c7c8657fa18f5c03a", "marker_gap": 15}
+{"group": "decoy1", "type": "after", "op": "not in", "neg": 0, "branch": "after", "d": 3, "p": 2, "b": 2, "kind": "write", "label": 0, "x": 0, "y": 2, "id": "737097825ff968a3baac2905", "marker_gap": 11}
+{"group": "decoy8", "type": "after", "op": "not in", "neg": 0, "branch": "after", "d": 3, "p": 2, "b": 2, "kind": "write", "label": 0, "x": 0, "y": 2, "id": "76b5bd2c6de7ffc247903f1e", "marker_gap": 23}
+{"group": "decoy5", "type": "other", "op": "not in", "neg": 0, "branch": "else", "d": 1, "p": 1, "b": 2, "kind": "write", "label": 0, "x": 0, "y": 1, "id": "76b75afd0d818e3454d4d601", "marker_gap": 2}
+{"group": "decoy7", "type": "octet", "op": "in", "neg": 0, "branch": "else", "d": 2, "p": 2, "b": 1, "kind": "write", "label": -1, "x": 1, "y": 1, "id": "76e60b9126dd175a07cce1c7", "marker_gap": 2}
+{"group": "decoy9", "type": "octet", "op": "not in", "neg": 0, "branch": "else", "d": 1, "p": 1, "b": 2, "kind": "add", "label": 1, "x": 0, "y": 1, "id": "7a96012932c9b0d3176e2074", "marker_gap": 2}
+{"group": "decoy5", "type": "octet", "op": "in", "neg": 1, "branch": "else", "d": 1, "p": 1, "b": 2, "kind": "write", "label": 1, "x": 0, "y": 1, "id": "86cf7b16476c91aab045c423", "marker_gap": 2}
+{"group": "decoy4", "type": "octet", "op": "in", "neg": 1, "branch": "then", "d": 1, "p": 1, "b": 2, "kind": "add", "label": -1, "x": 0, "y": 0, "id": "8bd4020716f275e0734bb6a4", "marker_gap": 8}
+{"group": "decoy2", "type": "octet", "op": "not in", "neg": 0, "branch": "else", "d": 2, "p": 2, "b": 2, "kind": "write", "label": 1, "x": 0, "y": 1, "id": "8ed2f23f6e8d086c700895d2", "marker_gap": 2}
+{"group": "decoy9", "type": "octet", "op": "not in", "neg": 0, "branch": "then", "d": 1, "p": 1, "b": 2, "kind": "add", "label": -1, "x": 0, "y": 0, "id": "90fef9bce9c0b6192b2cfdd9", "marker_gap": 8}
+{"group": "decoy3", "type": "octet", "op": "not in", "neg": 1, "branch": "else", "d": 1, "p": 1, "b": 2, "kind": "write", "label": -1, "x": 1, "y": 1, "id": "92fd4c5a055ba57f8af2bfe5", "marker_gap": 2}
+{"group": "decoy4", "type": "other", "op": "in", "neg": 1, "branch": "else", "d": 1, "p": 1, "b": 2, "kind": "add", "label": 0, "x": 0, "y": 1, "id": "93e9cf2d136a0be99a8f02c9", "marker_gap": 2}
+{"group": "decoy6", "type": "octet", "op": "not in", "neg": 0, "branch": "else", "d": 1, "p": 1, "b": 1, "kind": "add", "label": 1, "x": 0, "y": 1, "id": "947fe8e22585d44cbafb1fe5", "marker_gap": 2}
+{"group": "decoy4", "type": "octet", "op": "in", "neg": 0, "branch": "else", "d": 1, "p": 1, "b": 2, "kind": "add", "label": -1, "x": 1, "y": 1, "id": "95253e4d85b15a49040dc91d", "marker_gap": 2}
+{"group": "decoy10", "type": "after", "op": "in", "neg": 0, "branch": "after", "d": 2, "p": 2, "b": 1, "kind": "add", "label": 0, "x": 1, "y": 2, "id": "95b52bd2400eca2678c581aa", "marker_gap": 11}
+{"group": "decoy1", "type": "octet", "op": "not in", "neg": 1, "branch": "then", "d": 3, "p": 2, "b": 2, "kind": "write", "label": 1, "x": 1, "y": 0, "id": "95d3fbd412d16fe0cd177487", "marker_gap": 15}
+{"group": "decoy3", "type": "octet", "op": "in", "neg": 1, "branch": "else", "d": 1, "p": 1, "b": 2, "kind": "write", "label": 1, "x": 0, "y": 1, "id": "95e962304029e6ce3e74a179", "marker_gap": 2}
+{"group": "decoy5", "type": "octet", "op": "in", "neg": 0, "branch": "then", "d": 1, "p": 1, "b": 2, "kind": "write", "label": 1, "x": 1, "y": 0, "id": "95ee6925cb4f01afc756925e", "marker_gap": 8}
+{"group": "decoy11", "type": "after", "op": "in", "neg": 0, "branch": "after", "d": 3, "p": 2, "b": 1, "kind": "write", "label": 0, "x": 1, "y": 2, "id": "9671eaf55b78239ac1ab7a10", "marker_gap": 23}
+{"group": "decoy6", "type": "after", "op": "not in", "neg": 1, "branch": "after", "d": 1, "p": 1, "b": 1, "kind": "add", "label": 0, "x": 1, "y": 2, "id": "994422923dc744b8a81b84a7", "marker_gap": 11}
+{"group": "decoy3", "type": "octet", "op": "not in", "neg": 1, "branch": "then", "d": 1, "p": 1, "b": 2, "kind": "write", "label": 1, "x": 1, "y": 0, "id": "a093cd03863cf312900e187c", "marker_gap": 8}
+{"group": "decoy1", "type": "octet", "op": "in", "neg": 1, "branch": "else", "d": 3, "p": 2, "b": 2, "kind": "write", "label": 1, "x": 0, "y": 1, "id": "a8d16900aec65d2d2d6f6629", "marker_gap": 8}
+{"group": "decoy1", "type": "octet", "op": "not in", "neg": 0, "branch": "else", "d": 3, "p": 2, "b": 2, "kind": "write", "label": 1, "x": 0, "y": 1, "id": "aab7eaa44580491156e65952", "marker_gap": 8}
+{"group": "decoy4", "type": "octet", "op": "not in", "neg": 1, "branch": "else", "d": 1, "p": 1, "b": 2, "kind": "add", "label": -1, "x": 1, "y": 1, "id": "ad373457d2cd494a57d2ff02", "marker_gap": 2}
+{"group": "decoy6", "type": "octet", "op": "in", "neg": 0, "branch": "then", "d": 1, "p": 1, "b": 1, "kind": "add", "label": 1, "x": 1, "y": 0, "id": "ae5cc8d3e72f6848f001ef01", "marker_gap": 8}
+{"group": "decoy9", "type": "octet", "op": "not in", "neg": 1, "branch": "then", "d": 1, "p": 1, "b": 2, "kind": "add", "label": 1, "x": 1, "y": 0, "id": "b48dda9512f2c7dbe80c31ed", "marker_gap": 8}
+{"group": "decoy3", "type": "after", "op": "not in", "neg": 0, "branch": "after", "d": 1, "p": 1, "b": 2, "kind": "write", "label": 0, "x": 0, "y": 2, "id": "b5113c275181b86e65d8afa6", "marker_gap": 11}
+{"group": "decoy10", "type": "other", "op": "not in", "neg": 1, "branch": "then", "d": 2, "p": 2, "b": 1, "kind": "add", "label": 0, "x": 1, "y": 0, "id": "ba88b7cc3c174b451ae30943", "marker_gap": 9}
+{"group": "decoy10", "type": "octet", "op": "not in", "neg": 1, "branch": "then", "d": 2, "p": 2, "b": 1, "kind": "add", "label": 1, "x": 1, "y": 0, "id": "bb52a05719904b9fd9ef159e", "marker_gap": 9}
+{"group": "decoy8", "type": "octet", "op": "in", "neg": 1, "branch": "else", "d": 3, "p": 2, "b": 2, "kind": "write", "label": 1, "x": 0, "y": 1, "id": "c51d121eeaabe47d155813ff", "marker_gap": 8}
+{"group": "decoy4", "type": "octet", "op": "not in", "neg": 0, "branch": "else", "d": 1, "p": 1, "b": 2, "kind": "add", "label": 1, "x": 0, "y": 1, "id": "c64e95b37a54dbfc3344c040", "marker_gap": 2}
+{"group": "decoy10", "type": "octet", "op": "not in", "neg": 0, "branch": "else", "d": 2, "p": 2, "b": 1, "kind": "add", "label": 1, "x": 0, "y": 1, "id": "c878d16dd9e80468b2c4e42d", "marker_gap": 2}
+{"group": "decoy1", "type": "octet", "op": "not in", "neg": 1, "branch": "else", "d": 3, "p": 2, "b": 2, "kind": "write", "label": -1, "x": 1, "y": 1, "id": "ca1760c69157573b7ce5945a", "marker_gap": 8}
+{"group": "decoy2", "type": "after", "op": "in", "neg": 0, "branch": "after", "d": 2, "p": 2, "b": 2, "kind": "write", "label": 0, "x": 1, "y": 2, "id": "caf9af02c638e0b846af4f9c", "marker_gap": 17}
+{"group": "decoy4", "type": "after", "op": "not in", "neg": 0, "branch": "after", "d": 1, "p": 1, "b": 2, "kind": "add", "label": 0, "x": 0, "y": 2, "id": "cce1f067dc257a27cd931d25", "marker_gap": 11}
+{"group": "decoy0", "type": "other", "op": "in", "neg": 1, "branch": "else", "d": 3, "p": 2, "b": 2, "kind": "write", "label": 0, "x": 0, "y": 1, "id": "cd411c264362591bea32016b", "marker_gap": 8}
+{"group": "decoy6", "type": "other", "op": "not in", "neg": 1, "branch": "else", "d": 1, "p": 1, "b": 1, "kind": "add", "label": 0, "x": 1, "y": 1, "id": "ce49773b6074b264c03072b3", "marker_gap": 2}
+{"group": "decoy9", "type": "octet", "op": "not in", "neg": 1, "branch": "else", "d": 1, "p": 1, "b": 2, "kind": "add", "label": -1, "x": 1, "y": 1, "id": "cef12796232b46a47f098c30", "marker_gap": 2}
+{"group": "decoy9", "type": "other", "op": "in", "neg": 1, "branch": "then", "d": 1, "p": 1, "b": 2, "kind": "add", "label": 0, "x": 0, "y": 0, "id": "d2b97392e94f6cae25417027", "marker_gap": 8}
+{"group": "decoy5", "type": "octet", "op": "not in", "neg": 1, "branch": "then", "d": 1, "p": 1, "b": 2, "kind": "write", "label": 1, "x": 1, "y": 0, "id": "d55c2920876ebf05a6eeda03", "marker_gap": 8}
+{"group": "decoy4", "type": "octet", "op": "not in", "neg": 0, "branch": "then", "d": 1, "p": 1, "b": 2, "kind": "add", "label": -1, "x": 0, "y": 0, "id": "d5628bbdf3d964b4fed43ab2", "marker_gap": 8}
+{"group": "decoy0", "type": "octet", "op": "in", "neg": 0, "branch": "then", "d": 3, "p": 2, "b": 2, "kind": "write", "label": 1, "x": 1, "y": 0, "id": "d569f2384c439525bed75df5", "marker_gap": 15}
+{"group": "decoy6", "type": "octet", "op": "not in", "neg": 1, "branch": "then", "d": 1, "p": 1, "b": 1, "kind": "add", "label": 1, "x": 1, "y": 0, "id": "d691f1974798e02e3bf22729", "marker_gap": 8}
+{"group": "decoy1", "type": "octet", "op": "in", "neg": 0, "branch": "else", "d": 3, "p": 2, "b": 2, "kind": "write", "label": -1, "x": 1, "y": 1, "id": "d6b1c59011b067f95f488b77", "marker_gap": 8}
+{"group": "decoy2", "type": "octet", "op": "in", "neg": 0, "branch": "then", "d": 2, "p": 2, "b": 2, "kind": "write", "label": 1, "x": 1, "y": 0, "id": "d6f08dd7ddf82a8846f1706c", "marker_gap": 14}
+{"group": "decoy1", "type": "other", "op": "not in", "neg": 1, "branch": "then", "d": 3, "p": 2, "b": 2, "kind": "write", "label": 0, "x": 1, "y": 0, "id": "d9d15cd7a4b601170bd83ca9", "marker_gap": 15}
+{"group": "decoy2", "type": "octet", "op": "not in", "neg": 0, "branch": "then", "d": 2, "p": 2, "b": 2, "kind": "write", "label": -1, "x": 0, "y": 0, "id": "ddda0a9546ceef0d556d2aea", "marker_gap": 14}
+{"group": "decoy3", "type": "other", "op": "in", "neg": 1, "branch": "then", "d": 1, "p": 1, "b": 2, "kind": "write", "label": 0, "x": 0, "y": 0, "id": "de67f2b978d1058535f5af4a", "marker_gap": 8}
+{"group": "decoy7", "type": "after", "op": "in", "neg": 1, "branch": "after", "d": 2, "p": 2, "b": 1, "kind": "write", "label": 0, "x": 0, "y": 2, "id": "de7f5faad28937ab609ea007", "marker_gap": 11}
+{"group": "decoy0", "type": "octet", "op": "not in", "neg": 0, "branch": "else", "d": 3, "p": 2, "b": 2, "kind": "write", "label": 1, "x": 0, "y": 1, "id": "e0a5ed57ab16be9f270b5aee", "marker_gap": 8}
+{"group": "decoy9", "type": "octet", "op": "in", "neg": 1, "branch": "then", "d": 1, "p": 1, "b": 2, "kind": "add", "label": -1, "x": 0, "y": 0, "id": "e3a19e2429d9155931d73df1", "marker_gap": 8}
+{"group": "decoy8", "type": "other", "op": "not in", "neg": 1, "branch": "then", "d": 3, "p": 2, "b": 2, "kind": "write", "label": 0, "x": 1, "y": 0, "id": "e47d28d094c386108e6c36f7", "marker_gap": 15}
+{"group": "decoy0", "type": "octet", "op": "not in", "neg": 1, "branch": "then", "d": 3, "p": 2, "b": 2, "kind": "write", "label": 1, "x": 1, "y": 0, "id": "e5cd16cba7e0467e3c3fb806", "marker_gap": 15}
+{"group": "decoy3", "type": "octet", "op": "in", "neg": 0, "branch": "else", "d": 1, "p": 1, "b": 2, "kind": "write", "label": -1, "x": 1, "y": 1, "id": "e80dbffd2eb12f189fa3ef77", "marker_gap": 2}
+{"group": "decoy4", "type": "octet", "op": "in", "neg": 0, "branch": "then", "d": 1, "p": 1, "b": 2, "kind": "add", "label": 1, "x": 1, "y": 0, "id": "eed6e433acb502c57b27eef1", "marker_gap": 8}
+{"group": "decoy2", "type": "octet", "op": "not in", "neg": 1, "branch": "then", "d": 2, "p": 2, "b": 2, "kind": "write", "label": 1, "x": 1, "y": 0, "id": "eef960dc116a060d05d32095", "marker_gap": 14}
+{"group": "decoy8", "type": "octet", "op": "not in", "neg": 0, "branch": "else", "d": 3, "p": 2, "b": 2, "kind": "write", "label": 1, "x": 0, "y": 1, "id": "f0e654d89552ad12bf9da593", "marker_gap": 8}
+{"group": "decoy5", "type": "octet", "op": "in", "neg": 0, "branch": "else", "d": 1, "p": 1, "b": 2, "kind": "write", "label": -1, "x": 1, "y": 1, "id": "f0fafa0ae48c16ad9c7c1e2d", "marker_gap": 2}
+{"group": "decoy5", "type": "octet", "op": "not in", "neg": 0, "branch": "else", "d": 1, "p": 1, "b": 2, "kind": "write", "label": 1, "x": 0, "y": 1, "id": "f30f0610eebc3097bcfe1486", "marker_gap": 2}
+{"group": "decoy11", "type": "octet", "op": "in", "neg": 1, "branch": "else", "d": 3, "p": 2, "b": 1, "kind": "write", "label": 1, "x": 0, "y": 1, "id": "f33bba6cab2ffb454959dec5", "marker_gap": 8}
+{"group": "decoy3", "type": "octet", "op": "not in", "neg": 0, "branch": "else", "d": 1, "p": 1, "b": 2, "kind": "write", "label": 1, "x": 0, "y": 1, "id": "faed87fc72c9a0cbfe6c394d", "marker_gap": 2}
+{"group": "decoy3", "type": "octet", "op": "not in", "neg": 0, "branch": "then", "d": 1, "p": 1, "b": 2, "kind": "write", "label": -1, "x": 0, "y": 0, "id": "fb54c7b6bcff727f163f7472", "marker_gap": 8}

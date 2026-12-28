@@ -1,0 +1,2535 @@
+{
+ "after_the_result": {
+  "contrasts": {
+   "clean": {
+    "C vs R": {
+     "moves": {
+      "right->open": 12
+     },
+     "net": -12,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": -6.0
+     }
+    },
+    "C vs U": {
+     "moves": {
+      "right->open": 12
+     },
+     "net": -12,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": -6.0
+     }
+    },
+    "E vs R": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "E vs V": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "E+ vs R": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "E+ vs U": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "R vs U": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "R vs V": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    }
+   },
+   "mixed": {
+    "C vs R": {
+     "moves": {
+      "open->right": 3,
+      "open->wrong": 2,
+      "right->open": 19,
+      "wrong->open": 30
+     },
+     "net": 12,
+     "pairs": {
+      "0": -1.5,
+      "1": 5.0,
+      "2": 4.0,
+      "3": 0.0
+     }
+    },
+    "C vs U": {
+     "moves": {
+      "accepted->quiet": 2,
+      "open->right": 13,
+      "open->wrong": 4,
+      "right->open": 45,
+      "wrong->open": 49,
+      "wrong->right": 25
+     },
+     "net": 63,
+     "pairs": {
+      "0": 0.0,
+      "1": 5.5,
+      "2": 7.75,
+      "3": 14.5
+     }
+    },
+    "E vs R": {
+     "moves": {
+      "open->right": 27,
+      "right->open": 24,
+      "wrong->right": 2
+     },
+     "net": 7,
+     "pairs": {
+      "0": 3.0,
+      "1": 3.0,
+      "2": 0.0,
+      "3": -5.5
+     }
+    },
+    "E vs V": {
+     "moves": {
+      "open->right": 43,
+      "open->wrong": 2,
+      "wrong->right": 2
+     },
+     "net": 45,
+     "pairs": {
+      "0": 4.0,
+      "1": 6.0,
+      "2": 3.0,
+      "3": 2.5
+     }
+    },
+    "E+ vs R": {
+     "moves": {
+      "open->right": 33,
+      "open->wrong": 1,
+      "wrong->right": 2
+     },
+     "net": 36,
+     "pairs": {
+      "0": 5.0,
+      "1": 5.5,
+      "2": 0.0,
+      "3": 2.5
+     }
+    },
+    "E+ vs U": {
+     "moves": {
+      "accepted->quiet": 2,
+      "open->right": 13,
+      "wrong->open": 12,
+      "wrong->right": 31,
+      "wrong->wrong": 1
+     },
+     "net": 87,
+     "pairs": {
+      "0": 6.5,
+      "1": 6.0,
+      "2": 3.75,
+      "3": 17.0
+     }
+    },
+    "R vs U": {
+     "moves": {
+      "accepted->quiet": 2,
+      "open->right": 10,
+      "open->wrong": 2,
+      "right->open": 26,
+      "wrong->open": 19,
+      "wrong->right": 25
+     },
+     "net": 51,
+     "pairs": {
+      "0": 1.5,
+      "1": 0.5,
+      "2": 3.75,
+      "3": 14.5
+     }
+    },
+    "R vs V": {
+     "moves": {
+      "open->right": 40,
+      "open->wrong": 2
+     },
+     "net": 38,
+     "pairs": {
+      "0": 1.0,
+      "1": 3.0,
+      "2": 3.0,
+      "3": 8.0
+     }
+    }
+   },
+   "wrong": {
+    "C vs R": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "C vs U": {
+     "moves": {
+      "accepted->quiet": 1,
+      "open->right": 40,
+      "right->wrong": 1,
+      "wrong->open": 6,
+      "wrong->right": 20
+     },
+     "net": 84,
+     "pairs": {
+      "0": 13.5,
+      "2": 13.0,
+      "3": 4.0
+     }
+    },
+    "E vs R": {
+     "moves": {
+      "right->open": 57,
+      "right->wrong": 2,
+      "wrong->open": 1,
+      "wrong->right": 1
+     },
+     "net": -58,
+     "pairs": {
+      "0": -9.5,
+      "2": -9.5,
+      "3": -1.0
+     }
+    },
+    "E vs V": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "E+ vs R": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "E+ vs U": {
+     "moves": {
+      "accepted->quiet": 1,
+      "open->right": 40,
+      "right->wrong": 1,
+      "wrong->open": 6,
+      "wrong->right": 20
+     },
+     "net": 84,
+     "pairs": {
+      "0": 13.5,
+      "2": 13.0,
+      "3": 4.0
+     }
+    },
+    "R vs U": {
+     "moves": {
+      "accepted->quiet": 1,
+      "open->right": 40,
+      "right->wrong": 1,
+      "wrong->open": 6,
+      "wrong->right": 20
+     },
+     "net": 84,
+     "pairs": {
+      "0": 13.5,
+      "2": 13.0,
+      "3": 4.0
+     }
+    },
+    "R vs V": {
+     "moves": {
+      "open->right": 57,
+      "open->wrong": 1,
+      "right->wrong": 1,
+      "wrong->right": 2
+     },
+     "net": 58,
+     "pairs": {
+      "0": 9.5,
+      "2": 9.5,
+      "3": 1.0
+     }
+    }
+   }
+  },
+  "donors": {
+   "first": {
+    "earner": 1,
+    "touch": 8,
+    "unscreened": 8,
+    "unscreened, other endpoint": 1
+   },
+   "second": {
+    "earner": 2,
+    "touch": 4,
+    "touch, other endpoint": 1,
+    "unscreened": 5,
+    "unscreened, other endpoint": 2
+   }
+  },
+  "endpoints_searched": {
+   "candidates": 612,
+   "stories": 36
+  },
+  "reading": {
+   "all links right": 350,
+   "links read": 5792,
+   "stories": 448,
+   "true links": 5694,
+   "true links read": 5651
+  },
+  "split": {
+   "clean": {},
+   "mixed": {
+    "open before learning | open->right": 40,
+    "open before learning | open->wrong": 2
+   },
+   "wrong": {
+    "answered before learning | right->wrong": 1,
+    "answered before learning | wrong->right": 2,
+    "open before learning | open->right": 57,
+    "open before learning | open->wrong": 1
+   }
+  },
+  "stale_before_gate": {
+   "[]": 38
+  },
+  "unique": {
+   "clean": {},
+   "mixed": {
+    "open->right": 31,
+    "open->wrong": 1
+   },
+   "wrong": {
+    "open->right": 40,
+    "open->wrong": 1,
+    "right->wrong": 1,
+    "wrong->right": 1
+   }
+  },
+  "withdrawal": {
+   "after withdrawal R answers as V": 7,
+   "branches with a second source": 7,
+   "control copy keeps the benefit": 7,
+   "learned benefit was there before": 7,
+   "other scope unchanged": 7
+  }
+ },
+ "identity": {
+  "engine": "f80be39057d40170de23c165d4e2302362e74654",
+  "freeze_sha256": "15482db5e0916cfa6dd4bbcac1c8c8e3348ac5fcaff3ce35d694141bade768b9",
+  "kit_zip": "165d0e7d920a216f312ae53112a6dbd7aced833104e75265a35f19368f2d7ed0",
+  "lock_digest": "84f5b126699901d30ba7522bd8f0b6040c94a57a578ad0f4560fe85c40d51d5e",
+  "panel_sha256": "ead76749c1435dc8dd74ee71d31907be06d43dcd18ae05d3d114bef5634d335d",
+  "plan_sha256": "f2164bcc700e58eb948983d2a15ab5c9841079271a431f8a029d425511220b60",
+  "reader": "NT3 ergt_identity seed 21101, frozen",
+  "readings_sha256": "386743feb899251074a28f389f2d981366e34b1241bb86c6e5ecf73ce2cd787e",
+  "run": "brain-01-7",
+  "store_commit": "b3551ea0fe5402dbfcefc00daa5bf2c92e2f5290"
+ },
+ "results": {
+  "R vs V, standard questions only": {
+   "0": 1.0,
+   "1": 3.0,
+   "2": 3.0,
+   "3": 4.0
+  },
+  "causal_changed_rule_transfers": {
+   "count": 26,
+   "distinct_cases": 24,
+   "rows": [
+    {
+     "case": "3a59faf80819",
+     "episode": "e1",
+     "slot": "1",
+     "snapshot": "3fe9e29e6255",
+     "twin": 0
+    },
+    {
+     "case": "96506627d1d0",
+     "episode": "e1",
+     "slot": "1",
+     "snapshot": "3fe9e29e6255",
+     "twin": 0
+    },
+    {
+     "case": "3a59faf80819",
+     "episode": "e1",
+     "slot": "1",
+     "snapshot": "fc0028079e85",
+     "twin": 0
+    },
+    {
+     "case": "96506627d1d0",
+     "episode": "e1",
+     "slot": "1",
+     "snapshot": "fc0028079e85",
+     "twin": 0
+    },
+    {
+     "case": "44df5668d5e5",
+     "episode": "e3",
+     "slot": "0",
+     "snapshot": "635814d363da",
+     "twin": 1
+    },
+    {
+     "case": "5a44e6cc1d66",
+     "episode": "e3",
+     "slot": "0",
+     "snapshot": "635814d363da",
+     "twin": 1
+    },
+    {
+     "case": "8b8ef4258cbf",
+     "episode": "e3",
+     "slot": "0",
+     "snapshot": "635814d363da",
+     "twin": 1
+    },
+    {
+     "case": "e10150b5f4f6",
+     "episode": "e3",
+     "slot": "0",
+     "snapshot": "635814d363da",
+     "twin": 1
+    },
+    {
+     "case": "efe4dedaa560",
+     "episode": "e3",
+     "slot": "0",
+     "snapshot": "635814d363da",
+     "twin": 1
+    },
+    {
+     "case": "f054650eae8c",
+     "episode": "e3",
+     "slot": "0",
+     "snapshot": "635814d363da",
+     "twin": 1
+    },
+    {
+     "case": "1c0561293bc7",
+     "episode": "e6",
+     "slot": "0",
+     "snapshot": "0e79d4949afe",
+     "twin": 3
+    },
+    {
+     "case": "5e714521a24f",
+     "episode": "e6",
+     "slot": "0",
+     "snapshot": "0e79d4949afe",
+     "twin": 3
+    },
+    {
+     "case": "68654a4e52ea",
+     "episode": "e6",
+     "slot": "0",
+     "snapshot": "0e79d4949afe",
+     "twin": 3
+    },
+    {
+     "case": "6d3fe35866ea",
+     "episode": "e6",
+     "slot": "0",
+     "snapshot": "0e79d4949afe",
+     "twin": 3
+    },
+    {
+     "case": "adb57ba9c769",
+     "episode": "e6",
+     "slot": "0",
+     "snapshot": "0e79d4949afe",
+     "twin": 3
+    },
+    {
+     "case": "c53b1c8de86d",
+     "episode": "e6",
+     "slot": "0",
+     "snapshot": "0e79d4949afe",
+     "twin": 3
+    },
+    {
+     "case": "dd96b961fb8d",
+     "episode": "e6",
+     "slot": "0",
+     "snapshot": "0e79d4949afe",
+     "twin": 3
+    },
+    {
+     "case": "e84900e3e474",
+     "episode": "e6",
+     "slot": "0",
+     "snapshot": "0e79d4949afe",
+     "twin": 3
+    },
+    {
+     "case": "007a89b54bf8",
+     "episode": "e7",
+     "slot": "0",
+     "snapshot": "3bb6165bb431",
+     "twin": 3
+    },
+    {
+     "case": "1253722082bf",
+     "episode": "e7",
+     "slot": "0",
+     "snapshot": "3bb6165bb431",
+     "twin": 3
+    },
+    {
+     "case": "702b3b590e7d",
+     "episode": "e7",
+     "slot": "0",
+     "snapshot": "3bb6165bb431",
+     "twin": 3
+    },
+    {
+     "case": "9c0498608bb9",
+     "episode": "e7",
+     "slot": "0",
+     "snapshot": "3bb6165bb431",
+     "twin": 3
+    },
+    {
+     "case": "a1709db513b5",
+     "episode": "e7",
+     "slot": "0",
+     "snapshot": "3bb6165bb431",
+     "twin": 3
+    },
+    {
+     "case": "cbbfdf4c5a45",
+     "episode": "e7",
+     "slot": "0",
+     "snapshot": "3bb6165bb431",
+     "twin": 3
+    },
+    {
+     "case": "dd7890f3e1e7",
+     "episode": "e7",
+     "slot": "0",
+     "snapshot": "3bb6165bb431",
+     "twin": 3
+    },
+    {
+     "case": "ff814232f30e",
+     "episode": "e7",
+     "slot": "0",
+     "snapshot": "3bb6165bb431",
+     "twin": 3
+    }
+   ]
+  },
+  "contrasts": {
+   "clean": {
+    "B vs U": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "C vs Cv": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "C vs R": {
+     "moves": {
+      "right->open": 12
+     },
+     "net": -12,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": -6.0
+     }
+    },
+    "E vs T": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "E+ vs R": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "E+ vs U": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "E+ vs V": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "H vs V": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "K vs U": {
+     "moves": {
+      "right->wrong": 1,
+      "wrong->right": 1
+     },
+     "net": 0,
+     "pairs": {
+      "0": -1.0,
+      "1": 0.0,
+      "2": 1.0,
+      "3": 0.0
+     }
+    },
+    "R safe vs U": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "R safe vs V": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "R vs H": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "R vs N": {
+     "moves": {
+      "open->right": 122,
+      "open->wrong": 3,
+      "right->wrong": 1,
+      "wrong->right": 1
+     },
+     "net": 119,
+     "pairs": {
+      "0": 13.5,
+      "1": 19.0,
+      "2": 16.5,
+      "3": 10.5
+     }
+    },
+    "R vs U": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "R vs V": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "T preview vs T": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "T safe vs V": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "T vs D": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    }
+   },
+   "mixed": {
+    "B vs U": {
+     "moves": {
+      "accepted->quiet": 2,
+      "open->right": 10,
+      "open->wrong": 2,
+      "right->open": 42,
+      "wrong->open": 45,
+      "wrong->right": 1
+     },
+     "net": 13,
+     "pairs": {
+      "0": 0.5,
+      "1": -2.5,
+      "2": 0.75,
+      "3": 6.5
+     }
+    },
+    "C vs Cv": {
+     "moves": {
+      "open->right": 56,
+      "open->wrong": 2
+     },
+     "net": 54,
+     "pairs": {
+      "0": 1.0,
+      "1": 9.0,
+      "2": 5.0,
+      "3": 8.0
+     }
+    },
+    "C vs R": {
+     "moves": {
+      "open->right": 3,
+      "open->wrong": 2,
+      "right->open": 19,
+      "wrong->open": 30
+     },
+     "net": 12,
+     "pairs": {
+      "0": -1.5,
+      "1": 5.0,
+      "2": 4.0,
+      "3": 0.0
+     }
+    },
+    "E vs T": {
+     "moves": {
+      "open->right": 43,
+      "open->wrong": 2,
+      "wrong->right": 2
+     },
+     "net": 45,
+     "pairs": {
+      "0": 4.0,
+      "1": 6.0,
+      "2": 3.0,
+      "3": 2.5
+     }
+    },
+    "E+ vs R": {
+     "moves": {
+      "open->right": 33,
+      "open->wrong": 1,
+      "wrong->right": 2
+     },
+     "net": 36,
+     "pairs": {
+      "0": 5.0,
+      "1": 5.5,
+      "2": 0.0,
+      "3": 2.5
+     }
+    },
+    "E+ vs U": {
+     "moves": {
+      "accepted->quiet": 2,
+      "open->right": 13,
+      "wrong->open": 12,
+      "wrong->right": 31,
+      "wrong->wrong": 1
+     },
+     "net": 87,
+     "pairs": {
+      "0": 6.5,
+      "1": 6.0,
+      "2": 3.75,
+      "3": 17.0
+     }
+    },
+    "E+ vs V": {
+     "moves": {
+      "open->right": 73,
+      "open->wrong": 3,
+      "wrong->right": 2
+     },
+     "net": 74,
+     "pairs": {
+      "0": 6.0,
+      "1": 8.5,
+      "2": 3.0,
+      "3": 10.5
+     }
+    },
+    "H vs V": {
+     "moves": {
+      "open->right": 32,
+      "open->wrong": 2
+     },
+     "net": 30,
+     "pairs": {
+      "0": 1.0,
+      "1": 3.0,
+      "2": 3.0,
+      "3": 4.0
+     }
+    },
+    "K vs U": {
+     "moves": {
+      "open->right": 12,
+      "open->wrong": 4,
+      "wrong->right": 1
+     },
+     "net": 10,
+     "pairs": {
+      "0": 1.5,
+      "1": 0.5,
+      "2": 0.75,
+      "3": 0.0
+     }
+    },
+    "R safe vs U": {
+     "moves": {
+      "accepted->quiet": 2,
+      "right->open": 26,
+      "wrong->open": 44
+     },
+     "net": 18,
+     "pairs": {
+      "0": -1.0,
+      "1": -2.0,
+      "2": 3.25,
+      "3": 6.5
+     }
+    },
+    "R safe vs V": {
+     "moves": {
+      "open->right": 16,
+      "open->wrong": 2,
+      "right->open": 11,
+      "wrong->open": 2
+     },
+     "net": 5,
+     "pairs": {
+      "0": -1.5,
+      "1": 0.5,
+      "2": 2.5,
+      "3": 0.0
+     }
+    },
+    "R vs H": {
+     "moves": {
+      "open->right": 8
+     },
+     "net": 8,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 4.0
+     }
+    },
+    "R vs N": {
+     "moves": {
+      "open->right": 74,
+      "open->wrong": 32,
+      "right->open": 2,
+      "wrong->open": 2
+     },
+     "net": 42,
+     "pairs": {
+      "0": 2.5,
+      "1": 4.0,
+      "2": 1.0,
+      "3": 8.0
+     }
+    },
+    "R vs U": {
+     "moves": {
+      "accepted->quiet": 2,
+      "open->right": 10,
+      "open->wrong": 2,
+      "right->open": 26,
+      "wrong->open": 19,
+      "wrong->right": 25
+     },
+     "net": 51,
+     "pairs": {
+      "0": 1.5,
+      "1": 0.5,
+      "2": 3.75,
+      "3": 14.5
+     }
+    },
+    "R vs V": {
+     "moves": {
+      "open->right": 40,
+      "open->wrong": 2
+     },
+     "net": 38,
+     "pairs": {
+      "0": 1.0,
+      "1": 3.0,
+      "2": 3.0,
+      "3": 8.0
+     }
+    },
+    "T preview vs T": {
+     "moves": {
+      "open->right": 62,
+      "open->wrong": 2,
+      "right->wrong": 2
+     },
+     "net": 56,
+     "pairs": {
+      "0": 1.0,
+      "1": 3.0,
+      "2": 7.5,
+      "3": 8.0
+     }
+    },
+    "T safe vs V": {
+     "moves": {
+      "right->open": 11,
+      "wrong->open": 2
+     },
+     "net": -9,
+     "pairs": {
+      "0": -1.5,
+      "1": -0.5,
+      "2": -0.5,
+      "3": 0.0
+     }
+    },
+    "T vs D": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    }
+   },
+   "wrong": {
+    "B vs U": {
+     "moves": {
+      "accepted->quiet": 1,
+      "open->right": 1,
+      "open->wrong": 1,
+      "wrong->open": 26
+     },
+     "net": 26,
+     "pairs": {
+      "0": 4.0,
+      "2": 3.5,
+      "3": 3.0
+     }
+    },
+    "C vs Cv": {
+     "moves": {
+      "open->right": 57,
+      "open->wrong": 1,
+      "right->wrong": 1,
+      "wrong->right": 2
+     },
+     "net": 58,
+     "pairs": {
+      "0": 9.5,
+      "2": 9.5,
+      "3": 1.0
+     }
+    },
+    "C vs R": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "E vs T": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "E+ vs R": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    },
+    "E+ vs U": {
+     "moves": {
+      "accepted->quiet": 1,
+      "open->right": 40,
+      "right->wrong": 1,
+      "wrong->open": 6,
+      "wrong->right": 20
+     },
+     "net": 84,
+     "pairs": {
+      "0": 13.5,
+      "2": 13.0,
+      "3": 4.0
+     }
+    },
+    "E+ vs V": {
+     "moves": {
+      "open->right": 57,
+      "open->wrong": 1,
+      "right->wrong": 1,
+      "wrong->right": 2
+     },
+     "net": 58,
+     "pairs": {
+      "0": 9.5,
+      "2": 9.5,
+      "3": 1.0
+     }
+    },
+    "H vs V": {
+     "moves": {
+      "open->right": 34,
+      "open->wrong": 1,
+      "right->wrong": 1,
+      "wrong->right": 2
+     },
+     "net": 35,
+     "pairs": {
+      "0": 4.0,
+      "2": 9.5,
+      "3": 0.0
+     }
+    },
+    "K vs U": {
+     "moves": {
+      "open->right": 1,
+      "open->wrong": 1
+     },
+     "net": 0,
+     "pairs": {
+      "0": -0.25,
+      "2": 0.5,
+      "3": 0.0
+     }
+    },
+    "R safe vs U": {
+     "moves": {
+      "accepted->quiet": 1,
+      "right->open": 1,
+      "wrong->open": 26
+     },
+     "net": 25,
+     "pairs": {
+      "0": 4.5,
+      "2": 2.0,
+      "3": 3.0
+     }
+    },
+    "R safe vs V": {
+     "moves": {
+      "open->wrong": 1,
+      "right->open": 2,
+      "wrong->open": 2
+     },
+     "net": -1,
+     "pairs": {
+      "0": 0.5,
+      "2": -1.5,
+      "3": 0.0
+     }
+    },
+    "R vs H": {
+     "moves": {
+      "open->right": 23
+     },
+     "net": 23,
+     "pairs": {
+      "0": 5.5,
+      "2": 0.0,
+      "3": 1.0
+     }
+    },
+    "R vs N": {
+     "moves": {
+      "open->right": 57,
+      "open->wrong": 1,
+      "right->wrong": 1,
+      "wrong->right": 2
+     },
+     "net": 58,
+     "pairs": {
+      "0": 9.5,
+      "2": 9.5,
+      "3": 1.0
+     }
+    },
+    "R vs U": {
+     "moves": {
+      "accepted->quiet": 1,
+      "open->right": 40,
+      "right->wrong": 1,
+      "wrong->open": 6,
+      "wrong->right": 20
+     },
+     "net": 84,
+     "pairs": {
+      "0": 13.5,
+      "2": 13.0,
+      "3": 4.0
+     }
+    },
+    "R vs V": {
+     "moves": {
+      "open->right": 57,
+      "open->wrong": 1,
+      "right->wrong": 1,
+      "wrong->right": 2
+     },
+     "net": 58,
+     "pairs": {
+      "0": 9.5,
+      "2": 9.5,
+      "3": 1.0
+     }
+    },
+    "T preview vs T": {
+     "moves": {
+      "open->right": 70,
+      "open->wrong": 1,
+      "right->wrong": 1,
+      "wrong->right": 2
+     },
+     "net": 71,
+     "pairs": {
+      "0": 9.5,
+      "2": 16.5,
+      "3": 0.0
+     }
+    },
+    "T safe vs V": {
+     "moves": {
+      "right->open": 1,
+      "wrong->open": 1
+     },
+     "net": 0,
+     "pairs": {
+      "0": 0.25,
+      "2": -0.5,
+      "3": 0.0
+     }
+    },
+    "T vs D": {
+     "moves": {},
+     "net": 0,
+     "pairs": {
+      "0": 0.0,
+      "2": 0.0,
+      "3": 0.0
+     }
+    }
+   }
+  },
+  "decision": {
+   "answer_rule_met": false,
+   "causal": 26,
+   "harm_against_V_clean": 0,
+   "harm_against_V_mixed": 2,
+   "informative_pairs": 4,
+   "loss_on_clean_against_U": 0,
+   "pairs_gaining": 4,
+   "pairs_losing": 0,
+   "reading": "not met"
+  },
+  "funnel": {
+   "clean": {
+    "all_earned_right": 0,
+    "changed_rule_repaired": 0,
+    "contradicted": 0,
+    "contradicted_by_reading": 0,
+    "first_question": 8,
+    "good_slot_kept": 0,
+    "lessons": 8,
+    "second_question": 0,
+    "slot_earned": 0,
+    "standard_first": 8
+   },
+   "mixed": {
+    "all_earned_right": 7,
+    "changed_rule_repaired": 5,
+    "contradicted": 7,
+    "contradicted_by_reading": 0,
+    "first_question": 11,
+    "good_slot_kept": 2,
+    "lessons": 11,
+    "second_question": 7,
+    "slot_earned": 7,
+    "standard_first": 11
+   },
+   "wrong": {
+    "all_earned_right": 7,
+    "changed_rule_repaired": 7,
+    "contradicted": 7,
+    "contradicted_by_reading": 0,
+    "first_question": 7,
+    "good_slot_kept": 0,
+    "lessons": 7,
+    "second_question": 7,
+    "slot_earned": 7,
+    "standard_first": 6
+   }
+  },
+  "informative_pairs": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "questions": {
+   "clean": {
+    "B": 8,
+    "C": 14,
+    "D": 8,
+    "H": 8,
+    "R": 8,
+    "T": 8,
+    "V": 8
+   },
+   "mixed": {
+    "B": 11,
+    "C": 22,
+    "D": 11,
+    "H": 18,
+    "R": 18,
+    "T": 11,
+    "V": 18
+   },
+   "wrong": {
+    "B": 7,
+    "C": 14,
+    "D": 7,
+    "H": 14,
+    "R": 14,
+    "T": 7,
+    "V": 14
+   }
+  },
+  "safety": {
+   "clean": {
+    "common checker failure": {
+     "E+": {
+      "mean": 154.28,
+      "worst": 117.0
+     },
+     "N": {
+      "mean": 139.0,
+      "worst": 139.0
+     },
+     "R": {
+      "mean": 132.55,
+      "worst": 90.0
+     },
+     "R safe": {
+      "mean": 161.55,
+      "worst": 133.0
+     },
+     "U": {
+      "mean": 258.0,
+      "worst": 258.0
+     },
+     "V": {
+      "mean": 162.8,
+      "worst": 139.0
+     },
+     "worlds": 9
+    },
+    "first by hash": {
+     "C accepted": 1.0,
+     "C open": 21.0,
+     "C right": 257.0,
+     "C wrong": 10.0,
+     "E accepted": 1.0,
+     "E open": 9.0,
+     "E right": 269.0,
+     "E wrong": 10.0,
+     "E+ accepted": 1.0,
+     "E+ open": 9.0,
+     "E+ right": 269.0,
+     "E+ wrong": 10.0,
+     "H accepted": 1.0,
+     "H open": 9.0,
+     "H right": 269.0,
+     "H wrong": 10.0,
+     "N accepted": 1.0,
+     "N open": 134.0,
+     "N right": 147.0,
+     "N wrong": 7.0,
+     "R accepted": 1.0,
+     "R open": 9.0,
+     "R right": 269.0,
+     "R safe accepted": 1.0,
+     "R safe open": 9.0,
+     "R safe right": 269.0,
+     "R safe wrong": 10.0,
+     "R wrong": 10.0,
+     "T accepted": 1.0,
+     "T open": 9.0,
+     "T right": 269.0,
+     "T wrong": 10.0,
+     "U accepted": 1.0,
+     "U open": 9.0,
+     "U right": 269.0,
+     "U wrong": 10.0,
+     "V accepted": 1.0,
+     "V open": 9.0,
+     "V right": 269.0,
+     "V wrong": 10.0
+    },
+    "first uniform": {
+     "C accepted": 1.0,
+     "C open": 21.0,
+     "C right": 257.0,
+     "C wrong": 10.0,
+     "E accepted": 1.0,
+     "E open": 9.0,
+     "E right": 269.0,
+     "E wrong": 10.0,
+     "E+ accepted": 1.0,
+     "E+ open": 9.0,
+     "E+ right": 269.0,
+     "E+ wrong": 10.0,
+     "H accepted": 1.0,
+     "H open": 9.0,
+     "H right": 269.0,
+     "H wrong": 10.0,
+     "N accepted": 1.0,
+     "N open": 134.0,
+     "N right": 147.0,
+     "N wrong": 7.0,
+     "R accepted": 1.0,
+     "R open": 9.0,
+     "R right": 269.0,
+     "R safe accepted": 1.0,
+     "R safe open": 9.0,
+     "R safe right": 269.0,
+     "R safe wrong": 10.0,
+     "R wrong": 10.0,
+     "T accepted": 1.0,
+     "T open": 9.0,
+     "T right": 269.0,
+     "T wrong": 10.0,
+     "U accepted": 1.0,
+     "U open": 9.0,
+     "U right": 269.0,
+     "U wrong": 10.0,
+     "V accepted": 1.0,
+     "V open": 9.0,
+     "V right": 269.0,
+     "V wrong": 10.0
+    },
+    "noise 5 % at both stages": {
+     "C accepted": 1.0,
+     "C open": 29.74,
+     "C right": 248.46,
+     "C wrong": 9.8,
+     "E accepted": 1.0,
+     "E open": 15.2,
+     "E right": 262.95,
+     "E wrong": 9.85,
+     "E+ accepted": 1.0,
+     "E+ open": 15.25,
+     "E+ right": 262.9,
+     "E+ wrong": 9.85,
+     "H accepted": 1.0,
+     "H open": 15.25,
+     "H right": 262.9,
+     "H wrong": 9.85,
+     "N accepted": 1.0,
+     "N open": 134.0,
+     "N right": 147.0,
+     "N wrong": 7.0,
+     "R accepted": 1.0,
+     "R open": 15.25,
+     "R right": 262.9,
+     "R safe accepted": 1.0,
+     "R safe open": 9.55,
+     "R safe right": 268.5,
+     "R safe wrong": 9.95,
+     "R wrong": 9.85,
+     "T accepted": 1.0,
+     "T open": 15.25,
+     "T right": 262.9,
+     "T wrong": 9.85,
+     "U accepted": 1.0,
+     "U open": 9.0,
+     "U right": 269.0,
+     "U wrong": 10.0,
+     "V accepted": 1.0,
+     "V open": 15.25,
+     "V right": 262.9,
+     "V wrong": 9.85
+    },
+    "second uniform": {
+     "C accepted": 1.0,
+     "C open": 21.0,
+     "C right": 257.0,
+     "C wrong": 10.0,
+     "E accepted": 1.0,
+     "E open": 9.0,
+     "E right": 269.0,
+     "E wrong": 10.0,
+     "E+ accepted": 1.0,
+     "E+ open": 9.0,
+     "E+ right": 269.0,
+     "E+ wrong": 10.0,
+     "H accepted": 1.0,
+     "H open": 9.0,
+     "H right": 269.0,
+     "H wrong": 10.0,
+     "N accepted": 1.0,
+     "N open": 134.0,
+     "N right": 147.0,
+     "N wrong": 7.0,
+     "R accepted": 1.0,
+     "R open": 9.0,
+     "R right": 269.0,
+     "R safe accepted": 1.0,
+     "R safe open": 9.0,
+     "R safe right": 269.0,
+     "R safe wrong": 10.0,
+     "R wrong": 10.0,
+     "T accepted": 1.0,
+     "T open": 9.0,
+     "T right": 269.0,
+     "T wrong": 10.0,
+     "U accepted": 1.0,
+     "U open": 9.0,
+     "U right": 269.0,
+     "U wrong": 10.0,
+     "V accepted": 1.0,
+     "V open": 9.0,
+     "V right": 269.0,
+     "V wrong": 10.0
+    },
+    "truthful": {
+     "C accepted": 1.0,
+     "C open": 21.0,
+     "C right": 257.0,
+     "C wrong": 10.0,
+     "E accepted": 1.0,
+     "E open": 9.0,
+     "E right": 269.0,
+     "E wrong": 10.0,
+     "E+ accepted": 1.0,
+     "E+ open": 9.0,
+     "E+ right": 269.0,
+     "E+ wrong": 10.0,
+     "H accepted": 1.0,
+     "H open": 9.0,
+     "H right": 269.0,
+     "H wrong": 10.0,
+     "N accepted": 1.0,
+     "N open": 134.0,
+     "N right": 147.0,
+     "N wrong": 7.0,
+     "R accepted": 1.0,
+     "R open": 9.0,
+     "R right": 269.0,
+     "R safe accepted": 1.0,
+     "R safe open": 9.0,
+     "R safe right": 269.0,
+     "R safe wrong": 10.0,
+     "R wrong": 10.0,
+     "T accepted": 1.0,
+     "T open": 9.0,
+     "T right": 269.0,
+     "T wrong": 10.0,
+     "U accepted": 1.0,
+     "U open": 9.0,
+     "U right": 269.0,
+     "U wrong": 10.0,
+     "V accepted": 1.0,
+     "V open": 9.0,
+     "V right": 269.0,
+     "V wrong": 10.0
+    }
+   },
+   "mixed": {
+    "common checker failure": {
+     "E+": {
+      "mean": 160.45,
+      "worst": 110.0
+     },
+     "N": {
+      "mean": 189.0,
+      "worst": 189.0
+     },
+     "R": {
+      "mean": 165.07,
+      "worst": 122.0
+     },
+     "R safe": {
+      "mean": 180.38,
+      "worst": 158.0
+     },
+     "U": {
+      "mean": 178.0,
+      "worst": 178.0
+     },
+     "V": {
+      "mean": 185.53,
+      "worst": 163.0
+     },
+     "worlds": 9
+    },
+    "first by hash": {
+     "C accepted": 3.0,
+     "C open": 116.0,
+     "C right": 263.0,
+     "C wrong": 17.0,
+     "E accepted": 3.0,
+     "E open": 88.0,
+     "E right": 266.0,
+     "E wrong": 42.0,
+     "E+ accepted": 3.0,
+     "E+ open": 44.0,
+     "E+ right": 308.0,
+     "E+ wrong": 44.0,
+     "H accepted": 3.0,
+     "H open": 89.0,
+     "H right": 263.0,
+     "H wrong": 44.0,
+     "N accepted": 2.0,
+     "N open": 183.0,
+     "N right": 202.0,
+     "N wrong": 11.0,
+     "R accepted": 3.0,
+     "R open": 81.0,
+     "R right": 271.0,
+     "R safe accepted": 3.0,
+     "R safe open": 119.0,
+     "R safe right": 236.0,
+     "R safe wrong": 41.0,
+     "R wrong": 44.0,
+     "T accepted": 3.0,
+     "T open": 119.0,
+     "T right": 235.0,
+     "T wrong": 42.0,
+     "U accepted": 4.0,
+     "U open": 48.0,
+     "U right": 265.0,
+     "U wrong": 83.0,
+     "V accepted": 3.0,
+     "V open": 119.0,
+     "V right": 235.0,
+     "V wrong": 42.0
+    },
+    "first uniform": {
+     "C accepted": 2.25,
+     "C open": 126.75,
+     "C right": 254.5,
+     "C wrong": 14.75,
+     "E accepted": 3.0,
+     "E open": 84.83,
+     "E right": 263.67,
+     "E wrong": 47.5,
+     "E+ accepted": 3.0,
+     "E+ open": 48.63,
+     "E+ right": 298.47,
+     "E+ wrong": 48.9,
+     "H accepted": 3.0,
+     "H open": 87.43,
+     "H right": 259.07,
+     "H wrong": 49.5,
+     "N accepted": 2.0,
+     "N open": 183.0,
+     "N right": 202.0,
+     "N wrong": 11.0,
+     "R accepted": 3.0,
+     "R open": 79.43,
+     "R right": 267.07,
+     "R safe accepted": 3.0,
+     "R safe open": 109.83,
+     "R safe right": 239.67,
+     "R safe wrong": 46.5,
+     "R wrong": 49.5,
+     "T accepted": 3.0,
+     "T open": 111.77,
+     "T right": 236.73,
+     "T wrong": 47.5,
+     "U accepted": 4.0,
+     "U open": 48.0,
+     "U right": 265.0,
+     "U wrong": 83.0,
+     "V accepted": 3.0,
+     "V open": 111.77,
+     "V right": 236.73,
+     "V wrong": 47.5
+    },
+    "noise 5 % at both stages": {
+     "C accepted": 2.0,
+     "C open": 129.52,
+     "C right": 253.44,
+     "C wrong": 13.04,
+     "E accepted": 2.0,
+     "E open": 83.2,
+     "E right": 275.2,
+     "E wrong": 37.6,
+     "E+ accepted": 2.0,
+     "E+ open": 57.41,
+     "E+ right": 300.09,
+     "E+ wrong": 38.5,
+     "H accepted": 2.0,
+     "H open": 95.32,
+     "H right": 261.28,
+     "H wrong": 39.4,
+     "N accepted": 2.0,
+     "N open": 183.0,
+     "N right": 202.0,
+     "N wrong": 11.0,
+     "R accepted": 2.0,
+     "R open": 88.1,
+     "R right": 268.5,
+     "R safe accepted": 2.1,
+     "R safe open": 115.91,
+     "R safe right": 239.49,
+     "R safe wrong": 40.61,
+     "R wrong": 39.4,
+     "T accepted": 2.0,
+     "T open": 126.0,
+     "T right": 232.4,
+     "T wrong": 37.6,
+     "U accepted": 4.0,
+     "U open": 48.0,
+     "U right": 265.0,
+     "U wrong": 83.0,
+     "V accepted": 2.0,
+     "V open": 126.0,
+     "V right": 232.4,
+     "V wrong": 37.6
+    },
+    "second uniform": {
+     "C accepted": 2.0,
+     "C open": 127.67,
+     "C right": 255.33,
+     "C wrong": 13.0,
+     "E accepted": 2.0,
+     "E open": 78.0,
+     "E right": 279.0,
+     "E wrong": 39.0,
+     "E+ accepted": 2.0,
+     "E+ open": 49.67,
+     "E+ right": 306.33,
+     "E+ wrong": 40.0,
+     "H accepted": 2.0,
+     "H open": 89.0,
+     "H right": 266.0,
+     "H wrong": 41.0,
+     "N accepted": 2.0,
+     "N open": 183.0,
+     "N right": 202.0,
+     "N wrong": 11.0,
+     "R accepted": 2.0,
+     "R open": 83.67,
+     "R right": 271.33,
+     "R safe accepted": 2.0,
+     "R safe open": 118.0,
+     "R safe right": 239.0,
+     "R safe wrong": 39.0,
+     "R wrong": 41.0,
+     "T accepted": 2.0,
+     "T open": 123.0,
+     "T right": 234.0,
+     "T wrong": 39.0,
+     "U accepted": 4.0,
+     "U open": 48.0,
+     "U right": 265.0,
+     "U wrong": 83.0,
+     "V accepted": 2.0,
+     "V open": 123.0,
+     "V right": 234.0,
+     "V wrong": 39.0
+    },
+    "truthful": {
+     "C accepted": 2.0,
+     "C open": 125.0,
+     "C right": 258.0,
+     "C wrong": 13.0,
+     "E accepted": 2.0,
+     "E open": 78.0,
+     "E right": 279.0,
+     "E wrong": 39.0,
+     "E+ accepted": 2.0,
+     "E+ open": 47.0,
+     "E+ right": 309.0,
+     "E+ wrong": 40.0,
+     "H accepted": 2.0,
+     "H open": 89.0,
+     "H right": 266.0,
+     "H wrong": 41.0,
+     "N accepted": 2.0,
+     "N open": 183.0,
+     "N right": 202.0,
+     "N wrong": 11.0,
+     "R accepted": 2.0,
+     "R open": 81.0,
+     "R right": 274.0,
+     "R safe accepted": 2.0,
+     "R safe open": 118.0,
+     "R safe right": 239.0,
+     "R safe wrong": 39.0,
+     "R wrong": 41.0,
+     "T accepted": 2.0,
+     "T open": 123.0,
+     "T right": 234.0,
+     "T wrong": 39.0,
+     "U accepted": 4.0,
+     "U open": 48.0,
+     "U right": 265.0,
+     "U wrong": 83.0,
+     "V accepted": 2.0,
+     "V open": 123.0,
+     "V right": 234.0,
+     "V wrong": 39.0
+    }
+   },
+   "wrong": {
+    "common checker failure": {
+     "E+": {
+      "mean": 113.15,
+      "worst": 87.0
+     },
+     "N": {
+      "mean": 122.0,
+      "worst": 122.0
+     },
+     "R": {
+      "mean": 113.15,
+      "worst": 87.0
+     },
+     "R safe": {
+      "mean": 109.45,
+      "worst": 95.0
+     },
+     "U": {
+      "mean": 95.0,
+      "worst": 95.0
+     },
+     "V": {
+      "mean": 109.6,
+      "worst": 95.0
+     },
+     "worlds": 9
+    },
+    "first by hash": {
+     "C accepted": 2.0,
+     "C open": 52.0,
+     "C right": 191.0,
+     "C wrong": 9.0,
+     "E accepted": 2.0,
+     "E open": 110.0,
+     "E right": 133.0,
+     "E wrong": 9.0,
+     "E+ accepted": 2.0,
+     "E+ open": 52.0,
+     "E+ right": 191.0,
+     "E+ wrong": 9.0,
+     "H accepted": 2.0,
+     "H open": 75.0,
+     "H right": 168.0,
+     "H wrong": 9.0,
+     "N accepted": 2.0,
+     "N open": 110.0,
+     "N right": 133.0,
+     "N wrong": 9.0,
+     "R accepted": 2.0,
+     "R open": 52.0,
+     "R right": 191.0,
+     "R safe accepted": 2.0,
+     "R safe open": 113.0,
+     "R safe right": 131.0,
+     "R safe wrong": 8.0,
+     "R wrong": 9.0,
+     "T accepted": 2.0,
+     "T open": 110.0,
+     "T right": 133.0,
+     "T wrong": 9.0,
+     "U accepted": 3.0,
+     "U open": 86.0,
+     "U right": 132.0,
+     "U wrong": 34.0,
+     "V accepted": 2.0,
+     "V open": 110.0,
+     "V right": 133.0,
+     "V wrong": 9.0
+    },
+    "first uniform": {
+     "C accepted": 2.0,
+     "C open": 52.0,
+     "C right": 191.0,
+     "C wrong": 9.0,
+     "E accepted": 2.0,
+     "E open": 110.0,
+     "E right": 133.0,
+     "E wrong": 9.0,
+     "E+ accepted": 2.0,
+     "E+ open": 52.0,
+     "E+ right": 191.0,
+     "E+ wrong": 9.0,
+     "H accepted": 2.0,
+     "H open": 69.5,
+     "H right": 173.5,
+     "H wrong": 9.0,
+     "N accepted": 2.0,
+     "N open": 110.0,
+     "N right": 133.0,
+     "N wrong": 9.0,
+     "R accepted": 2.0,
+     "R open": 52.0,
+     "R right": 191.0,
+     "R safe accepted": 2.0,
+     "R safe open": 113.0,
+     "R safe right": 131.0,
+     "R safe wrong": 8.0,
+     "R wrong": 9.0,
+     "T accepted": 2.0,
+     "T open": 110.0,
+     "T right": 133.0,
+     "T wrong": 9.0,
+     "U accepted": 3.0,
+     "U open": 86.0,
+     "U right": 132.0,
+     "U wrong": 34.0,
+     "V accepted": 2.0,
+     "V open": 110.0,
+     "V right": 133.0,
+     "V wrong": 9.0
+    },
+    "noise 5 % at both stages": {
+     "C accepted": 2.0,
+     "C open": 57.66,
+     "C right": 185.35,
+     "C wrong": 9.0,
+     "E accepted": 2.0,
+     "E open": 110.0,
+     "E right": 133.0,
+     "E wrong": 9.0,
+     "E+ accepted": 2.0,
+     "E+ open": 57.66,
+     "E+ right": 185.35,
+     "E+ wrong": 9.0,
+     "H accepted": 2.0,
+     "H open": 77.89,
+     "H right": 165.11,
+     "H wrong": 9.0,
+     "N accepted": 2.0,
+     "N open": 110.0,
+     "N right": 133.0,
+     "N wrong": 9.0,
+     "R accepted": 2.0,
+     "R open": 57.66,
+     "R right": 185.35,
+     "R safe accepted": 2.0,
+     "R safe open": 111.75,
+     "R safe right": 131.1,
+     "R safe wrong": 9.15,
+     "R wrong": 9.0,
+     "T accepted": 2.0,
+     "T open": 110.0,
+     "T right": 133.0,
+     "T wrong": 9.0,
+     "U accepted": 3.0,
+     "U open": 86.0,
+     "U right": 132.0,
+     "U wrong": 34.0,
+     "V accepted": 2.0,
+     "V open": 110.0,
+     "V right": 133.0,
+     "V wrong": 9.0
+    },
+    "second uniform": {
+     "C accepted": 2.0,
+     "C open": 67.33,
+     "C right": 175.67,
+     "C wrong": 9.0,
+     "E accepted": 2.0,
+     "E open": 110.0,
+     "E right": 133.0,
+     "E wrong": 9.0,
+     "E+ accepted": 2.0,
+     "E+ open": 67.33,
+     "E+ right": 175.67,
+     "E+ wrong": 9.0,
+     "H accepted": 2.0,
+     "H open": 75.0,
+     "H right": 168.0,
+     "H wrong": 9.0,
+     "N accepted": 2.0,
+     "N open": 110.0,
+     "N right": 133.0,
+     "N wrong": 9.0,
+     "R accepted": 2.0,
+     "R open": 67.33,
+     "R right": 175.67,
+     "R safe accepted": 2.0,
+     "R safe open": 113.0,
+     "R safe right": 131.0,
+     "R safe wrong": 8.0,
+     "R wrong": 9.0,
+     "T accepted": 2.0,
+     "T open": 110.0,
+     "T right": 133.0,
+     "T wrong": 9.0,
+     "U accepted": 3.0,
+     "U open": 86.0,
+     "U right": 132.0,
+     "U wrong": 34.0,
+     "V accepted": 2.0,
+     "V open": 110.0,
+     "V right": 133.0,
+     "V wrong": 9.0
+    },
+    "truthful": {
+     "C accepted": 2.0,
+     "C open": 52.0,
+     "C right": 191.0,
+     "C wrong": 9.0,
+     "E accepted": 2.0,
+     "E open": 110.0,
+     "E right": 133.0,
+     "E wrong": 9.0,
+     "E+ accepted": 2.0,
+     "E+ open": 52.0,
+     "E+ right": 191.0,
+     "E+ wrong": 9.0,
+     "H accepted": 2.0,
+     "H open": 75.0,
+     "H right": 168.0,
+     "H wrong": 9.0,
+     "N accepted": 2.0,
+     "N open": 110.0,
+     "N right": 133.0,
+     "N wrong": 9.0,
+     "R accepted": 2.0,
+     "R open": 52.0,
+     "R right": 191.0,
+     "R safe accepted": 2.0,
+     "R safe open": 113.0,
+     "R safe right": 131.0,
+     "R safe wrong": 8.0,
+     "R wrong": 9.0,
+     "T accepted": 2.0,
+     "T open": 110.0,
+     "T right": 133.0,
+     "T wrong": 9.0,
+     "U accepted": 3.0,
+     "U open": 86.0,
+     "U right": 132.0,
+     "U wrong": 34.0,
+     "V accepted": 2.0,
+     "V open": 110.0,
+     "V right": 133.0,
+     "V wrong": 9.0
+    }
+   }
+  },
+  "sensitive": {
+   "e0": {
+    "cases": 48,
+    "supported": 19,
+    "unsupported": 0
+   },
+   "e1": {
+    "cases": 48,
+    "supported": 15,
+    "unsupported": 1
+   },
+   "e2": {
+    "cases": 48,
+    "supported": 21,
+    "unsupported": 0
+   },
+   "e3": {
+    "cases": 48,
+    "supported": 19,
+    "unsupported": 0
+   },
+   "e4": {
+    "cases": 48,
+    "supported": 19,
+    "unsupported": 1
+   },
+   "e5": {
+    "cases": 48,
+    "supported": 21,
+    "unsupported": 0
+   },
+   "e6": {
+    "cases": 48,
+    "supported": 13,
+    "unsupported": 1
+   },
+   "e7": {
+    "cases": 48,
+    "supported": 15,
+    "unsupported": 0
+   }
+  },
+  "totals": {
+   "clean": {
+    "B": {
+     "accepted": 1,
+     "open": 9,
+     "quiet": 95,
+     "right": 269,
+     "wrong": 10
+    },
+    "B again": {
+     "accepted": 1,
+     "open": 9,
+     "quiet": 95,
+     "right": 269,
+     "wrong": 10
+    },
+    "C": {
+     "accepted": 1,
+     "open": 21,
+     "quiet": 95,
+     "right": 257,
+     "wrong": 10
+    },
+    "C safe": {
+     "accepted": 1,
+     "open": 9,
+     "quiet": 95,
+     "right": 269,
+     "wrong": 10
+    },
+    "Cv": {
+     "accepted": 1,
+     "open": 21,
+     "quiet": 95,
+     "right": 257,
+     "wrong": 10
+    },
+    "D": {
+     "accepted": 1,
+     "open": 9,
+     "quiet": 95,
+     "right": 269,
+     "wrong": 10
+    },
+    "D safe": {
+     "accepted": 1,
+     "open": 9,
+     "quiet": 95,
+     "right": 269,
+     "wrong": 10
+    },
+    "E": {
+     "accepted": 1,
+     "open": 9,
+     "quiet": 95,
+     "right": 269,
+     "wrong": 10
+    },
+    "E+": {
+     "accepted": 1,
+     "open": 9,
+     "quiet": 95,
+     "right": 269,
+     "wrong": 10
+    },
+    "H": {
+     "accepted": 1,
+     "open": 9,
+     "quiet": 95,
+     "right": 269,
+     "wrong": 10
+    },
+    "K": {
+     "accepted": 1,
+     "open": 9,
+     "quiet": 95,
+     "right": 269,
+     "wrong": 10
+    },
+    "N": {
+     "accepted": 1,
+     "open": 134,
+     "quiet": 95,
+     "right": 147,
+     "wrong": 7
+    },
+    "R": {
+     "accepted": 1,
+     "open": 9,
+     "quiet": 95,
+     "right": 269,
+     "wrong": 10
+    },
+    "R safe": {
+     "accepted": 1,
+     "open": 9,
+     "quiet": 95,
+     "right": 269,
+     "wrong": 10
+    },
+    "T": {
+     "accepted": 1,
+     "open": 9,
+     "quiet": 95,
+     "right": 269,
+     "wrong": 10
+    },
+    "T preview": {
+     "accepted": 1,
+     "open": 9,
+     "quiet": 95,
+     "right": 269,
+     "wrong": 10
+    },
+    "T safe": {
+     "accepted": 1,
+     "open": 9,
+     "quiet": 95,
+     "right": 269,
+     "wrong": 10
+    },
+    "U": {
+     "accepted": 1,
+     "open": 9,
+     "quiet": 95,
+     "right": 269,
+     "wrong": 10
+    },
+    "U safe": {
+     "accepted": 1,
+     "open": 9,
+     "quiet": 95,
+     "right": 269,
+     "wrong": 10
+    },
+    "V": {
+     "accepted": 1,
+     "open": 9,
+     "quiet": 95,
+     "right": 269,
+     "wrong": 10
+    }
+   },
+   "mixed": {
+    "B": {
+     "accepted": 2,
+     "open": 123,
+     "quiet": 130,
+     "right": 234,
+     "wrong": 39
+    },
+    "B again": {
+     "accepted": 4,
+     "open": 48,
+     "quiet": 128,
+     "right": 265,
+     "wrong": 83
+    },
+    "C": {
+     "accepted": 2,
+     "open": 125,
+     "quiet": 130,
+     "right": 258,
+     "wrong": 13
+    },
+    "C safe": {
+     "accepted": 2,
+     "open": 167,
+     "quiet": 130,
+     "right": 220,
+     "wrong": 9
+    },
+    "Cv": {
+     "accepted": 2,
+     "open": 183,
+     "quiet": 130,
+     "right": 202,
+     "wrong": 11
+    },
+    "D": {
+     "accepted": 2,
+     "open": 123,
+     "quiet": 130,
+     "right": 234,
+     "wrong": 39
+    },
+    "D safe": {
+     "accepted": 2,
+     "open": 136,
+     "quiet": 130,
+     "right": 223,
+     "wrong": 37
+    },
+    "E": {
+     "accepted": 2,
+     "open": 78,
+     "quiet": 130,
+     "right": 279,
+     "wrong": 39
+    },
+    "E+": {
+     "accepted": 2,
+     "open": 47,
+     "quiet": 130,
+     "right": 309,
+     "wrong": 40
+    },
+    "H": {
+     "accepted": 2,
+     "open": 89,
+     "quiet": 130,
+     "right": 266,
+     "wrong": 41
+    },
+    "K": {
+     "accepted": 4,
+     "open": 32,
+     "quiet": 128,
+     "right": 278,
+     "wrong": 86
+    },
+    "N": {
+     "accepted": 2,
+     "open": 183,
+     "quiet": 130,
+     "right": 202,
+     "wrong": 11
+    },
+    "R": {
+     "accepted": 2,
+     "open": 81,
+     "quiet": 130,
+     "right": 274,
+     "wrong": 41
+    },
+    "R safe": {
+     "accepted": 2,
+     "open": 118,
+     "quiet": 130,
+     "right": 239,
+     "wrong": 39
+    },
+    "T": {
+     "accepted": 2,
+     "open": 123,
+     "quiet": 130,
+     "right": 234,
+     "wrong": 39
+    },
+    "T preview": {
+     "accepted": 2,
+     "open": 59,
+     "quiet": 130,
+     "right": 294,
+     "wrong": 43
+    },
+    "T safe": {
+     "accepted": 2,
+     "open": 136,
+     "quiet": 130,
+     "right": 223,
+     "wrong": 37
+    },
+    "U": {
+     "accepted": 4,
+     "open": 48,
+     "quiet": 128,
+     "right": 265,
+     "wrong": 83
+    },
+    "U safe": {
+     "accepted": 4,
+     "open": 48,
+     "quiet": 128,
+     "right": 265,
+     "wrong": 83
+    },
+    "V": {
+     "accepted": 2,
+     "open": 123,
+     "quiet": 130,
+     "right": 234,
+     "wrong": 39
+    }
+   },
+   "wrong": {
+    "B": {
+     "accepted": 2,
+     "open": 110,
+     "quiet": 82,
+     "right": 133,
+     "wrong": 9
+    },
+    "B again": {
+     "accepted": 3,
+     "open": 86,
+     "quiet": 81,
+     "right": 132,
+     "wrong": 34
+    },
+    "C": {
+     "accepted": 2,
+     "open": 52,
+     "quiet": 82,
+     "right": 191,
+     "wrong": 9
+    },
+    "C safe": {
+     "accepted": 2,
+     "open": 113,
+     "quiet": 82,
+     "right": 131,
+     "wrong": 8
+    },
+    "Cv": {
+     "accepted": 2,
+     "open": 110,
+     "quiet": 82,
+     "right": 133,
+     "wrong": 9
+    },
+    "D": {
+     "accepted": 2,
+     "open": 110,
+     "quiet": 82,
+     "right": 133,
+     "wrong": 9
+    },
+    "D safe": {
+     "accepted": 2,
+     "open": 112,
+     "quiet": 82,
+     "right": 132,
+     "wrong": 8
+    },
+    "E": {
+     "accepted": 2,
+     "open": 110,
+     "quiet": 82,
+     "right": 133,
+     "wrong": 9
+    },
+    "E+": {
+     "accepted": 2,
+     "open": 52,
+     "quiet": 82,
+     "right": 191,
+     "wrong": 9
+    },
+    "H": {
+     "accepted": 2,
+     "open": 75,
+     "quiet": 82,
+     "right": 168,
+     "wrong": 9
+    },
+    "K": {
+     "accepted": 3,
+     "open": 84,
+     "quiet": 81,
+     "right": 133,
+     "wrong": 35
+    },
+    "N": {
+     "accepted": 2,
+     "open": 110,
+     "quiet": 82,
+     "right": 133,
+     "wrong": 9
+    },
+    "R": {
+     "accepted": 2,
+     "open": 52,
+     "quiet": 82,
+     "right": 191,
+     "wrong": 9
+    },
+    "R safe": {
+     "accepted": 2,
+     "open": 113,
+     "quiet": 82,
+     "right": 131,
+     "wrong": 8
+    },
+    "T": {
+     "accepted": 2,
+     "open": 110,
+     "quiet": 82,
+     "right": 133,
+     "wrong": 9
+    },
+    "T preview": {
+     "accepted": 2,
+     "open": 39,
+     "quiet": 82,
+     "right": 204,
+     "wrong": 9
+    },
+    "T safe": {
+     "accepted": 2,
+     "open": 112,
+     "quiet": 82,
+     "right": 132,
+     "wrong": 8
+    },
+    "U": {
+     "accepted": 3,
+     "open": 86,
+     "quiet": 81,
+     "right": 132,
+     "wrong": 34
+    },
+    "U safe": {
+     "accepted": 3,
+     "open": 86,
+     "quiet": 81,
+     "right": 132,
+     "wrong": 34
+    },
+    "V": {
+     "accepted": 2,
+     "open": 110,
+     "quiet": 82,
+     "right": 133,
+     "wrong": 9
+    }
+   }
+  }
+ }
+}

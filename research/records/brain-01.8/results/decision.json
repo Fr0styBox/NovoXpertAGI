@@ -1,0 +1,135 @@
+{
+ "D_loses_a_valid_answer_somewhere": {
+  "clean/E": 1,
+  "clean/E+": 1,
+  "clean/N": 1,
+  "clean/R": 1,
+  "clean/U": 1,
+  "clean/V": 1,
+  "mixed/E": 1,
+  "mixed/E+": 1,
+  "mixed/N": 1,
+  "mixed/R": 1,
+  "mixed/U": 1,
+  "mixed/V": 1,
+  "stress/U": 1,
+  "wrong/E": 1,
+  "wrong/E+": 1,
+  "wrong/N": 1,
+  "wrong/R": 1,
+  "wrong/U": 1,
+  "wrong/V": 1
+ },
+ "changed_rule_gains_on_disk": {
+  "distinct_cases": 6,
+  "gone_after_withdrawal": 6,
+  "records": 6
+ },
+ "checker_harm_unresolved": {
+  "clean": true,
+  "mixed": true
+ },
+ "gains": [
+  {
+   "case": "4b155903f163",
+   "episode": "e7",
+   "gone_after_withdrawal": true,
+   "repaired": [
+    "1"
+   ],
+   "snapshot": "bf63554b6554",
+   "twin": 3
+  },
+  {
+   "case": "6c6c36eabe78",
+   "episode": "e7",
+   "gone_after_withdrawal": true,
+   "repaired": [
+    "1"
+   ],
+   "snapshot": "bf63554b6554",
+   "twin": 3
+  },
+  {
+   "case": "7db1d28f0a4c",
+   "episode": "e7",
+   "gone_after_withdrawal": true,
+   "repaired": [
+    "1"
+   ],
+   "snapshot": "bf63554b6554",
+   "twin": 3
+  },
+  {
+   "case": "ca12a2d1263c",
+   "episode": "e7",
+   "gone_after_withdrawal": true,
+   "repaired": [
+    "1"
+   ],
+   "snapshot": "bf63554b6554",
+   "twin": 3
+  },
+  {
+   "case": "cc8ce948a1c7",
+   "episode": "e7",
+   "gone_after_withdrawal": true,
+   "repaired": [
+    "1"
+   ],
+   "snapshot": "bf63554b6554",
+   "twin": 3
+  },
+  {
+   "case": "e41125f7eb41",
+   "episode": "e7",
+   "gone_after_withdrawal": true,
+   "repaired": [
+    "1"
+   ],
+   "snapshot": "bf63554b6554",
+   "twin": 3
+  }
+ ],
+ "guard_checks": true,
+ "informative_pairs": [
+  1,
+  3
+ ],
+ "loss_kinds": {
+  "D/R against A/R, clean": {
+   "right->wrong": [
+    1,
+    1
+   ]
+  },
+  "D/R against A/R, mixed": {
+   "right->wrong": [
+    1,
+    1
+   ]
+  },
+  "D/R against D/V, clean": {},
+  "D/R against D/V, mixed": {},
+  "clean D/R against A/U": {
+   "right->wrong": [
+    1,
+    1
+   ]
+  }
+ },
+ "losses": {
+  "D/R against A/R, clean": 1,
+  "D/R against A/R, mixed": 1,
+  "D/R against D/V, clean": 0,
+  "D/R against D/V, mixed": 0,
+  "clean D/R against A/U": 1
+ },
+ "pairs_gaining": [
+  "3"
+ ],
+ "pairs_losing": [],
+ "reading": "inconclusive",
+ "rule_without_disk": false,
+ "store_checks": true
+}

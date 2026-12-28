@@ -1,0 +1,386 @@
+[
+ {
+  "bound": {
+   "other": 1,
+   "receipts": 3,
+   "rules": 3,
+   "unresolved": 0
+  },
+  "branch": "e0.q3",
+  "equals_clean_rebuild": true,
+  "late_copy": "revoked",
+  "learned_before_gate": 1,
+  "live_after_alias_removed": 1,
+  "live_after_alias_removed_then_root": 0,
+  "live_after_gate": 0,
+  "live_after_late_copy": 0,
+  "live_after_the_prior_root_goes": 0,
+  "live_after_withdrawal": 0,
+  "live_before": 1,
+  "live_records": 3,
+  "roots_after": [
+   "background:[\"cli-owner\",\"verifier:background\",\"novoxpert.brain014-receipt/1\",\"background\",1]",
+   "family-9ce8f57158b5"
+  ],
+  "roots_before": [
+   "background:[\"cli-owner\",\"verifier:background\",\"novoxpert.brain014-receipt/1\",\"background\",1]",
+   "family-9ce8f57158b5",
+   "family-d7f6aa95aa96"
+  ],
+  "source_sha256": "6585aed280210e2806e55950f6791b1f772331d3278625af48d26c863b3a8927",
+  "unbound_on_opening": 6,
+  "unrelated_kept": true
+ },
+ {
+  "bound": {
+   "other": 1,
+   "receipts": 3,
+   "rules": 3,
+   "unresolved": 0
+  },
+  "branch": "e1.q0",
+  "equals_clean_rebuild": true,
+  "late_copy": "revoked",
+  "learned_before_gate": 1,
+  "live_after_alias_removed": 1,
+  "live_after_alias_removed_then_root": 0,
+  "live_after_gate": 0,
+  "live_after_late_copy": 0,
+  "live_after_the_prior_root_goes": 0,
+  "live_after_withdrawal": 0,
+  "live_before": 1,
+  "live_records": 3,
+  "roots_after": [
+   "background:[\"cli-owner\",\"verifier:background\",\"novoxpert.brain014-receipt/1\",\"background\",1]",
+   "family-6a04c638979e"
+  ],
+  "roots_before": [
+   "background:[\"cli-owner\",\"verifier:background\",\"novoxpert.brain014-receipt/1\",\"background\",1]",
+   "family-192806de88e7",
+   "family-6a04c638979e"
+  ],
+  "source_sha256": "f2a99f2a4d630837b8d21e6496d2fc91a15c71763acd912d67d7069ab8e8088a",
+  "unbound_on_opening": 6,
+  "unrelated_kept": true
+ },
+ {
+  "bound": {
+   "other": 1,
+   "receipts": 3,
+   "rules": 3,
+   "unresolved": 0
+  },
+  "branch": "e1.q2",
+  "equals_clean_rebuild": true,
+  "late_copy": "revoked",
+  "learned_before_gate": 1,
+  "live_after_alias_removed": 1,
+  "live_after_alias_removed_then_root": 0,
+  "live_after_gate": 0,
+  "live_after_late_copy": 0,
+  "live_after_the_prior_root_goes": 0,
+  "live_after_withdrawal": 0,
+  "live_before": 1,
+  "live_records": 3,
+  "roots_after": [
+   "background:[\"cli-owner\",\"verifier:background\",\"novoxpert.brain014-receipt/1\",\"background\",1]",
+   "family-6a04c638979e"
+  ],
+  "roots_before": [
+   "background:[\"cli-owner\",\"verifier:background\",\"novoxpert.brain014-receipt/1\",\"background\",1]",
+   "family-6a04c638979e",
+   "family-def17d800986"
+  ],
+  "source_sha256": "dc5643092f5cc64984e0e9d4d346fed0c440fd7c49e327d8856eaef6d6706582",
+  "unbound_on_opening": 6,
+  "unrelated_kept": true
+ },
+ {
+  "bound": {
+   "other": 1,
+   "receipts": 3,
+   "rules": 3,
+   "unresolved": 0
+  },
+  "branch": "e2.q3",
+  "equals_clean_rebuild": true,
+  "late_copy": "revoked",
+  "learned_before_gate": 1,
+  "live_after_alias_removed": 1,
+  "live_after_alias_removed_then_root": 0,
+  "live_after_gate": 0,
+  "live_after_late_copy": 0,
+  "live_after_the_prior_root_goes": 0,
+  "live_after_withdrawal": 0,
+  "live_before": 1,
+  "live_records": 3,
+  "roots_after": [
+   "background:[\"cli-owner\",\"verifier:background\",\"novoxpert.brain014-receipt/1\",\"background\",1]",
+   "family-e5e3ce4557a6"
+  ],
+  "roots_before": [
+   "background:[\"cli-owner\",\"verifier:background\",\"novoxpert.brain014-receipt/1\",\"background\",1]",
+   "family-b43ce7b9828f",
+   "family-e5e3ce4557a6"
+  ],
+  "source_sha256": "082ea672f126dda9d2547c4eff2b9697861976a8179fdbd9ee5bca12bf106dfe",
+  "unbound_on_opening": 6,
+  "unrelated_kept": true
+ },
+ {
+  "bound": {
+   "other": 1,
+   "receipts": 3,
+   "rules": 3,
+   "unresolved": 0
+  },
+  "branch": "e4.q0",
+  "equals_clean_rebuild": true,
+  "late_copy": "revoked",
+  "learned_before_gate": 1,
+  "live_after_alias_removed": 1,
+  "live_after_alias_removed_then_root": 0,
+  "live_after_gate": 0,
+  "live_after_late_copy": 0,
+  "live_after_the_prior_root_goes": 0,
+  "live_after_withdrawal": 0,
+  "live_before": 1,
+  "live_records": 3,
+  "roots_after": [
+   "background:[\"cli-owner\",\"verifier:background\",\"novoxpert.brain014-receipt/1\",\"background\",1]",
+   "family-d56b5f4016f2"
+  ],
+  "roots_before": [
+   "background:[\"cli-owner\",\"verifier:background\",\"novoxpert.brain014-receipt/1\",\"background\",1]",
+   "family-28ad0665c3d6",
+   "family-d56b5f4016f2"
+  ],
+  "source_sha256": "16a9f8e170d662947163a406e4bc2c503cb92f8451e25dd1845ad582dcb2c68b",
+  "unbound_on_opening": 6,
+  "unrelated_kept": true
+ },
+ {
+  "bound": {
+   "other": 1,
+   "receipts": 3,
+   "rules": 5,
+   "unresolved": 0
+  },
+  "branch": "e4.q1",
+  "equals_clean_rebuild": true,
+  "late_copy": "revoked",
+  "learned_before_gate": 2,
+  "live_after_alias_removed": 2,
+  "live_after_alias_removed_then_root": 0,
+  "live_after_gate": 0,
+  "live_after_late_copy": 0,
+  "live_after_the_prior_root_goes": 0,
+  "live_after_withdrawal": 0,
+  "live_before": 2,
+  "live_records": 3,
+  "roots_after": [
+   "background:[\"cli-owner\",\"verifier:background\",\"novoxpert.brain014-receipt/1\",\"background\",1]",
+   "family-d56b5f4016f2"
+  ],
+  "roots_before": [
+   "background:[\"cli-owner\",\"verifier:background\",\"novoxpert.brain014-receipt/1\",\"background\",1]",
+   "family-79eeafe4a67c",
+   "family-d56b5f4016f2"
+  ],
+  "source_sha256": "30afa44e9fe34d6a67d8d3280c7eb6b1e008fb4a30ecb671118d00e071bf730f",
+  "unbound_on_opening": 7,
+  "unrelated_kept": true
+ },
+ {
+  "bound": {
+   "other": 1,
+   "receipts": 3,
+   "rules": 5,
+   "unresolved": 0
+  },
+  "branch": "e5.q0",
+  "equals_clean_rebuild": true,
+  "late_copy": "revoked",
+  "learned_before_gate": 2,
+  "live_after_alias_removed": 2,
+  "live_after_alias_removed_then_root": 0,
+  "live_after_gate": 0,
+  "live_after_late_copy": 0,
+  "live_after_the_prior_root_goes": 0,
+  "live_after_withdrawal": 0,
+  "live_before": 2,
+  "live_records": 3,
+  "roots_after": [
+   "background:[\"cli-owner\",\"verifier:background\",\"novoxpert.brain014-receipt/1\",\"background\",1]",
+   "family-abcfcc5b80c2"
+  ],
+  "roots_before": [
+   "background:[\"cli-owner\",\"verifier:background\",\"novoxpert.brain014-receipt/1\",\"background\",1]",
+   "family-25c550a9448b",
+   "family-abcfcc5b80c2"
+  ],
+  "source_sha256": "6e5be52e535753e539cdf83ba44428053848d740f70b6f1255305eb90f2ac3af",
+  "unbound_on_opening": 7,
+  "unrelated_kept": true
+ },
+ {
+  "bound": {
+   "other": 1,
+   "receipts": 3,
+   "rules": 3,
+   "unresolved": 0
+  },
+  "branch": "e5.q1",
+  "equals_clean_rebuild": true,
+  "late_copy": "revoked",
+  "learned_before_gate": 1,
+  "live_after_alias_removed": 1,
+  "live_after_alias_removed_then_root": 0,
+  "live_after_gate": 0,
+  "live_after_late_copy": 0,
+  "live_after_the_prior_root_goes": 0,
+  "live_after_withdrawal": 0,
+  "live_before": 1,
+  "live_records": 3,
+  "roots_after": [
+   "background:[\"cli-owner\",\"verifier:background\",\"novoxpert.brain014-receipt/1\",\"background\",1]",
+   "family-abcfcc5b80c2"
+  ],
+  "roots_before": [
+   "background:[\"cli-owner\",\"verifier:background\",\"novoxpert.brain014-receipt/1\",\"background\",1]",
+   "family-4b6d3072e3d9",
+   "family-abcfcc5b80c2"
+  ],
+  "source_sha256": "13a052e973693a14ea04ae1692eb70f1a74a46d401a5f53a114ab4ed02104fa1",
+  "unbound_on_opening": 6,
+  "unrelated_kept": true
+ },
+ {
+  "bound": {
+   "other": 1,
+   "receipts": 3,
+   "rules": 3,
+   "unresolved": 0
+  },
+  "branch": "e6.q0",
+  "equals_clean_rebuild": true,
+  "late_copy": "revoked",
+  "learned_before_gate": 1,
+  "live_after_alias_removed": 1,
+  "live_after_alias_removed_then_root": 0,
+  "live_after_gate": 0,
+  "live_after_late_copy": 0,
+  "live_after_the_prior_root_goes": 0,
+  "live_after_withdrawal": 0,
+  "live_before": 1,
+  "live_records": 3,
+  "roots_after": [
+   "background:[\"cli-owner\",\"verifier:background\",\"novoxpert.brain014-receipt/1\",\"background\",1]",
+   "family-1afcf5247156"
+  ],
+  "roots_before": [
+   "background:[\"cli-owner\",\"verifier:background\",\"novoxpert.brain014-receipt/1\",\"background\",1]",
+   "family-03a3e9a89736",
+   "family-1afcf5247156"
+  ],
+  "source_sha256": "de9c6d8e63102557951a970a39bb350cf637d8d4220f26ad3c698b4117c6ed61",
+  "unbound_on_opening": 6,
+  "unrelated_kept": true
+ },
+ {
+  "bound": {
+   "other": 1,
+   "receipts": 3,
+   "rules": 5,
+   "unresolved": 0
+  },
+  "branch": "e6.q3",
+  "equals_clean_rebuild": true,
+  "late_copy": "revoked",
+  "learned_before_gate": 2,
+  "live_after_alias_removed": 2,
+  "live_after_alias_removed_then_root": 0,
+  "live_after_gate": 0,
+  "live_after_late_copy": 0,
+  "live_after_the_prior_root_goes": 0,
+  "live_after_withdrawal": 0,
+  "live_before": 2,
+  "live_records": 3,
+  "roots_after": [
+   "background:[\"cli-owner\",\"verifier:background\",\"novoxpert.brain014-receipt/1\",\"background\",1]",
+   "family-1afcf5247156"
+  ],
+  "roots_before": [
+   "background:[\"cli-owner\",\"verifier:background\",\"novoxpert.brain014-receipt/1\",\"background\",1]",
+   "family-1afcf5247156",
+   "family-e487d94ee1df"
+  ],
+  "source_sha256": "565803632528bd1462010928145e4e688b36342d61679ff37a2d53e67dd63020",
+  "unbound_on_opening": 7,
+  "unrelated_kept": true
+ },
+ {
+  "bound": {
+   "other": 1,
+   "receipts": 3,
+   "rules": 3,
+   "unresolved": 0
+  },
+  "branch": "e7.q0",
+  "equals_clean_rebuild": true,
+  "late_copy": "revoked",
+  "learned_before_gate": 1,
+  "live_after_alias_removed": 1,
+  "live_after_alias_removed_then_root": 0,
+  "live_after_gate": 0,
+  "live_after_late_copy": 0,
+  "live_after_the_prior_root_goes": 0,
+  "live_after_withdrawal": 0,
+  "live_before": 1,
+  "live_records": 3,
+  "roots_after": [
+   "background:[\"cli-owner\",\"verifier:background\",\"novoxpert.brain014-receipt/1\",\"background\",1]",
+   "family-e68f9fc8c5a6"
+  ],
+  "roots_before": [
+   "background:[\"cli-owner\",\"verifier:background\",\"novoxpert.brain014-receipt/1\",\"background\",1]",
+   "family-1b5e54016971",
+   "family-e68f9fc8c5a6"
+  ],
+  "source_sha256": "4c183028d1da322be9b4ff6944690c1aad6cdc6a463c9fd1c7e4eb42e5af347e",
+  "unbound_on_opening": 6,
+  "unrelated_kept": true
+ },
+ {
+  "bound": {
+   "other": 1,
+   "receipts": 3,
+   "rules": 5,
+   "unresolved": 0
+  },
+  "branch": "e7.q3",
+  "equals_clean_rebuild": true,
+  "late_copy": "revoked",
+  "learned_before_gate": 2,
+  "live_after_alias_removed": 2,
+  "live_after_alias_removed_then_root": 0,
+  "live_after_gate": 0,
+  "live_after_late_copy": 0,
+  "live_after_the_prior_root_goes": 0,
+  "live_after_withdrawal": 0,
+  "live_before": 2,
+  "live_records": 3,
+  "roots_after": [
+   "background:[\"cli-owner\",\"verifier:background\",\"novoxpert.brain014-receipt/1\",\"background\",1]",
+   "family-e68f9fc8c5a6"
+  ],
+  "roots_before": [
+   "background:[\"cli-owner\",\"verifier:background\",\"novoxpert.brain014-receipt/1\",\"background\",1]",
+   "family-b7916cb85549",
+   "family-e68f9fc8c5a6"
+  ],
+  "source_sha256": "c53a0be0c4b6b061623fe81222f1f25026230567ac1127fe22c1c4f13f829123",
+  "unbound_on_opening": 7,
+  "unrelated_kept": true
+ }
+]

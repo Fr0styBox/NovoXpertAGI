@@ -1,0 +1,215 @@
+{
+ "at": "2026-12-28T04:13:24",
+ "engine": "f80be39057d40170de23c165d4e2302362e74654",
+ "files": {
+  "PLAN-18.md": [
+   "0dc9a31187f110a377d3fec54512e0049f53dc494aa9119617c576e30db783af",
+   8985
+  ],
+  "clock.py": [
+   "c649130087654f80561b14dd7dba315cbe671b5d95824957bf63117b3089bbe2",
+   1146
+  ],
+  "kit/00-START-HERE.md": [
+   "5b47ddb94614e7c4d0eb2f8434928ed973619a5ac7578d24a845e5a5f73c36e6",
+   10538
+  ],
+  "kit/Brain-01-7-Readout-Review.md": [
+   "e64372fcf0bf18bb8f9cceb3174504b9e9927b42caaf11bebbc0522cca6ba885",
+   11679
+  ],
+  "kit/PASTE-INTO-CLAUDE.txt": [
+   "86eb502f24245b5332fc102eb0f5fc3b970841b60d12cfac247bb7a80edaf688",
+   846
+  ],
+  "kit/REPLAY.md": [
+   "25693641ffec17dbf646a1df2556572e2b0b750e49b5caf64501d969e5b2cf92",
+   2397
+  ],
+  "kit/SHA256SUMS.txt": [
+   "fd68b3114ccf456d0ce0eb720bf67053f7e956357266d76e0d28ef7c988f8dd0",
+   1696
+  ],
+  "kit/check_readout.py": [
+   "9f77e39b30d84c4305870b2efcc9cb016327a0ea50a6aad724cb01fddfc98e2f",
+   4628
+  ],
+  "kit/exact_input.py": [
+   "0093c7d57c5ad7d1c9b73c4f749d07286d7d1794a5f94ad6c289e847c3891bb6",
+   940
+  ],
+  "kit/filterreplay.py": [
+   "94b179ea010f89cc5556165933d6c48df9a69e803040133cdb7ba17d8dd5a8f2",
+   2182
+  ],
+  "kit/guarded_replay.py": [
+   "7bb5574e371bf2301a42790d145eb3fc8dac1c03d4faa098f24dac103ae66097",
+   2694
+  ],
+  "kit/proof17.py": [
+   "e67ea4198010580c162c157101aa26f6071941634325a1a66d6d77ce711d27f6",
+   13869
+  ],
+  "kit/readout_tools.py": [
+   "6063ba3bc66e6fc9308b70dc2ca1347c2fb7e32a8f911044aca16927448a1a0f",
+   2131
+  ],
+  "kit/results/anchor_pipeline.json": [
+   "346bd5a871c280f69d71f342218a3814da901823302e8b593669659077c293c1",
+   4307
+  ],
+  "kit/results/guarded.json": [
+   "3a204012791a852e2adc93a1c3785abaaa1ce65a235fce6ff9ca5f8f4db1c67d",
+   513
+  ],
+  "kit/results/portable-replay.txt": [
+   "0770b6c69b4e59174aaa1efe02bb9cfc886767ac576005f0a7a840e34cc17e7f",
+   419
+  ],
+  "kit/results/proof.json": [
+   "69cdd43808daa7dc8c8bca36c5acb048f76c62509cf5f3776b6ec6e2c4d8d40a",
+   96828
+  ],
+  "kit/results/readout.json": [
+   "7c72e8e8222b2f972fa2cbdd5529bafc819bc69ae5a5ad5aa267c26cd0e1c4e5",
+   8041
+  ],
+  "kit/results/scores.json": [
+   "28199dee868b2eca858f92a43b8c5c260484bad69dd7894579dd17c796ebe572",
+   13612
+  ],
+  "kit/results/transfer.json": [
+   "bb046f85f1234eec85d0fa80b52178dcee082c641473ad4b222dbe694eaab393",
+   3937
+  ],
+  "kit/score17.py": [
+   "7dc1ff51a9a323dd8a101eb596b0767807da82363ad0d9d424e1c353ab338606",
+   12393
+  ],
+  "kit/test_readout.py": [
+   "ffd1ed44e495019d1500b12efc693beb04281da09f1788071c0289925049a5e4",
+   1359
+  ],
+  "kit/transfercheck.py": [
+   "70031d054b92a64a1cfa60d35a1aabc05226edc59e6c95e761dd6948b9711e8b",
+   6320
+  ],
+  "run/ask18.py": [
+   "9f341a9245b15cb55fcfe58c2df2ed8f12490b1400ee1a4a44eacf2606a0efac",
+   4362
+  ],
+  "run/check18.py": [
+   "5e943cfb0051e3c342c99173f8d1956e8c93179c9aeaf8c6ef12d0a4d45da977",
+   8438
+  ],
+  "run/common18.py": [
+   "5059521f3c3a8c4a56ede641f5c5683d6c437e2b5c1a05388f565c02c106f18a",
+   3409
+  ],
+  "run/core17.py": [
+   "948820a768c74bc2744ff5e28290be5b6bf1e695ff98b38a1fad54c9d59d188c",
+   15532
+  ],
+  "run/disputes.py": [
+   "82b4907d5e571c27efd252fc5acfa807adaa8f6d38e2367883127495ac74c96c",
+   7929
+  ],
+  "run/final18.py": [
+   "b935541c7e7a9f4df4b04136b575a58cc6241dc12b7097d7b3b8ddad02686220",
+   2228
+  ],
+  "run/freeze18.py": [
+   "8340e02c1cbfee5d50514c8dac56c34e532ba31b0ea29a117f0ad2e053132e94",
+   1783
+  ],
+  "run/make18.py": [
+   "671fc1839df8349ea4933198fcb7d2b16062a00e468023fb78bdc15c83f03638",
+   14691
+  ],
+  "run/metrics18.py": [
+   "14982d31b7a015ab120c149ab9e59a230743e0cc0c9bd569b354bec998f3e402",
+   15109
+  ],
+  "run/mini_kin.py": [
+   "e50109945ddbff5bac6e86ddd4b9ce13ac4670779d88cf550a7cb12c50d952ff",
+   1844
+  ],
+  "run/point18.py": [
+   "871f7892e925fd6e5b1dcd0ed84aca2ee8feb81e21cd5d4e1815d65a5478a86f",
+   10525
+  ],
+  "run/policy18.py": [
+   "f2922a45f5ea374b3ee968cf6d3691accab934a7ec35e221402da2f2a75b9a31",
+   3245
+  ],
+  "run/read18.py": [
+   "80d6668283cfb8fc0817210972adcc197010b825d2296c66ead498b916d91d99",
+   6402
+  ],
+  "run/readouts.py": [
+   "c7a410648159e70cd05189df9c7d6fe8987034f1ba2c28d4e7d73963eff4a018",
+   4544
+  ],
+  "run/run18.py": [
+   "441d28799d43afd6d3f92b5dccca72f7340c8532e21fc9d7deec09903df4e6d0",
+   5783
+  ],
+  "run/store18.py": [
+   "a67f419d35e864726eec724710bcee03dc4218a1618b5e068564310711e99784",
+   2968
+  ],
+  "run/study17_lessons.py": [
+   "eff9943aba523538c853e5b7b1c02efb1c2ca5a96e0f5563c1ac0b4dcbbe4e61",
+   4766
+  ],
+  "run/study18.py": [
+   "4f812527f283e6ac84a4718a0c5f4f4c0bd8047d7960ee4605fa07400a51795d",
+   14330
+  ],
+  "run/test18.py": [
+   "31b7942a8cff74e0950c5dc86f6ad29700153f65a72de64d2367f39f59128a21",
+   22572
+  ],
+  "run/variant18.py": [
+   "1eeec9ea299b8a49b23bfa2611ad73af6f24d0c83186ae01d984f0237db6119f",
+   2786
+  ]
+ },
+ "outside": {
+  "first question": [
+   "7494350ad1d7eef1eaf99e9f8a2a716425b15572028d2cd7173c52a451827e5a",
+   4294
+  ],
+  "gate": [
+   "30d77f11b69700793a12bd01a97c9814a1a24c174b16f734c71c4997d84ea356",
+   10402
+  ],
+  "link evidence": [
+   "37d1d82c63cc6f7450f04b01e8d5fc7366459e706b9d957133b1e54bc882e657",
+   3296
+  ],
+  "proof tracer": [
+   "c0b05c2f31939581e886cfdc641f392e6b3064fa9212881bf937d750e6cc6b1d",
+   7246
+  ],
+  "reader wrapper": [
+   "eb94b2e6a2fc65d48f8fb926fe17eab7e06bcdedfc8650a2cb9c7e273ad6d359",
+   19607
+  ],
+  "return 01.7": [
+   "30a04ad622e903a024dd39fde3819341eac1c6025957c0d09c6ec3ab853e4537",
+   646926
+  ],
+  "rule logic of 01.7": [
+   "f7c6fe9b81172319349613f89a7cfba1299f6f866a9c80b461f2fa2860206315",
+   5396
+  ],
+  "store": [
+   "e316320d9e3f304c0d10007484dfda0626ec95ef8f8945c22a2c5769dc3cd833",
+   33227
+  ]
+ },
+ "panel_exists": false,
+ "store": "b3551ea0fe5402dbfcefc00daa5bf2c92e2f5290",
+ "store_clean": true
+}

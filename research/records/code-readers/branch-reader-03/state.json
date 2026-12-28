@@ -1,0 +1,10 @@
+{
+ "done": {
+  "E-23401": "completed",
+  "E-sup-23401": "completed"
+ },
+ "groups": null,
+ "step_s": 2.4301691331428343,
+ "eval_s": 152.10611379984766,
+ "stopped": "E near below 90: not trainable at this budget"
+}

@@ -1,0 +1,59 @@
+{
+ "admissions": {
+  "e0": [
+   6,
+   6
+  ],
+  "e1": [
+   4,
+   4
+  ],
+  "e2": [
+   3,
+   3
+  ],
+  "e3": [
+   5,
+   5
+  ],
+  "e4": [
+   3,
+   3
+  ],
+  "e5": [
+   4,
+   4
+  ],
+  "e6": [
+   5,
+   5
+  ],
+  "e7": [
+   4,
+   4
+  ]
+ },
+ "attempts_that_changed_grade": {
+  "e0": 0,
+  "e1": 0,
+  "e2": 0,
+  "e3": 0,
+  "e4": 0,
+  "e5": 0,
+  "e6": 0,
+  "e7": 0
+ },
+ "first_question_changed": 2,
+ "lessons": [
+  34,
+  34
+ ],
+ "lessons_in_both": 34,
+ "replies_used": [
+  47,
+  48
+ ],
+ "rules_changed": 0,
+ "served_by_R_changed": 1,
+ "stories_with_another_graph": 113
+}

@@ -1,0 +1,59 @@
+{
+ "chains": {
+  "donors": 1292,
+  "shared_by_donors_and_siblings": 569,
+  "siblings": 1656
+ },
+ "donors": {
+  "challenge": 176,
+  "stream": 1152
+ },
+ "donors whose reference proof touches a hidden slot": {
+  "challenge": 176,
+  "stream": 603
+ },
+ "families": 3560,
+ "families in earlier or development panels": 0,
+ "families in the reader's training or test files": 0,
+ "lengths of supported siblings": {
+  "3": 126,
+  "4": 705,
+  "5": 539,
+  "6": 142,
+  "7": 64,
+  "8": 62,
+  "9": 18
+ },
+ "slot use": {
+  "challenge": {
+   "0": 3,
+   "1": 1,
+   "10": 2,
+   "2": 1,
+   "3": 1,
+   "4": 1,
+   "5": 3,
+   "6": 3,
+   "7": 1,
+   "8": 3,
+   "9": 3
+  },
+  "stream": {
+   "0": 1,
+   "1": 3,
+   "10": 1,
+   "2": 2,
+   "3": 3,
+   "4": 3,
+   "5": 2,
+   "6": 3,
+   "7": 2,
+   "8": 3,
+   "9": 1
+  }
+ },
+ "stories": 3560,
+ "training families looked at": 7419,
+ "wordings in earlier or development panels": 0,
+ "wordings used twice": 0
+}

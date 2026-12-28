@@ -1,0 +1,1745 @@
+{
+ "schema": "ai-review-01/1",
+ "contrast": {
+  "22201": {
+   "missing_predictions": 0,
+   "reader": {
+    "rows": 24,
+    "answered": 8,
+    "abstained": 16,
+    "coverage": 0.3333,
+    "correct": 4,
+    "accuracy_all": 0.1667,
+    "accuracy_answered": 0.5,
+    "quartets": 6,
+    "complete_correct_quartets": 0
+   },
+   "by_kind": {
+    "add_member": {
+     "rows": 8,
+     "answered": 8,
+     "abstained": 0,
+     "coverage": 1.0,
+     "correct": 4,
+     "accuracy_all": 0.5,
+     "accuracy_answered": 0.5,
+     "quartets": 2,
+     "complete_correct_quartets": 0
+    },
+    "write_key": {
+     "rows": 8,
+     "answered": 0,
+     "abstained": 8,
+     "coverage": 0.0,
+     "correct": 0,
+     "accuracy_all": 0.0,
+     "accuracy_answered": null,
+     "quartets": 2,
+     "complete_correct_quartets": 0
+    },
+    "augment_key": {
+     "rows": 8,
+     "answered": 0,
+     "abstained": 8,
+     "coverage": 0.0,
+     "correct": 0,
+     "accuracy_all": 0.0,
+     "accuracy_answered": null,
+     "quartets": 2,
+     "complete_correct_quartets": 0
+    }
+   },
+   "shortcuts": {
+    "always_absent": {
+     "rows": 24,
+     "answered": 24,
+     "abstained": 0,
+     "coverage": 1.0,
+     "correct": 12,
+     "accuracy_all": 0.5,
+     "accuracy_answered": 0.5,
+     "quartets": 6,
+     "complete_correct_quartets": 0
+    },
+    "operation_only": {
+     "rows": 24,
+     "answered": 24,
+     "abstained": 0,
+     "coverage": 1.0,
+     "correct": 12,
+     "accuracy_all": 0.5,
+     "accuracy_answered": 0.5,
+     "quartets": 6,
+     "complete_correct_quartets": 0
+    },
+    "operator_only": {
+     "rows": 24,
+     "answered": 24,
+     "abstained": 0,
+     "coverage": 1.0,
+     "correct": 12,
+     "accuracy_all": 0.5,
+     "accuracy_answered": 0.5,
+     "quartets": 6,
+     "complete_correct_quartets": 0
+    },
+    "branch_only": {
+     "rows": 24,
+     "answered": 24,
+     "abstained": 0,
+     "coverage": 1.0,
+     "correct": 12,
+     "accuracy_all": 0.5,
+     "accuracy_answered": 0.5,
+     "quartets": 6,
+     "complete_correct_quartets": 0
+    }
+   }
+  },
+  "22202": {
+   "missing_predictions": 0,
+   "reader": {
+    "rows": 24,
+    "answered": 8,
+    "abstained": 16,
+    "coverage": 0.3333,
+    "correct": 4,
+    "accuracy_all": 0.1667,
+    "accuracy_answered": 0.5,
+    "quartets": 6,
+    "complete_correct_quartets": 0
+   },
+   "by_kind": {
+    "add_member": {
+     "rows": 8,
+     "answered": 8,
+     "abstained": 0,
+     "coverage": 1.0,
+     "correct": 4,
+     "accuracy_all": 0.5,
+     "accuracy_answered": 0.5,
+     "quartets": 2,
+     "complete_correct_quartets": 0
+    },
+    "write_key": {
+     "rows": 8,
+     "answered": 0,
+     "abstained": 8,
+     "coverage": 0.0,
+     "correct": 0,
+     "accuracy_all": 0.0,
+     "accuracy_answered": null,
+     "quartets": 2,
+     "complete_correct_quartets": 0
+    },
+    "augment_key": {
+     "rows": 8,
+     "answered": 0,
+     "abstained": 8,
+     "coverage": 0.0,
+     "correct": 0,
+     "accuracy_all": 0.0,
+     "accuracy_answered": null,
+     "quartets": 2,
+     "complete_correct_quartets": 0
+    }
+   },
+   "shortcuts": {
+    "always_absent": {
+     "rows": 24,
+     "answered": 24,
+     "abstained": 0,
+     "coverage": 1.0,
+     "correct": 12,
+     "accuracy_all": 0.5,
+     "accuracy_answered": 0.5,
+     "quartets": 6,
+     "complete_correct_quartets": 0
+    },
+    "operation_only": {
+     "rows": 24,
+     "answered": 24,
+     "abstained": 0,
+     "coverage": 1.0,
+     "correct": 12,
+     "accuracy_all": 0.5,
+     "accuracy_answered": 0.5,
+     "quartets": 6,
+     "complete_correct_quartets": 0
+    },
+    "operator_only": {
+     "rows": 24,
+     "answered": 24,
+     "abstained": 0,
+     "coverage": 1.0,
+     "correct": 12,
+     "accuracy_all": 0.5,
+     "accuracy_answered": 0.5,
+     "quartets": 6,
+     "complete_correct_quartets": 0
+    },
+    "branch_only": {
+     "rows": 24,
+     "answered": 24,
+     "abstained": 0,
+     "coverage": 1.0,
+     "correct": 12,
+     "accuracy_all": 0.5,
+     "accuracy_answered": 0.5,
+     "quartets": 6,
+     "complete_correct_quartets": 0
+    }
+   }
+  },
+  "unanswered_reason": "no guard relation to an update span",
+  "answers_follow_operator_only": {
+   "seed_22201": [
+    8,
+    8
+   ],
+   "seed_22202": [
+    8,
+    8
+   ]
+  },
+  "reader_training_rows_with_else": [
+   0,
+   384
+  ]
+ },
+ "curriculum": {
+  "generator_seed": 7123,
+  "independent_verification": true,
+  "families": {
+   "train": 8,
+   "dev": 4,
+   "test": 12
+  },
+  "state": "final layer norm of frozen reader, 64 wide",
+  "authentic_ergt_states": true,
+  "ergt_head_trained": true,
+  "ergt_head_coefficients": 585,
+  "ergt_weights_changed": false,
+  "adapter": "fixed reversible word mapping, no truncation",
+  "arms": {
+   "control": {
+    "dev_length": {
+     "correct": [
+      48,
+      48
+     ],
+     "recall": {
+      "off": [
+       16,
+       16
+      ],
+      "on": [
+       16,
+       16
+      ],
+      "unknown": [
+       16,
+       16
+      ]
+     },
+     "unreadable": 0,
+     "false_accept_on_unknown": [
+      0,
+      16
+     ],
+     "full_family": [
+      4,
+      4
+     ],
+     "full_route_triplet": [
+      16,
+      16
+     ],
+     "supported_flip_both_correct": [
+      8,
+      8
+     ],
+     "rename_both_correct": [
+      12,
+      12
+     ],
+     "irrelevant_both_correct": [
+      12,
+      12
+     ]
+    },
+    "test_length": {
+     "correct": [
+      48,
+      48
+     ],
+     "recall": {
+      "off": [
+       16,
+       16
+      ],
+      "on": [
+       16,
+       16
+      ],
+      "unknown": [
+       16,
+       16
+      ]
+     },
+     "unreadable": 0,
+     "false_accept_on_unknown": [
+      0,
+      16
+     ],
+     "full_family": [
+      4,
+      4
+     ],
+     "full_route_triplet": [
+      16,
+      16
+     ],
+     "supported_flip_both_correct": [
+      8,
+      8
+     ],
+     "rename_both_correct": [
+      12,
+      12
+     ],
+     "irrelevant_both_correct": [
+      12,
+      12
+     ]
+    },
+    "test_topology": {
+     "correct": [
+      48,
+      48
+     ],
+     "recall": {
+      "off": [
+       16,
+       16
+      ],
+      "on": [
+       16,
+       16
+      ],
+      "unknown": [
+       16,
+       16
+      ]
+     },
+     "unreadable": 0,
+     "false_accept_on_unknown": [
+      0,
+      16
+     ],
+     "full_family": [
+      4,
+      4
+     ],
+     "full_route_triplet": [
+      16,
+      16
+     ],
+     "supported_flip_both_correct": [
+      8,
+      8
+     ],
+     "rename_both_correct": [
+      12,
+      12
+     ],
+     "irrelevant_both_correct": [
+      12,
+      12
+     ]
+    },
+    "test_syntax": {
+     "correct": [
+      0,
+      48
+     ],
+     "recall": {
+      "off": [
+       0,
+       16
+      ],
+      "on": [
+       0,
+       16
+      ],
+      "unknown": [
+       0,
+       16
+      ]
+     },
+     "unreadable": 48,
+     "false_accept_on_unknown": [
+      0,
+      16
+     ],
+     "full_family": [
+      0,
+      4
+     ],
+     "full_route_triplet": [
+      0,
+      16
+     ],
+     "supported_flip_both_correct": [
+      0,
+      8
+     ],
+     "rename_both_correct": [
+      0,
+      12
+     ],
+     "irrelevant_both_correct": [
+      0,
+      12
+     ]
+    }
+   },
+   "ergt": {
+    "dev_length": {
+     "correct": [
+      48,
+      48
+     ],
+     "recall": {
+      "off": [
+       16,
+       16
+      ],
+      "on": [
+       16,
+       16
+      ],
+      "unknown": [
+       16,
+       16
+      ]
+     },
+     "unreadable": 0,
+     "false_accept_on_unknown": [
+      0,
+      16
+     ],
+     "full_family": [
+      4,
+      4
+     ],
+     "full_route_triplet": [
+      16,
+      16
+     ],
+     "supported_flip_both_correct": [
+      8,
+      8
+     ],
+     "rename_both_correct": [
+      12,
+      12
+     ],
+     "irrelevant_both_correct": [
+      12,
+      12
+     ]
+    },
+    "test_length": {
+     "correct": [
+      48,
+      48
+     ],
+     "recall": {
+      "off": [
+       16,
+       16
+      ],
+      "on": [
+       16,
+       16
+      ],
+      "unknown": [
+       16,
+       16
+      ]
+     },
+     "unreadable": 0,
+     "false_accept_on_unknown": [
+      0,
+      16
+     ],
+     "full_family": [
+      4,
+      4
+     ],
+     "full_route_triplet": [
+      16,
+      16
+     ],
+     "supported_flip_both_correct": [
+      8,
+      8
+     ],
+     "rename_both_correct": [
+      12,
+      12
+     ],
+     "irrelevant_both_correct": [
+      12,
+      12
+     ]
+    },
+    "test_topology": {
+     "correct": [
+      48,
+      48
+     ],
+     "recall": {
+      "off": [
+       16,
+       16
+      ],
+      "on": [
+       16,
+       16
+      ],
+      "unknown": [
+       16,
+       16
+      ]
+     },
+     "unreadable": 0,
+     "false_accept_on_unknown": [
+      0,
+      16
+     ],
+     "full_family": [
+      4,
+      4
+     ],
+     "full_route_triplet": [
+      16,
+      16
+     ],
+     "supported_flip_both_correct": [
+      8,
+      8
+     ],
+     "rename_both_correct": [
+      12,
+      12
+     ],
+     "irrelevant_both_correct": [
+      12,
+      12
+     ]
+    },
+    "test_syntax": {
+     "correct": [
+      0,
+      48
+     ],
+     "recall": {
+      "off": [
+       0,
+       16
+      ],
+      "on": [
+       0,
+       16
+      ],
+      "unknown": [
+       0,
+       16
+      ]
+     },
+     "unreadable": 48,
+     "false_accept_on_unknown": [
+      0,
+      16
+     ],
+     "full_family": [
+      0,
+      4
+     ],
+     "full_route_triplet": [
+      0,
+      16
+     ],
+     "supported_flip_both_correct": [
+      0,
+      8
+     ],
+     "rename_both_correct": [
+      0,
+      12
+     ],
+     "irrelevant_both_correct": [
+      0,
+      12
+     ]
+    }
+   },
+   "ergt_edges_permuted_refit": {
+    "dev_length": {
+     "correct": [
+      48,
+      48
+     ],
+     "recall": {
+      "off": [
+       16,
+       16
+      ],
+      "on": [
+       16,
+       16
+      ],
+      "unknown": [
+       16,
+       16
+      ]
+     },
+     "unreadable": 0,
+     "false_accept_on_unknown": [
+      0,
+      16
+     ],
+     "full_family": [
+      4,
+      4
+     ],
+     "full_route_triplet": [
+      16,
+      16
+     ],
+     "supported_flip_both_correct": [
+      8,
+      8
+     ],
+     "rename_both_correct": [
+      12,
+      12
+     ],
+     "irrelevant_both_correct": [
+      12,
+      12
+     ]
+    },
+    "test_length": {
+     "correct": [
+      48,
+      48
+     ],
+     "recall": {
+      "off": [
+       16,
+       16
+      ],
+      "on": [
+       16,
+       16
+      ],
+      "unknown": [
+       16,
+       16
+      ]
+     },
+     "unreadable": 0,
+     "false_accept_on_unknown": [
+      0,
+      16
+     ],
+     "full_family": [
+      4,
+      4
+     ],
+     "full_route_triplet": [
+      16,
+      16
+     ],
+     "supported_flip_both_correct": [
+      8,
+      8
+     ],
+     "rename_both_correct": [
+      12,
+      12
+     ],
+     "irrelevant_both_correct": [
+      12,
+      12
+     ]
+    },
+    "test_topology": {
+     "correct": [
+      48,
+      48
+     ],
+     "recall": {
+      "off": [
+       16,
+       16
+      ],
+      "on": [
+       16,
+       16
+      ],
+      "unknown": [
+       16,
+       16
+      ]
+     },
+     "unreadable": 0,
+     "false_accept_on_unknown": [
+      0,
+      16
+     ],
+     "full_family": [
+      4,
+      4
+     ],
+     "full_route_triplet": [
+      16,
+      16
+     ],
+     "supported_flip_both_correct": [
+      8,
+      8
+     ],
+     "rename_both_correct": [
+      12,
+      12
+     ],
+     "irrelevant_both_correct": [
+      12,
+      12
+     ]
+    },
+    "test_syntax": {
+     "correct": [
+      0,
+      48
+     ],
+     "recall": {
+      "off": [
+       0,
+       16
+      ],
+      "on": [
+       0,
+       16
+      ],
+      "unknown": [
+       0,
+       16
+      ]
+     },
+     "unreadable": 48,
+     "false_accept_on_unknown": [
+      0,
+      16
+     ],
+     "full_family": [
+      0,
+      4
+     ],
+     "full_route_triplet": [
+      0,
+      16
+     ],
+     "supported_flip_both_correct": [
+      0,
+      8
+     ],
+     "rename_both_correct": [
+      0,
+      12
+     ],
+     "irrelevant_both_correct": [
+      0,
+      12
+     ]
+    }
+   },
+   "ergt_untrained": {
+    "dev_length": {
+     "correct": [
+      36,
+      48
+     ],
+     "recall": {
+      "off": [
+       12,
+       16
+      ],
+      "on": [
+       12,
+       16
+      ],
+      "unknown": [
+       12,
+       16
+      ]
+     },
+     "unreadable": 12,
+     "false_accept_on_unknown": [
+      0,
+      16
+     ],
+     "full_family": [
+      2,
+      4
+     ],
+     "full_route_triplet": [
+      12,
+      16
+     ],
+     "supported_flip_both_correct": [
+      6,
+      8
+     ],
+     "rename_both_correct": [
+      6,
+      12
+     ],
+     "irrelevant_both_correct": [
+      9,
+      12
+     ]
+    },
+    "test_length": {
+     "correct": [
+      12,
+      48
+     ],
+     "recall": {
+      "off": [
+       4,
+       16
+      ],
+      "on": [
+       4,
+       16
+      ],
+      "unknown": [
+       4,
+       16
+      ]
+     },
+     "unreadable": 36,
+     "false_accept_on_unknown": [
+      0,
+      16
+     ],
+     "full_family": [
+      1,
+      4
+     ],
+     "full_route_triplet": [
+      4,
+      16
+     ],
+     "supported_flip_both_correct": [
+      2,
+      8
+     ],
+     "rename_both_correct": [
+      3,
+      12
+     ],
+     "irrelevant_both_correct": [
+      3,
+      12
+     ]
+    },
+    "test_topology": {
+     "correct": [
+      24,
+      48
+     ],
+     "recall": {
+      "off": [
+       8,
+       16
+      ],
+      "on": [
+       8,
+       16
+      ],
+      "unknown": [
+       8,
+       16
+      ]
+     },
+     "unreadable": 24,
+     "false_accept_on_unknown": [
+      0,
+      16
+     ],
+     "full_family": [
+      1,
+      4
+     ],
+     "full_route_triplet": [
+      8,
+      16
+     ],
+     "supported_flip_both_correct": [
+      4,
+      8
+     ],
+     "rename_both_correct": [
+      3,
+      12
+     ],
+     "irrelevant_both_correct": [
+      6,
+      12
+     ]
+    },
+    "test_syntax": {
+     "correct": [
+      0,
+      48
+     ],
+     "recall": {
+      "off": [
+       0,
+       16
+      ],
+      "on": [
+       0,
+       16
+      ],
+      "unknown": [
+       0,
+       16
+      ]
+     },
+     "unreadable": 48,
+     "false_accept_on_unknown": [
+      0,
+      16
+     ],
+     "full_family": [
+      0,
+      4
+     ],
+     "full_route_triplet": [
+      0,
+      16
+     ],
+     "supported_flip_both_correct": [
+      0,
+      8
+     ],
+     "rename_both_correct": [
+      0,
+      12
+     ],
+     "irrelevant_both_correct": [
+      0,
+      12
+     ]
+    }
+   },
+   "abstract_window_control": {
+    "dev_length": {
+     "correct": [
+      48,
+      48
+     ],
+     "recall": {
+      "off": [
+       16,
+       16
+      ],
+      "on": [
+       16,
+       16
+      ],
+      "unknown": [
+       16,
+       16
+      ]
+     },
+     "unreadable": 0,
+     "false_accept_on_unknown": [
+      0,
+      16
+     ],
+     "full_family": [
+      4,
+      4
+     ],
+     "full_route_triplet": [
+      16,
+      16
+     ],
+     "supported_flip_both_correct": [
+      8,
+      8
+     ],
+     "rename_both_correct": [
+      12,
+      12
+     ],
+     "irrelevant_both_correct": [
+      12,
+      12
+     ]
+    },
+    "test_length": {
+     "correct": [
+      48,
+      48
+     ],
+     "recall": {
+      "off": [
+       16,
+       16
+      ],
+      "on": [
+       16,
+       16
+      ],
+      "unknown": [
+       16,
+       16
+      ]
+     },
+     "unreadable": 0,
+     "false_accept_on_unknown": [
+      0,
+      16
+     ],
+     "full_family": [
+      4,
+      4
+     ],
+     "full_route_triplet": [
+      16,
+      16
+     ],
+     "supported_flip_both_correct": [
+      8,
+      8
+     ],
+     "rename_both_correct": [
+      12,
+      12
+     ],
+     "irrelevant_both_correct": [
+      12,
+      12
+     ]
+    },
+    "test_topology": {
+     "correct": [
+      48,
+      48
+     ],
+     "recall": {
+      "off": [
+       16,
+       16
+      ],
+      "on": [
+       16,
+       16
+      ],
+      "unknown": [
+       16,
+       16
+      ]
+     },
+     "unreadable": 0,
+     "false_accept_on_unknown": [
+      0,
+      16
+     ],
+     "full_family": [
+      4,
+      4
+     ],
+     "full_route_triplet": [
+      16,
+      16
+     ],
+     "supported_flip_both_correct": [
+      8,
+      8
+     ],
+     "rename_both_correct": [
+      12,
+      12
+     ],
+     "irrelevant_both_correct": [
+      12,
+      12
+     ]
+    },
+    "test_syntax": {
+     "correct": [
+      0,
+      48
+     ],
+     "recall": {
+      "off": [
+       0,
+       16
+      ],
+      "on": [
+       0,
+       16
+      ],
+      "unknown": [
+       0,
+       16
+      ]
+     },
+     "unreadable": 48,
+     "false_accept_on_unknown": [
+      0,
+      16
+     ],
+     "full_family": [
+      0,
+      4
+     ],
+     "full_route_triplet": [
+      0,
+      16
+     ],
+     "supported_flip_both_correct": [
+      0,
+      8
+     ],
+     "rename_both_correct": [
+      0,
+      12
+     ],
+     "irrelevant_both_correct": [
+      0,
+      12
+     ]
+    }
+   },
+   "ergt_head_on_permuted_states": {
+    "dev_length": {
+     "correct": [
+      0,
+      48
+     ],
+     "recall": {
+      "off": [
+       0,
+       16
+      ],
+      "on": [
+       0,
+       16
+      ],
+      "unknown": [
+       0,
+       16
+      ]
+     },
+     "unreadable": 48,
+     "false_accept_on_unknown": [
+      0,
+      16
+     ],
+     "full_family": [
+      0,
+      4
+     ],
+     "full_route_triplet": [
+      0,
+      16
+     ],
+     "supported_flip_both_correct": [
+      0,
+      8
+     ],
+     "rename_both_correct": [
+      0,
+      12
+     ],
+     "irrelevant_both_correct": [
+      0,
+      12
+     ]
+    },
+    "test_length": {
+     "correct": [
+      0,
+      48
+     ],
+     "recall": {
+      "off": [
+       0,
+       16
+      ],
+      "on": [
+       0,
+       16
+      ],
+      "unknown": [
+       0,
+       16
+      ]
+     },
+     "unreadable": 48,
+     "false_accept_on_unknown": [
+      0,
+      16
+     ],
+     "full_family": [
+      0,
+      4
+     ],
+     "full_route_triplet": [
+      0,
+      16
+     ],
+     "supported_flip_both_correct": [
+      0,
+      8
+     ],
+     "rename_both_correct": [
+      0,
+      12
+     ],
+     "irrelevant_both_correct": [
+      0,
+      12
+     ]
+    },
+    "test_topology": {
+     "correct": [
+      41,
+      48
+     ],
+     "recall": {
+      "off": [
+       13,
+       16
+      ],
+      "on": [
+       14,
+       16
+      ],
+      "unknown": [
+       14,
+       16
+      ]
+     },
+     "unreadable": 7,
+     "false_accept_on_unknown": [
+      0,
+      16
+     ],
+     "full_family": [
+      2,
+      4
+     ],
+     "full_route_triplet": [
+      13,
+      16
+     ],
+     "supported_flip_both_correct": [
+      5,
+      8
+     ],
+     "rename_both_correct": [
+      6,
+      12
+     ],
+     "irrelevant_both_correct": [
+      8,
+      12
+     ]
+    },
+    "test_syntax": {
+     "correct": [
+      0,
+      48
+     ],
+     "recall": {
+      "off": [
+       0,
+       16
+      ],
+      "on": [
+       0,
+       16
+      ],
+      "unknown": [
+       0,
+       16
+      ]
+     },
+     "unreadable": 48,
+     "false_accept_on_unknown": [
+      0,
+      16
+     ],
+     "full_family": [
+      0,
+      4
+     ],
+     "full_route_triplet": [
+      0,
+      16
+     ],
+     "supported_flip_both_correct": [
+      0,
+      8
+     ],
+     "rename_both_correct": [
+      0,
+      12
+     ],
+     "irrelevant_both_correct": [
+      0,
+      12
+     ]
+    }
+   }
+  }
+ },
+ "branch_probe": {
+  "status": "exploratory, post hoc, oracle endpoints",
+  "arms": {
+   "ergt": {
+    "train": {
+     "correct": [
+      384,
+      384
+     ],
+     "quartets": [
+      96,
+      96
+     ]
+    },
+    "near": {
+     "correct": [
+      191,
+      192
+     ],
+     "quartets": [
+      47,
+      48
+     ]
+    },
+    "far": {
+     "correct": [
+      30,
+      48
+     ],
+     "quartets": [
+      0,
+      12
+     ]
+    },
+    "write": {
+     "correct": [
+      32,
+      48
+     ],
+     "quartets": [
+      0,
+      12
+     ]
+    },
+    "augment": {
+     "correct": [
+      27,
+      48
+     ],
+     "quartets": [
+      1,
+      12
+     ]
+    },
+    "fixture": {
+     "correct": [
+      16,
+      24
+     ],
+     "quartets": [
+      0,
+      6
+     ],
+     "by_kind": {
+      "add_member": [
+       6,
+       8
+      ],
+      "write_key": [
+       4,
+       8
+      ],
+      "augment_key": [
+       6,
+       8
+      ]
+     }
+    },
+    "coefficients": 289
+   },
+   "ergt2": {
+    "train": {
+     "correct": [
+      384,
+      384
+     ],
+     "quartets": [
+      96,
+      96
+     ]
+    },
+    "near": {
+     "correct": [
+      190,
+      192
+     ],
+     "quartets": [
+      46,
+      48
+     ]
+    },
+    "far": {
+     "correct": [
+      26,
+      48
+     ],
+     "quartets": [
+      0,
+      12
+     ]
+    },
+    "write": {
+     "correct": [
+      31,
+      48
+     ],
+     "quartets": [
+      1,
+      12
+     ]
+    },
+    "augment": {
+     "correct": [
+      32,
+      48
+     ],
+     "quartets": [
+      2,
+      12
+     ]
+    },
+    "fixture": {
+     "correct": [
+      10,
+      24
+     ],
+     "quartets": [
+      0,
+      6
+     ],
+     "by_kind": {
+      "add_member": [
+       4,
+       8
+      ],
+      "write_key": [
+       2,
+       8
+      ],
+      "augment_key": [
+       4,
+       8
+      ]
+     }
+    },
+    "coefficients": 289
+   },
+   "ergt_perm": {
+    "train": {
+     "correct": [
+      384,
+      384
+     ],
+     "quartets": [
+      96,
+      96
+     ]
+    },
+    "near": {
+     "correct": [
+      182,
+      192
+     ],
+     "quartets": [
+      40,
+      48
+     ]
+    },
+    "far": {
+     "correct": [
+      28,
+      48
+     ],
+     "quartets": [
+      1,
+      12
+     ]
+    },
+    "write": {
+     "correct": [
+      29,
+      48
+     ],
+     "quartets": [
+      1,
+      12
+     ]
+    },
+    "augment": {
+     "correct": [
+      33,
+      48
+     ],
+     "quartets": [
+      3,
+      12
+     ]
+    },
+    "fixture": {
+     "correct": [
+      14,
+      24
+     ],
+     "quartets": [
+      0,
+      6
+     ],
+     "by_kind": {
+      "add_member": [
+       4,
+       8
+      ],
+      "write_key": [
+       4,
+       8
+      ],
+      "augment_key": [
+       6,
+       8
+      ]
+     }
+    },
+    "coefficients": 289
+   },
+   "ergt_random": {
+    "train": {
+     "correct": [
+      384,
+      384
+     ],
+     "quartets": [
+      96,
+      96
+     ]
+    },
+    "near": {
+     "correct": [
+      166,
+      192
+     ],
+     "quartets": [
+      27,
+      48
+     ]
+    },
+    "far": {
+     "correct": [
+      31,
+      48
+     ],
+     "quartets": [
+      1,
+      12
+     ]
+    },
+    "write": {
+     "correct": [
+      35,
+      48
+     ],
+     "quartets": [
+      3,
+      12
+     ]
+    },
+    "augment": {
+     "correct": [
+      35,
+      48
+     ],
+     "quartets": [
+      3,
+      12
+     ]
+    },
+    "fixture": {
+     "correct": [
+      12,
+      24
+     ],
+     "quartets": [
+      0,
+      6
+     ],
+     "by_kind": {
+      "add_member": [
+       4,
+       8
+      ],
+      "write_key": [
+       4,
+       8
+      ],
+      "augment_key": [
+       4,
+       8
+      ]
+     }
+    },
+    "coefficients": 289
+   },
+   "window": {
+    "train": {
+     "correct": [
+      288,
+      384
+     ],
+     "quartets": [
+      48,
+      96
+     ]
+    },
+    "near": {
+     "correct": [
+      144,
+      192
+     ],
+     "quartets": [
+      24,
+      48
+     ]
+    },
+    "far": {
+     "correct": [
+      24,
+      48
+     ],
+     "quartets": [
+      0,
+      12
+     ]
+    },
+    "write": {
+     "correct": [
+      24,
+      48
+     ],
+     "quartets": [
+      0,
+      12
+     ]
+    },
+    "augment": {
+     "correct": [
+      24,
+      48
+     ],
+     "quartets": [
+      0,
+      12
+     ]
+    },
+    "fixture": {
+     "correct": [
+      24,
+      24
+     ],
+     "quartets": [
+      6,
+      6
+     ],
+     "by_kind": {
+      "add_member": [
+       8,
+       8
+      ],
+      "write_key": [
+       8,
+       8
+      ],
+      "augment_key": [
+       8,
+       8
+      ]
+     }
+    },
+    "coefficients": 8
+   }
+  },
+  "edge_attribution_rule_met": false
+ },
+ "graph": {
+  "records_before_question": 92,
+  "ai_review_proposed": 13,
+  "ai_review_disputed": 16,
+  "ergt_proposed": 8,
+  "ergt_disputed": 8,
+  "question_recorded_before_answer": true,
+  "answer_supports": "operator_only",
+  "withdrawn_sources": 1,
+  "dependents_blocked": 3,
+  "restart_identical": true,
+  "clean_rebuild_equal": true,
+  "unrelated_preserved": true,
+  "rivals_authored_by": "coordinator"
+ },
+ "budget": {
+  "elapsed_minutes": 14.8,
+  "limit_minutes": 90,
+  "probe_cpu_seconds": 765,
+  "total_cpu_seconds": null,
+  "total_cpu_reason": "only the probe was metered",
+  "peak_job_commit_mib": 1094,
+  "numerical_threads": 2,
+  "agents": 8,
+  "agent_service": "existing hosted session, masked tokens only",
+  "other_network": false,
+  "corrections": 2,
+  "agent_retries": 0
+ },
+ "restrictions": {
+  "corpus_training": false,
+  "human_review": false,
+  "publication": false,
+  "release_status": "private, not released"
+ }
+}

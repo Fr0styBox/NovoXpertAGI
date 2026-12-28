@@ -1,0 +1,20 @@
+{
+ "2 copies": {
+  "copies": 100,
+  "distinct_roots": 1,
+  "evidence_of_copies": {
+   "duplicate_root": 5
+  },
+  "new_event_after_withdrawal": {
+   "admitted": false,
+   "evidence": "unknown_episode"
+  },
+  "q": 0.0,
+  "snapshot_after": "insufficient",
+  "snapshot_before": "insufficient"
+ },
+ "2 descendants": {
+  "assisted": "prior_derived",
+  "child": "prior_derived"
+ }
+}

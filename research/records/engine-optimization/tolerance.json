@@ -1,0 +1,34 @@
+{
+ "rule": "bitwise",
+ "scope": "every value the model returns, by name, plus the record",
+ "tensor": "same dtype, same shape, same bytes; -0.0 differs from 0.0 and one NaN pattern from another",
+ "other_values": "same type and same repr",
+ "record": "same JSON text",
+ "numeric_tolerance": 0,
+ "missing_or_extra_output": "a difference",
+ "research_record": "the research arm has no record; its answer and costs must equal those of the record",
+ "gate": {
+  "optimized": "pinned",
+  "reference": "pinned",
+  "tiling": "pinned",
+  "tiling_optimized": "pinned"
+ },
+ "report_only": {
+  "study": "pinned",
+  "research": "pinned"
+ },
+ "optimized_a3_must_show": {
+  "used": "OPTIMIZED",
+  "fallback": false,
+  "closure_calls": ">= 1"
+ },
+ "nt3_must_show": {
+  "used": "REFERENCE",
+  "reason": "no_closure_on_nt3_path"
+ },
+ "threads": [
+  1,
+  2
+ ],
+ "note": "Equality is judged between arms at the same thread count. One against two threads is reported, not judged."
+}

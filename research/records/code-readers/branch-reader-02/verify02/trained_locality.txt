@@ -1,0 +1,2 @@
+E-22401 max change outside window 4.76837158203125e-07 inside 1.2707548141479492 probes 161
+seconds 30.1

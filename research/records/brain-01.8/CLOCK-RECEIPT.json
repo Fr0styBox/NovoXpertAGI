@@ -1,0 +1,281 @@
+{
+ "run": "brain-01-8",
+ "zip_sha256": "9e4f39780dcaa7c43d93a21617a326d622294f0b72cfc5e3940d37fbdac933c5",
+ "zip_bytes": 4123138,
+ "manifest_verified": true,
+ "seconds_total": 2301.3,
+ "seconds_until_the_cap": 1500.0,
+ "seconds_after_the_owner_lifted_the_cap": 801.3,
+ "steps": [
+  {
+   "what": "kit checks",
+   "seconds": 93.4,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "development: old panels",
+   "seconds": 14.2,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "rehearsal: panel",
+   "seconds": 21.4,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "rehearsal: read",
+   "seconds": 33.6,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "rehearsal: panel, larger stress pool",
+   "seconds": 28.8,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "rehearsal: read again with stress stories",
+   "seconds": 27.8,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "rehearsal: lock",
+   "seconds": 9.7,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "rehearsal: score",
+   "seconds": 6.6,
+   "exit": 1,
+   "after_the_cap": false
+  },
+  {
+   "what": "rehearsal: score, second start",
+   "seconds": 18.2,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "rehearsal: metrics",
+   "seconds": 4.5,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "rehearsal: pointer",
+   "seconds": 5.0,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "rehearsal: store",
+   "seconds": 38.6,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "rehearsal: checks",
+   "seconds": 5.1,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "rehearsal: decision",
+   "seconds": 2.3,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "rehearsal: end to end B-fixed",
+   "seconds": 8.8,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "rehearsal: read with the old story",
+   "seconds": 20.7,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "fixtures",
+   "seconds": 41.2,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "freeze",
+   "seconds": 4.1,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "panel",
+   "seconds": 162.9,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "read",
+   "seconds": 113.7,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "lock",
+   "seconds": 22.7,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "score",
+   "seconds": 53.2,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "metrics",
+   "seconds": 5.0,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "pointer",
+   "seconds": 9.2,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "store",
+   "seconds": 60.8,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "checks",
+   "seconds": 27.6,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "decision",
+   "seconds": 3.0,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "end to end B",
+   "seconds": 56.7,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "end to end B-fixed",
+   "seconds": 56.9,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "end to end J",
+   "seconds": 51.7,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "freeze check",
+   "seconds": 4.2,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "review: extras",
+   "seconds": 20.9,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "review: witness rule, reply census",
+   "seconds": 10.9,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "review: witness rule on 01.7 and wrong checkers",
+   "seconds": 36.2,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "recount: main numbers",
+   "seconds": 10.3,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "recount: S from the sharp links, net without accepts",
+   "seconds": 9.9,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "recount: a process that hung on standard input outside the timer, estimated",
+   "seconds": 130,
+   "exit": "stopped",
+   "after_the_cap": false
+  },
+  {
+   "what": "build the return",
+   "seconds": 25.9,
+   "exit": 0,
+   "after_the_cap": false
+  },
+  {
+   "what": "replay from the return, without fixtures, with store",
+   "seconds": 244.3,
+   "exit": "cap",
+   "after_the_cap": false
+  },
+  {
+   "what": "replay from the return, everything",
+   "seconds": 339.4,
+   "exit": 1,
+   "after_the_cap": true
+  },
+  {
+   "what": "replay: find the difference",
+   "seconds": 51.1,
+   "exit": 0,
+   "after_the_cap": true
+  },
+  {
+   "what": "build the return again",
+   "seconds": 28.9,
+   "exit": 0,
+   "after_the_cap": true
+  },
+  {
+   "what": "replay from the return, second time",
+   "seconds": 322.5,
+   "exit": 0,
+   "after_the_cap": true
+  },
+  {
+   "what": "leak scan",
+   "seconds": 28.1,
+   "exit": 0,
+   "after_the_cap": true
+  },
+  {
+   "what": "write the zip",
+   "seconds": 31.3,
+   "exit": 0,
+   "after_the_cap": true
+  }
+ ]
+}

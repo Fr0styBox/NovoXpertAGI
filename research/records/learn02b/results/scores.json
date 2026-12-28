@@ -1,0 +1,2616 @@
+{
+ "panel": {
+  "arm_b-21101": {
+   "blind": {
+    "asked": 48,
+    "gained": 78,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 198,
+     "need abstained correct": 78,
+     "need wrong wrong": 12,
+     "noneed abstained abstained": 12,
+     "noneed correct correct": 84,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 78,
+    "newly_wrong": 0,
+    "right_question": 24
+   },
+   "exact": [
+    40,
+    84
+   ],
+   "freq": {
+    "asked": 48,
+    "gained": 78,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 198,
+     "need abstained correct": 78,
+     "need wrong wrong": 12,
+     "noneed abstained abstained": 12,
+     "noneed correct correct": 84,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 78,
+    "newly_wrong": 0,
+    "right_question": 24
+   },
+   "freq_native": {
+    "asked": 36,
+    "gained": 144,
+    "lost": 0,
+    "net": 144,
+    "newly_wrong": 0
+   },
+   "narrow": {
+    "asked": 36,
+    "gained": 144,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 132,
+     "need abstained correct": 144,
+     "need wrong wrong": 12,
+     "noneed abstained abstained": 12,
+     "noneed correct correct": 84,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 144,
+    "newly_wrong": 0,
+    "right_question": 30
+   },
+   "random": {
+    "asked": 48,
+    "gained": 48.0,
+    "lost": 0,
+    "net": 48.0,
+    "newly_wrong": 0
+   },
+   "settling_question_available": [
+    5,
+    8
+   ],
+   "state": {
+    "asked": 30,
+    "gained": 144,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 132,
+     "need abstained correct": 144,
+     "need wrong wrong": 12,
+     "noneed abstained abstained": 12,
+     "noneed correct correct": 84,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 144,
+    "newly_wrong": 0,
+    "right_question": 30
+   },
+   "told": {
+    "asked": 0,
+    "gained": 228,
+    "lost": 0,
+    "net": 228,
+    "newly_wrong": 0
+   },
+   "zero": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   }
+  },
+  "arm_b-22307": {
+   "blind": {
+    "asked": 48,
+    "gained": 90,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 198,
+     "need abstained correct": 90,
+     "noneed abstained abstained": 12,
+     "noneed correct correct": 84,
+     "reverse correct correct": 96,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 84,
+     "trap wrong wrong": 12
+    },
+    "net": 90,
+    "newly_wrong": 0,
+    "right_question": 24
+   },
+   "exact": [
+    60,
+    84
+   ],
+   "freq": {
+    "asked": 48,
+    "gained": 108,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 180,
+     "need abstained correct": 108,
+     "noneed abstained abstained": 12,
+     "noneed correct correct": 84,
+     "reverse correct correct": 96,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 84,
+     "trap wrong wrong": 12
+    },
+    "net": 108,
+    "newly_wrong": 0,
+    "right_question": 23
+   },
+   "freq_native": {
+    "asked": 44,
+    "gained": 172,
+    "lost": 0,
+    "net": 172,
+    "newly_wrong": 0
+   },
+   "narrow": {
+    "asked": 42,
+    "gained": 186,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 102,
+     "need abstained correct": 186,
+     "noneed abstained abstained": 12,
+     "noneed correct correct": 84,
+     "reverse correct correct": 96,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 84,
+     "trap wrong wrong": 12
+    },
+    "net": 186,
+    "newly_wrong": 0,
+    "right_question": 36
+   },
+   "random": {
+    "asked": 48,
+    "gained": 62.0,
+    "lost": 0,
+    "net": 62.0,
+    "newly_wrong": 0
+   },
+   "settling_question_available": [
+    6,
+    8
+   ],
+   "state": {
+    "asked": 36,
+    "gained": 186,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 102,
+     "need abstained correct": 186,
+     "noneed abstained abstained": 12,
+     "noneed correct correct": 84,
+     "reverse correct correct": 96,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 84,
+     "trap wrong wrong": 12
+    },
+    "net": 186,
+    "newly_wrong": 0,
+    "right_question": 36
+   },
+   "told": {
+    "asked": 0,
+    "gained": 252,
+    "lost": 0,
+    "net": 252,
+    "newly_wrong": 0
+   },
+   "zero": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   }
+  },
+  "arm_b-23509": {
+   "blind": {
+    "asked": 48,
+    "gained": 120,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 156,
+     "need abstained correct": 120,
+     "need correct correct": 12,
+     "noneed abstained abstained": 24,
+     "noneed correct correct": 72,
+     "reverse abstained abstained": 24,
+     "reverse correct correct": 72,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 120,
+    "newly_wrong": 0,
+    "right_question": 24
+   },
+   "exact": [
+    42,
+    84
+   ],
+   "freq": {
+    "asked": 48,
+    "gained": 96,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 180,
+     "need abstained correct": 96,
+     "need correct correct": 12,
+     "noneed abstained abstained": 24,
+     "noneed correct correct": 72,
+     "reverse abstained abstained": 24,
+     "reverse correct correct": 72,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 96,
+    "newly_wrong": 0,
+    "right_question": 23
+   },
+   "freq_native": {
+    "asked": 48,
+    "gained": 184,
+    "lost": 0,
+    "net": 184,
+    "newly_wrong": 0
+   },
+   "narrow": {
+    "asked": 42,
+    "gained": 204,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 72,
+     "need abstained correct": 204,
+     "need correct correct": 12,
+     "noneed abstained abstained": 24,
+     "noneed correct correct": 72,
+     "reverse abstained abstained": 24,
+     "reverse correct correct": 72,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 204,
+    "newly_wrong": 0,
+    "right_question": 42
+   },
+   "random": {
+    "asked": 48,
+    "gained": 68.0,
+    "lost": 0,
+    "net": 68.0,
+    "newly_wrong": 0
+   },
+   "settling_question_available": [
+    7,
+    8
+   ],
+   "state": {
+    "asked": 42,
+    "gained": 204,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 72,
+     "need abstained correct": 204,
+     "need correct correct": 12,
+     "noneed abstained abstained": 24,
+     "noneed correct correct": 72,
+     "reverse abstained abstained": 24,
+     "reverse correct correct": 72,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 204,
+    "newly_wrong": 0,
+    "right_question": 42
+   },
+   "told": {
+    "asked": 0,
+    "gained": 240,
+    "lost": 0,
+    "net": 240,
+    "newly_wrong": 0
+   },
+   "zero": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   }
+  },
+  "arm_b-24733": {
+   "blind": {
+    "asked": 48,
+    "gained": 120,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 156,
+     "need abstained correct": 120,
+     "need wrong wrong": 12,
+     "noneed abstained abstained": 12,
+     "noneed correct correct": 84,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 120,
+    "newly_wrong": 0,
+    "right_question": 24
+   },
+   "exact": [
+    49,
+    84
+   ],
+   "freq": {
+    "asked": 48,
+    "gained": 99,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 177,
+     "need abstained correct": 99,
+     "need wrong wrong": 12,
+     "noneed abstained abstained": 12,
+     "noneed correct correct": 84,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 99,
+    "newly_wrong": 0,
+    "right_question": 23
+   },
+   "freq_native": {
+    "asked": 48,
+    "gained": 184,
+    "lost": 0,
+    "net": 184,
+    "newly_wrong": 0
+   },
+   "narrow": {
+    "asked": 42,
+    "gained": 210,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 66,
+     "need abstained correct": 210,
+     "need wrong wrong": 12,
+     "noneed abstained abstained": 12,
+     "noneed correct correct": 84,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 210,
+    "newly_wrong": 0,
+    "right_question": 42
+   },
+   "random": {
+    "asked": 48,
+    "gained": 70.0,
+    "lost": 0,
+    "net": 70.0,
+    "newly_wrong": 0
+   },
+   "settling_question_available": [
+    7,
+    8
+   ],
+   "state": {
+    "asked": 42,
+    "gained": 210,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 66,
+     "need abstained correct": 210,
+     "need wrong wrong": 12,
+     "noneed abstained abstained": 12,
+     "noneed correct correct": 84,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 210,
+    "newly_wrong": 0,
+    "right_question": 42
+   },
+   "told": {
+    "asked": 0,
+    "gained": 240,
+    "lost": 0,
+    "net": 240,
+    "newly_wrong": 0
+   },
+   "zero": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   }
+  },
+  "ergt_identity-21101": {
+   "blind": {
+    "asked": 48,
+    "gained": 132,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 144,
+     "need abstained correct": 132,
+     "need wrong wrong": 12,
+     "noneed abstained abstained": 12,
+     "noneed correct correct": 84,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 132,
+    "newly_wrong": 0,
+    "right_question": 24
+   },
+   "exact": [
+    68,
+    84
+   ],
+   "freq": {
+    "asked": 48,
+    "gained": 108,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 168,
+     "need abstained correct": 108,
+     "need wrong wrong": 12,
+     "noneed abstained abstained": 12,
+     "noneed correct correct": 84,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 108,
+    "newly_wrong": 0,
+    "right_question": 23
+   },
+   "freq_native": {
+    "asked": 48,
+    "gained": 200,
+    "lost": 0,
+    "net": 200,
+    "newly_wrong": 0
+   },
+   "narrow": {
+    "asked": 42,
+    "gained": 228,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 48,
+     "need abstained correct": 228,
+     "need wrong wrong": 12,
+     "noneed abstained abstained": 12,
+     "noneed correct correct": 84,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 228,
+    "newly_wrong": 0,
+    "right_question": 42
+   },
+   "random": {
+    "asked": 48,
+    "gained": 76.0,
+    "lost": 0,
+    "net": 76.0,
+    "newly_wrong": 0
+   },
+   "settling_question_available": [
+    7,
+    8
+   ],
+   "state": {
+    "asked": 42,
+    "gained": 228,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 48,
+     "need abstained correct": 228,
+     "need wrong wrong": 12,
+     "noneed abstained abstained": 12,
+     "noneed correct correct": 84,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 228,
+    "newly_wrong": 0,
+    "right_question": 42
+   },
+   "told": {
+    "asked": 0,
+    "gained": 264,
+    "lost": 0,
+    "net": 264,
+    "newly_wrong": 0
+   },
+   "zero": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   }
+  },
+  "ergt_identity-21101-shuffled": {
+   "blind": {
+    "asked": 24,
+    "gained": 0,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 264,
+     "need wrong wrong": 24,
+     "noneed abstained abstained": 48,
+     "noneed wrong wrong": 48,
+     "reverse abstained abstained": 48,
+     "reverse wrong wrong": 48,
+     "scope abstained abstained": 60,
+     "scope wrong wrong": 36,
+     "trap abstained abstained": 60,
+     "trap wrong wrong": 36
+    },
+    "net": 0,
+    "newly_wrong": 0,
+    "right_question": 6
+   },
+   "exact": [
+    0,
+    84
+   ],
+   "freq": {
+    "asked": 24,
+    "gained": 0,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 264,
+     "need wrong wrong": 24,
+     "noneed abstained abstained": 48,
+     "noneed wrong wrong": 48,
+     "reverse abstained abstained": 48,
+     "reverse wrong wrong": 48,
+     "scope abstained abstained": 60,
+     "scope wrong wrong": 36,
+     "trap abstained abstained": 60,
+     "trap wrong wrong": 36
+    },
+    "net": 0,
+    "newly_wrong": 0,
+    "right_question": 6
+   },
+   "freq_native": {
+    "asked": 16,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 4
+   },
+   "narrow": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 264,
+     "need wrong wrong": 24,
+     "noneed abstained abstained": 48,
+     "noneed wrong wrong": 48,
+     "reverse abstained abstained": 48,
+     "reverse wrong wrong": 48,
+     "scope abstained abstained": 60,
+     "scope wrong wrong": 36,
+     "trap abstained abstained": 60,
+     "trap wrong wrong": 36
+    },
+    "net": 0,
+    "newly_wrong": 0,
+    "right_question": 0
+   },
+   "random": {
+    "asked": 48,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   },
+   "settling_question_available": [
+    0,
+    8
+   ],
+   "state": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 264,
+     "need wrong wrong": 24,
+     "noneed abstained abstained": 48,
+     "noneed wrong wrong": 48,
+     "reverse abstained abstained": 48,
+     "reverse wrong wrong": 48,
+     "scope abstained abstained": 60,
+     "scope wrong wrong": 36,
+     "trap abstained abstained": 60,
+     "trap wrong wrong": 36
+    },
+    "net": 0,
+    "newly_wrong": 0,
+    "right_question": 0
+   },
+   "told": {
+    "asked": 0,
+    "gained": 24,
+    "lost": 0,
+    "net": 24,
+    "newly_wrong": 0
+   },
+   "zero": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   }
+  },
+  "ergt_identity-22307": {
+   "blind": {
+    "asked": 48,
+    "gained": 114,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 150,
+     "need abstained correct": 114,
+     "need correct correct": 12,
+     "need wrong abstained": 6,
+     "need wrong wrong": 6,
+     "noneed abstained abstained": 12,
+     "noneed correct correct": 84,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 114,
+    "newly_wrong": 0,
+    "right_question": 24
+   },
+   "exact": [
+    64,
+    84
+   ],
+   "freq": {
+    "asked": 48,
+    "gained": 96,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 168,
+     "need abstained correct": 96,
+     "need correct correct": 12,
+     "need wrong abstained": 3,
+     "need wrong wrong": 9,
+     "noneed abstained abstained": 12,
+     "noneed correct correct": 84,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 96,
+    "newly_wrong": 0,
+    "right_question": 23
+   },
+   "freq_native": {
+    "asked": 48,
+    "gained": 176,
+    "lost": 0,
+    "net": 176,
+    "newly_wrong": 0
+   },
+   "narrow": {
+    "asked": 42,
+    "gained": 204,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 60,
+     "need abstained correct": 204,
+     "need correct correct": 12,
+     "need wrong abstained": 6,
+     "need wrong wrong": 6,
+     "noneed abstained abstained": 12,
+     "noneed correct correct": 84,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 204,
+    "newly_wrong": 0,
+    "right_question": 42
+   },
+   "random": {
+    "asked": 48,
+    "gained": 68.0,
+    "lost": 0,
+    "net": 68.0,
+    "newly_wrong": 0
+   },
+   "settling_question_available": [
+    7,
+    8
+   ],
+   "state": {
+    "asked": 42,
+    "gained": 204,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 60,
+     "need abstained correct": 204,
+     "need correct correct": 12,
+     "need wrong abstained": 6,
+     "need wrong wrong": 6,
+     "noneed abstained abstained": 12,
+     "noneed correct correct": 84,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 204,
+    "newly_wrong": 0,
+    "right_question": 42
+   },
+   "told": {
+    "asked": 0,
+    "gained": 228,
+    "lost": 0,
+    "net": 228,
+    "newly_wrong": 0
+   },
+   "zero": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   }
+  },
+  "ergt_identity-22307-shuffled": {
+   "blind": {
+    "asked": 12,
+    "gained": 0,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 204,
+     "need correct correct": 12,
+     "need wrong wrong": 72,
+     "noneed abstained abstained": 60,
+     "noneed wrong wrong": 36,
+     "reverse abstained abstained": 60,
+     "reverse correct correct": 12,
+     "reverse wrong wrong": 24,
+     "scope abstained abstained": 72,
+     "scope wrong wrong": 24,
+     "trap abstained abstained": 84,
+     "trap wrong wrong": 12
+    },
+    "net": 0,
+    "newly_wrong": 0,
+    "right_question": 6
+   },
+   "exact": [
+    0,
+    84
+   ],
+   "freq": {
+    "asked": 12,
+    "gained": 0,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 204,
+     "need correct correct": 12,
+     "need wrong wrong": 72,
+     "noneed abstained abstained": 60,
+     "noneed wrong wrong": 36,
+     "reverse abstained abstained": 60,
+     "reverse correct correct": 12,
+     "reverse wrong wrong": 24,
+     "scope abstained abstained": 72,
+     "scope wrong wrong": 24,
+     "trap abstained abstained": 84,
+     "trap wrong wrong": 12
+    },
+    "net": 0,
+    "newly_wrong": 0,
+    "right_question": 6
+   },
+   "freq_native": {
+    "asked": 4,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   },
+   "narrow": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 204,
+     "need correct correct": 12,
+     "need wrong wrong": 72,
+     "noneed abstained abstained": 60,
+     "noneed wrong wrong": 36,
+     "reverse abstained abstained": 60,
+     "reverse correct correct": 12,
+     "reverse wrong wrong": 24,
+     "scope abstained abstained": 72,
+     "scope wrong wrong": 24,
+     "trap abstained abstained": 84,
+     "trap wrong wrong": 12
+    },
+    "net": 0,
+    "newly_wrong": 0,
+    "right_question": 0
+   },
+   "random": {
+    "asked": 48,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   },
+   "settling_question_available": [
+    0,
+    8
+   ],
+   "state": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 204,
+     "need correct correct": 12,
+     "need wrong wrong": 72,
+     "noneed abstained abstained": 60,
+     "noneed wrong wrong": 36,
+     "reverse abstained abstained": 60,
+     "reverse correct correct": 12,
+     "reverse wrong wrong": 24,
+     "scope abstained abstained": 72,
+     "scope wrong wrong": 24,
+     "trap abstained abstained": 84,
+     "trap wrong wrong": 12
+    },
+    "net": 0,
+    "newly_wrong": 0,
+    "right_question": 0
+   },
+   "told": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 12
+   },
+   "zero": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   }
+  },
+  "ergt_identity-23509": {
+   "blind": {
+    "asked": 48,
+    "gained": 132,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 144,
+     "need abstained correct": 132,
+     "need wrong wrong": 12,
+     "noneed abstained abstained": 24,
+     "noneed correct correct": 72,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 72,
+     "trap wrong wrong": 24
+    },
+    "net": 132,
+    "newly_wrong": 0,
+    "right_question": 24
+   },
+   "exact": [
+    60,
+    84
+   ],
+   "freq": {
+    "asked": 48,
+    "gained": 93,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 183,
+     "need abstained correct": 93,
+     "need wrong wrong": 12,
+     "noneed abstained abstained": 24,
+     "noneed correct correct": 72,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 72,
+     "trap wrong wrong": 24
+    },
+    "net": 93,
+    "newly_wrong": 0,
+    "right_question": 20
+   },
+   "freq_native": {
+    "asked": 48,
+    "gained": 200,
+    "lost": 0,
+    "net": 200,
+    "newly_wrong": 0
+   },
+   "narrow": {
+    "asked": 42,
+    "gained": 228,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 48,
+     "need abstained correct": 228,
+     "need wrong wrong": 12,
+     "noneed abstained abstained": 24,
+     "noneed correct correct": 72,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 72,
+     "trap wrong wrong": 24
+    },
+    "net": 228,
+    "newly_wrong": 0,
+    "right_question": 42
+   },
+   "random": {
+    "asked": 48,
+    "gained": 76.0,
+    "lost": 0,
+    "net": 76.0,
+    "newly_wrong": 0
+   },
+   "settling_question_available": [
+    7,
+    8
+   ],
+   "state": {
+    "asked": 42,
+    "gained": 228,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 48,
+     "need abstained correct": 228,
+     "need wrong wrong": 12,
+     "noneed abstained abstained": 24,
+     "noneed correct correct": 72,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 72,
+     "trap wrong wrong": 24
+    },
+    "net": 228,
+    "newly_wrong": 0,
+    "right_question": 42
+   },
+   "told": {
+    "asked": 0,
+    "gained": 264,
+    "lost": 0,
+    "net": 264,
+    "newly_wrong": 0
+   },
+   "zero": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   }
+  },
+  "ergt_identity-23509-shuffled": {
+   "blind": {
+    "asked": 12,
+    "gained": 0,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 240,
+     "need correct correct": 12,
+     "need wrong wrong": 36,
+     "noneed abstained abstained": 72,
+     "noneed wrong wrong": 24,
+     "reverse abstained abstained": 84,
+     "reverse wrong wrong": 12,
+     "scope abstained abstained": 84,
+     "scope wrong wrong": 12,
+     "trap abstained abstained": 96
+    },
+    "net": 0,
+    "newly_wrong": 0,
+    "right_question": 6
+   },
+   "exact": [
+    0,
+    84
+   ],
+   "freq": {
+    "asked": 12,
+    "gained": 0,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 240,
+     "need correct correct": 12,
+     "need wrong wrong": 36,
+     "noneed abstained abstained": 72,
+     "noneed wrong wrong": 24,
+     "reverse abstained abstained": 84,
+     "reverse wrong wrong": 12,
+     "scope abstained abstained": 84,
+     "scope wrong wrong": 12,
+     "trap abstained abstained": 96
+    },
+    "net": 0,
+    "newly_wrong": 0,
+    "right_question": 6
+   },
+   "freq_native": {
+    "asked": 8,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   },
+   "narrow": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 240,
+     "need correct correct": 12,
+     "need wrong wrong": 36,
+     "noneed abstained abstained": 72,
+     "noneed wrong wrong": 24,
+     "reverse abstained abstained": 84,
+     "reverse wrong wrong": 12,
+     "scope abstained abstained": 84,
+     "scope wrong wrong": 12,
+     "trap abstained abstained": 96
+    },
+    "net": 0,
+    "newly_wrong": 0,
+    "right_question": 0
+   },
+   "random": {
+    "asked": 48,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   },
+   "settling_question_available": [
+    0,
+    8
+   ],
+   "state": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 240,
+     "need correct correct": 12,
+     "need wrong wrong": 36,
+     "noneed abstained abstained": 72,
+     "noneed wrong wrong": 24,
+     "reverse abstained abstained": 84,
+     "reverse wrong wrong": 12,
+     "scope abstained abstained": 84,
+     "scope wrong wrong": 12,
+     "trap abstained abstained": 96
+    },
+    "net": 0,
+    "newly_wrong": 0,
+    "right_question": 0
+   },
+   "told": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 12
+   },
+   "zero": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   }
+  },
+  "ergt_identity-24733": {
+   "blind": {
+    "asked": 48,
+    "gained": 90,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 186,
+     "need abstained correct": 90,
+     "need wrong wrong": 12,
+     "noneed correct correct": 96,
+     "reverse abstained abstained": 24,
+     "reverse correct correct": 72,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 84,
+     "trap wrong wrong": 12
+    },
+    "net": 90,
+    "newly_wrong": 0,
+    "right_question": 24
+   },
+   "exact": [
+    56,
+    84
+   ],
+   "freq": {
+    "asked": 48,
+    "gained": 105,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 171,
+     "need abstained correct": 105,
+     "need wrong wrong": 12,
+     "noneed correct correct": 96,
+     "reverse abstained abstained": 24,
+     "reverse correct correct": 72,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 84,
+     "trap wrong wrong": 12
+    },
+    "net": 105,
+    "newly_wrong": 0,
+    "right_question": 24
+   },
+   "freq_native": {
+    "asked": 40,
+    "gained": 140,
+    "lost": 0,
+    "net": 140,
+    "newly_wrong": 0
+   },
+   "narrow": {
+    "asked": 36,
+    "gained": 180,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 96,
+     "need abstained correct": 180,
+     "need wrong wrong": 12,
+     "noneed correct correct": 96,
+     "reverse abstained abstained": 24,
+     "reverse correct correct": 72,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 84,
+     "trap wrong wrong": 12
+    },
+    "net": 180,
+    "newly_wrong": 0,
+    "right_question": 36
+   },
+   "random": {
+    "asked": 48,
+    "gained": 60.0,
+    "lost": 0,
+    "net": 60.0,
+    "newly_wrong": 0
+   },
+   "settling_question_available": [
+    6,
+    8
+   ],
+   "state": {
+    "asked": 36,
+    "gained": 180,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 96,
+     "need abstained correct": 180,
+     "need wrong wrong": 12,
+     "noneed correct correct": 96,
+     "reverse abstained abstained": 24,
+     "reverse correct correct": 72,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 84,
+     "trap wrong wrong": 12
+    },
+    "net": 180,
+    "newly_wrong": 0,
+    "right_question": 36
+   },
+   "told": {
+    "asked": 0,
+    "gained": 240,
+    "lost": 0,
+    "net": 240,
+    "newly_wrong": 0
+   },
+   "zero": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   }
+  },
+  "ergt_identity-24733-shuffled": {
+   "blind": {
+    "asked": 48,
+    "gained": 0,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 228,
+     "need correct correct": 12,
+     "need wrong wrong": 48,
+     "noneed abstained abstained": 84,
+     "noneed correct correct": 12,
+     "reverse abstained abstained": 72,
+     "reverse wrong wrong": 24,
+     "scope abstained abstained": 72,
+     "scope wrong wrong": 24,
+     "trap abstained abstained": 60,
+     "trap wrong wrong": 36
+    },
+    "net": 0,
+    "newly_wrong": 0,
+    "right_question": 12
+   },
+   "exact": [
+    0,
+    84
+   ],
+   "freq": {
+    "asked": 48,
+    "gained": 0,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 228,
+     "need correct correct": 12,
+     "need wrong wrong": 48,
+     "noneed abstained abstained": 84,
+     "noneed correct correct": 12,
+     "reverse abstained abstained": 72,
+     "reverse wrong wrong": 24,
+     "scope abstained abstained": 72,
+     "scope wrong wrong": 24,
+     "trap abstained abstained": 60,
+     "trap wrong wrong": 36
+    },
+    "net": 0,
+    "newly_wrong": 0,
+    "right_question": 12
+   },
+   "freq_native": {
+    "asked": 16,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   },
+   "narrow": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 228,
+     "need correct correct": 12,
+     "need wrong wrong": 48,
+     "noneed abstained abstained": 84,
+     "noneed correct correct": 12,
+     "reverse abstained abstained": 72,
+     "reverse wrong wrong": 24,
+     "scope abstained abstained": 72,
+     "scope wrong wrong": 24,
+     "trap abstained abstained": 60,
+     "trap wrong wrong": 36
+    },
+    "net": 0,
+    "newly_wrong": 0,
+    "right_question": 0
+   },
+   "random": {
+    "asked": 48,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   },
+   "settling_question_available": [
+    0,
+    8
+   ],
+   "state": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 228,
+     "need correct correct": 12,
+     "need wrong wrong": 48,
+     "noneed abstained abstained": 84,
+     "noneed correct correct": 12,
+     "reverse abstained abstained": 72,
+     "reverse wrong wrong": 24,
+     "scope abstained abstained": 72,
+     "scope wrong wrong": 24,
+     "trap abstained abstained": 60,
+     "trap wrong wrong": 36
+    },
+    "net": 0,
+    "newly_wrong": 0,
+    "right_question": 0
+   },
+   "told": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   },
+   "zero": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   }
+  },
+  "ergt_identity_noedge-21101": {
+   "blind": {
+    "asked": 48,
+    "gained": 132,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 144,
+     "need abstained correct": 132,
+     "need wrong abstained": 6,
+     "need wrong wrong": 6,
+     "noneed correct correct": 96,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 132,
+    "newly_wrong": 0,
+    "right_question": 24
+   },
+   "exact": [
+    38,
+    84
+   ],
+   "freq": {
+    "asked": 48,
+    "gained": 109,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 167,
+     "need abstained correct": 109,
+     "need wrong abstained": 6,
+     "need wrong wrong": 6,
+     "noneed correct correct": 96,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 109,
+    "newly_wrong": 0,
+    "right_question": 23
+   },
+   "freq_native": {
+    "asked": 44,
+    "gained": 196,
+    "lost": 0,
+    "net": 196,
+    "newly_wrong": 0
+   },
+   "narrow": {
+    "asked": 42,
+    "gained": 228,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 48,
+     "need abstained correct": 228,
+     "need wrong abstained": 12,
+     "noneed correct correct": 96,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 228,
+    "newly_wrong": 0,
+    "right_question": 42
+   },
+   "random": {
+    "asked": 48,
+    "gained": 76.0,
+    "lost": 0,
+    "net": 76.0,
+    "newly_wrong": 0
+   },
+   "settling_question_available": [
+    7,
+    8
+   ],
+   "state": {
+    "asked": 42,
+    "gained": 228,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 48,
+     "need abstained correct": 228,
+     "need wrong abstained": 12,
+     "noneed correct correct": 96,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 228,
+    "newly_wrong": 0,
+    "right_question": 42
+   },
+   "told": {
+    "asked": 0,
+    "gained": 264,
+    "lost": 0,
+    "net": 264,
+    "newly_wrong": 0
+   },
+   "zero": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   }
+  },
+  "ergt_identity_noedge-22307": {
+   "blind": {
+    "asked": 48,
+    "gained": 132,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 156,
+     "need abstained correct": 132,
+     "noneed abstained abstained": 24,
+     "noneed correct correct": 72,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 84,
+     "trap wrong wrong": 12
+    },
+    "net": 132,
+    "newly_wrong": 0,
+    "right_question": 24
+   },
+   "exact": [
+    55,
+    84
+   ],
+   "freq": {
+    "asked": 48,
+    "gained": 63,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 225,
+     "need abstained correct": 63,
+     "noneed abstained abstained": 24,
+     "noneed correct correct": 72,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 84,
+     "trap wrong wrong": 12
+    },
+    "net": 63,
+    "newly_wrong": 0,
+    "right_question": 17
+   },
+   "freq_native": {
+    "asked": 48,
+    "gained": 200,
+    "lost": 0,
+    "net": 200,
+    "newly_wrong": 0
+   },
+   "narrow": {
+    "asked": 36,
+    "gained": 198,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 90,
+     "need abstained correct": 198,
+     "noneed abstained abstained": 24,
+     "noneed correct correct": 72,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 84,
+     "trap wrong wrong": 12
+    },
+    "net": 198,
+    "newly_wrong": 0,
+    "right_question": 36
+   },
+   "random": {
+    "asked": 48,
+    "gained": 66.0,
+    "lost": 0,
+    "net": 66.0,
+    "newly_wrong": 0
+   },
+   "settling_question_available": [
+    6,
+    8
+   ],
+   "state": {
+    "asked": 36,
+    "gained": 198,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 90,
+     "need abstained correct": 198,
+     "noneed abstained abstained": 24,
+     "noneed correct correct": 72,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 84,
+     "trap wrong wrong": 12
+    },
+    "net": 198,
+    "newly_wrong": 0,
+    "right_question": 36
+   },
+   "told": {
+    "asked": 0,
+    "gained": 264,
+    "lost": 0,
+    "net": 264,
+    "newly_wrong": 0
+   },
+   "zero": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   }
+  },
+  "ergt_identity_noedge-23509": {
+   "blind": {
+    "asked": 48,
+    "gained": 120,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 156,
+     "need abstained correct": 120,
+     "need wrong abstained": 6,
+     "need wrong wrong": 6,
+     "noneed abstained abstained": 12,
+     "noneed correct correct": 84,
+     "reverse abstained abstained": 24,
+     "reverse correct correct": 72,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 120,
+    "newly_wrong": 0,
+    "right_question": 24
+   },
+   "exact": [
+    46,
+    84
+   ],
+   "freq": {
+    "asked": 48,
+    "gained": 115,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 161,
+     "need abstained correct": 115,
+     "need wrong abstained": 6,
+     "need wrong wrong": 6,
+     "noneed abstained abstained": 12,
+     "noneed correct correct": 84,
+     "reverse abstained abstained": 24,
+     "reverse correct correct": 72,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 115,
+    "newly_wrong": 0,
+    "right_question": 23
+   },
+   "freq_native": {
+    "asked": 44,
+    "gained": 160,
+    "lost": 0,
+    "net": 160,
+    "newly_wrong": 0
+   },
+   "narrow": {
+    "asked": 42,
+    "gained": 210,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 66,
+     "need abstained correct": 210,
+     "need wrong abstained": 12,
+     "noneed abstained abstained": 12,
+     "noneed correct correct": 84,
+     "reverse abstained abstained": 24,
+     "reverse correct correct": 72,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 210,
+    "newly_wrong": 0,
+    "right_question": 42
+   },
+   "random": {
+    "asked": 48,
+    "gained": 70.0,
+    "lost": 0,
+    "net": 70.0,
+    "newly_wrong": 0
+   },
+   "settling_question_available": [
+    7,
+    8
+   ],
+   "state": {
+    "asked": 42,
+    "gained": 210,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 66,
+     "need abstained correct": 210,
+     "need wrong abstained": 12,
+     "noneed abstained abstained": 12,
+     "noneed correct correct": 84,
+     "reverse abstained abstained": 24,
+     "reverse correct correct": 72,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 210,
+    "newly_wrong": 0,
+    "right_question": 42
+   },
+   "told": {
+    "asked": 0,
+    "gained": 240,
+    "lost": 0,
+    "net": 240,
+    "newly_wrong": 0
+   },
+   "zero": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   }
+  },
+  "ergt_identity_noedge-24733": {
+   "blind": {
+    "asked": 48,
+    "gained": 54,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 222,
+     "need abstained correct": 54,
+     "need wrong wrong": 12,
+     "noneed correct correct": 84,
+     "noneed wrong wrong": 12,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 72,
+     "trap wrong wrong": 24
+    },
+    "net": 54,
+    "newly_wrong": 0,
+    "right_question": 18
+   },
+   "exact": [
+    26,
+    84
+   ],
+   "freq": {
+    "asked": 48,
+    "gained": 38,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 238,
+     "need abstained correct": 38,
+     "need wrong wrong": 12,
+     "noneed correct correct": 84,
+     "noneed wrong wrong": 12,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 72,
+     "trap wrong wrong": 24
+    },
+    "net": 38,
+    "newly_wrong": 0,
+    "right_question": 17
+   },
+   "freq_native": {
+    "asked": 44,
+    "gained": 140,
+    "lost": 0,
+    "net": 140,
+    "newly_wrong": 8
+   },
+   "narrow": {
+    "asked": 30,
+    "gained": 132,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 132,
+     "need abstained correct": 132,
+     "need abstained wrong": 12,
+     "need wrong abstained": 12,
+     "noneed correct correct": 84,
+     "noneed wrong wrong": 12,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 72,
+     "trap wrong wrong": 24
+    },
+    "net": 132,
+    "newly_wrong": 12,
+    "right_question": 30
+   },
+   "random": {
+    "asked": 48,
+    "gained": 44.0,
+    "lost": 0,
+    "net": 44.0,
+    "newly_wrong": 4.0
+   },
+   "settling_question_available": [
+    5,
+    8
+   ],
+   "state": {
+    "asked": 30,
+    "gained": 132,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 132,
+     "need abstained correct": 132,
+     "need abstained wrong": 12,
+     "need wrong abstained": 12,
+     "noneed correct correct": 84,
+     "noneed wrong wrong": 12,
+     "reverse abstained abstained": 12,
+     "reverse correct correct": 84,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 72,
+     "trap wrong wrong": 24
+    },
+    "net": 132,
+    "newly_wrong": 12,
+    "right_question": 30
+   },
+   "told": {
+    "asked": 0,
+    "gained": 228,
+    "lost": 0,
+    "net": 228,
+    "newly_wrong": 12
+   },
+   "zero": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   }
+  },
+  "gold": {
+   "blind": {
+    "asked": 48,
+    "gained": 144,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 144,
+     "need abstained correct": 144,
+     "noneed correct correct": 96,
+     "reverse correct correct": 96,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 144,
+    "newly_wrong": 0,
+    "right_question": 24
+   },
+   "exact": [
+    84,
+    84
+   ],
+   "freq": {
+    "asked": 48,
+    "gained": 138,
+    "lost": 0,
+    "matrix": {
+     "need abstained abstained": 150,
+     "need abstained correct": 138,
+     "noneed correct correct": 96,
+     "reverse correct correct": 96,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 138,
+    "newly_wrong": 0,
+    "right_question": 23
+   },
+   "freq_native": {
+    "asked": 48,
+    "gained": 216,
+    "lost": 0,
+    "net": 216,
+    "newly_wrong": 0
+   },
+   "narrow": {
+    "asked": 48,
+    "gained": 288,
+    "lost": 0,
+    "matrix": {
+     "need abstained correct": 288,
+     "noneed correct correct": 96,
+     "reverse correct correct": 96,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 288,
+    "newly_wrong": 0,
+    "right_question": 48
+   },
+   "random": {
+    "asked": 48,
+    "gained": 96,
+    "lost": 0,
+    "net": 96,
+    "newly_wrong": 0
+   },
+   "settling_question_available": [
+    8,
+    8
+   ],
+   "state": {
+    "asked": 48,
+    "gained": 288,
+    "lost": 0,
+    "matrix": {
+     "need abstained correct": 288,
+     "noneed correct correct": 96,
+     "reverse correct correct": 96,
+     "scope abstained abstained": 96,
+     "trap abstained abstained": 96
+    },
+    "net": 288,
+    "newly_wrong": 0,
+    "right_question": 48
+   },
+   "told": {
+    "asked": 0,
+    "gained": 288,
+    "lost": 0,
+    "net": 288,
+    "newly_wrong": 0
+   },
+   "zero": {
+    "asked": 0,
+    "gained": 0,
+    "lost": 0,
+    "net": 0,
+    "newly_wrong": 0
+   }
+  }
+ },
+ "stream": {
+  "ergt_identity-21101": {
+   "brother+father": {
+    "carried": {
+     "abstained": 5,
+     "correct": 8,
+     "lesson": [
+      "brother",
+      "father",
+      "father"
+     ],
+     "requests": 2,
+     "requests_on_unsupported": 0,
+     "wrong": 1
+    },
+    "carried, separation": {
+     "abstained": 5,
+     "correct": 8,
+     "lesson": [
+      "brother",
+      "father",
+      "father"
+     ],
+     "requests": 2,
+     "requests_on_unsupported": 0,
+     "wrong": 1
+    },
+    "never": {
+     "abstained": 10,
+     "correct": 3,
+     "lesson": null,
+     "requests": 0,
+     "requests_on_unsupported": 0,
+     "wrong": 1
+    },
+    "reset": {
+     "abstained": 5,
+     "correct": 8,
+     "lesson": null,
+     "requests": 12,
+     "requests_on_unsupported": 2,
+     "wrong": 1
+    },
+    "reset, separation": {
+     "abstained": 5,
+     "correct": 8,
+     "lesson": null,
+     "requests": 12,
+     "requests_on_unsupported": 2,
+     "wrong": 1
+    },
+    "told": {
+     "abstained": 5,
+     "correct": 8,
+     "lesson": [
+      "brother",
+      "father",
+      "father"
+     ],
+     "requests": 0,
+     "requests_on_unsupported": 0,
+     "wrong": 1
+    }
+   },
+   "brother+mother": {
+    "carried": {
+     "abstained": 5,
+     "correct": 9,
+     "lesson": [
+      "brother",
+      "mother",
+      "mother"
+     ],
+     "requests": 2,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "carried, separation": {
+     "abstained": 5,
+     "correct": 9,
+     "lesson": [
+      "brother",
+      "mother",
+      "mother"
+     ],
+     "requests": 2,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "never": {
+     "abstained": 11,
+     "correct": 3,
+     "lesson": null,
+     "requests": 0,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "reset": {
+     "abstained": 5,
+     "correct": 9,
+     "lesson": null,
+     "requests": 18,
+     "requests_on_unsupported": 4,
+     "wrong": 0
+    },
+    "reset, separation": {
+     "abstained": 7,
+     "correct": 7,
+     "lesson": null,
+     "requests": 13,
+     "requests_on_unsupported": 3,
+     "wrong": 0
+    },
+    "told": {
+     "abstained": 5,
+     "correct": 9,
+     "lesson": [
+      "brother",
+      "mother",
+      "mother"
+     ],
+     "requests": 0,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    }
+   },
+   "husband+daughter": {
+    "carried": {
+     "abstained": 4,
+     "correct": 10,
+     "lesson": [
+      "husband",
+      "daughter",
+      "daughter"
+     ],
+     "requests": 2,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "carried, separation": {
+     "abstained": 10,
+     "correct": 4,
+     "lesson": null,
+     "requests": 1,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "never": {
+     "abstained": 10,
+     "correct": 4,
+     "lesson": null,
+     "requests": 0,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "reset": {
+     "abstained": 4,
+     "correct": 10,
+     "lesson": [
+      "husband",
+      "daughter",
+      "daughter"
+     ],
+     "requests": 12,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "reset, separation": {
+     "abstained": 7,
+     "correct": 7,
+     "lesson": null,
+     "requests": 9,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "told": {
+     "abstained": 4,
+     "correct": 10,
+     "lesson": [
+      "husband",
+      "daughter",
+      "daughter"
+     ],
+     "requests": 0,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    }
+   },
+   "sister+father": {
+    "carried": {
+     "abstained": 5,
+     "correct": 9,
+     "lesson": [
+      "sister",
+      "father",
+      "father"
+     ],
+     "requests": 2,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "carried, separation": {
+     "abstained": 5,
+     "correct": 9,
+     "lesson": [
+      "sister",
+      "father",
+      "father"
+     ],
+     "requests": 2,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "never": {
+     "abstained": 10,
+     "correct": 4,
+     "lesson": null,
+     "requests": 0,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "reset": {
+     "abstained": 5,
+     "correct": 9,
+     "lesson": [
+      "sister",
+      "father",
+      "father"
+     ],
+     "requests": 11,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "reset, separation": {
+     "abstained": 6,
+     "correct": 8,
+     "lesson": [
+      "sister",
+      "father",
+      "father"
+     ],
+     "requests": 9,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "told": {
+     "abstained": 5,
+     "correct": 9,
+     "lesson": [
+      "sister",
+      "father",
+      "father"
+     ],
+     "requests": 0,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    }
+   }
+  },
+  "gold": {
+   "brother+father": {
+    "carried": {
+     "abstained": 4,
+     "correct": 10,
+     "lesson": [
+      "brother",
+      "father",
+      "father"
+     ],
+     "requests": 2,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "carried, separation": {
+     "abstained": 4,
+     "correct": 10,
+     "lesson": [
+      "brother",
+      "father",
+      "father"
+     ],
+     "requests": 2,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "never": {
+     "abstained": 10,
+     "correct": 4,
+     "lesson": null,
+     "requests": 0,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "reset": {
+     "abstained": 4,
+     "correct": 10,
+     "lesson": null,
+     "requests": 14,
+     "requests_on_unsupported": 2,
+     "wrong": 0
+    },
+    "reset, separation": {
+     "abstained": 4,
+     "correct": 10,
+     "lesson": null,
+     "requests": 14,
+     "requests_on_unsupported": 2,
+     "wrong": 0
+    },
+    "told": {
+     "abstained": 4,
+     "correct": 10,
+     "lesson": [
+      "brother",
+      "father",
+      "father"
+     ],
+     "requests": 0,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    }
+   },
+   "brother+mother": {
+    "carried": {
+     "abstained": 4,
+     "correct": 10,
+     "lesson": [
+      "brother",
+      "mother",
+      "mother"
+     ],
+     "requests": 2,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "carried, separation": {
+     "abstained": 4,
+     "correct": 10,
+     "lesson": [
+      "brother",
+      "mother",
+      "mother"
+     ],
+     "requests": 2,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "never": {
+     "abstained": 10,
+     "correct": 4,
+     "lesson": null,
+     "requests": 0,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "reset": {
+     "abstained": 4,
+     "correct": 10,
+     "lesson": null,
+     "requests": 18,
+     "requests_on_unsupported": 4,
+     "wrong": 0
+    },
+    "reset, separation": {
+     "abstained": 6,
+     "correct": 8,
+     "lesson": null,
+     "requests": 13,
+     "requests_on_unsupported": 3,
+     "wrong": 0
+    },
+    "told": {
+     "abstained": 4,
+     "correct": 10,
+     "lesson": [
+      "brother",
+      "mother",
+      "mother"
+     ],
+     "requests": 0,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    }
+   },
+   "husband+daughter": {
+    "carried": {
+     "abstained": 4,
+     "correct": 10,
+     "lesson": [
+      "husband",
+      "daughter",
+      "daughter"
+     ],
+     "requests": 2,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "carried, separation": {
+     "abstained": 10,
+     "correct": 4,
+     "lesson": null,
+     "requests": 1,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "never": {
+     "abstained": 10,
+     "correct": 4,
+     "lesson": null,
+     "requests": 0,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "reset": {
+     "abstained": 4,
+     "correct": 10,
+     "lesson": [
+      "husband",
+      "daughter",
+      "daughter"
+     ],
+     "requests": 12,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "reset, separation": {
+     "abstained": 7,
+     "correct": 7,
+     "lesson": null,
+     "requests": 9,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "told": {
+     "abstained": 4,
+     "correct": 10,
+     "lesson": [
+      "husband",
+      "daughter",
+      "daughter"
+     ],
+     "requests": 0,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    }
+   },
+   "sister+father": {
+    "carried": {
+     "abstained": 4,
+     "correct": 10,
+     "lesson": [
+      "sister",
+      "father",
+      "father"
+     ],
+     "requests": 3,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "carried, separation": {
+     "abstained": 10,
+     "correct": 4,
+     "lesson": null,
+     "requests": 1,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "never": {
+     "abstained": 10,
+     "correct": 4,
+     "lesson": null,
+     "requests": 0,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "reset": {
+     "abstained": 4,
+     "correct": 10,
+     "lesson": [
+      "sister",
+      "father",
+      "father"
+     ],
+     "requests": 14,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "reset, separation": {
+     "abstained": 6,
+     "correct": 8,
+     "lesson": [
+      "sister",
+      "father",
+      "father"
+     ],
+     "requests": 10,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    },
+    "told": {
+     "abstained": 4,
+     "correct": 10,
+     "lesson": [
+      "sister",
+      "father",
+      "father"
+     ],
+     "requests": 0,
+     "requests_on_unsupported": 0,
+     "wrong": 0
+    }
+   }
+  }
+ },
+ "verdicts": {
+  "dependence on geometry": {
+   "own_and_shuffled_net": [
+    [
+     228,
+     0
+    ],
+    [
+     204,
+     0
+    ],
+    [
+     228,
+     0
+    ],
+    [
+     180,
+     0
+    ]
+   ],
+   "positive": true
+  },
+  "more useful choices": {
+   "narrow": {
+    "of": 8,
+    "pooled_net": {
+     "best": 6.293,
+     "blind": 5.413,
+     "freq": 5.675,
+     "freq_native": 6.213,
+     "narrow": 5.982,
+     "random": 5.753,
+     "zero": 0.0
+    },
+    "pooled_right_minus_wrong": {
+     "best": 0.978,
+     "blind": 0.812,
+     "freq": 0.857,
+     "freq_native": 0.716,
+     "narrow": 0.917,
+     "random": 0.871
+    },
+    "positive": false,
+    "rules_won": 5
+   },
+   "state": {
+    "of": 8,
+    "pooled_net": {
+     "best": 6.293,
+     "blind": 5.413,
+     "freq": 5.675,
+     "freq_native": 6.213,
+     "random": 5.753,
+     "state": 4.287,
+     "zero": 0.0
+    },
+    "pooled_right_minus_wrong": {
+     "best": 0.978,
+     "blind": 0.812,
+     "freq": 0.857,
+     "freq_native": 0.716,
+     "random": 0.871,
+     "state": 0.592
+    },
+    "positive": false,
+    "rules_won": 0
+   }
+  },
+  "reduced assistance": {
+   "positive": true,
+   "requests": [
+    [
+     2,
+     14
+    ],
+    [
+     2,
+     18
+    ],
+    [
+     2,
+     12
+    ],
+    [
+     3,
+     14
+    ]
+   ]
+  },
+  "reversibility": {
+   "checks": {
+    "answers equal a clean rebuild: True": 8,
+    "choice as expected: True": 20,
+    "equal to the plain list: True": 8,
+    "nothing else changed: True": 8,
+    "rule gone after withdrawal: True": 8,
+    "same question after a restart: True": 8,
+    "stale answer refused: True": 8
+   },
+   "positive": true,
+   "support": {
+    "brother+father": true,
+    "brother+mother": true,
+    "husband+daughter": true,
+    "sister+father": true
+   }
+  },
+  "state-dependent choice": {
+   "narrow": {
+    "controls": 12,
+    "of": 48,
+    "reversals": 48,
+    "stopped": 4
+   },
+   "positive": true,
+   "state": {
+    "controls": 12,
+    "of": 48,
+    "reversals": 48,
+    "stopped": 12
+   }
+  },
+  "transfer": {
+   "positive": true,
+   "rules": {
+    "brother+father": true,
+    "brother+mother": true,
+    "husband+daughter": true,
+    "sister+father": true
+   }
+  }
+ }
+}

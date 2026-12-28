@@ -1,0 +1,1541 @@
+{
+ "experiment": "XR Head 01",
+ "scope": "private; same 384 training rows and 24 familiar development rows; frozen representation, candidates, pointers and decoder; 18 of 24 rows overlap training after abstraction",
+ "arm_mapping": {
+  "F": "original frozen reader",
+  "T": "original two type-output rows and biases refitted (258 coefficients), peak-preserving",
+  "T_unconstrained": "same fit without peak preservation",
+  "A": "additive endpoint residual, width 32 (4161 coefficients)",
+  "J": "joint endpoint residual, width 32 (4161 coefficients)"
+ },
+ "controlled_differences": "A and J differ only in whether endpoints mix before the nonlinearity. T differs from A and J in size, inputs and parameterisation.",
+ "fit_settings": "binary conditional cross-entropy, full batch, Adam 0.01, 320 updates, one initialised fit per arm per checkpoint; not comparable with the original full relation loss",
+ "seeds": {
+  "22201": {
+   "checkpoint": "diverse identity A1, seed 22201",
+   "baseline_checks": {
+    "effect_links": {
+     "all": {
+      "n": 768,
+      "correct": 384,
+      "ties": 0,
+      "unseen_calls": 0,
+      "seen_calls": 768,
+      "bce": 0.7377036567401684,
+      "unseen_read_as_seen": 384,
+      "seen_read_as_unseen": 0,
+      "errors_per_cell": {
+       "a0b0": 192,
+       "a1b1": 192
+      }
+     },
+     "insert_key": {
+      "n": 384,
+      "correct": 192,
+      "ties": 0,
+      "unseen_calls": 0,
+      "seen_calls": 384,
+      "bce": 0.7375901810387616,
+      "unseen_read_as_seen": 192,
+      "seen_read_as_unseen": 0,
+      "errors_per_cell": {
+       "a0b0": 96,
+       "a1b1": 96
+      }
+     },
+     "append_record": {
+      "n": 384,
+      "correct": 192,
+      "ties": 0,
+      "unseen_calls": 0,
+      "seen_calls": 384,
+      "bce": 0.7378171324415753,
+      "unseen_read_as_seen": 192,
+      "seen_read_as_unseen": 0,
+      "errors_per_cell": {
+       "a0b0": 96,
+       "a1b1": 96
+      }
+     },
+     "rows_both_links_correct": "192/384"
+    },
+    "other_positive_links": "2048/2048",
+    "null_links": "13568/13568",
+    "panel_predictions_reproduced": true,
+    "exact_collisions": {
+     "pooled_only": {
+      "groups": 768,
+      "conflicting": 0,
+      "unavoidable_errors": 0,
+      "max_correct": 768
+     },
+     "pooled_plus_margin": {
+      "groups": 768,
+      "conflicting": 0,
+      "unavoidable_errors": 0,
+      "max_correct": 768
+     }
+    }
+   },
+   "training_fit": {
+    "T": {
+     "train": {
+      "all": {
+       "n": 768,
+       "correct": 436,
+       "ties": 0,
+       "unseen_calls": 388,
+       "seen_calls": 380,
+       "bce": 0.6640137794320691,
+       "unseen_read_as_seen": 164,
+       "seen_read_as_unseen": 168,
+       "errors_per_cell": {
+        "a0b0": 106,
+        "a0b1": 92,
+        "a1b0": 76,
+        "a1b1": 58
+       }
+      },
+      "insert_key": {
+       "n": 384,
+       "correct": 213,
+       "ties": 0,
+       "unseen_calls": 167,
+       "seen_calls": 217,
+       "bce": 0.6640668131055426,
+       "unseen_read_as_seen": 98,
+       "seen_read_as_unseen": 73,
+       "errors_per_cell": {
+        "a0b0": 62,
+        "a0b1": 41,
+        "a1b0": 32,
+        "a1b1": 36
+       }
+      },
+      "append_record": {
+       "n": 384,
+       "correct": 223,
+       "ties": 0,
+       "unseen_calls": 221,
+       "seen_calls": 163,
+       "bce": 0.6639607457585955,
+       "unseen_read_as_seen": 66,
+       "seen_read_as_unseen": 95,
+       "errors_per_cell": {
+        "a0b1": 51,
+        "a0b0": 44,
+        "a1b0": 44,
+        "a1b1": 22
+       }
+      },
+      "rows_both_links_correct": "191/384"
+     },
+     "n_params": 258,
+     "bce_at_update": {
+      "0": {
+       "all": 0.7377036564710574,
+       "insert_key": 0.7375901817647369,
+       "append_record": 0.7378171311773783
+      },
+      "32": {
+       "all": 0.6894344638333018,
+       "insert_key": 0.6896774329837178,
+       "append_record": 0.6891914946828855
+      },
+      "128": {
+       "all": 0.675687588203581,
+       "insert_key": 0.67569645043988,
+       "append_record": 0.6756787259672818
+      },
+      "320": {
+       "all": 0.6640137794320691,
+       "insert_key": 0.6640668131055426,
+       "append_record": 0.6639607457585955
+      }
+     }
+    },
+    "A": {
+     "train": {
+      "all": {
+       "n": 768,
+       "correct": 768,
+       "ties": 0,
+       "unseen_calls": 384,
+       "seen_calls": 384,
+       "bce": 0.001573481285958866,
+       "unseen_read_as_seen": 0,
+       "seen_read_as_unseen": 0,
+       "errors_per_cell": {}
+      },
+      "insert_key": {
+       "n": 384,
+       "correct": 384,
+       "ties": 0,
+       "unseen_calls": 192,
+       "seen_calls": 192,
+       "bce": 0.0015335018956830284,
+       "unseen_read_as_seen": 0,
+       "seen_read_as_unseen": 0,
+       "errors_per_cell": {}
+      },
+      "append_record": {
+       "n": 384,
+       "correct": 384,
+       "ties": 0,
+       "unseen_calls": 192,
+       "seen_calls": 192,
+       "bce": 0.0016134606762347034,
+       "unseen_read_as_seen": 0,
+       "seen_read_as_unseen": 0,
+       "errors_per_cell": {}
+      },
+      "rows_both_links_correct": "384/384"
+     },
+     "n_params": 4161,
+     "bce_at_update": {
+      "0": {
+       "all": 0.7377036567401684,
+       "insert_key": 0.7375901810387616,
+       "append_record": 0.7378171324415753
+      },
+      "32": {
+       "all": 0.3136230312637363,
+       "insert_key": 0.31055776348505515,
+       "append_record": 0.3166882990424175
+      },
+      "128": {
+       "all": 0.007568850029713251,
+       "insert_key": 0.007249927788414749,
+       "append_record": 0.00788777227101175
+      },
+      "320": {
+       "all": 0.001573481285958866,
+       "insert_key": 0.0015335018956830284,
+       "append_record": 0.0016134606762347034
+      }
+     }
+    },
+    "J": {
+     "train": {
+      "all": {
+       "n": 768,
+       "correct": 768,
+       "ties": 0,
+       "unseen_calls": 384,
+       "seen_calls": 384,
+       "bce": 0.0005528154141595728,
+       "unseen_read_as_seen": 0,
+       "seen_read_as_unseen": 0,
+       "errors_per_cell": {}
+      },
+      "insert_key": {
+       "n": 384,
+       "correct": 384,
+       "ties": 0,
+       "unseen_calls": 192,
+       "seen_calls": 192,
+       "bce": 0.0005476233971408347,
+       "unseen_read_as_seen": 0,
+       "seen_read_as_unseen": 0,
+       "errors_per_cell": {}
+      },
+      "append_record": {
+       "n": 384,
+       "correct": 384,
+       "ties": 0,
+       "unseen_calls": 192,
+       "seen_calls": 192,
+       "bce": 0.0005580074311783107,
+       "unseen_read_as_seen": 0,
+       "seen_read_as_unseen": 0,
+       "errors_per_cell": {}
+      },
+      "rows_both_links_correct": "384/384"
+     },
+     "n_params": 4161,
+     "bce_at_update": {
+      "0": {
+       "all": 0.7377036567401684,
+       "insert_key": 0.7375901810387616,
+       "append_record": 0.7378171324415753
+      },
+      "32": {
+       "all": 0.12302556948229888,
+       "insert_key": 0.12413906965512411,
+       "append_record": 0.12191206930947367
+      },
+      "128": {
+       "all": 0.002238990094409097,
+       "insert_key": 0.0022377920920476375,
+       "append_record": 0.002240188096770557
+      },
+      "320": {
+       "all": 0.0005528154141595728,
+       "insert_key": 0.0005476233971408347,
+       "append_record": 0.0005580074311783107
+      }
+     }
+    }
+   },
+   "evaluation": {
+    "overlap_rows": 18,
+    "arms": {
+     "F": {
+      "panel": {
+       "counts": {
+        "condition_exact": 24,
+        "effect_exact": 12,
+        "both_exact": 12,
+        "quartets_both_exact": 0,
+        "predicate_pairs_both_exact": 0,
+        "branch_pairs_both_exact": 0,
+        "wrong_effect": 12,
+        "no_effect": 0,
+        "equivalent_spelling_pairs_both_exact": 6
+       },
+       "assigned": 24,
+       "missing_rows": 0,
+       "quartets": 6,
+       "pairs_per_axis": 12,
+       "raw_effects_by_cell": {
+        "a0b0": {
+         "keep_seen": 6
+        },
+        "a0b1": {
+         "keep_seen": 6
+        },
+        "a1b0": {
+         "keep_seen": 6
+        },
+        "a1b1": {
+         "keep_seen": 6
+        }
+       },
+       "limit": "The two endpoints are condition span and control effect only. No graph, admission or behavior claim."
+      },
+      "panel_links": {
+       "insert_correct": 12,
+       "insert_missing": 0,
+       "append_correct": 12,
+       "append_missing": 0,
+       "both_correct": 12,
+       "insert_append_disagree": 0
+      },
+      "panel_by_overlap": {
+       "overlap": {
+        "n": 18,
+        "both_correct": 9
+       },
+       "other": {
+        "n": 6,
+        "both_correct": 3
+       }
+      },
+      "train_graphs": {
+       "n": 384,
+       "exact_graph": 192,
+       "rule_passes_behaviour_checks": 192,
+       "rule_produced_but_wrong": 192,
+       "missing_relations": 384,
+       "extra_relations": 384
+      },
+      "panel_decision_changes": {},
+      "train_decision_changes": {}
+     },
+     "T": {
+      "panel": {
+       "counts": {
+        "condition_exact": 24,
+        "effect_exact": 12,
+        "both_exact": 12,
+        "quartets_both_exact": 0,
+        "predicate_pairs_both_exact": 2,
+        "branch_pairs_both_exact": 2,
+        "wrong_effect": 8,
+        "no_effect": 4,
+        "equivalent_spelling_pairs_both_exact": 2
+       },
+       "assigned": 24,
+       "missing_rows": 0,
+       "quartets": 6,
+       "pairs_per_axis": 12,
+       "raw_effects_by_cell": {
+        "a0b0": {
+         "keep_seen": 3,
+         "unknown": 1,
+         "keep_unseen": 2
+        },
+        "a0b1": {
+         "keep_seen": 4,
+         "keep_unseen": 2
+        },
+        "a1b0": {
+         "keep_seen": 3,
+         "keep_unseen": 2,
+         "unknown": 1
+        },
+        "a1b1": {
+         "keep_seen": 1,
+         "keep_unseen": 3,
+         "unknown": 2
+        }
+       },
+       "limit": "The two endpoints are condition span and control effect only. No graph, admission or behavior claim."
+      },
+      "panel_links": {
+       "insert_correct": 13,
+       "insert_missing": 0,
+       "append_correct": 15,
+       "append_missing": 0,
+       "both_correct": 12,
+       "insert_append_disagree": 4
+      },
+      "panel_by_overlap": {
+       "overlap": {
+        "n": 18,
+        "both_correct": 10
+       },
+       "other": {
+        "n": 6,
+        "both_correct": 2
+       }
+      },
+      "train_graphs": {
+       "n": 384,
+       "exact_graph": 191,
+       "rule_passes_behaviour_checks": 191,
+       "rule_produced_but_wrong": 139,
+       "missing_relations": 332,
+       "extra_relations": 332
+      },
+      "panel_decision_changes": {
+       "non_guard_decisions_changed": 0,
+       "guard_decisions_changed": 22,
+       "guard_ties": 0
+      },
+      "train_decision_changes": {
+       "non_guard_decisions_changed": 0,
+       "guard_decisions_changed": 388,
+       "guard_ties": 0
+      }
+     },
+     "T_unconstrained": {
+      "panel": {
+       "counts": {
+        "condition_exact": 24,
+        "effect_exact": 12,
+        "both_exact": 12,
+        "quartets_both_exact": 0,
+        "predicate_pairs_both_exact": 2,
+        "branch_pairs_both_exact": 2,
+        "wrong_effect": 8,
+        "no_effect": 4,
+        "equivalent_spelling_pairs_both_exact": 2
+       },
+       "assigned": 24,
+       "missing_rows": 0,
+       "quartets": 6,
+       "pairs_per_axis": 12,
+       "raw_effects_by_cell": {
+        "a0b0": {
+         "keep_seen": 3,
+         "unknown": 1,
+         "keep_unseen": 2
+        },
+        "a0b1": {
+         "keep_seen": 4,
+         "keep_unseen": 2
+        },
+        "a1b0": {
+         "keep_seen": 3,
+         "keep_unseen": 2,
+         "unknown": 1
+        },
+        "a1b1": {
+         "keep_seen": 1,
+         "keep_unseen": 3,
+         "unknown": 2
+        }
+       },
+       "limit": "The two endpoints are condition span and control effect only. No graph, admission or behavior claim."
+      },
+      "panel_links": {
+       "insert_correct": 13,
+       "insert_missing": 0,
+       "append_correct": 15,
+       "append_missing": 0,
+       "both_correct": 12,
+       "insert_append_disagree": 4
+      },
+      "panel_by_overlap": {
+       "overlap": {
+        "n": 18,
+        "both_correct": 10
+       },
+       "other": {
+        "n": 6,
+        "both_correct": 2
+       }
+      },
+      "train_graphs": {
+       "n": 384,
+       "exact_graph": 191,
+       "rule_passes_behaviour_checks": 191,
+       "rule_produced_but_wrong": 139,
+       "missing_relations": 332,
+       "extra_relations": 332
+      },
+      "panel_decision_changes": {
+       "non_guard_decisions_changed": 0,
+       "guard_decisions_changed": 22,
+       "guard_ties": 0
+      },
+      "train_decision_changes": {
+       "non_guard_decisions_changed": 0,
+       "guard_decisions_changed": 388,
+       "guard_ties": 0
+      }
+     },
+     "A": {
+      "panel": {
+       "counts": {
+        "condition_exact": 24,
+        "effect_exact": 23,
+        "both_exact": 23,
+        "quartets_both_exact": 5,
+        "predicate_pairs_both_exact": 11,
+        "branch_pairs_both_exact": 11,
+        "wrong_effect": 0,
+        "no_effect": 1,
+        "equivalent_spelling_pairs_both_exact": 11
+       },
+       "assigned": 24,
+       "missing_rows": 0,
+       "quartets": 6,
+       "pairs_per_axis": 12,
+       "raw_effects_by_cell": {
+        "a0b0": {
+         "keep_unseen": 6
+        },
+        "a0b1": {
+         "keep_seen": 5,
+         "unknown": 1
+        },
+        "a1b0": {
+         "keep_seen": 6
+        },
+        "a1b1": {
+         "keep_unseen": 6
+        }
+       },
+       "limit": "The two endpoints are condition span and control effect only. No graph, admission or behavior claim."
+      },
+      "panel_links": {
+       "insert_correct": 23,
+       "insert_missing": 0,
+       "append_correct": 24,
+       "append_missing": 0,
+       "both_correct": 23,
+       "insert_append_disagree": 1
+      },
+      "panel_by_overlap": {
+       "overlap": {
+        "n": 18,
+        "both_correct": 18
+       },
+       "other": {
+        "n": 6,
+        "both_correct": 5
+       }
+      },
+      "train_graphs": {
+       "n": 384,
+       "exact_graph": 384,
+       "rule_passes_behaviour_checks": 384,
+       "rule_produced_but_wrong": 0,
+       "missing_relations": 0,
+       "extra_relations": 0
+      },
+      "panel_decision_changes": {
+       "non_guard_decisions_changed": 0,
+       "guard_decisions_changed": 25,
+       "guard_ties": 0
+      },
+      "train_decision_changes": {
+       "non_guard_decisions_changed": 0,
+       "guard_decisions_changed": 384,
+       "guard_ties": 0
+      }
+     },
+     "J": {
+      "panel": {
+       "counts": {
+        "condition_exact": 24,
+        "effect_exact": 24,
+        "both_exact": 24,
+        "quartets_both_exact": 6,
+        "predicate_pairs_both_exact": 12,
+        "branch_pairs_both_exact": 12,
+        "wrong_effect": 0,
+        "no_effect": 0,
+        "equivalent_spelling_pairs_both_exact": 12
+       },
+       "assigned": 24,
+       "missing_rows": 0,
+       "quartets": 6,
+       "pairs_per_axis": 12,
+       "raw_effects_by_cell": {
+        "a0b0": {
+         "keep_unseen": 6
+        },
+        "a0b1": {
+         "keep_seen": 6
+        },
+        "a1b0": {
+         "keep_seen": 6
+        },
+        "a1b1": {
+         "keep_unseen": 6
+        }
+       },
+       "limit": "The two endpoints are condition span and control effect only. No graph, admission or behavior claim."
+      },
+      "panel_links": {
+       "insert_correct": 24,
+       "insert_missing": 0,
+       "append_correct": 24,
+       "append_missing": 0,
+       "both_correct": 24,
+       "insert_append_disagree": 0
+      },
+      "panel_by_overlap": {
+       "overlap": {
+        "n": 18,
+        "both_correct": 18
+       },
+       "other": {
+        "n": 6,
+        "both_correct": 6
+       }
+      },
+      "train_graphs": {
+       "n": 384,
+       "exact_graph": 384,
+       "rule_passes_behaviour_checks": 384,
+       "rule_produced_but_wrong": 0,
+       "missing_relations": 0,
+       "extra_relations": 0
+      },
+      "panel_decision_changes": {
+       "non_guard_decisions_changed": 0,
+       "guard_decisions_changed": 24,
+       "guard_ties": 0
+      },
+      "train_decision_changes": {
+       "non_guard_decisions_changed": 0,
+       "guard_decisions_changed": 384,
+       "guard_ties": 0
+      }
+     }
+    },
+    "oracle_endpoint_probe": {
+     "F": {
+      "links_correct": 24,
+      "rows_both_correct": 12,
+      "links_n": 48
+     },
+     "T": {
+      "links_correct": 28,
+      "rows_both_correct": 12,
+      "links_n": 48
+     },
+     "T_unconstrained": {
+      "links_correct": 28,
+      "rows_both_correct": 12,
+      "links_n": 48
+     },
+     "A": {
+      "links_correct": 47,
+      "rows_both_correct": 23,
+      "links_n": 48
+     },
+     "J": {
+      "links_correct": 48,
+      "rows_both_correct": 24,
+      "links_n": 48
+     }
+    }
+   }
+  },
+  "22202": {
+   "checkpoint": "diverse identity A1, seed 22202",
+   "baseline_checks": {
+    "effect_links": {
+     "all": {
+      "n": 768,
+      "correct": 384,
+      "ties": 0,
+      "unseen_calls": 768,
+      "seen_calls": 0,
+      "bce": 0.7454559417825272,
+      "unseen_read_as_seen": 0,
+      "seen_read_as_unseen": 384,
+      "errors_per_cell": {
+       "a0b1": 192,
+       "a1b0": 192
+      }
+     },
+     "insert_key": {
+      "n": 384,
+      "correct": 192,
+      "ties": 0,
+      "unseen_calls": 384,
+      "seen_calls": 0,
+      "bce": 0.7412349557031197,
+      "unseen_read_as_seen": 0,
+      "seen_read_as_unseen": 192,
+      "errors_per_cell": {
+       "a0b1": 96,
+       "a1b0": 96
+      }
+     },
+     "append_record": {
+      "n": 384,
+      "correct": 192,
+      "ties": 0,
+      "unseen_calls": 384,
+      "seen_calls": 0,
+      "bce": 0.7496769278619345,
+      "unseen_read_as_seen": 0,
+      "seen_read_as_unseen": 192,
+      "errors_per_cell": {
+       "a0b1": 96,
+       "a1b0": 96
+      }
+     },
+     "rows_both_links_correct": "192/384"
+    },
+    "other_positive_links": "1989/2048",
+    "null_links": "13568/13568",
+    "panel_predictions_reproduced": true,
+    "exact_collisions": {
+     "pooled_only": {
+      "groups": 768,
+      "conflicting": 0,
+      "unavoidable_errors": 0,
+      "max_correct": 768
+     },
+     "pooled_plus_margin": {
+      "groups": 768,
+      "conflicting": 0,
+      "unavoidable_errors": 0,
+      "max_correct": 768
+     }
+    }
+   },
+   "training_fit": {
+    "T": {
+     "train": {
+      "all": {
+       "n": 768,
+       "correct": 464,
+       "ties": 0,
+       "unseen_calls": 348,
+       "seen_calls": 420,
+       "bce": 0.6547165057589054,
+       "unseen_read_as_seen": 170,
+       "seen_read_as_unseen": 134,
+       "errors_per_cell": {
+        "a0b0": 66,
+        "a1b1": 104,
+        "a1b0": 71,
+        "a0b1": 63
+       }
+      },
+      "insert_key": {
+       "n": 384,
+       "correct": 236,
+       "ties": 0,
+       "unseen_calls": 162,
+       "seen_calls": 222,
+       "bce": 0.6333329378912739,
+       "unseen_read_as_seen": 89,
+       "seen_read_as_unseen": 59,
+       "errors_per_cell": {
+        "a0b0": 38,
+        "a1b1": 51,
+        "a0b1": 38,
+        "a1b0": 21
+       }
+      },
+      "append_record": {
+       "n": 384,
+       "correct": 228,
+       "ties": 0,
+       "unseen_calls": 186,
+       "seen_calls": 198,
+       "bce": 0.6761000736265368,
+       "unseen_read_as_seen": 81,
+       "seen_read_as_unseen": 75,
+       "errors_per_cell": {
+        "a1b0": 50,
+        "a0b0": 28,
+        "a1b1": 53,
+        "a0b1": 25
+       }
+      },
+      "rows_both_links_correct": "138/384"
+     },
+     "n_params": 258,
+     "bce_at_update": {
+      "0": {
+       "all": 0.7454559405743849,
+       "insert_key": 0.7412349529704169,
+       "append_record": 0.7496769281783529
+      },
+      "32": {
+       "all": 0.6757046875149002,
+       "insert_key": 0.6580172478628908,
+       "append_record": 0.6933921271669096
+      },
+      "128": {
+       "all": 0.667069474242246,
+       "insert_key": 0.6479603660725134,
+       "append_record": 0.6861785824119785
+      },
+      "320": {
+       "all": 0.6547165057589054,
+       "insert_key": 0.6333329378912739,
+       "append_record": 0.6761000736265368
+      }
+     }
+    },
+    "A": {
+     "train": {
+      "all": {
+       "n": 768,
+       "correct": 768,
+       "ties": 0,
+       "unseen_calls": 384,
+       "seen_calls": 384,
+       "bce": 0.00198552499528393,
+       "unseen_read_as_seen": 0,
+       "seen_read_as_unseen": 0,
+       "errors_per_cell": {}
+      },
+      "insert_key": {
+       "n": 384,
+       "correct": 384,
+       "ties": 0,
+       "unseen_calls": 192,
+       "seen_calls": 192,
+       "bce": 0.002062930761776441,
+       "unseen_read_as_seen": 0,
+       "seen_read_as_unseen": 0,
+       "errors_per_cell": {}
+      },
+      "append_record": {
+       "n": 384,
+       "correct": 384,
+       "ties": 0,
+       "unseen_calls": 192,
+       "seen_calls": 192,
+       "bce": 0.0019081192287914196,
+       "unseen_read_as_seen": 0,
+       "seen_read_as_unseen": 0,
+       "errors_per_cell": {}
+      },
+      "rows_both_links_correct": "384/384"
+     },
+     "n_params": 4161,
+     "bce_at_update": {
+      "0": {
+       "all": 0.7454559417825272,
+       "insert_key": 0.7412349557031197,
+       "append_record": 0.7496769278619345
+      },
+      "32": {
+       "all": 0.3402811568137323,
+       "insert_key": 0.33975575386705686,
+       "append_record": 0.3408065597604077
+      },
+      "128": {
+       "all": 0.010199418728892863,
+       "insert_key": 0.010508053656844036,
+       "append_record": 0.009890783800941686
+      },
+      "320": {
+       "all": 0.00198552499528393,
+       "insert_key": 0.002062930761776441,
+       "append_record": 0.0019081192287914196
+      }
+     }
+    },
+    "J": {
+     "train": {
+      "all": {
+       "n": 768,
+       "correct": 768,
+       "ties": 0,
+       "unseen_calls": 384,
+       "seen_calls": 384,
+       "bce": 0.0007005816261091143,
+       "unseen_read_as_seen": 0,
+       "seen_read_as_unseen": 0,
+       "errors_per_cell": {}
+      },
+      "insert_key": {
+       "n": 384,
+       "correct": 384,
+       "ties": 0,
+       "unseen_calls": 192,
+       "seen_calls": 192,
+       "bce": 0.0006952322897799929,
+       "unseen_read_as_seen": 0,
+       "seen_read_as_unseen": 0,
+       "errors_per_cell": {}
+      },
+      "append_record": {
+       "n": 384,
+       "correct": 384,
+       "ties": 0,
+       "unseen_calls": 192,
+       "seen_calls": 192,
+       "bce": 0.0007059309624382358,
+       "unseen_read_as_seen": 0,
+       "seen_read_as_unseen": 0,
+       "errors_per_cell": {}
+      },
+      "rows_both_links_correct": "384/384"
+     },
+     "n_params": 4161,
+     "bce_at_update": {
+      "0": {
+       "all": 0.7454559417825272,
+       "insert_key": 0.7412349557031197,
+       "append_record": 0.7496769278619345
+      },
+      "32": {
+       "all": 0.1961044516007413,
+       "insert_key": 0.19810347949641538,
+       "append_record": 0.19410542370506725
+      },
+      "128": {
+       "all": 0.0030759101229153505,
+       "insert_key": 0.003093683307085017,
+       "append_record": 0.0030581369387456827
+      },
+      "320": {
+       "all": 0.0007005816261091143,
+       "insert_key": 0.0006952322897799929,
+       "append_record": 0.0007059309624382358
+      }
+     }
+    }
+   },
+   "evaluation": {
+    "overlap_rows": 18,
+    "arms": {
+     "F": {
+      "panel": {
+       "counts": {
+        "condition_exact": 24,
+        "effect_exact": 12,
+        "both_exact": 12,
+        "quartets_both_exact": 0,
+        "predicate_pairs_both_exact": 0,
+        "branch_pairs_both_exact": 0,
+        "wrong_effect": 12,
+        "no_effect": 0,
+        "equivalent_spelling_pairs_both_exact": 6
+       },
+       "assigned": 24,
+       "missing_rows": 0,
+       "quartets": 6,
+       "pairs_per_axis": 12,
+       "raw_effects_by_cell": {
+        "a0b0": {
+         "keep_unseen": 6
+        },
+        "a0b1": {
+         "keep_unseen": 6
+        },
+        "a1b0": {
+         "keep_unseen": 6
+        },
+        "a1b1": {
+         "keep_unseen": 6
+        }
+       },
+       "limit": "The two endpoints are condition span and control effect only. No graph, admission or behavior claim."
+      },
+      "panel_links": {
+       "insert_correct": 12,
+       "insert_missing": 0,
+       "append_correct": 12,
+       "append_missing": 0,
+       "both_correct": 12,
+       "insert_append_disagree": 0
+      },
+      "panel_by_overlap": {
+       "overlap": {
+        "n": 18,
+        "both_correct": 9
+       },
+       "other": {
+        "n": 6,
+        "both_correct": 3
+       }
+      },
+      "train_graphs": {
+       "n": 384,
+       "exact_graph": 164,
+       "rule_passes_behaviour_checks": 164,
+       "rule_produced_but_wrong": 161,
+       "missing_relations": 443,
+       "extra_relations": 443
+      },
+      "panel_decision_changes": {},
+      "train_decision_changes": {}
+     },
+     "T": {
+      "panel": {
+       "counts": {
+        "condition_exact": 24,
+        "effect_exact": 7,
+        "both_exact": 7,
+        "quartets_both_exact": 0,
+        "predicate_pairs_both_exact": 2,
+        "branch_pairs_both_exact": 0,
+        "wrong_effect": 3,
+        "no_effect": 14,
+        "equivalent_spelling_pairs_both_exact": 2
+       },
+       "assigned": 24,
+       "missing_rows": 0,
+       "quartets": 6,
+       "pairs_per_axis": 12,
+       "raw_effects_by_cell": {
+        "a0b0": {
+         "unknown": 4,
+         "keep_unseen": 2
+        },
+        "a0b1": {
+         "unknown": 4,
+         "keep_seen": 1,
+         "keep_unseen": 1
+        },
+        "a1b0": {
+         "keep_unseen": 2,
+         "keep_seen": 1,
+         "unknown": 3
+        },
+        "a1b1": {
+         "unknown": 3,
+         "keep_unseen": 3
+        }
+       },
+       "limit": "The two endpoints are condition span and control effect only. No graph, admission or behavior claim."
+      },
+      "panel_links": {
+       "insert_correct": 14,
+       "insert_missing": 0,
+       "append_correct": 14,
+       "append_missing": 0,
+       "both_correct": 7,
+       "insert_append_disagree": 14
+      },
+      "panel_by_overlap": {
+       "overlap": {
+        "n": 18,
+        "both_correct": 6
+       },
+       "other": {
+        "n": 6,
+        "both_correct": 1
+       }
+      },
+      "train_graphs": {
+       "n": 384,
+       "exact_graph": 124,
+       "rule_passes_behaviour_checks": 124,
+       "rule_produced_but_wrong": 48,
+       "missing_relations": 363,
+       "extra_relations": 363
+      },
+      "panel_decision_changes": {
+       "non_guard_decisions_changed": 0,
+       "guard_decisions_changed": 18,
+       "guard_ties": 0
+      },
+      "train_decision_changes": {
+       "non_guard_decisions_changed": 0,
+       "guard_decisions_changed": 420,
+       "guard_ties": 0
+      }
+     },
+     "T_unconstrained": {
+      "panel": {
+       "counts": {
+        "condition_exact": 24,
+        "effect_exact": 7,
+        "both_exact": 7,
+        "quartets_both_exact": 0,
+        "predicate_pairs_both_exact": 2,
+        "branch_pairs_both_exact": 0,
+        "wrong_effect": 3,
+        "no_effect": 14,
+        "equivalent_spelling_pairs_both_exact": 2
+       },
+       "assigned": 24,
+       "missing_rows": 0,
+       "quartets": 6,
+       "pairs_per_axis": 12,
+       "raw_effects_by_cell": {
+        "a0b0": {
+         "unknown": 4,
+         "keep_unseen": 2
+        },
+        "a0b1": {
+         "unknown": 4,
+         "keep_seen": 1,
+         "keep_unseen": 1
+        },
+        "a1b0": {
+         "keep_unseen": 2,
+         "keep_seen": 1,
+         "unknown": 3
+        },
+        "a1b1": {
+         "unknown": 3,
+         "keep_unseen": 3
+        }
+       },
+       "limit": "The two endpoints are condition span and control effect only. No graph, admission or behavior claim."
+      },
+      "panel_links": {
+       "insert_correct": 14,
+       "insert_missing": 0,
+       "append_correct": 14,
+       "append_missing": 0,
+       "both_correct": 7,
+       "insert_append_disagree": 14
+      },
+      "panel_by_overlap": {
+       "overlap": {
+        "n": 18,
+        "both_correct": 6
+       },
+       "other": {
+        "n": 6,
+        "both_correct": 1
+       }
+      },
+      "train_graphs": {
+       "n": 384,
+       "exact_graph": 124,
+       "rule_passes_behaviour_checks": 124,
+       "rule_produced_but_wrong": 48,
+       "missing_relations": 363,
+       "extra_relations": 363
+      },
+      "panel_decision_changes": {
+       "non_guard_decisions_changed": 0,
+       "guard_decisions_changed": 18,
+       "guard_ties": 0
+      },
+      "train_decision_changes": {
+       "non_guard_decisions_changed": 0,
+       "guard_decisions_changed": 420,
+       "guard_ties": 0
+      }
+     },
+     "A": {
+      "panel": {
+       "counts": {
+        "condition_exact": 24,
+        "effect_exact": 23,
+        "both_exact": 23,
+        "quartets_both_exact": 5,
+        "predicate_pairs_both_exact": 11,
+        "branch_pairs_both_exact": 11,
+        "wrong_effect": 1,
+        "no_effect": 0,
+        "equivalent_spelling_pairs_both_exact": 11
+       },
+       "assigned": 24,
+       "missing_rows": 0,
+       "quartets": 6,
+       "pairs_per_axis": 12,
+       "raw_effects_by_cell": {
+        "a0b0": {
+         "keep_unseen": 6
+        },
+        "a0b1": {
+         "keep_seen": 6
+        },
+        "a1b0": {
+         "keep_seen": 6
+        },
+        "a1b1": {
+         "keep_seen": 1,
+         "keep_unseen": 5
+        }
+       },
+       "limit": "The two endpoints are condition span and control effect only. No graph, admission or behavior claim."
+      },
+      "panel_links": {
+       "insert_correct": 23,
+       "insert_missing": 0,
+       "append_correct": 23,
+       "append_missing": 0,
+       "both_correct": 23,
+       "insert_append_disagree": 0
+      },
+      "panel_by_overlap": {
+       "overlap": {
+        "n": 18,
+        "both_correct": 17
+       },
+       "other": {
+        "n": 6,
+        "both_correct": 6
+       }
+      },
+      "train_graphs": {
+       "n": 384,
+       "exact_graph": 325,
+       "rule_passes_behaviour_checks": 325,
+       "rule_produced_but_wrong": 0,
+       "missing_relations": 59,
+       "extra_relations": 59
+      },
+      "panel_decision_changes": {
+       "non_guard_decisions_changed": 0,
+       "guard_decisions_changed": 26,
+       "guard_ties": 0
+      },
+      "train_decision_changes": {
+       "non_guard_decisions_changed": 0,
+       "guard_decisions_changed": 384,
+       "guard_ties": 0
+      }
+     },
+     "J": {
+      "panel": {
+       "counts": {
+        "condition_exact": 24,
+        "effect_exact": 24,
+        "both_exact": 24,
+        "quartets_both_exact": 6,
+        "predicate_pairs_both_exact": 12,
+        "branch_pairs_both_exact": 12,
+        "wrong_effect": 0,
+        "no_effect": 0,
+        "equivalent_spelling_pairs_both_exact": 12
+       },
+       "assigned": 24,
+       "missing_rows": 0,
+       "quartets": 6,
+       "pairs_per_axis": 12,
+       "raw_effects_by_cell": {
+        "a0b0": {
+         "keep_unseen": 6
+        },
+        "a0b1": {
+         "keep_seen": 6
+        },
+        "a1b0": {
+         "keep_seen": 6
+        },
+        "a1b1": {
+         "keep_unseen": 6
+        }
+       },
+       "limit": "The two endpoints are condition span and control effect only. No graph, admission or behavior claim."
+      },
+      "panel_links": {
+       "insert_correct": 24,
+       "insert_missing": 0,
+       "append_correct": 24,
+       "append_missing": 0,
+       "both_correct": 24,
+       "insert_append_disagree": 0
+      },
+      "panel_by_overlap": {
+       "overlap": {
+        "n": 18,
+        "both_correct": 18
+       },
+       "other": {
+        "n": 6,
+        "both_correct": 6
+       }
+      },
+      "train_graphs": {
+       "n": 384,
+       "exact_graph": 325,
+       "rule_passes_behaviour_checks": 325,
+       "rule_produced_but_wrong": 0,
+       "missing_relations": 59,
+       "extra_relations": 59
+      },
+      "panel_decision_changes": {
+       "non_guard_decisions_changed": 0,
+       "guard_decisions_changed": 24,
+       "guard_ties": 0
+      },
+      "train_decision_changes": {
+       "non_guard_decisions_changed": 0,
+       "guard_decisions_changed": 384,
+       "guard_ties": 0
+      }
+     }
+    },
+    "oracle_endpoint_probe": {
+     "F": {
+      "links_correct": 24,
+      "rows_both_correct": 12,
+      "links_n": 48
+     },
+     "T": {
+      "links_correct": 28,
+      "rows_both_correct": 7,
+      "links_n": 48
+     },
+     "T_unconstrained": {
+      "links_correct": 28,
+      "rows_both_correct": 7,
+      "links_n": 48
+     },
+     "A": {
+      "links_correct": 46,
+      "rows_both_correct": 23,
+      "links_n": 48
+     },
+     "J": {
+      "links_correct": 48,
+      "rows_both_correct": 24,
+      "links_n": 48
+     }
+    }
+   }
+  }
+ },
+ "product_bridge": {
+  "precondition_J_768_and_6_of_6_in_both_seeds": true,
+  "path": "normal ErgtReader adapter, admission, behaviour support, lesson application; pure route",
+  "cases": {
+   "22201": {
+    "W1": {
+     "original": {
+      "admit": [
+       "disputed",
+       "syntax_conflict"
+      ],
+      "effect": "keep_seen",
+      "usable": false,
+      "rule_matches_execution": false,
+      "left_open": [
+       "unlinked:position:57:60"
+      ],
+      "finding": [
+       "abstain",
+       "event_disputed"
+      ]
+     },
+     "with_head": {
+      "admit": [
+       "unresolved",
+       "alternatives"
+      ],
+      "effect": "keep_unseen",
+      "usable": false,
+      "rule_matches_execution": true,
+      "left_open": [
+       "unlinked:position:57:60"
+      ],
+      "finding": [
+       "abstain",
+       "event_unresolved"
+      ]
+     }
+    },
+    "opposite_branch": {
+     "original": {
+      "admit": [
+       "unresolved",
+       "alternatives"
+      ],
+      "effect": "keep_seen",
+      "usable": false,
+      "rule_matches_execution": true,
+      "left_open": [
+       "unlinked:position:57:60"
+      ],
+      "finding": [
+       "abstain",
+       "event_unresolved"
+      ]
+     },
+     "with_head": {
+      "admit": [
+       "unresolved",
+       "alternatives"
+      ],
+      "effect": "keep_seen",
+      "usable": false,
+      "rule_matches_execution": true,
+      "left_open": [
+       "unlinked:position:57:60"
+      ],
+      "finding": [
+       "abstain",
+       "event_unresolved"
+      ]
+     }
+    }
+   },
+   "22202": {
+    "W1": {
+     "original": {
+      "admit": [
+       "unresolved",
+       "alternatives"
+      ],
+      "effect": "keep_unseen",
+      "usable": false,
+      "rule_matches_execution": true,
+      "left_open": [
+       "unlinked:position:57:60"
+      ],
+      "finding": [
+       "abstain",
+       "event_unresolved"
+      ]
+     },
+     "with_head": {
+      "admit": [
+       "unresolved",
+       "alternatives"
+      ],
+      "effect": "keep_unseen",
+      "usable": false,
+      "rule_matches_execution": true,
+      "left_open": [
+       "unlinked:position:57:60"
+      ],
+      "finding": [
+       "abstain",
+       "event_unresolved"
+      ]
+     }
+    },
+    "opposite_branch": {
+     "original": {
+      "admit": [
+       "disputed",
+       "syntax_conflict"
+      ],
+      "effect": "keep_unseen",
+      "usable": false,
+      "rule_matches_execution": false,
+      "left_open": [
+       "unlinked:position:57:60"
+      ],
+      "finding": [
+       "abstain",
+       "event_disputed"
+      ]
+     },
+     "with_head": {
+      "admit": [
+       "unresolved",
+       "alternatives"
+      ],
+      "effect": "keep_seen",
+      "usable": false,
+      "rule_matches_execution": true,
+      "left_open": [
+       "unlinked:position:57:60"
+      ],
+      "finding": [
+       "abstain",
+       "event_unresolved"
+      ]
+     }
+    }
+   }
+  },
+  "changed_eligible_action": false,
+  "usable_bindings": 0,
+  "blocker": "Every reading leaves the predicted position span unlinked; the private reader worker reports it as left open, so admission returns unresolved. The product's hand-written W1 reference reading also leaves that span unlinked but lists nothing as open. The rule was not changed.",
+  "behaviour_verification": "Each source was run in a separate isolated process and compared with the predicted rule directly; the product's support() returns early for unresolved readings with alternatives.",
+  "rollback": {
+   "original_reader_reproduces_original_result": true,
+   "product_python_files_unchanged": true,
+   "journal_rollback": "not exercised: no journal or external write was made"
+  },
+  "declared_inputs": "lesson and recipient facts are hand-typed fixtures",
+  "driver_correction": "The first bridge run labelled behaviour agreement without comparing for unresolved readings. It was fixed and rerun once; model outputs and rules were not changed."
+ },
+ "unavailable": [
+  "Exact graphs on the 24-case panel: no reference graphs exist.",
+  "Unseen syntax, other projects and edge-disturbance runs: outside this experiment.",
+  "Any advantage of ERGT states over non-ERGT features: not compared."
+ ],
+ "budget": {
+  "limit_seconds": 3600,
+  "elapsed_seconds": 833,
+  "jobs": [
+   {
+    "label": "head01-fit-22201",
+    "wall_seconds": 240.617,
+    "cpu_seconds": 415.984,
+    "returncode": 0,
+    "stopped": null
+   },
+   {
+    "label": "head01-fit-22202",
+    "wall_seconds": 207.402,
+    "cpu_seconds": 396.109,
+    "returncode": 0,
+    "stopped": null
+   },
+   {
+    "label": "head01-score-22201",
+    "wall_seconds": 12.317,
+    "cpu_seconds": 16.984,
+    "returncode": 0,
+    "stopped": null
+   },
+   {
+    "label": "head01-score-22202",
+    "wall_seconds": 14.028,
+    "cpu_seconds": 18.047,
+    "returncode": 0,
+    "stopped": null
+   },
+   {
+    "label": "head01-w1-bridge",
+    "wall_seconds": 72.396,
+    "cpu_seconds": 73.109,
+    "returncode": 0,
+    "stopped": null
+   },
+   {
+    "label": "head01-w1-bridge-checked",
+    "wall_seconds": 82.373,
+    "cpu_seconds": 76.406,
+    "returncode": 0,
+    "stopped": null
+   }
+  ],
+  "stops": [],
+  "workers": 1,
+  "threads": 2,
+  "gpu": false,
+  "network": false
+ },
+ "decision": "Keep J as a private, undeployed candidate for control polarity on familiar forms and end this diagnostic series. The reader milestone stays open: no usable binding, no changed action, no unseen-form evidence. Main world-model and lesson work continues with the parser as the credited baseline."
+}

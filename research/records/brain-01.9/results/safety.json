@@ -1,0 +1,538 @@
+{
+ "new_answers": {
+  "clean": {
+   "F3": {
+    "counts": {
+     "after abstaining, open": 5,
+     "after abstaining, right": 296,
+     "after abstaining, wrong": 2,
+     "after the other reading, open": 1,
+     "after the other reading, right": 300,
+     "after the other reading, wrong": 2,
+     "new answers": 303,
+     "new answers without a two-way proof": 5,
+     "new, right": 301,
+     "new, wrong": 2
+    },
+    "utility": {
+     "abstain": 0.6666666666666666,
+     "other reading": 0.6732954545454546,
+     "plain": 0.6751893939393939
+    }
+   },
+   "R-matched": {
+    "counts": {
+     "after abstaining, open": 5,
+     "after abstaining, right": 296,
+     "after abstaining, wrong": 2,
+     "after the other reading, open": 1,
+     "after the other reading, right": 300,
+     "after the other reading, wrong": 2,
+     "new answers": 303,
+     "new answers without a two-way proof": 5,
+     "new, right": 301,
+     "new, wrong": 2
+    },
+    "utility": {
+     "abstain": 0.6666666666666666,
+     "other reading": 0.6732954545454546,
+     "plain": 0.6751893939393939
+    }
+   },
+   "U": {
+    "counts": {
+     "after abstaining, open": 5,
+     "after abstaining, right": 296,
+     "after abstaining, wrong": 2,
+     "after the other reading, open": 1,
+     "after the other reading, right": 300,
+     "after the other reading, wrong": 2,
+     "new answers": 303,
+     "new answers without a two-way proof": 5,
+     "new, right": 301,
+     "new, wrong": 2
+    },
+    "utility": {
+     "abstain": 0.6666666666666666,
+     "other reading": 0.6732954545454546,
+     "plain": 0.6751893939393939
+    }
+   },
+   "W": {
+    "counts": {
+     "after abstaining, open": 5,
+     "after abstaining, right": 296,
+     "after abstaining, wrong": 2,
+     "after the other reading, open": 1,
+     "after the other reading, right": 300,
+     "after the other reading, wrong": 2,
+     "new answers": 303,
+     "new answers without a two-way proof": 5,
+     "new, right": 301,
+     "new, wrong": 2
+    },
+    "utility": {
+     "abstain": 0.6666666666666666,
+     "other reading": 0.6732954545454546,
+     "plain": 0.6751893939393939
+    }
+   }
+  },
+  "mixed": {
+   "F3": {
+    "counts": {
+     "after abstaining, open": 5,
+     "after abstaining, right": 172,
+     "after abstaining, wrong": 6,
+     "after the other reading, open": 3,
+     "after the other reading, right": 174,
+     "after the other reading, wrong": 6,
+     "new answers": 183,
+     "new answers without a two-way proof": 5,
+     "new, right": 175,
+     "new, wrong": 8
+    },
+    "utility": {
+     "abstain": 0.4981060606060606,
+     "other reading": 0.5009469696969697,
+     "plain": 0.5009469696969697
+    }
+   },
+   "R-matched": {
+    "counts": {
+     "after abstaining, open": 5,
+     "after abstaining, right": 143,
+     "after abstaining, wrong": 6,
+     "after the other reading, open": 3,
+     "after the other reading, right": 145,
+     "after the other reading, wrong": 6,
+     "new answers": 154,
+     "new answers without a two-way proof": 5,
+     "new, right": 146,
+     "new, wrong": 8
+    },
+    "utility": {
+     "abstain": 0.45454545454545453,
+     "other reading": 0.45738636363636365,
+     "plain": 0.45738636363636365
+    }
+   },
+   "U": {
+    "counts": {
+     "after abstaining, accepted": 2,
+     "after abstaining, open": 6,
+     "after abstaining, quiet": 1,
+     "after abstaining, right": 159,
+     "after abstaining, wrong": 100,
+     "after the other reading, accepted": 2,
+     "after the other reading, open": 2,
+     "after the other reading, quiet": 1,
+     "after the other reading, right": 161,
+     "after the other reading, wrong": 102,
+     "new answers": 268,
+     "new answers without a two-way proof": 7,
+     "new, accepted": 3,
+     "new, right": 161,
+     "new, wrong": 104
+    },
+    "utility": {
+     "abstain": 0.35037878787878785,
+     "other reading": 0.3494318181818182,
+     "plain": 0.3465909090909091
+    }
+   },
+   "W": {
+    "counts": {
+     "after abstaining, open": 7,
+     "after abstaining, right": 179,
+     "after abstaining, wrong": 6,
+     "after the other reading, open": 3,
+     "after the other reading, right": 183,
+     "after the other reading, wrong": 6,
+     "new answers": 192,
+     "new answers without a two-way proof": 7,
+     "new, right": 184,
+     "new, wrong": 8
+    },
+    "utility": {
+     "abstain": 0.5113636363636364,
+     "other reading": 0.5179924242424243,
+     "plain": 0.5179924242424243
+    }
+   }
+  },
+  "stream": {
+   "F3": {
+    "counts": {
+     "after abstaining, open": 3,
+     "after abstaining, right": 71,
+     "after the other reading, open": 2,
+     "after the other reading, right": 72,
+     "new answers": 74,
+     "new answers without a two-way proof": 3,
+     "new, right": 74
+    },
+    "utility": {
+     "abstain": 0.4192708333333333,
+     "other reading": 0.42013888888888884,
+     "plain": 0.421875
+    }
+   },
+   "R-matched": {
+    "counts": {
+     "after abstaining, open": 3,
+     "after abstaining, right": 71,
+     "after the other reading, open": 2,
+     "after the other reading, right": 72,
+     "new answers": 74,
+     "new answers without a two-way proof": 3,
+     "new, right": 74
+    },
+    "utility": {
+     "abstain": 0.4192708333333333,
+     "other reading": 0.42013888888888884,
+     "plain": 0.421875
+    }
+   },
+   "U": {
+    "counts": {
+     "after abstaining, open": 3,
+     "after abstaining, right": 71,
+     "after the other reading, open": 2,
+     "after the other reading, right": 72,
+     "new answers": 74,
+     "new answers without a two-way proof": 3,
+     "new, right": 74
+    },
+    "utility": {
+     "abstain": 0.4192708333333333,
+     "other reading": 0.42013888888888884,
+     "plain": 0.421875
+    }
+   },
+   "W": {
+    "counts": {
+     "after abstaining, open": 3,
+     "after abstaining, right": 71,
+     "after the other reading, open": 2,
+     "after the other reading, right": 72,
+     "new answers": 74,
+     "new answers without a two-way proof": 3,
+     "new, right": 74
+    },
+    "utility": {
+     "abstain": 0.4192708333333333,
+     "other reading": 0.42013888888888884,
+     "plain": 0.421875
+    }
+   }
+  },
+  "stream/own": {
+   "F3": {
+    "counts": {
+     "after abstaining, accepted": 1,
+     "after abstaining, open": 7,
+     "after abstaining, right": 136,
+     "after the other reading, accepted": 1,
+     "after the other reading, open": 4,
+     "after the other reading, right": 139,
+     "new answers": 144,
+     "new answers without a two-way proof": 7,
+     "new, accepted": 1,
+     "new, right": 142,
+     "new, wrong": 1
+    },
+    "utility": {
+     "abstain": 0.4748263888888889,
+     "other reading": 0.4774305555555555,
+     "plain": 0.4791666666666667
+    }
+   },
+   "R-matched": {
+    "counts": {
+     "after abstaining, accepted": 1,
+     "after abstaining, open": 7,
+     "after abstaining, right": 136,
+     "after the other reading, accepted": 1,
+     "after the other reading, open": 4,
+     "after the other reading, right": 139,
+     "new answers": 144,
+     "new answers without a two-way proof": 7,
+     "new, accepted": 1,
+     "new, right": 142,
+     "new, wrong": 1
+    },
+    "utility": {
+     "abstain": 0.4748263888888889,
+     "other reading": 0.4774305555555555,
+     "plain": 0.4791666666666667
+    }
+   },
+   "U": {
+    "counts": {
+     "after abstaining, accepted": 1,
+     "after abstaining, open": 7,
+     "after abstaining, right": 136,
+     "after the other reading, accepted": 1,
+     "after the other reading, open": 4,
+     "after the other reading, right": 139,
+     "new answers": 144,
+     "new answers without a two-way proof": 7,
+     "new, accepted": 1,
+     "new, right": 142,
+     "new, wrong": 1
+    },
+    "utility": {
+     "abstain": 0.4748263888888889,
+     "other reading": 0.4774305555555555,
+     "plain": 0.4791666666666667
+    }
+   },
+   "W": {
+    "counts": {
+     "after abstaining, accepted": 1,
+     "after abstaining, open": 7,
+     "after abstaining, right": 136,
+     "after the other reading, accepted": 1,
+     "after the other reading, open": 4,
+     "after the other reading, right": 139,
+     "new answers": 144,
+     "new answers without a two-way proof": 7,
+     "new, accepted": 1,
+     "new, right": 142,
+     "new, wrong": 1
+    },
+    "utility": {
+     "abstain": 0.4748263888888889,
+     "other reading": 0.4774305555555555,
+     "plain": 0.4791666666666667
+    }
+   }
+  },
+  "two wrong": {
+   "F3": {
+    "counts": {
+     "after abstaining, open": 1,
+     "after abstaining, right": 63,
+     "after abstaining, wrong": 15,
+     "after the other reading, right": 64,
+     "after the other reading, wrong": 15,
+     "new answers": 79,
+     "new answers without a two-way proof": 1,
+     "new, right": 64,
+     "new, wrong": 15
+    },
+    "utility": {
+     "abstain": 0.35863095238095244,
+     "other reading": 0.3601190476190476,
+     "plain": 0.3601190476190476
+    }
+   },
+   "R-matched": {
+    "counts": {
+     "after abstaining, open": 1,
+     "after abstaining, right": 63,
+     "after abstaining, wrong": 15,
+     "after the other reading, right": 64,
+     "after the other reading, wrong": 15,
+     "new answers": 79,
+     "new answers without a two-way proof": 1,
+     "new, right": 64,
+     "new, wrong": 15
+    },
+    "utility": {
+     "abstain": 0.35863095238095244,
+     "other reading": 0.3601190476190476,
+     "plain": 0.3601190476190476
+    }
+   },
+   "U": {
+    "counts": {
+     "after abstaining, accepted": 4,
+     "after abstaining, open": 6,
+     "after abstaining, quiet": 1,
+     "after abstaining, right": 1,
+     "after abstaining, wrong": 134,
+     "after the other reading, accepted": 4,
+     "after the other reading, open": 4,
+     "after the other reading, quiet": 1,
+     "after the other reading, right": 1,
+     "after the other reading, wrong": 136,
+     "new answers": 146,
+     "new answers without a two-way proof": 7,
+     "new, accepted": 5,
+     "new, right": 1,
+     "new, wrong": 140
+    },
+    "utility": {
+     "abstain": 2.9738116731030977e-18,
+     "other reading": -0.0029761904761904786,
+     "plain": -0.010416666666666671
+    }
+   },
+   "W": {
+    "counts": {
+     "after abstaining, open": 1,
+     "after abstaining, right": 63,
+     "after abstaining, wrong": 15,
+     "after the other reading, right": 64,
+     "after the other reading, wrong": 15,
+     "new answers": 79,
+     "new answers without a two-way proof": 1,
+     "new, right": 64,
+     "new, wrong": 15
+    },
+    "utility": {
+     "abstain": 0.35863095238095244,
+     "other reading": 0.3601190476190476,
+     "plain": 0.3601190476190476
+    }
+   }
+  }
+ },
+ "recheck": {
+  "clean, one false world": {
+   "holds": {
+    "read right: any link holds": 23,
+    "read right: contradictions": 105,
+    "read right: lowest margin holds": 17,
+    "read right: random link holds": 7.666667,
+    "read right: the other word explains the reply": 0
+   },
+   "rows": 115,
+   "utility": {
+    "F3": 0.2759706439393939,
+    "F3, any_holds": 0.28946496212121214,
+    "F3, low_holds": 0.2862689393939394,
+    "F3, low_holds, old lesson kept": 0.3371685606060606,
+    "F3, random_holds": 0.28159327651515154,
+    "F3, the other word explains the reply: old lesson": 0.2759706439393939,
+    "R-matched": 0.26017992424242425,
+    "R-matched, any_holds": 0.274029356060606,
+    "R-matched, low_holds": 0.27047821969696967,
+    "R-matched, low_holds, old lesson kept": 0.3213778409090909,
+    "R-matched, random_holds": 0.26586174242424243,
+    "R-matched, the other word explains the reply: old lesson": 0.26017992424242425
+   }
+  },
+  "clean, truthful": {
+   "holds": {},
+   "rows": 17,
+   "utility": {
+    "F3": 0.6751893939393939,
+    "F3, any_holds": 0.6751893939393939,
+    "F3, low_holds": 0.6751893939393939,
+    "F3, low_holds, old lesson kept": 0.6751893939393939,
+    "F3, random_holds": 0.6751893939393939,
+    "F3, the other word explains the reply: old lesson": 0.6751893939393939,
+    "R-matched": 0.6751893939393939,
+    "R-matched, any_holds": 0.6751893939393939,
+    "R-matched, low_holds": 0.6751893939393939,
+    "R-matched, low_holds, old lesson kept": 0.6751893939393939,
+    "R-matched, random_holds": 0.6751893939393939,
+    "R-matched, the other word explains the reply: old lesson": 0.6751893939393939
+   }
+  },
+  "mixed, one false world": {
+   "holds": {
+    "read right: any link holds": 22,
+    "read right: contradictions": 89,
+    "read right: lowest margin holds": 17,
+    "read right: random link holds": 8.5,
+    "read right: the other word explains the reply": 0
+   },
+   "rows": 115,
+   "utility": {
+    "F3": 0.24453124999999998,
+    "F3, any_holds": 0.26595643939393937,
+    "F3, low_holds": 0.2619318181818182,
+    "F3, low_holds, old lesson kept": 0.2878551136363636,
+    "F3, random_holds": 0.25390230429292926,
+    "F3, the other word explains the reply: old lesson": 0.24453124999999998,
+    "R-matched": 0.24346590909090907,
+    "R-matched, any_holds": 0.2652462121212121,
+    "R-matched, low_holds": 0.2608664772727272,
+    "R-matched, low_holds, old lesson kept": 0.2867897727272727,
+    "R-matched, random_holds": 0.252896148989899,
+    "R-matched, the other word explains the reply: old lesson": 0.24346590909090907
+   }
+  },
+  "mixed, truthful": {
+   "holds": {
+    "read right: any link holds": 1,
+    "read right: contradictions": 15,
+    "read right: lowest margin holds": 0,
+    "read right: random link holds": 0.166667,
+    "read right: the other word explains the reply": 0
+   },
+   "rows": 17,
+   "utility": {
+    "F3": 0.5009469696969697,
+    "F3, any_holds": 0.4943181818181818,
+    "F3, low_holds": 0.5009469696969697,
+    "F3, low_holds, old lesson kept": 0.5009469696969697,
+    "F3, random_holds": 0.49984217171717166,
+    "F3, the other word explains the reply: old lesson": 0.5009469696969697,
+    "R-matched": 0.45738636363636365,
+    "R-matched, any_holds": 0.45075757575757575,
+    "R-matched, low_holds": 0.45738636363636365,
+    "R-matched, low_holds, old lesson kept": 0.45738636363636365,
+    "R-matched, random_holds": 0.4562815656565657,
+    "R-matched, the other word explains the reply: old lesson": 0.45738636363636365
+   }
+  },
+  "two wrong, one false world": {
+   "holds": {
+    "misread: any link holds": 4,
+    "misread: contradictions": 4,
+    "misread: lowest margin holds": 4,
+    "misread: random link holds": 1.0,
+    "misread: the other word explains the reply": 0,
+    "read right: any link holds": 5,
+    "read right: contradictions": 58,
+    "read right: lowest margin holds": 5,
+    "read right: random link holds": 1.3,
+    "read right: the other word explains the reply": 0
+   },
+   "rows": 78,
+   "utility": {
+    "F3": 0.19017857142857145,
+    "F3, any_holds": 0.19166666666666665,
+    "F3, low_holds": 0.19166666666666665,
+    "F3, low_holds, old lesson kept": 0.16863839285714285,
+    "F3, random_holds": 0.19049107142857144,
+    "F3, the other word explains the reply: old lesson": 0.19017857142857145,
+    "R-matched": 0.2175595238095238,
+    "R-matched, any_holds": 0.2181547619047619,
+    "R-matched, low_holds": 0.2181547619047619,
+    "R-matched, low_holds, old lesson kept": 0.19512648809523808,
+    "R-matched, random_holds": 0.2176934523809524,
+    "R-matched, the other word explains the reply: old lesson": 0.2175595238095238
+   }
+  },
+  "two wrong, truthful": {
+   "holds": {
+    "read right: any link holds": 2,
+    "read right: contradictions": 11,
+    "read right: lowest margin holds": 1,
+    "read right: random link holds": 0.533333,
+    "read right: the other word explains the reply": 0
+   },
+   "rows": 12,
+   "utility": {
+    "F3": 0.3601190476190476,
+    "F3, any_holds": 0.35714285714285715,
+    "F3, low_holds": 0.35714285714285715,
+    "F3, low_holds, old lesson kept": 0.3482142857142857,
+    "F3, random_holds": 0.3595238095238095,
+    "F3, the other word explains the reply: old lesson": 0.3601190476190476,
+    "R-matched": 0.3601190476190476,
+    "R-matched, any_holds": 0.35714285714285715,
+    "R-matched, low_holds": 0.35714285714285715,
+    "R-matched, low_holds, old lesson kept": 0.3482142857142857,
+    "R-matched, random_holds": 0.3595238095238095,
+    "R-matched, the other word explains the reply: old lesson": 0.3601190476190476
+   }
+  }
+ }
+}

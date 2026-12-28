@@ -1,0 +1,122 @@
+{
+ "clean": {
+  "counts": {
+   "F3": {
+    "accepted": 2,
+    "open": 25,
+    "quiet": 202,
+    "right": 572,
+    "wrong": 15
+   },
+   "W": {
+    "accepted": 2,
+    "open": 25,
+    "quiet": 202,
+    "right": 572,
+    "wrong": 15
+   },
+   "planned_pair_forced": {
+    "accepted": 2,
+    "open": 25,
+    "quiet": 202,
+    "right": 572,
+    "wrong": 15
+   },
+   "planned_pair_two_families": {
+    "accepted": 2,
+    "open": 25,
+    "quiet": 202,
+    "right": 572,
+    "wrong": 15
+   }
+  },
+  "histories": 17,
+  "questions": 34,
+  "utility": {
+   "F3": 0.6751893939393939,
+   "W": 0.6751893939393939,
+   "planned_pair_forced": 0.6751893939393939,
+   "planned_pair_two_families": 0.6751893939393939
+  }
+ },
+ "mixed": {
+  "counts": {
+   "F3": {
+    "accepted": 2,
+    "open": 150,
+    "quiet": 202,
+    "right": 442,
+    "wrong": 20
+   },
+   "W": {
+    "accepted": 2,
+    "open": 141,
+    "quiet": 202,
+    "right": 451,
+    "wrong": 20
+   },
+   "planned_pair_forced": {
+    "accepted": 2,
+    "open": 165,
+    "quiet": 202,
+    "right": 432,
+    "wrong": 15
+   },
+   "planned_pair_two_families": {
+    "accepted": 2,
+    "open": 219,
+    "quiet": 202,
+    "right": 377,
+    "wrong": 16
+   }
+  },
+  "histories": 17,
+  "questions": 34,
+  "utility": {
+   "F3": 0.5009469696969697,
+   "W": 0.5179924242424243,
+   "planned_pair_forced": 0.48674242424242425,
+   "planned_pair_two_families": 0.4185606060606061
+  }
+ },
+ "two wrong": {
+  "counts": {
+   "F3": {
+    "accepted": 1,
+    "open": 164,
+    "quiet": 143,
+    "right": 246,
+    "wrong": 22
+   },
+   "W": {
+    "accepted": 1,
+    "open": 164,
+    "quiet": 143,
+    "right": 246,
+    "wrong": 22
+   },
+   "planned_pair_forced": {
+    "accepted": 1,
+    "open": 187,
+    "quiet": 143,
+    "right": 238,
+    "wrong": 7
+   },
+   "planned_pair_two_families": {
+    "accepted": 1,
+    "open": 187,
+    "quiet": 143,
+    "right": 238,
+    "wrong": 7
+   }
+  },
+  "histories": 12,
+  "questions": 24,
+  "utility": {
+   "F3": 0.3601190476190476,
+   "W": 0.3601190476190476,
+   "planned_pair_forced": 0.39285714285714285,
+   "planned_pair_two_families": 0.39285714285714285
+  }
+ }
+}

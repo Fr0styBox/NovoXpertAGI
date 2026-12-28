@@ -1,0 +1,39 @@
+{
+ "by_pair": {
+  "C00": 0.0,
+  "C01": 0.0,
+  "C02": 0.0,
+  "C03": 0.0,
+  "C04": 0.0,
+  "C05": 0.0,
+  "C06": 0.0,
+  "C07": 0.0,
+  "C08": 0.0,
+  "C09": 0.0,
+  "C10": 0.0
+ },
+ "down": 0,
+ "fragile": false,
+ "interval": [
+  0.0,
+  0.0
+ ],
+ "interval_over_slots": [
+  0.0,
+  0.0
+ ],
+ "interval_without_best_pair": [
+  0.0,
+  0.0
+ ],
+ "mean": 0.0,
+ "pairs": 11,
+ "pairs_needed": 8,
+ "primary": "F3 - UNI, challenge, first mixed history per episode, truthful replies, B on donors and siblings",
+ "reading": "no gain shown",
+ "silent_policy_note": "A policy that serves nothing gets no credit: see N.",
+ "third_questions": 2,
+ "up": 0,
+ "without_best_pair": 0.0,
+ "zero": 11
+}

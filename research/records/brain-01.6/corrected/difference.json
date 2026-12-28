@@ -1,0 +1,21 @@
+{
+ "attempts_same": true,
+ "fresh_rows_same": true,
+ "fresh_scenarios_same": true,
+ "metrics_changed": [
+  "retrospective_clashes_free",
+  "retrospective_indexes",
+  "retrospective_mirror_warnings"
+ ],
+ "old_content_changed": 5,
+ "old_only_after": 13,
+ "old_only_before": 29,
+ "old_rows": [
+  812,
+  796
+ ],
+ "probe_rows_same": true,
+ "siblings_same": true,
+ "snapshot_rows_same": true,
+ "snapshots_same": true
+}

@@ -1,0 +1,2 @@
+{"asking_processes_locked_in": 1, "attempts_while_answering": 0, "deliberate_attempts_refused": [4, 4], "answers_equal": {"ask_withdrawn": [114, 114], "ask_control": [114, 114]}, "answers": 3648}
+[after the result: asking process locked in] exit 0 8.9 s, total 778.9 of 1500

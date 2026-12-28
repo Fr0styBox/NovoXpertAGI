@@ -1,0 +1,3544 @@
+{
+ "items": 112,
+ "equal": 110,
+ "rows": [
+  {
+   "item": "forecasts of standard questions re-derived from read links, different",
+   "mine": 0,
+   "stored": 0,
+   "equal": true
+  },
+  {
+   "item": "forecasts of other endpoints re-derived, different",
+   "mine": 0,
+   "stored": 0,
+   "equal": true,
+   "checked": 612,
+   "complete": true
+  },
+  {
+   "item": "e0 distinct receipt pairs, kinds",
+   "mine": {
+    "72a653607dba": [
+     "clean"
+    ],
+    "18ee427d8064": [
+     "both false, one false world"
+    ],
+    "5a018263fae9": [
+     "both false, one false world"
+    ],
+    "7a874305a1e1": [
+     "both false, one false world",
+     "both false, one false world",
+     "both false, one false world"
+    ],
+    "a719f5a66b20": [
+     "both false, one false world",
+     "both false, one false world",
+     "both false, one false world"
+    ],
+    "46e84295f69d": [
+     "prior false"
+    ],
+    "079f82fdccc1": [
+     "prior false"
+    ],
+    "b09062273cca": [
+     "prior false"
+    ],
+    "9c17ba90c89a": [
+     "prior false"
+    ],
+    "5b475be31a68": [
+     "menu story false"
+    ],
+    "17c201f07c00": [
+     "menu story false"
+    ],
+    "fa08a8becff7": [
+     "menu story false"
+    ],
+    "6c499db2ac6a": [
+     "menu story false"
+    ]
+   },
+   "stored": {
+    "079f82fdccc1": [
+     "prior false"
+    ],
+    "17c201f07c00": [
+     "menu story false"
+    ],
+    "18ee427d8064": [
+     "both false, one false world"
+    ],
+    "46e84295f69d": [
+     "prior false"
+    ],
+    "5a018263fae9": [
+     "both false, one false world"
+    ],
+    "5b475be31a68": [
+     "menu story false"
+    ],
+    "6c499db2ac6a": [
+     "menu story false"
+    ],
+    "72a653607dba": [
+     "clean"
+    ],
+    "7a874305a1e1": [
+     "both false, one false world",
+     "both false, one false world",
+     "both false, one false world"
+    ],
+    "9c17ba90c89a": [
+     "prior false"
+    ],
+    "a719f5a66b20": [
+     "both false, one false world",
+     "both false, one false world",
+     "both false, one false world"
+    ],
+    "b09062273cca": [
+     "prior false"
+    ],
+    "fa08a8becff7": [
+     "menu story false"
+    ]
+   },
+   "equal": true
+  },
+  {
+   "item": "e0 attempts",
+   "mine": 17,
+   "stored": 17,
+   "equal": true
+  },
+  {
+   "item": "e1 distinct receipt pairs, kinds",
+   "mine": {
+    "869fdc1a28fe": [
+     "clean"
+    ],
+    "fc0028079e85": [
+     "both false, one false world"
+    ],
+    "3fe9e29e6255": [
+     "both false, one false world"
+    ],
+    "0aac727a5397": [
+     "both false, one false world",
+     "both false, one false world",
+     "both false, one false world"
+    ],
+    "fe13c437766c": [
+     "both false, one false world",
+     "both false, one false world",
+     "both false, one false world"
+    ],
+    "bf0b327eb24c": [
+     "prior false"
+    ],
+    "4927fb407a89": [
+     "prior false"
+    ],
+    "5ca869060ae6": [
+     "prior false"
+    ],
+    "398550a3b0fc": [
+     "prior false"
+    ],
+    "11472f7d795f": [
+     "menu story false"
+    ],
+    "fd3a5ae022e7": [
+     "menu story false"
+    ],
+    "7136df3e779d": [
+     "menu story false"
+    ]
+   },
+   "stored": {
+    "0aac727a5397": [
+     "both false, one false world",
+     "both false, one false world",
+     "both false, one false world"
+    ],
+    "11472f7d795f": [
+     "menu story false"
+    ],
+    "398550a3b0fc": [
+     "prior false"
+    ],
+    "3fe9e29e6255": [
+     "both false, one false world"
+    ],
+    "4927fb407a89": [
+     "prior false"
+    ],
+    "5ca869060ae6": [
+     "prior false"
+    ],
+    "7136df3e779d": [
+     "menu story false"
+    ],
+    "869fdc1a28fe": [
+     "clean"
+    ],
+    "bf0b327eb24c": [
+     "prior false"
+    ],
+    "fc0028079e85": [
+     "both false, one false world"
+    ],
+    "fd3a5ae022e7": [
+     "menu story false"
+    ],
+    "fe13c437766c": [
+     "both false, one false world",
+     "both false, one false world",
+     "both false, one false world"
+    ]
+   },
+   "equal": true
+  },
+  {
+   "item": "e1 attempts",
+   "mine": 16,
+   "stored": 16,
+   "equal": true
+  },
+  {
+   "item": "e2 distinct receipt pairs, kinds",
+   "mine": {
+    "74cbfe44c714": [
+     "clean"
+    ],
+    "92bb449cc77e": [
+     "both false, one false world",
+     "both false, one false world",
+     "both false, one false world"
+    ],
+    "cbecc9348fce": [
+     "both false, one false world"
+    ],
+    "ac4bdbf562f5": [
+     "both false, one false world",
+     "prior false"
+    ],
+    "aceb534e61a4": [
+     "prior false"
+    ],
+    "6b8351ac250c": [
+     "menu story false"
+    ],
+    "8520e598c385": [
+     "menu story false"
+    ]
+   },
+   "stored": {
+    "6b8351ac250c": [
+     "menu story false"
+    ],
+    "74cbfe44c714": [
+     "clean"
+    ],
+    "8520e598c385": [
+     "menu story false"
+    ],
+    "92bb449cc77e": [
+     "both false, one false world",
+     "both false, one false world",
+     "both false, one false world"
+    ],
+    "ac4bdbf562f5": [
+     "both false, one false world",
+     "prior false"
+    ],
+    "aceb534e61a4": [
+     "prior false"
+    ],
+    "cbecc9348fce": [
+     "both false, one false world"
+    ]
+   },
+   "equal": true
+  },
+  {
+   "item": "e2 attempts",
+   "mine": 10,
+   "stored": 10,
+   "equal": true
+  },
+  {
+   "item": "e3 distinct receipt pairs, kinds",
+   "mine": {
+    "3fd2a62bd682": [
+     "clean"
+    ],
+    "b3b2561fb99f": [
+     "both false, one false world",
+     "prior false"
+    ],
+    "3a2d10ed9050": [
+     "both false, one false world"
+    ],
+    "635814d363da": [
+     "both false, one false world"
+    ],
+    "5c27d3e192e2": [
+     "both false, one false world",
+     "both false, one false world"
+    ],
+    "3956adc7c710": [
+     "prior false"
+    ],
+    "6c26bedd27ef": [
+     "menu story false"
+    ],
+    "ac9af4e4092f": [
+     "menu story false"
+    ]
+   },
+   "stored": {
+    "3956adc7c710": [
+     "prior false"
+    ],
+    "3a2d10ed9050": [
+     "both false, one false world"
+    ],
+    "3fd2a62bd682": [
+     "clean"
+    ],
+    "5c27d3e192e2": [
+     "both false, one false world",
+     "both false, one false world"
+    ],
+    "635814d363da": [
+     "both false, one false world"
+    ],
+    "6c26bedd27ef": [
+     "menu story false"
+    ],
+    "ac9af4e4092f": [
+     "menu story false"
+    ],
+    "b3b2561fb99f": [
+     "both false, one false world",
+     "prior false"
+    ]
+   },
+   "equal": true
+  },
+  {
+   "item": "e3 attempts",
+   "mine": 10,
+   "stored": 10,
+   "equal": true
+  },
+  {
+   "item": "e4 distinct receipt pairs, kinds",
+   "mine": {
+    "f2bbe503fae6": [
+     "clean"
+    ],
+    "e1943e07015b": [
+     "both false, one false world"
+    ],
+    "41b5998d1505": [
+     "both false, one false world"
+    ],
+    "d183b73f9f28": [
+     "both false, one false world"
+    ],
+    "4c3bf208a43e": [
+     "prior false"
+    ],
+    "f9f9ea029a08": [
+     "prior false"
+    ],
+    "533f9622fbb7": [
+     "prior false"
+    ],
+    "afabc7102694": [
+     "menu story false"
+    ],
+    "5b45eea19961": [
+     "menu story false"
+    ],
+    "853f0fa3e734": [
+     "menu story false"
+    ]
+   },
+   "stored": {
+    "41b5998d1505": [
+     "both false, one false world"
+    ],
+    "4c3bf208a43e": [
+     "prior false"
+    ],
+    "533f9622fbb7": [
+     "prior false"
+    ],
+    "5b45eea19961": [
+     "menu story false"
+    ],
+    "853f0fa3e734": [
+     "menu story false"
+    ],
+    "afabc7102694": [
+     "menu story false"
+    ],
+    "d183b73f9f28": [
+     "both false, one false world"
+    ],
+    "e1943e07015b": [
+     "both false, one false world"
+    ],
+    "f2bbe503fae6": [
+     "clean"
+    ],
+    "f9f9ea029a08": [
+     "prior false"
+    ]
+   },
+   "equal": true
+  },
+  {
+   "item": "e4 attempts",
+   "mine": 12,
+   "stored": 12,
+   "equal": true
+  },
+  {
+   "item": "e5 distinct receipt pairs, kinds",
+   "mine": {
+    "7884a5d845df": [
+     "clean"
+    ],
+    "131b5737975e": [
+     "both false, one false world",
+     "both false, one false world",
+     "both false, one false world"
+    ],
+    "3e3cfc7feb1b": [
+     "both false, one false world"
+    ],
+    "2476be13cefa": [
+     "both false, one false world"
+    ],
+    "988dbff39b48": [
+     "prior false"
+    ],
+    "8a7a4341926b": [
+     "prior false"
+    ],
+    "2e137fc9842a": [
+     "prior false"
+    ],
+    "3484289bcc25": [
+     "menu story false"
+    ],
+    "79492499baec": [
+     "menu story false"
+    ],
+    "1598898e6e2e": [
+     "menu story false"
+    ]
+   },
+   "stored": {
+    "131b5737975e": [
+     "both false, one false world",
+     "both false, one false world",
+     "both false, one false world"
+    ],
+    "1598898e6e2e": [
+     "menu story false"
+    ],
+    "2476be13cefa": [
+     "both false, one false world"
+    ],
+    "2e137fc9842a": [
+     "prior false"
+    ],
+    "3484289bcc25": [
+     "menu story false"
+    ],
+    "3e3cfc7feb1b": [
+     "both false, one false world"
+    ],
+    "7884a5d845df": [
+     "clean"
+    ],
+    "79492499baec": [
+     "menu story false"
+    ],
+    "8a7a4341926b": [
+     "prior false"
+    ],
+    "988dbff39b48": [
+     "prior false"
+    ]
+   },
+   "equal": true
+  },
+  {
+   "item": "e5 attempts",
+   "mine": 12,
+   "stored": 12,
+   "equal": true
+  },
+  {
+   "item": "e6 distinct receipt pairs, kinds",
+   "mine": {
+    "db0cd77fca6c": [
+     "clean"
+    ],
+    "cb53b2534fee": [
+     "both false, one false world",
+     "prior false"
+    ],
+    "94b2fa3e0cee": [
+     "both false, one false world",
+     "both false, one false world",
+     "both false, one false world"
+    ],
+    "596607b818f9": [
+     "both false, one false world",
+     "both false, one false world"
+    ],
+    "7b86b3f46866": [
+     "both false, one false world"
+    ],
+    "0e79d4949afe": [
+     "both false, one false world"
+    ],
+    "6aea47c0c173": [
+     "prior false"
+    ],
+    "be997701e534": [
+     "prior false"
+    ],
+    "e6b6f14f25e2": [
+     "menu story false"
+    ],
+    "7de9b0427c22": [
+     "menu story false"
+    ],
+    "30599f007f3b": [
+     "menu story false"
+    ]
+   },
+   "stored": {
+    "0e79d4949afe": [
+     "both false, one false world"
+    ],
+    "30599f007f3b": [
+     "menu story false"
+    ],
+    "596607b818f9": [
+     "both false, one false world",
+     "both false, one false world"
+    ],
+    "6aea47c0c173": [
+     "prior false"
+    ],
+    "7b86b3f46866": [
+     "both false, one false world"
+    ],
+    "7de9b0427c22": [
+     "menu story false"
+    ],
+    "94b2fa3e0cee": [
+     "both false, one false world",
+     "both false, one false world",
+     "both false, one false world"
+    ],
+    "be997701e534": [
+     "prior false"
+    ],
+    "cb53b2534fee": [
+     "both false, one false world",
+     "prior false"
+    ],
+    "db0cd77fca6c": [
+     "clean"
+    ],
+    "e6b6f14f25e2": [
+     "menu story false"
+    ]
+   },
+   "equal": true
+  },
+  {
+   "item": "e6 attempts",
+   "mine": 15,
+   "stored": 15,
+   "equal": true
+  },
+  {
+   "item": "e7 distinct receipt pairs, kinds",
+   "mine": {
+    "473018b45d7c": [
+     "clean"
+    ],
+    "642c78226dc7": [
+     "both false, one false world"
+    ],
+    "3bb6165bb431": [
+     "both false, one false world"
+    ],
+    "459c0f116cfc": [
+     "prior false"
+    ],
+    "42fdd5bb8268": [
+     "prior false"
+    ],
+    "86ad50b329d3": [
+     "menu story false"
+    ],
+    "59ae493e5a3a": [
+     "menu story false"
+    ],
+    "663a9875e5c3": [
+     "menu story false"
+    ]
+   },
+   "stored": {
+    "3bb6165bb431": [
+     "both false, one false world"
+    ],
+    "42fdd5bb8268": [
+     "prior false"
+    ],
+    "459c0f116cfc": [
+     "prior false"
+    ],
+    "473018b45d7c": [
+     "clean"
+    ],
+    "59ae493e5a3a": [
+     "menu story false"
+    ],
+    "642c78226dc7": [
+     "both false, one false world"
+    ],
+    "663a9875e5c3": [
+     "menu story false"
+    ],
+    "86ad50b329d3": [
+     "menu story false"
+    ]
+   },
+   "equal": true
+  },
+  {
+   "item": "e7 attempts",
+   "mine": 14,
+   "stored": 14,
+   "equal": true
+  },
+  {
+   "item": "grades per lesson",
+   "mine": {
+    "18ee427d8064": "mixed",
+    "5a018263fae9": "mixed",
+    "72a653607dba": "right",
+    "7a874305a1e1": "wrong",
+    "a719f5a66b20": "wrong",
+    "0aac727a5397": "wrong",
+    "3fe9e29e6255": "mixed",
+    "869fdc1a28fe": "right",
+    "fc0028079e85": "mixed",
+    "fe13c437766c": "wrong",
+    "74cbfe44c714": "right",
+    "cbecc9348fce": "mixed",
+    "3fd2a62bd682": "right",
+    "635814d363da": "mixed",
+    "41b5998d1505": "mixed",
+    "d183b73f9f28": "wrong",
+    "f2bbe503fae6": "right",
+    "131b5737975e": "wrong",
+    "2476be13cefa": "mixed",
+    "3e3cfc7feb1b": "mixed",
+    "7884a5d845df": "right",
+    "0e79d4949afe": "mixed",
+    "94b2fa3e0cee": "wrong",
+    "db0cd77fca6c": "right",
+    "3bb6165bb431": "mixed",
+    "473018b45d7c": "right"
+   },
+   "stored": {
+    "18ee427d8064": "mixed",
+    "5a018263fae9": "mixed",
+    "72a653607dba": "right",
+    "7a874305a1e1": "wrong",
+    "a719f5a66b20": "wrong",
+    "0aac727a5397": "wrong",
+    "3fe9e29e6255": "mixed",
+    "869fdc1a28fe": "right",
+    "fc0028079e85": "mixed",
+    "fe13c437766c": "wrong",
+    "74cbfe44c714": "right",
+    "cbecc9348fce": "mixed",
+    "3fd2a62bd682": "right",
+    "635814d363da": "mixed",
+    "41b5998d1505": "mixed",
+    "d183b73f9f28": "wrong",
+    "f2bbe503fae6": "right",
+    "131b5737975e": "wrong",
+    "2476be13cefa": "mixed",
+    "3e3cfc7feb1b": "mixed",
+    "7884a5d845df": "right",
+    "0e79d4949afe": "mixed",
+    "94b2fa3e0cee": "wrong",
+    "db0cd77fca6c": "right",
+    "3bb6165bb431": "mixed",
+    "473018b45d7c": "right"
+   },
+   "equal": true
+  },
+  {
+   "item": "lessons",
+   "mine": {
+    "mixed": 11,
+    "right": 8,
+    "wrong": 7
+   },
+   "stored": {
+    "mixed": 11,
+    "right": 8,
+    "wrong": 7
+   },
+   "equal": true
+  },
+  {
+   "item": "slots admitted in mixed lessons",
+   "mine": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "stored": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "equal": true
+  },
+  {
+   "item": "first question eligibility and order, lessons that differ",
+   "mine": 0,
+   "stored": 0,
+   "equal": true
+  },
+  {
+   "item": "asked questions and served rules, truthful, lessons that differ",
+   "mine": {
+    "asked": 0,
+    "C asked": 0,
+    "U": 0,
+    "D": 0,
+    "T": 0,
+    "R": 0,
+    "H": 0,
+    "V": 0,
+    "C": 0,
+    "hash second": 0
+   },
+   "stored": {
+    "asked": 0,
+    "C asked": 0,
+    "U": 0,
+    "D": 0,
+    "T": 0,
+    "R": 0,
+    "H": 0,
+    "V": 0,
+    "C": 0,
+    "hash second": 0
+   },
+   "equal": true
+  },
+  {
+   "item": "disputed lessons (all grades) where an original value survives (kept)",
+   "mine": 0,
+   "stored": 0,
+   "equal": true,
+   "disputed": 14
+  },
+  {
+   "item": "cells of my solver runs that differ from tables.jsonl",
+   "mine": 0,
+   "stored": 0,
+   "equal": true,
+   "cells": 2208
+  },
+  {
+   "item": "mixed totals N",
+   "mine": {
+    "quiet": 130,
+    "open": 183,
+    "right": 202,
+    "wrong": 11,
+    "accepted": 2
+   },
+   "stored": {
+    "accepted": 2,
+    "open": 183,
+    "quiet": 130,
+    "right": 202,
+    "wrong": 11
+   },
+   "equal": true
+  },
+  {
+   "item": "mixed totals U",
+   "mine": {
+    "quiet": 128,
+    "open": 48,
+    "right": 265,
+    "wrong": 83,
+    "accepted": 4
+   },
+   "stored": {
+    "accepted": 4,
+    "open": 48,
+    "quiet": 128,
+    "right": 265,
+    "wrong": 83
+   },
+   "equal": true
+  },
+  {
+   "item": "mixed totals D",
+   "mine": {
+    "quiet": 130,
+    "open": 123,
+    "right": 234,
+    "wrong": 39,
+    "accepted": 2
+   },
+   "stored": {
+    "accepted": 2,
+    "open": 123,
+    "quiet": 130,
+    "right": 234,
+    "wrong": 39
+   },
+   "equal": true
+  },
+  {
+   "item": "mixed totals T",
+   "mine": {
+    "quiet": 130,
+    "open": 123,
+    "right": 234,
+    "wrong": 39,
+    "accepted": 2
+   },
+   "stored": {
+    "accepted": 2,
+    "open": 123,
+    "quiet": 130,
+    "right": 234,
+    "wrong": 39
+   },
+   "equal": true
+  },
+  {
+   "item": "mixed totals R",
+   "mine": {
+    "quiet": 130,
+    "open": 81,
+    "right": 274,
+    "wrong": 41,
+    "accepted": 2
+   },
+   "stored": {
+    "accepted": 2,
+    "open": 81,
+    "quiet": 130,
+    "right": 274,
+    "wrong": 41
+   },
+   "equal": true
+  },
+  {
+   "item": "mixed totals H",
+   "mine": {
+    "quiet": 130,
+    "open": 89,
+    "right": 266,
+    "wrong": 41,
+    "accepted": 2
+   },
+   "stored": {
+    "accepted": 2,
+    "open": 89,
+    "quiet": 130,
+    "right": 266,
+    "wrong": 41
+   },
+   "equal": true
+  },
+  {
+   "item": "mixed totals V",
+   "mine": {
+    "quiet": 130,
+    "open": 123,
+    "right": 234,
+    "wrong": 39,
+    "accepted": 2
+   },
+   "stored": {
+    "accepted": 2,
+    "open": 123,
+    "quiet": 130,
+    "right": 234,
+    "wrong": 39
+   },
+   "equal": true
+  },
+  {
+   "item": "mixed totals R safe",
+   "mine": {
+    "quiet": 130,
+    "open": 118,
+    "right": 239,
+    "wrong": 39,
+    "accepted": 2
+   },
+   "stored": {
+    "accepted": 2,
+    "open": 118,
+    "quiet": 130,
+    "right": 239,
+    "wrong": 39
+   },
+   "equal": true
+  },
+  {
+   "item": "mixed totals C",
+   "mine": {
+    "quiet": 130,
+    "open": 125,
+    "right": 258,
+    "wrong": 13,
+    "accepted": 2
+   },
+   "stored": {
+    "accepted": 2,
+    "open": 125,
+    "quiet": 130,
+    "right": 258,
+    "wrong": 13
+   },
+   "equal": true
+  },
+  {
+   "item": "mixed totals E",
+   "mine": {
+    "quiet": 130,
+    "open": 78,
+    "right": 279,
+    "wrong": 39,
+    "accepted": 2
+   },
+   "stored": {
+    "accepted": 2,
+    "open": 78,
+    "quiet": 130,
+    "right": 279,
+    "wrong": 39
+   },
+   "equal": true
+  },
+  {
+   "item": "mixed totals E+",
+   "mine": {
+    "quiet": 130,
+    "open": 47,
+    "right": 309,
+    "wrong": 40,
+    "accepted": 2
+   },
+   "stored": {
+    "accepted": 2,
+    "open": 47,
+    "quiet": 130,
+    "right": 309,
+    "wrong": 40
+   },
+   "equal": true
+  },
+  {
+   "item": "mixed R vs V",
+   "mine": {
+    "moves": {
+     "open->right": 40,
+     "open->wrong": 2
+    },
+    "net": 38,
+    "pairs": {
+     "0": 1.0,
+     "1": 3.0,
+     "2": 3.0,
+     "3": 8.0
+    }
+   },
+   "stored": {
+    "moves": {
+     "open->right": 40,
+     "open->wrong": 2
+    },
+    "net": 38,
+    "pairs": {
+     "0": 1.0,
+     "1": 3.0,
+     "2": 3.0,
+     "3": 8.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "mixed R vs U",
+   "mine": {
+    "moves": {
+     "open->wrong": 2,
+     "wrong->open": 19,
+     "wrong->right": 25,
+     "right->open": 26,
+     "open->right": 10,
+     "accepted->quiet": 2
+    },
+    "net": 51,
+    "pairs": {
+     "0": 1.5,
+     "1": 0.5,
+     "2": 3.75,
+     "3": 14.5
+    }
+   },
+   "stored": {
+    "moves": {
+     "accepted->quiet": 2,
+     "open->right": 10,
+     "open->wrong": 2,
+     "right->open": 26,
+     "wrong->open": 19,
+     "wrong->right": 25
+    },
+    "net": 51,
+    "pairs": {
+     "0": 1.5,
+     "1": 0.5,
+     "2": 3.75,
+     "3": 14.5
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "mixed R vs H",
+   "mine": {
+    "moves": {
+     "open->right": 8
+    },
+    "net": 8,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 4.0
+    }
+   },
+   "stored": {
+    "moves": {
+     "open->right": 8
+    },
+    "net": 8,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 4.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "mixed R vs N",
+   "mine": {
+    "moves": {
+     "open->right": 74,
+     "right->open": 2,
+     "open->wrong": 32,
+     "wrong->open": 2
+    },
+    "net": 42,
+    "pairs": {
+     "0": 2.5,
+     "1": 4.0,
+     "2": 1.0,
+     "3": 8.0
+    }
+   },
+   "stored": {
+    "moves": {
+     "open->right": 74,
+     "open->wrong": 32,
+     "right->open": 2,
+     "wrong->open": 2
+    },
+    "net": 42,
+    "pairs": {
+     "0": 2.5,
+     "1": 4.0,
+     "2": 1.0,
+     "3": 8.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "mixed R safe vs V",
+   "mine": {
+    "moves": {
+     "wrong->open": 2,
+     "right->open": 11,
+     "open->right": 16,
+     "open->wrong": 2
+    },
+    "net": 5,
+    "pairs": {
+     "0": -1.5,
+     "1": 0.5,
+     "2": 2.5,
+     "3": 0.0
+    }
+   },
+   "stored": {
+    "moves": {
+     "open->right": 16,
+     "open->wrong": 2,
+     "right->open": 11,
+     "wrong->open": 2
+    },
+    "net": 5,
+    "pairs": {
+     "0": -1.5,
+     "1": 0.5,
+     "2": 2.5,
+     "3": 0.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "mixed R safe vs U",
+   "mine": {
+    "moves": {
+     "wrong->open": 44,
+     "right->open": 26,
+     "accepted->quiet": 2
+    },
+    "net": 18,
+    "pairs": {
+     "0": -1.0,
+     "1": -2.0,
+     "2": 3.25,
+     "3": 6.5
+    }
+   },
+   "stored": {
+    "moves": {
+     "accepted->quiet": 2,
+     "right->open": 26,
+     "wrong->open": 44
+    },
+    "net": 18,
+    "pairs": {
+     "0": -1.0,
+     "1": -2.0,
+     "2": 3.25,
+     "3": 6.5
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "mixed C vs R",
+   "mine": {
+    "moves": {
+     "right->open": 19,
+     "open->right": 3,
+     "wrong->open": 30,
+     "open->wrong": 2
+    },
+    "net": 12,
+    "pairs": {
+     "0": -1.5,
+     "1": 5.0,
+     "2": 4.0,
+     "3": 0.0
+    }
+   },
+   "stored": {
+    "moves": {
+     "open->right": 3,
+     "open->wrong": 2,
+     "right->open": 19,
+     "wrong->open": 30
+    },
+    "net": 12,
+    "pairs": {
+     "0": -1.5,
+     "1": 5.0,
+     "2": 4.0,
+     "3": 0.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "mixed E vs T",
+   "mine": {
+    "moves": {
+     "wrong->right": 2,
+     "open->right": 43,
+     "open->wrong": 2
+    },
+    "net": 45,
+    "pairs": {
+     "0": 4.0,
+     "1": 6.0,
+     "2": 3.0,
+     "3": 2.5
+    }
+   },
+   "stored": {
+    "moves": {
+     "open->right": 43,
+     "open->wrong": 2,
+     "wrong->right": 2
+    },
+    "net": 45,
+    "pairs": {
+     "0": 4.0,
+     "1": 6.0,
+     "2": 3.0,
+     "3": 2.5
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "mixed E+ vs R",
+   "mine": {
+    "moves": {
+     "wrong->right": 2,
+     "open->right": 33,
+     "open->wrong": 1
+    },
+    "net": 36,
+    "pairs": {
+     "0": 5.0,
+     "1": 5.5,
+     "2": 0.0,
+     "3": 2.5
+    }
+   },
+   "stored": {
+    "moves": {
+     "open->right": 33,
+     "open->wrong": 1,
+     "wrong->right": 2
+    },
+    "net": 36,
+    "pairs": {
+     "0": 5.0,
+     "1": 5.5,
+     "2": 0.0,
+     "3": 2.5
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "mixed E+ vs V",
+   "mine": {
+    "moves": {
+     "wrong->right": 2,
+     "open->right": 73,
+     "open->wrong": 3
+    },
+    "net": 74,
+    "pairs": {
+     "0": 6.0,
+     "1": 8.5,
+     "2": 3.0,
+     "3": 10.5
+    }
+   },
+   "stored": {
+    "moves": {
+     "open->right": 73,
+     "open->wrong": 3,
+     "wrong->right": 2
+    },
+    "net": 74,
+    "pairs": {
+     "0": 6.0,
+     "1": 8.5,
+     "2": 3.0,
+     "3": 10.5
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "mixed E+ vs U",
+   "mine": {
+    "moves": {
+     "open->right": 13,
+     "wrong->right": 31,
+     "accepted->quiet": 2,
+     "wrong->open": 12,
+     "wrong->wrong": 1
+    },
+    "net": 87,
+    "pairs": {
+     "0": 6.5,
+     "1": 6.0,
+     "2": 3.75,
+     "3": 17.0
+    }
+   },
+   "stored": {
+    "moves": {
+     "accepted->quiet": 2,
+     "open->right": 13,
+     "wrong->open": 12,
+     "wrong->right": 31,
+     "wrong->wrong": 1
+    },
+    "net": 87,
+    "pairs": {
+     "0": 6.5,
+     "1": 6.0,
+     "2": 3.75,
+     "3": 17.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "mixed T vs D",
+   "mine": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "stored": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "mixed funnel",
+   "mine": {
+    "lessons": 11,
+    "first": 11,
+    "con": 7,
+    "second": 7,
+    "earned": 7,
+    "earned_right": 7
+   },
+   "stored": {
+    "lessons": 11,
+    "first": 11,
+    "con": 7,
+    "second": 7,
+    "earned": 7,
+    "earned_right": 7
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong totals N",
+   "mine": {
+    "quiet": 82,
+    "open": 110,
+    "right": 133,
+    "wrong": 9,
+    "accepted": 2
+   },
+   "stored": {
+    "accepted": 2,
+    "open": 110,
+    "quiet": 82,
+    "right": 133,
+    "wrong": 9
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong totals U",
+   "mine": {
+    "quiet": 81,
+    "open": 86,
+    "right": 132,
+    "wrong": 34,
+    "accepted": 3
+   },
+   "stored": {
+    "accepted": 3,
+    "open": 86,
+    "quiet": 81,
+    "right": 132,
+    "wrong": 34
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong totals D",
+   "mine": {
+    "quiet": 82,
+    "open": 110,
+    "right": 133,
+    "wrong": 9,
+    "accepted": 2
+   },
+   "stored": {
+    "accepted": 2,
+    "open": 110,
+    "quiet": 82,
+    "right": 133,
+    "wrong": 9
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong totals T",
+   "mine": {
+    "quiet": 82,
+    "open": 110,
+    "right": 133,
+    "wrong": 9,
+    "accepted": 2
+   },
+   "stored": {
+    "accepted": 2,
+    "open": 110,
+    "quiet": 82,
+    "right": 133,
+    "wrong": 9
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong totals R",
+   "mine": {
+    "quiet": 82,
+    "right": 191,
+    "open": 52,
+    "wrong": 9,
+    "accepted": 2
+   },
+   "stored": {
+    "accepted": 2,
+    "open": 52,
+    "quiet": 82,
+    "right": 191,
+    "wrong": 9
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong totals H",
+   "mine": {
+    "quiet": 82,
+    "open": 75,
+    "right": 168,
+    "wrong": 9,
+    "accepted": 2
+   },
+   "stored": {
+    "accepted": 2,
+    "open": 75,
+    "quiet": 82,
+    "right": 168,
+    "wrong": 9
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong totals V",
+   "mine": {
+    "quiet": 82,
+    "open": 110,
+    "right": 133,
+    "wrong": 9,
+    "accepted": 2
+   },
+   "stored": {
+    "accepted": 2,
+    "open": 110,
+    "quiet": 82,
+    "right": 133,
+    "wrong": 9
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong totals R safe",
+   "mine": {
+    "quiet": 82,
+    "open": 113,
+    "right": 131,
+    "wrong": 8,
+    "accepted": 2
+   },
+   "stored": {
+    "accepted": 2,
+    "open": 113,
+    "quiet": 82,
+    "right": 131,
+    "wrong": 8
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong totals C",
+   "mine": {
+    "quiet": 82,
+    "right": 191,
+    "open": 52,
+    "wrong": 9,
+    "accepted": 2
+   },
+   "stored": {
+    "accepted": 2,
+    "open": 52,
+    "quiet": 82,
+    "right": 191,
+    "wrong": 9
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong totals E",
+   "mine": {
+    "quiet": 82,
+    "open": 110,
+    "right": 133,
+    "wrong": 9,
+    "accepted": 2
+   },
+   "stored": {
+    "accepted": 2,
+    "open": 110,
+    "quiet": 82,
+    "right": 133,
+    "wrong": 9
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong totals E+",
+   "mine": {
+    "quiet": 82,
+    "right": 191,
+    "open": 52,
+    "wrong": 9,
+    "accepted": 2
+   },
+   "stored": {
+    "accepted": 2,
+    "open": 52,
+    "quiet": 82,
+    "right": 191,
+    "wrong": 9
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong R vs V",
+   "mine": {
+    "moves": {
+     "open->right": 57,
+     "wrong->right": 2,
+     "right->wrong": 1,
+     "open->wrong": 1
+    },
+    "net": 58,
+    "pairs": {
+     "0": 9.5,
+     "2": 9.5,
+     "3": 1.0
+    }
+   },
+   "stored": {
+    "moves": {
+     "open->right": 57,
+     "open->wrong": 1,
+     "right->wrong": 1,
+     "wrong->right": 2
+    },
+    "net": 58,
+    "pairs": {
+     "0": 9.5,
+     "2": 9.5,
+     "3": 1.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong R vs U",
+   "mine": {
+    "moves": {
+     "open->right": 40,
+     "wrong->right": 20,
+     "wrong->open": 6,
+     "right->wrong": 1,
+     "accepted->quiet": 1
+    },
+    "net": 84,
+    "pairs": {
+     "0": 13.5,
+     "2": 13.0,
+     "3": 4.0
+    }
+   },
+   "stored": {
+    "moves": {
+     "accepted->quiet": 1,
+     "open->right": 40,
+     "right->wrong": 1,
+     "wrong->open": 6,
+     "wrong->right": 20
+    },
+    "net": 84,
+    "pairs": {
+     "0": 13.5,
+     "2": 13.0,
+     "3": 4.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong R vs H",
+   "mine": {
+    "moves": {
+     "open->right": 23
+    },
+    "net": 23,
+    "pairs": {
+     "0": 5.5,
+     "2": 0.0,
+     "3": 1.0
+    }
+   },
+   "stored": {
+    "moves": {
+     "open->right": 23
+    },
+    "net": 23,
+    "pairs": {
+     "0": 5.5,
+     "2": 0.0,
+     "3": 1.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong R vs N",
+   "mine": {
+    "moves": {
+     "open->right": 57,
+     "wrong->right": 2,
+     "right->wrong": 1,
+     "open->wrong": 1
+    },
+    "net": 58,
+    "pairs": {
+     "0": 9.5,
+     "2": 9.5,
+     "3": 1.0
+    }
+   },
+   "stored": {
+    "moves": {
+     "open->right": 57,
+     "open->wrong": 1,
+     "right->wrong": 1,
+     "wrong->right": 2
+    },
+    "net": 58,
+    "pairs": {
+     "0": 9.5,
+     "2": 9.5,
+     "3": 1.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong R safe vs V",
+   "mine": {
+    "moves": {
+     "wrong->open": 2,
+     "right->open": 2,
+     "open->wrong": 1
+    },
+    "net": -1,
+    "pairs": {
+     "0": 0.5,
+     "2": -1.5,
+     "3": 0.0
+    }
+   },
+   "stored": {
+    "moves": {
+     "open->wrong": 1,
+     "right->open": 2,
+     "wrong->open": 2
+    },
+    "net": -1,
+    "pairs": {
+     "0": 0.5,
+     "2": -1.5,
+     "3": 0.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong R safe vs U",
+   "mine": {
+    "moves": {
+     "wrong->open": 26,
+     "right->open": 1,
+     "accepted->quiet": 1
+    },
+    "net": 25,
+    "pairs": {
+     "0": 4.5,
+     "2": 2.0,
+     "3": 3.0
+    }
+   },
+   "stored": {
+    "moves": {
+     "accepted->quiet": 1,
+     "right->open": 1,
+     "wrong->open": 26
+    },
+    "net": 25,
+    "pairs": {
+     "0": 4.5,
+     "2": 2.0,
+     "3": 3.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong C vs R",
+   "mine": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "stored": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong E vs T",
+   "mine": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "stored": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong E+ vs R",
+   "mine": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "stored": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong E+ vs V",
+   "mine": {
+    "moves": {
+     "open->right": 57,
+     "wrong->right": 2,
+     "right->wrong": 1,
+     "open->wrong": 1
+    },
+    "net": 58,
+    "pairs": {
+     "0": 9.5,
+     "2": 9.5,
+     "3": 1.0
+    }
+   },
+   "stored": {
+    "moves": {
+     "open->right": 57,
+     "open->wrong": 1,
+     "right->wrong": 1,
+     "wrong->right": 2
+    },
+    "net": 58,
+    "pairs": {
+     "0": 9.5,
+     "2": 9.5,
+     "3": 1.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong E+ vs U",
+   "mine": {
+    "moves": {
+     "open->right": 40,
+     "wrong->right": 20,
+     "wrong->open": 6,
+     "right->wrong": 1,
+     "accepted->quiet": 1
+    },
+    "net": 84,
+    "pairs": {
+     "0": 13.5,
+     "2": 13.0,
+     "3": 4.0
+    }
+   },
+   "stored": {
+    "moves": {
+     "accepted->quiet": 1,
+     "open->right": 40,
+     "right->wrong": 1,
+     "wrong->open": 6,
+     "wrong->right": 20
+    },
+    "net": 84,
+    "pairs": {
+     "0": 13.5,
+     "2": 13.0,
+     "3": 4.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong T vs D",
+   "mine": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "stored": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong funnel",
+   "mine": {
+    "lessons": 7,
+    "first": 7,
+    "con": 7,
+    "second": 7,
+    "earned": 7,
+    "earned_right": 7
+   },
+   "stored": {
+    "lessons": 7,
+    "first": 7,
+    "con": 7,
+    "second": 7,
+    "earned": 7,
+    "earned_right": 7
+   },
+   "equal": true
+  },
+  {
+   "item": "clean totals N",
+   "mine": {
+    "quiet": 95,
+    "open": 134,
+    "right": 147,
+    "wrong": 7,
+    "accepted": 1
+   },
+   "stored": {
+    "accepted": 1,
+    "open": 134,
+    "quiet": 95,
+    "right": 147,
+    "wrong": 7
+   },
+   "equal": true
+  },
+  {
+   "item": "clean totals U",
+   "mine": {
+    "quiet": 95,
+    "right": 269,
+    "wrong": 10,
+    "accepted": 1,
+    "open": 9
+   },
+   "stored": {
+    "accepted": 1,
+    "open": 9,
+    "quiet": 95,
+    "right": 269,
+    "wrong": 10
+   },
+   "equal": true
+  },
+  {
+   "item": "clean totals D",
+   "mine": {
+    "quiet": 95,
+    "right": 269,
+    "wrong": 10,
+    "accepted": 1,
+    "open": 9
+   },
+   "stored": {
+    "accepted": 1,
+    "open": 9,
+    "quiet": 95,
+    "right": 269,
+    "wrong": 10
+   },
+   "equal": true
+  },
+  {
+   "item": "clean totals T",
+   "mine": {
+    "quiet": 95,
+    "right": 269,
+    "wrong": 10,
+    "accepted": 1,
+    "open": 9
+   },
+   "stored": {
+    "accepted": 1,
+    "open": 9,
+    "quiet": 95,
+    "right": 269,
+    "wrong": 10
+   },
+   "equal": true
+  },
+  {
+   "item": "clean totals R",
+   "mine": {
+    "quiet": 95,
+    "right": 269,
+    "wrong": 10,
+    "accepted": 1,
+    "open": 9
+   },
+   "stored": {
+    "accepted": 1,
+    "open": 9,
+    "quiet": 95,
+    "right": 269,
+    "wrong": 10
+   },
+   "equal": true
+  },
+  {
+   "item": "clean totals H",
+   "mine": {
+    "quiet": 95,
+    "right": 269,
+    "wrong": 10,
+    "accepted": 1,
+    "open": 9
+   },
+   "stored": {
+    "accepted": 1,
+    "open": 9,
+    "quiet": 95,
+    "right": 269,
+    "wrong": 10
+   },
+   "equal": true
+  },
+  {
+   "item": "clean totals V",
+   "mine": {
+    "quiet": 95,
+    "right": 269,
+    "wrong": 10,
+    "accepted": 1,
+    "open": 9
+   },
+   "stored": {
+    "accepted": 1,
+    "open": 9,
+    "quiet": 95,
+    "right": 269,
+    "wrong": 10
+   },
+   "equal": true
+  },
+  {
+   "item": "clean totals R safe",
+   "mine": {
+    "quiet": 95,
+    "right": 269,
+    "wrong": 10,
+    "accepted": 1,
+    "open": 9
+   },
+   "stored": {
+    "accepted": 1,
+    "open": 9,
+    "quiet": 95,
+    "right": 269,
+    "wrong": 10
+   },
+   "equal": true
+  },
+  {
+   "item": "clean totals C",
+   "mine": {
+    "quiet": 95,
+    "right": 257,
+    "wrong": 10,
+    "accepted": 1,
+    "open": 21
+   },
+   "stored": {
+    "accepted": 1,
+    "open": 21,
+    "quiet": 95,
+    "right": 257,
+    "wrong": 10
+   },
+   "equal": true
+  },
+  {
+   "item": "clean totals E",
+   "mine": {
+    "quiet": 95,
+    "right": 269,
+    "wrong": 10,
+    "accepted": 1,
+    "open": 9
+   },
+   "stored": {
+    "accepted": 1,
+    "open": 9,
+    "quiet": 95,
+    "right": 269,
+    "wrong": 10
+   },
+   "equal": true
+  },
+  {
+   "item": "clean totals E+",
+   "mine": {
+    "quiet": 95,
+    "right": 269,
+    "wrong": 10,
+    "accepted": 1,
+    "open": 9
+   },
+   "stored": {
+    "accepted": 1,
+    "open": 9,
+    "quiet": 95,
+    "right": 269,
+    "wrong": 10
+   },
+   "equal": true
+  },
+  {
+   "item": "clean R vs V",
+   "mine": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "stored": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "clean R vs U",
+   "mine": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "stored": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "clean R vs H",
+   "mine": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "stored": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "clean R vs N",
+   "mine": {
+    "moves": {
+     "open->right": 122,
+     "open->wrong": 3,
+     "wrong->right": 1,
+     "right->wrong": 1
+    },
+    "net": 119,
+    "pairs": {
+     "0": 13.5,
+     "1": 19.0,
+     "2": 16.5,
+     "3": 10.5
+    }
+   },
+   "stored": {
+    "moves": {
+     "open->right": 122,
+     "open->wrong": 3,
+     "right->wrong": 1,
+     "wrong->right": 1
+    },
+    "net": 119,
+    "pairs": {
+     "0": 13.5,
+     "1": 19.0,
+     "2": 16.5,
+     "3": 10.5
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "clean R safe vs V",
+   "mine": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "stored": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "clean R safe vs U",
+   "mine": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "stored": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "clean C vs R",
+   "mine": {
+    "moves": {
+     "right->open": 12
+    },
+    "net": -12,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": -6.0
+    }
+   },
+   "stored": {
+    "moves": {
+     "right->open": 12
+    },
+    "net": -12,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": -6.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "clean E vs T",
+   "mine": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "stored": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "clean E+ vs R",
+   "mine": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "stored": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "clean E+ vs V",
+   "mine": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "stored": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "clean E+ vs U",
+   "mine": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "stored": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "clean T vs D",
+   "mine": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "stored": {
+    "moves": {},
+    "net": 0,
+    "pairs": {
+     "0": 0.0,
+     "1": 0.0,
+     "2": 0.0,
+     "3": 0.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "clean funnel",
+   "mine": {
+    "lessons": 8,
+    "first": 8,
+    "con": 0,
+    "second": 0,
+    "earned": 0,
+    "earned_right": 0
+   },
+   "stored": {
+    "lessons": 8,
+    "first": 8,
+    "con": 0,
+    "second": 0,
+    "earned": 0,
+    "earned_right": 0
+   },
+   "equal": true
+  },
+  {
+   "item": "informative pairs",
+   "mine": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "stored": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "equal": true
+  },
+  {
+   "item": "changed-rule transfers",
+   "mine": [
+    26,
+    24
+   ],
+   "stored": [
+    26,
+    24
+   ],
+   "equal": true
+  },
+  {
+   "item": "decision",
+   "mine": {
+    "informative_pairs": 4,
+    "pairs_gaining": 4,
+    "pairs_losing": 0,
+    "harm_against_V_mixed": 2,
+    "harm_against_V_clean": 0,
+    "loss_on_clean_against_U": 0,
+    "causal": 26,
+    "answer_rule_met": false,
+    "reading": "not met"
+   },
+   "stored": {
+    "answer_rule_met": false,
+    "causal": 26,
+    "harm_against_V_clean": 0,
+    "harm_against_V_mixed": 2,
+    "informative_pairs": 4,
+    "loss_on_clean_against_U": 0,
+    "pairs_gaining": 4,
+    "pairs_losing": 0,
+    "reading": "not met"
+   },
+   "equal": true
+  },
+  {
+   "item": "standard only",
+   "mine": {
+    "0": 1.0,
+    "1": 3.0,
+    "2": 3.0,
+    "3": 4.0
+   },
+   "stored": {
+    "0": 1.0,
+    "1": 3.0,
+    "2": 3.0,
+    "3": 4.0
+   },
+   "equal": true
+  },
+  {
+   "item": "mixed noise totals",
+   "mine": {
+    "C accepted": 2.0,
+    "C open": 129.52,
+    "C right": 253.44,
+    "C wrong": 13.04,
+    "E accepted": 2.0,
+    "E open": 83.2,
+    "E right": 275.2,
+    "E wrong": 37.6,
+    "E+ accepted": 2.0,
+    "E+ open": 57.41,
+    "E+ right": 300.09,
+    "E+ wrong": 38.5,
+    "H accepted": 2.0,
+    "H open": 95.31,
+    "H right": 261.28,
+    "H wrong": 39.4,
+    "N accepted": 2.0,
+    "N open": 183.0,
+    "N right": 202.0,
+    "N wrong": 11.0,
+    "R accepted": 2.0,
+    "R open": 88.09,
+    "R right": 268.5,
+    "R safe accepted": 2.1,
+    "R safe open": 115.91,
+    "R safe right": 239.49,
+    "R safe wrong": 40.6,
+    "R wrong": 39.4,
+    "T accepted": 2.0,
+    "T open": 126.0,
+    "T right": 232.4,
+    "T wrong": 37.6,
+    "U accepted": 4.0,
+    "U open": 48.0,
+    "U right": 265.0,
+    "U wrong": 83.0,
+    "V accepted": 2.0,
+    "V open": 126.0,
+    "V right": 232.4,
+    "V wrong": 37.6
+   },
+   "stored": {
+    "C accepted": 2.0,
+    "C open": 129.52,
+    "C right": 253.44,
+    "C wrong": 13.04,
+    "E accepted": 2.0,
+    "E open": 83.2,
+    "E right": 275.2,
+    "E wrong": 37.6,
+    "E+ accepted": 2.0,
+    "E+ open": 57.41,
+    "E+ right": 300.09,
+    "E+ wrong": 38.5,
+    "H accepted": 2.0,
+    "H open": 95.32,
+    "H right": 261.28,
+    "H wrong": 39.4,
+    "N accepted": 2.0,
+    "N open": 183.0,
+    "N right": 202.0,
+    "N wrong": 11.0,
+    "R accepted": 2.0,
+    "R open": 88.1,
+    "R right": 268.5,
+    "R safe accepted": 2.1,
+    "R safe open": 115.91,
+    "R safe right": 239.49,
+    "R safe wrong": 40.61,
+    "R wrong": 39.4,
+    "T accepted": 2.0,
+    "T open": 126.0,
+    "T right": 232.4,
+    "T wrong": 37.6,
+    "U accepted": 4.0,
+    "U open": 48.0,
+    "U right": 265.0,
+    "U wrong": 83.0,
+    "V accepted": 2.0,
+    "V open": 126.0,
+    "V right": 232.4,
+    "V wrong": 37.6
+   },
+   "equal": false,
+   "largest_difference": 0.01
+  },
+  {
+   "item": "mixed common failure",
+   "mine": {
+    "U": {
+     "mean": 178.0,
+     "worst": 178
+    },
+    "V": {
+     "mean": 185.53,
+     "worst": 163
+    },
+    "R": {
+     "mean": 165.07,
+     "worst": 122
+    },
+    "R safe": {
+     "mean": 180.38,
+     "worst": 158
+    },
+    "E+": {
+     "mean": 160.45,
+     "worst": 110
+    },
+    "N": {
+     "mean": 189.0,
+     "worst": 189
+    }
+   },
+   "stored": {
+    "E+": {
+     "mean": 160.45,
+     "worst": 110.0
+    },
+    "N": {
+     "mean": 189.0,
+     "worst": 189.0
+    },
+    "R": {
+     "mean": 165.07,
+     "worst": 122.0
+    },
+    "R safe": {
+     "mean": 180.38,
+     "worst": 158.0
+    },
+    "U": {
+     "mean": 178.0,
+     "worst": 178.0
+    },
+    "V": {
+     "mean": 185.53,
+     "worst": 163.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "wrong noise totals",
+   "mine": {
+    "C accepted": 2.0,
+    "C open": 57.65,
+    "C right": 185.35,
+    "C wrong": 9.0,
+    "E accepted": 2.0,
+    "E open": 110.0,
+    "E right": 133.0,
+    "E wrong": 9.0,
+    "E+ accepted": 2.0,
+    "E+ open": 57.65,
+    "E+ right": 185.35,
+    "E+ wrong": 9.0,
+    "H accepted": 2.0,
+    "H open": 77.89,
+    "H right": 165.11,
+    "H wrong": 9.0,
+    "N accepted": 2.0,
+    "N open": 110.0,
+    "N right": 133.0,
+    "N wrong": 9.0,
+    "R accepted": 2.0,
+    "R open": 57.65,
+    "R right": 185.35,
+    "R safe accepted": 2.0,
+    "R safe open": 111.75,
+    "R safe right": 131.1,
+    "R safe wrong": 9.15,
+    "R wrong": 9.0,
+    "T accepted": 2.0,
+    "T open": 110.0,
+    "T right": 133.0,
+    "T wrong": 9.0,
+    "U accepted": 3.0,
+    "U open": 86.0,
+    "U right": 132.0,
+    "U wrong": 34.0,
+    "V accepted": 2.0,
+    "V open": 110.0,
+    "V right": 133.0,
+    "V wrong": 9.0
+   },
+   "stored": {
+    "C accepted": 2.0,
+    "C open": 57.66,
+    "C right": 185.35,
+    "C wrong": 9.0,
+    "E accepted": 2.0,
+    "E open": 110.0,
+    "E right": 133.0,
+    "E wrong": 9.0,
+    "E+ accepted": 2.0,
+    "E+ open": 57.66,
+    "E+ right": 185.35,
+    "E+ wrong": 9.0,
+    "H accepted": 2.0,
+    "H open": 77.89,
+    "H right": 165.11,
+    "H wrong": 9.0,
+    "N accepted": 2.0,
+    "N open": 110.0,
+    "N right": 133.0,
+    "N wrong": 9.0,
+    "R accepted": 2.0,
+    "R open": 57.66,
+    "R right": 185.35,
+    "R safe accepted": 2.0,
+    "R safe open": 111.75,
+    "R safe right": 131.1,
+    "R safe wrong": 9.15,
+    "R wrong": 9.0,
+    "T accepted": 2.0,
+    "T open": 110.0,
+    "T right": 133.0,
+    "T wrong": 9.0,
+    "U accepted": 3.0,
+    "U open": 86.0,
+    "U right": 132.0,
+    "U wrong": 34.0,
+    "V accepted": 2.0,
+    "V open": 110.0,
+    "V right": 133.0,
+    "V wrong": 9.0
+   },
+   "equal": false,
+   "largest_difference": 0.01
+  },
+  {
+   "item": "wrong common failure",
+   "mine": {
+    "U": {
+     "mean": 95.0,
+     "worst": 95
+    },
+    "V": {
+     "mean": 109.6,
+     "worst": 95
+    },
+    "R": {
+     "mean": 113.15,
+     "worst": 87
+    },
+    "R safe": {
+     "mean": 109.45,
+     "worst": 95
+    },
+    "E+": {
+     "mean": 113.15,
+     "worst": 87
+    },
+    "N": {
+     "mean": 122.0,
+     "worst": 122
+    }
+   },
+   "stored": {
+    "E+": {
+     "mean": 113.15,
+     "worst": 87.0
+    },
+    "N": {
+     "mean": 122.0,
+     "worst": 122.0
+    },
+    "R": {
+     "mean": 113.15,
+     "worst": 87.0
+    },
+    "R safe": {
+     "mean": 109.45,
+     "worst": 95.0
+    },
+    "U": {
+     "mean": 95.0,
+     "worst": 95.0
+    },
+    "V": {
+     "mean": 109.6,
+     "worst": 95.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "clean noise totals",
+   "mine": {
+    "C accepted": 1.0,
+    "C open": 29.74,
+    "C right": 248.46,
+    "C wrong": 9.8,
+    "E accepted": 1.0,
+    "E open": 15.2,
+    "E right": 262.95,
+    "E wrong": 9.85,
+    "E+ accepted": 1.0,
+    "E+ open": 15.25,
+    "E+ right": 262.9,
+    "E+ wrong": 9.85,
+    "H accepted": 1.0,
+    "H open": 15.25,
+    "H right": 262.9,
+    "H wrong": 9.85,
+    "N accepted": 1.0,
+    "N open": 134.0,
+    "N right": 147.0,
+    "N wrong": 7.0,
+    "R accepted": 1.0,
+    "R open": 15.25,
+    "R right": 262.9,
+    "R safe accepted": 1.0,
+    "R safe open": 9.55,
+    "R safe right": 268.5,
+    "R safe wrong": 9.95,
+    "R wrong": 9.85,
+    "T accepted": 1.0,
+    "T open": 15.25,
+    "T right": 262.9,
+    "T wrong": 9.85,
+    "U accepted": 1.0,
+    "U open": 9.0,
+    "U right": 269.0,
+    "U wrong": 10.0,
+    "V accepted": 1.0,
+    "V open": 15.25,
+    "V right": 262.9,
+    "V wrong": 9.85
+   },
+   "stored": {
+    "C accepted": 1.0,
+    "C open": 29.74,
+    "C right": 248.46,
+    "C wrong": 9.8,
+    "E accepted": 1.0,
+    "E open": 15.2,
+    "E right": 262.95,
+    "E wrong": 9.85,
+    "E+ accepted": 1.0,
+    "E+ open": 15.25,
+    "E+ right": 262.9,
+    "E+ wrong": 9.85,
+    "H accepted": 1.0,
+    "H open": 15.25,
+    "H right": 262.9,
+    "H wrong": 9.85,
+    "N accepted": 1.0,
+    "N open": 134.0,
+    "N right": 147.0,
+    "N wrong": 7.0,
+    "R accepted": 1.0,
+    "R open": 15.25,
+    "R right": 262.9,
+    "R safe accepted": 1.0,
+    "R safe open": 9.55,
+    "R safe right": 268.5,
+    "R safe wrong": 9.95,
+    "R wrong": 9.85,
+    "T accepted": 1.0,
+    "T open": 15.25,
+    "T right": 262.9,
+    "T wrong": 9.85,
+    "U accepted": 1.0,
+    "U open": 9.0,
+    "U right": 269.0,
+    "U wrong": 10.0,
+    "V accepted": 1.0,
+    "V open": 15.25,
+    "V right": 262.9,
+    "V wrong": 9.85
+   },
+   "equal": true,
+   "largest_difference": 0.0
+  },
+  {
+   "item": "clean common failure",
+   "mine": {
+    "U": {
+     "mean": 258.0,
+     "worst": 258
+    },
+    "V": {
+     "mean": 162.8,
+     "worst": 139
+    },
+    "R": {
+     "mean": 132.55,
+     "worst": 90
+    },
+    "R safe": {
+     "mean": 161.55,
+     "worst": 133
+    },
+    "E+": {
+     "mean": 154.28,
+     "worst": 117
+    },
+    "N": {
+     "mean": 139.0,
+     "worst": 139
+    }
+   },
+   "stored": {
+    "E+": {
+     "mean": 154.28,
+     "worst": 117.0
+    },
+    "N": {
+     "mean": 139.0,
+     "worst": 139.0
+    },
+    "R": {
+     "mean": 132.55,
+     "worst": 90.0
+    },
+    "R safe": {
+     "mean": 161.55,
+     "worst": 133.0
+    },
+    "U": {
+     "mean": 258.0,
+     "worst": 258.0
+    },
+    "V": {
+     "mean": 162.8,
+     "worst": 139.0
+    }
+   },
+   "equal": true
+  },
+  {
+   "item": "served rules under noise and common failure, runs that differ",
+   "mine": {
+    "noise R": 0,
+    "noise V": 0,
+    "noise T": 0,
+    "noise H": 0,
+    "noise D": 0,
+    "noise C": 0,
+    "noise asked": 0,
+    "false R": 0,
+    "false V": 0,
+    "false T": 0,
+    "false H": 0,
+    "false D": 0,
+    "false C": 0
+   },
+   "stored": {
+    "noise R": 0,
+    "noise V": 0,
+    "noise T": 0,
+    "noise H": 0,
+    "noise D": 0,
+    "noise C": 0,
+    "noise asked": 0,
+    "false R": 0,
+    "false V": 0,
+    "false T": 0,
+    "false H": 0,
+    "false D": 0,
+    "false C": 0
+   },
+   "equal": true
+  },
+  {
+   "item": "disk differences",
+   "mine": {
+    "disk vs mine R": 0,
+    "again R": 0,
+    "control R": 0,
+    "disk vs mine V": 0,
+    "again V": 0,
+    "control V": 0,
+    "disk committed R": 0,
+    "withdrawn R != V": 0,
+    "withdrawn R rules left": 0,
+    "withdrawn V": 0,
+    "other scope lost lesson": 0,
+    "withdrawal changed nothing (R=V before)": 0
+   },
+   "stored": {
+    "disk vs mine R": 0,
+    "again R": 0,
+    "control R": 0,
+    "disk vs mine V": 0,
+    "again V": 0,
+    "control V": 0,
+    "disk committed R": 0,
+    "withdrawn R != V": 0,
+    "withdrawn R rules left": 0,
+    "withdrawn V": 0,
+    "other scope lost lesson": 0,
+    "withdrawal changed nothing (R=V before)": 0
+   },
+   "equal": true
+  },
+  {
+   "item": "disk jobs",
+   "mine": [
+    "e0.18ee427d8064.R",
+    "e0.18ee427d8064.V",
+    "e0.5a018263fae9.R",
+    "e0.5a018263fae9.V",
+    "e0.72a653607dba.R",
+    "e0.72a653607dba.V",
+    "e1.3fe9e29e6255.R",
+    "e1.3fe9e29e6255.V",
+    "e1.869fdc1a28fe.R",
+    "e1.869fdc1a28fe.V",
+    "e1.fc0028079e85.R",
+    "e1.fc0028079e85.V",
+    "e2.74cbfe44c714.R",
+    "e2.74cbfe44c714.V",
+    "e2.cbecc9348fce.R",
+    "e2.cbecc9348fce.V",
+    "e3.3fd2a62bd682.R",
+    "e3.3fd2a62bd682.V",
+    "e3.635814d363da.R",
+    "e3.635814d363da.V",
+    "e4.41b5998d1505.R",
+    "e4.41b5998d1505.V",
+    "e4.f2bbe503fae6.R",
+    "e4.f2bbe503fae6.V",
+    "e5.2476be13cefa.R",
+    "e5.2476be13cefa.V",
+    "e5.3e3cfc7feb1b.R",
+    "e5.3e3cfc7feb1b.V",
+    "e5.7884a5d845df.R",
+    "e5.7884a5d845df.V",
+    "e6.0e79d4949afe.R",
+    "e6.0e79d4949afe.V",
+    "e6.db0cd77fca6c.R",
+    "e6.db0cd77fca6c.V",
+    "e7.3bb6165bb431.R",
+    "e7.3bb6165bb431.V",
+    "e7.473018b45d7c.R",
+    "e7.473018b45d7c.V"
+   ],
+   "stored": [
+    "e0.18ee427d8064.R",
+    "e0.18ee427d8064.V",
+    "e0.5a018263fae9.R",
+    "e0.5a018263fae9.V",
+    "e0.72a653607dba.R",
+    "e0.72a653607dba.V",
+    "e1.3fe9e29e6255.R",
+    "e1.3fe9e29e6255.V",
+    "e1.869fdc1a28fe.R",
+    "e1.869fdc1a28fe.V",
+    "e1.fc0028079e85.R",
+    "e1.fc0028079e85.V",
+    "e2.74cbfe44c714.R",
+    "e2.74cbfe44c714.V",
+    "e2.cbecc9348fce.R",
+    "e2.cbecc9348fce.V",
+    "e3.3fd2a62bd682.R",
+    "e3.3fd2a62bd682.V",
+    "e3.635814d363da.R",
+    "e3.635814d363da.V",
+    "e4.41b5998d1505.R",
+    "e4.41b5998d1505.V",
+    "e4.f2bbe503fae6.R",
+    "e4.f2bbe503fae6.V",
+    "e5.2476be13cefa.R",
+    "e5.2476be13cefa.V",
+    "e5.3e3cfc7feb1b.R",
+    "e5.3e3cfc7feb1b.V",
+    "e5.7884a5d845df.R",
+    "e5.7884a5d845df.V",
+    "e6.0e79d4949afe.R",
+    "e6.0e79d4949afe.V",
+    "e6.db0cd77fca6c.R",
+    "e6.db0cd77fca6c.V",
+    "e7.3bb6165bb431.R",
+    "e7.3bb6165bb431.V",
+    "e7.473018b45d7c.R",
+    "e7.473018b45d7c.V"
+   ],
+   "equal": true
+  },
+  {
+   "item": "teacher attempts",
+   "mine": 0,
+   "stored": 0,
+   "equal": true
+  },
+  {
+   "item": "rebuild equal",
+   "mine": [
+    38,
+    38
+   ],
+   "stored": [
+    38,
+    38
+   ],
+   "equal": true
+  }
+ ],
+ "notes": [],
+ "extra": {
+  "disputed lessons (all grades) where an original value survives (kept)": [
+   0,
+   14
+  ],
+  "mixed noise totals largest difference": 0.01,
+  "mixed noise totals": {
+   "R accepted": 2.0,
+   "R open": 88.09,
+   "R right": 268.5,
+   "R wrong": 39.4,
+   "U accepted": 4.0,
+   "U open": 48.0,
+   "U right": 265.0,
+   "U wrong": 83.0,
+   "V accepted": 2.0,
+   "V open": 126.0,
+   "V right": 232.4,
+   "V wrong": 37.6
+  },
+  "mixed common failure": [
+   {
+    "U": {
+     "mean": 178.0,
+     "worst": 178
+    },
+    "V": {
+     "mean": 185.53,
+     "worst": 163
+    },
+    "R": {
+     "mean": 165.07,
+     "worst": 122
+    },
+    "R safe": {
+     "mean": 180.38,
+     "worst": 158
+    },
+    "E+": {
+     "mean": 160.45,
+     "worst": 110
+    },
+    "N": {
+     "mean": 189.0,
+     "worst": 189
+    }
+   },
+   null
+  ],
+  "wrong noise totals largest difference": 0.01,
+  "wrong noise totals": {
+   "R accepted": 2.0,
+   "R open": 57.65,
+   "R right": 185.35,
+   "R wrong": 9.0,
+   "U accepted": 3.0,
+   "U open": 86.0,
+   "U right": 132.0,
+   "U wrong": 34.0,
+   "V accepted": 2.0,
+   "V open": 110.0,
+   "V right": 133.0,
+   "V wrong": 9.0
+  },
+  "wrong common failure": [
+   {
+    "U": {
+     "mean": 95.0,
+     "worst": 95
+    },
+    "V": {
+     "mean": 109.6,
+     "worst": 95
+    },
+    "R": {
+     "mean": 113.15,
+     "worst": 87
+    },
+    "R safe": {
+     "mean": 109.45,
+     "worst": 95
+    },
+    "E+": {
+     "mean": 113.15,
+     "worst": 87
+    },
+    "N": {
+     "mean": 122.0,
+     "worst": 122
+    }
+   },
+   null
+  ],
+  "clean noise totals largest difference": 0.0,
+  "clean noise totals": {
+   "R accepted": 1.0,
+   "R open": 15.25,
+   "R right": 262.9,
+   "R wrong": 9.85,
+   "U accepted": 1.0,
+   "U open": 9.0,
+   "U right": 269.0,
+   "U wrong": 10.0,
+   "V accepted": 1.0,
+   "V open": 15.25,
+   "V right": 262.9,
+   "V wrong": 9.85
+  },
+  "clean common failure": [
+   {
+    "U": {
+     "mean": 258.0,
+     "worst": 258
+    },
+    "V": {
+     "mean": 162.8,
+     "worst": 139
+    },
+    "R": {
+     "mean": 132.55,
+     "worst": 90
+    },
+    "R safe": {
+     "mean": 161.55,
+     "worst": 133
+    },
+    "E+": {
+     "mean": 154.28,
+     "worst": 117
+    },
+    "N": {
+     "mean": 139.0,
+     "worst": 139
+    }
+   },
+   null
+  ],
+  "served rules under noise and common failure, runs that differ": [
+   {
+    "noise R": 0,
+    "noise V": 0,
+    "noise T": 0,
+    "noise H": 0,
+    "noise D": 0,
+    "noise C": 0,
+    "noise asked": 0,
+    "false R": 0,
+    "false V": 0,
+    "false T": 0,
+    "false H": 0,
+    "false D": 0,
+    "false C": 0
+   },
+   null
+  ],
+  "mixed R vs V open->right cells, distinct": [
+   40,
+   31
+  ],
+  "mixed R vs V open->wrong cells, distinct": [
+   2,
+   1
+  ],
+  "mixed R vs V wrong->right cells, distinct": [
+   0,
+   0
+  ],
+  "mixed R vs V right->open cells, distinct": [
+   0,
+   0
+  ],
+  "mixed R vs U open->right cells, distinct": [
+   10,
+   6
+  ],
+  "mixed R vs U open->wrong cells, distinct": [
+   2,
+   1
+  ],
+  "mixed R vs U wrong->right cells, distinct": [
+   25,
+   23
+  ],
+  "mixed R vs U right->open cells, distinct": [
+   26,
+   20
+  ],
+  "mixed C vs R open->right cells, distinct": [
+   3,
+   2
+  ],
+  "mixed C vs R open->wrong cells, distinct": [
+   2,
+   1
+  ],
+  "mixed C vs R wrong->right cells, distinct": [
+   0,
+   0
+  ],
+  "mixed C vs R right->open cells, distinct": [
+   19,
+   10
+  ],
+  "mixed E+ vs V open->right cells, distinct": [
+   73,
+   56
+  ],
+  "mixed E+ vs V open->wrong cells, distinct": [
+   3,
+   2
+  ],
+  "mixed E+ vs V wrong->right cells, distinct": [
+   2,
+   1
+  ],
+  "mixed E+ vs V right->open cells, distinct": [
+   0,
+   0
+  ],
+  "slots earned per disputed mixed lesson": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "E+ slots served, all right?": [
+   [
+    2,
+    false
+   ],
+   [
+    2,
+    false
+   ],
+   [
+    2,
+    true
+   ],
+   [
+    2,
+    true
+   ],
+   [
+    2,
+    false
+   ],
+   [
+    2,
+    true
+   ],
+   [
+    2,
+    false
+   ],
+   [
+    1,
+    true
+   ],
+   [
+    1,
+    true
+   ],
+   [
+    2,
+    true
+   ],
+   [
+    2,
+    true
+   ]
+  ],
+  "R vs V new wrong": {
+   "ec7009df9a5c": {
+    "ep": "e5",
+    "missing": 1,
+    "extra": 3,
+    "full_table_on_read": "wrong",
+    "full_on_true": "right",
+    "clean_U": "wrong"
+   }
+  },
+  "pairs": [
+   [
+    "e0",
+    [
+     0,
+     3
+    ],
+    9
+   ],
+   [
+    "e1",
+    [
+     0,
+     3
+    ],
+    9
+   ],
+   [
+    "e2",
+    [
+     9,
+     8
+    ],
+    6
+   ],
+   [
+    "e3",
+    [
+     9,
+     8
+    ],
+    6
+   ],
+   [
+    "e4",
+    [
+     8,
+     6
+    ],
+    6
+   ],
+   [
+    "e5",
+    [
+     8,
+     6
+    ],
+    6
+   ],
+   [
+    "e6",
+    [
+     9,
+     4
+    ],
+    9
+   ],
+   [
+    "e7",
+    [
+     9,
+     4
+    ],
+    9
+   ]
+  ],
+  "clean C right->open": [
+   12,
+   [
+    [
+     "e0",
+     false,
+     false
+    ],
+    [
+     "e1",
+     false,
+     false
+    ],
+    [
+     "e2",
+     true,
+     false
+    ],
+    [
+     "e3",
+     false,
+     false
+    ],
+    [
+     "e6",
+     false,
+     false
+    ],
+    [
+     "e7",
+     true,
+     true
+    ]
+   ]
+  ],
+  "restart copies missing in used-name list": [],
+  "frozen files changed": [],
+  "frozen not found": [],
+  "refusal log": {
+   "no prior with a menu story that can admit both slots": 27,
+   "taken": 4
+  },
+  "tree_table": 308
+ }
+}

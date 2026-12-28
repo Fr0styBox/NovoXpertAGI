@@ -1,0 +1,50 @@
+{
+ "passed": true,
+ "runs": {
+  "E, empty snapshot": {
+   "cells_changed": 0,
+   "provider": "ergt",
+   "raw_same": true,
+   "reader": "ergt-nt3/f80be39057d4/a94606f4a7cf",
+   "reasons": [
+    "no_snapshot",
+    "insufficient",
+    "no_ticket"
+   ],
+   "same_reading": true
+  },
+  "E, other scope": {
+   "cells_changed": 0,
+   "provider": "ergt",
+   "raw_same": true,
+   "reader": "ergt-nt3/f80be39057d4/a94606f4a7cf",
+   "reasons": [
+    "no_snapshot",
+    "insufficient",
+    "no_ticket"
+   ],
+   "same_reading": true
+  },
+  "off": {
+   "cells_changed": null,
+   "provider": "ergt",
+   "raw_same": null,
+   "reader": "ergt-nt3/f80be39057d4/a94606f4a7cf",
+   "reasons": null,
+   "same_reading": true
+  },
+  "old home, off": {
+   "cells_changed": null,
+   "provider": "ergt",
+   "raw_same": null,
+   "reader": "ergt-nt3/09379dc0821e/a94606f4a7cf",
+   "reasons": null,
+   "same_reading": true
+  },
+  "probe, invented weights": {
+   "cells_changed": 1,
+   "first_difference": "pointer_scores",
+   "pointer_shift": 1.3265380859375
+  }
+ }
+}

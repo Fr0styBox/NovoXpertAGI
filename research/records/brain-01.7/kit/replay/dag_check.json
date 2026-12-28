@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "forecasts": 480,
+    "nodes": 4014,
+    "leaves": 1740,
+    "alternatives": 3006,
+    "finite_terms": 535,
+    "answered": 365,
+    "winner_may_differs_from_must": 72,
+    "winner_union_not_witnessed": 2,
+    "views": 1920,
+    "pruned_dag_differs": 18,
+    "inferred_closure_view_differs": 0,
+    "inferred_closure_full_cost_map_differs": 0,
+    "extra_longer_proofs_match_view": 18,
+    "tie": 38,
+    "pruning_would_falsely_report_no_path": 18,
+    "no_path": 77,
+    "pruning_affected_forecasts": 9,
+    "pruning_affected_distinct_donors": 2
+  },
+  "consistency_failures": {},
+  "limits": "Checks exported direct facts, DAG structure, costs and masks. Closure tests use only compositions observed in the same episode, so missing rules can change the result. Matching output is not an independent rulebook or model replay. Pruning a minimal DAG may omit longer paths under ablation."
+}

@@ -1,0 +1,86 @@
+{
+ "E-22301": {
+  "acc": {
+   "intact": {
+    "all": 87.8,
+    "then": 94.8,
+    "els": 80.7
+   },
+   "marker": {
+    "all": 76.6,
+    "then": 80.7,
+    "els": 72.4
+   },
+   "filler": {
+    "all": 84.1,
+    "then": 87.5,
+    "els": 80.7
+   },
+   "nonlocal": {
+    "all": 49.7,
+    "then": 0.0,
+    "els": 99.5
+   },
+   "only_marker": {
+    "all": 48.2,
+    "then": 0.0,
+    "els": 96.4
+   }
+  },
+  "edge_mass": {
+   "near": 2.108,
+   "far": 2.57
+  },
+  "marker_reachable": 100.0
+ },
+ "D-22301": {
+  "acc": {},
+  "edge_mass": {
+   "near": 2.107,
+   "far": 2.652
+  },
+  "marker_reachable": 100.0
+ },
+ "E-22302": {
+  "acc": {
+   "intact": {
+    "all": 81.0,
+    "then": 69.8,
+    "els": 92.2
+   },
+   "marker": {
+    "all": 71.9,
+    "then": 49.5,
+    "els": 94.3
+   },
+   "filler": {
+    "all": 79.9,
+    "then": 69.8,
+    "els": 90.1
+   },
+   "nonlocal": {
+    "all": 49.7,
+    "then": 0.0,
+    "els": 99.5
+   },
+   "only_marker": {
+    "all": 49.7,
+    "then": 1.0,
+    "els": 98.4
+   }
+  },
+  "edge_mass": {
+   "near": 2.713,
+   "far": 3.633
+  },
+  "marker_reachable": 100.0
+ },
+ "D-22302": {
+  "acc": {},
+  "edge_mass": {
+   "near": 2.107,
+   "far": 2.652
+  },
+  "marker_reachable": 100.0
+ }
+}

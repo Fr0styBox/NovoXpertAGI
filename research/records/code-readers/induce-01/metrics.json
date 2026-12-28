@@ -1,0 +1,539 @@
+{
+ "experiment": "D3 Induce 01",
+ "verdict": "D3 success as defined in the brief, integrated experimental level; not product compatible; tied with a simple local rule",
+ "levels": {
+  "reference_only": "11 of 11 supplied tests pass",
+  "integrated_experimental": "4 of 4 runs",
+  "product_compatible": false
+ },
+ "why_not_product_compatible": "lesson/2 holds variables bound by recipient facts, so both histories would give the same lesson/2 object. The result was kept as a private data-only record; no public lesson was issued.",
+ "criteria": {
+  "four_integrated_runs_correct": true,
+  "identical_start_abstains": true,
+  "content_differs_by_answers_only": true,
+  "rename_keeps_meaning": true,
+  "controls_block": true,
+  "withdrawal_and_restart": true
+ },
+ "roles": "0 implemented key field from the ERGT reading; 1 and 2 the two contextual fields",
+ "outcomes": [
+  {
+   "seed": 22201,
+   "history": "H1",
+   "reading": {
+    "proof_applied": true,
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ],
+    "after_support": [
+     "admitted",
+     "syntax_established"
+    ],
+    "usable": true,
+    "effect": "keep_unseen",
+    "key_field_count": 1,
+    "rule_matches_execution": true
+   },
+   "trace": [
+    {
+     "step": "initial",
+     "status": "ambiguous",
+     "survivors": 3
+    },
+    {
+     "step": "question",
+     "changed_roles": [
+      1
+     ],
+     "answer_keep_both": true,
+     "executed_keep_both": false,
+     "status": "ambiguous",
+     "survivors": 2
+    },
+    {
+     "step": "question",
+     "changed_roles": [
+      2
+     ],
+     "answer_keep_both": false,
+     "executed_keep_both": false,
+     "status": "candidate",
+     "survivors": 1
+    }
+   ],
+   "result": "candidate",
+   "lesson": {
+    "schema": "private/induced-lesson/0",
+    "effect": "keep_unseen",
+    "intended_key_roles": [
+     0,
+     1
+    ],
+    "missing_roles": [
+     1
+    ],
+    "extra_roles": [],
+    "guard": {
+     "implementation_key_lacks_roles": [
+      1
+     ]
+    },
+    "probe": {
+     "rows_differ_only_in_roles": [
+      1
+     ],
+     "program_keeps_both": false,
+     "required_keeps_both": true
+    }
+   },
+   "validation": {
+    "cases": 14,
+    "correct": 14,
+    "probe_exposes_loss": true,
+    "passed": true
+   },
+   "renamed": {
+    "same_meaning": true,
+    "validation_passed": true
+   },
+   "controls": {
+    "failure_evidence_withheld": {
+     "observed": "no_verified_failure",
+     "no_lesson": true
+    },
+    "one_answer_contradicted": {
+     "observed": "inconsistent_or_out_of_family",
+     "no_lesson": true
+    },
+    "required_relation_removed": {
+     "observed": "rejected",
+     "no_lesson": true
+    },
+    "all_queries_denied": {
+     "observed": "ambiguous",
+     "no_lesson": true
+    }
+   }
+  },
+  {
+   "seed": 22201,
+   "history": "H2",
+   "reading": {
+    "proof_applied": true,
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ],
+    "after_support": [
+     "admitted",
+     "syntax_established"
+    ],
+    "usable": true,
+    "effect": "keep_unseen",
+    "key_field_count": 1,
+    "rule_matches_execution": true
+   },
+   "trace": [
+    {
+     "step": "initial",
+     "status": "ambiguous",
+     "survivors": 3
+    },
+    {
+     "step": "question",
+     "changed_roles": [
+      1
+     ],
+     "answer_keep_both": false,
+     "executed_keep_both": false,
+     "status": "candidate",
+     "survivors": 1
+    }
+   ],
+   "result": "candidate",
+   "lesson": {
+    "schema": "private/induced-lesson/0",
+    "effect": "keep_unseen",
+    "intended_key_roles": [
+     0,
+     2
+    ],
+    "missing_roles": [
+     2
+    ],
+    "extra_roles": [],
+    "guard": {
+     "implementation_key_lacks_roles": [
+      2
+     ]
+    },
+    "probe": {
+     "rows_differ_only_in_roles": [
+      2
+     ],
+     "program_keeps_both": false,
+     "required_keeps_both": true
+    }
+   },
+   "validation": {
+    "cases": 14,
+    "correct": 14,
+    "probe_exposes_loss": true,
+    "passed": true
+   },
+   "renamed": {
+    "same_meaning": true,
+    "validation_passed": true
+   },
+   "controls": {
+    "failure_evidence_withheld": {
+     "observed": "no_verified_failure",
+     "no_lesson": true
+    },
+    "one_answer_contradicted": {
+     "observed": "inconsistent_or_out_of_family",
+     "no_lesson": true
+    },
+    "required_relation_removed": {
+     "observed": "rejected",
+     "no_lesson": true
+    },
+    "all_queries_denied": {
+     "observed": "ambiguous",
+     "no_lesson": true
+    }
+   }
+  },
+  {
+   "seed": 22202,
+   "history": "H1",
+   "reading": {
+    "proof_applied": true,
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ],
+    "after_support": [
+     "admitted",
+     "syntax_established"
+    ],
+    "usable": true,
+    "effect": "keep_unseen",
+    "key_field_count": 1,
+    "rule_matches_execution": true
+   },
+   "trace": [
+    {
+     "step": "initial",
+     "status": "ambiguous",
+     "survivors": 3
+    },
+    {
+     "step": "question",
+     "changed_roles": [
+      1
+     ],
+     "answer_keep_both": true,
+     "executed_keep_both": false,
+     "status": "ambiguous",
+     "survivors": 2
+    },
+    {
+     "step": "question",
+     "changed_roles": [
+      2
+     ],
+     "answer_keep_both": false,
+     "executed_keep_both": false,
+     "status": "candidate",
+     "survivors": 1
+    }
+   ],
+   "result": "candidate",
+   "lesson": {
+    "schema": "private/induced-lesson/0",
+    "effect": "keep_unseen",
+    "intended_key_roles": [
+     0,
+     1
+    ],
+    "missing_roles": [
+     1
+    ],
+    "extra_roles": [],
+    "guard": {
+     "implementation_key_lacks_roles": [
+      1
+     ]
+    },
+    "probe": {
+     "rows_differ_only_in_roles": [
+      1
+     ],
+     "program_keeps_both": false,
+     "required_keeps_both": true
+    }
+   },
+   "validation": {
+    "cases": 14,
+    "correct": 14,
+    "probe_exposes_loss": true,
+    "passed": true
+   },
+   "renamed": {
+    "same_meaning": true,
+    "validation_passed": true
+   },
+   "controls": {
+    "failure_evidence_withheld": {
+     "observed": "no_verified_failure",
+     "no_lesson": true
+    },
+    "one_answer_contradicted": {
+     "observed": "inconsistent_or_out_of_family",
+     "no_lesson": true
+    },
+    "required_relation_removed": {
+     "observed": "rejected",
+     "no_lesson": true
+    },
+    "all_queries_denied": {
+     "observed": "ambiguous",
+     "no_lesson": true
+    }
+   }
+  },
+  {
+   "seed": 22202,
+   "history": "H2",
+   "reading": {
+    "proof_applied": true,
+    "admission": [
+     "admitted",
+     "syntax_established"
+    ],
+    "after_support": [
+     "admitted",
+     "syntax_established"
+    ],
+    "usable": true,
+    "effect": "keep_unseen",
+    "key_field_count": 1,
+    "rule_matches_execution": true
+   },
+   "trace": [
+    {
+     "step": "initial",
+     "status": "ambiguous",
+     "survivors": 3
+    },
+    {
+     "step": "question",
+     "changed_roles": [
+      1
+     ],
+     "answer_keep_both": false,
+     "executed_keep_both": false,
+     "status": "candidate",
+     "survivors": 1
+    }
+   ],
+   "result": "candidate",
+   "lesson": {
+    "schema": "private/induced-lesson/0",
+    "effect": "keep_unseen",
+    "intended_key_roles": [
+     0,
+     2
+    ],
+    "missing_roles": [
+     2
+    ],
+    "extra_roles": [],
+    "guard": {
+     "implementation_key_lacks_roles": [
+      2
+     ]
+    },
+    "probe": {
+     "rows_differ_only_in_roles": [
+      2
+     ],
+     "program_keeps_both": false,
+     "required_keeps_both": true
+    }
+   },
+   "validation": {
+    "cases": 14,
+    "correct": 14,
+    "probe_exposes_loss": true,
+    "passed": true
+   },
+   "renamed": {
+    "same_meaning": true,
+    "validation_passed": true
+   },
+   "controls": {
+    "failure_evidence_withheld": {
+     "observed": "no_verified_failure",
+     "no_lesson": true
+    },
+    "one_answer_contradicted": {
+     "observed": "inconsistent_or_out_of_family",
+     "no_lesson": true
+    },
+    "required_relation_removed": {
+     "observed": "rejected",
+     "no_lesson": true
+    },
+    "all_queries_denied": {
+     "observed": "ambiguous",
+     "no_lesson": true
+    }
+   }
+  }
+ ],
+ "baselines": {
+  "induction": {
+   "correct": 4,
+   "of": 4,
+   "questions": 6
+  },
+  "fixed_template_first_context": {
+   "correct": 2,
+   "of": 4,
+   "questions": 0
+  },
+  "ask_each_context_alone": {
+   "correct": 4,
+   "of": 4,
+   "questions": 8
+  },
+  "direct_key_comparison_full_requirement": {
+   "correct": 4,
+   "of": 4,
+   "questions": 0,
+   "note": "the whole requirement is supplied, so this is a reference and not a like-for-like competitor"
+  }
+ },
+ "withdrawal": {
+  "22201-H1": {
+   "before": "candidate",
+   "after_withdrawal": "ambiguous",
+   "lesson_active_after_withdrawal": false,
+   "unrelated_kept": true,
+   "after_restart": "ambiguous",
+   "matches_clean_rebuild": true,
+   "old_revision_replay": "withdrawn",
+   "fresh_revision_reproduces_lesson": true
+  },
+  "22201-H2": {
+   "before": "candidate",
+   "after_withdrawal": "ambiguous",
+   "lesson_active_after_withdrawal": false,
+   "unrelated_kept": true,
+   "after_restart": "ambiguous",
+   "matches_clean_rebuild": true,
+   "old_revision_replay": "withdrawn",
+   "fresh_revision_reproduces_lesson": true
+  },
+  "22202-H1": {
+   "before": "candidate",
+   "after_withdrawal": "ambiguous",
+   "lesson_active_after_withdrawal": false,
+   "unrelated_kept": true,
+   "after_restart": "ambiguous",
+   "matches_clean_rebuild": true,
+   "old_revision_replay": "withdrawn",
+   "fresh_revision_reproduces_lesson": true
+  },
+  "22202-H2": {
+   "before": "candidate",
+   "after_withdrawal": "ambiguous",
+   "lesson_active_after_withdrawal": false,
+   "unrelated_kept": true,
+   "after_restart": "ambiguous",
+   "matches_clean_rebuild": true,
+   "old_revision_replay": "withdrawn",
+   "fresh_revision_reproduces_lesson": true
+  }
+ },
+ "attribution": {
+  "ERGT_with_J": "key relation and keep-first effect, frozen before any requirement answer",
+  "parser": "confirms assertions and the unused loop index",
+  "execution": "what the program keeps",
+  "synthetic_oracle": "what the requirement keeps",
+  "induction": "which context role is missing"
+ },
+ "differences_from_D3_design": [
+  "D3 caps checks at three including the first; this kit uses three initial pairs plus up to two questions",
+  "D3 does not accept a teacher as the source of an intent answer; the oracle here is a labelled synthetic stand-in for one",
+  "position and state lifetime are not in the hypothesis space",
+  "D3 would probably class this result as a restored fact that the existing rule consumes, not as a new rule"
+ ],
+ "limits": [
+  "The three roles and the hypothesis family were given; nothing outside the family can be found.",
+  "The two seeds repeat the same two scenarios and gave the same results, so they are not four independent scenarios.",
+  "Validation asked the oracle about every role combination, far more answers than induction used. The saving in questions is therefore not a practical saving here.",
+  "One author wrote the program, the requirements and the harness."
+ ],
+ "corrections": [
+  "The first run of the induction step failed because the shared runner expected a fixed function name. The runner was fixed; sources and frozen readings were unchanged.",
+  "The linked graph record was assembled from saved results after the runs."
+ ],
+ "budget": {
+  "limit_seconds": 1800,
+  "elapsed_seconds": 202,
+  "jobs": [
+   {
+    "label": "induce01-freeze",
+    "wall_seconds": 29.03,
+    "returncode": 0,
+    "stopped": null
+   },
+   {
+    "label": "induce01-runs",
+    "wall_seconds": 0.611,
+    "returncode": 1,
+    "stopped": null
+   },
+   {
+    "label": "induce01-withdraw",
+    "wall_seconds": 0.406,
+    "returncode": 1,
+    "stopped": null
+   },
+   {
+    "label": "induce01-restart",
+    "wall_seconds": 0.405,
+    "returncode": 1,
+    "stopped": null
+   },
+   {
+    "label": "induce01-runs-2",
+    "wall_seconds": 53.207,
+    "returncode": 0,
+    "stopped": null
+   },
+   {
+    "label": "induce01-withdraw-2",
+    "wall_seconds": 0.611,
+    "returncode": 0,
+    "stopped": null
+   },
+   {
+    "label": "induce01-restart-2",
+    "wall_seconds": 1.115,
+    "returncode": 0,
+    "stopped": null
+   }
+  ],
+  "workers": 1,
+  "threads": 2,
+  "gpu": false,
+  "network": false,
+  "training": false
+ },
+ "next_decision": "Decide where an induced result belongs in the product: as a scoped, revocable fact that the existing lesson rule consumes (recommended, no new lesson format), or as a new lesson form."
+}

@@ -1,0 +1,62 @@
+{
+  "manifest_files": 10,
+  "main_limits": [
+    "Story text, names and surface sentences are withheld",
+    "The mapping from label and type aliases to words is withheld",
+    "The experiment code stays local",
+    "Cold runs, gate U and arm HU are simulated in memory, without a store or restart",
+    "No separate stories for the cold condition: the same targets were used on a disposable solver"
+  ],
+  "scores": 9648,
+  "n_targets": 96,
+  "trace_role_counts": {
+    "unsupported": 16,
+    "slot1": 36,
+    "slot0": 28,
+    "unaffected": 16
+  },
+  "trace_outcomes": {
+    "unsupported_after_accepted": 0,
+    "old_open": 61,
+    "new_open": 20,
+    "new_right": 58,
+    "old_right": 18,
+    "old_wrong": 1,
+    "new_wrong": 2
+  },
+  "branch_checks": {
+    "plain table": 624,
+    "restored": 624,
+    "wrong scope": 624,
+    "withdrawn": 624,
+    "exact-answer cache": 624,
+    "rules removed on a copy": 624
+  },
+  "menu": {
+    "menu_rule_branches": 12,
+    "menu_rule_instances": 16,
+    "U_branches": 17
+  },
+  "alias_summary_only": {
+    "rules_before": 16,
+    "rules_after_withdrawal_by_record": 16,
+    "rules_after_withdrawal_by_family": 0
+  },
+  "older_hash_matches": 159,
+  "older_rows": {
+    "brain013": 30551,
+    "learn02": 27427,
+    "learn02b": 38781,
+    "learn01": 18462,
+    "brain01": 6928,
+    "brain012": 10602
+  },
+  "older_inventory_diff": [
+    [
+      "VOCABULARY.json",
+      "absent"
+    ]
+  ],
+  "older_status": "partial",
+  "note": "File hashes and row accounting, not replication of the original store or reader."
+}

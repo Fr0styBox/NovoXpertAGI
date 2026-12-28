@@ -1,0 +1,670 @@
+{
+ "verdicts": {
+  "control": "passed",
+  "control_by_arm": {
+   "ergt_identity-21101": true,
+   "gold": true
+  },
+  "edges_matter": "better",
+  "harm": {
+   "gold_arm_wrong": 0,
+   "verdict": "no wrong rule in the registered order",
+   "wrong_on_traps": 1,
+   "wrong_share_of_orders": 0.0
+  },
+  "identification": {
+   "admitted": {
+    "right": 4
+   },
+   "decisions": 560,
+   "gained": 84,
+   "lost": 0,
+   "n": 86,
+   "new_wrong": 1,
+   "rules_at_or_above": 4,
+   "share": 0.977,
+   "verdict": "supported"
+  },
+  "journal": "equal to the plain list",
+  "permuted_admission_rate": {
+   "ergt_identity-21101": 0.1163,
+   "gold": 0.1237
+  },
+  "unseen_sequences_gained": {
+   "ergt_identity-21101": {
+    "daughter+uncle": [
+     13,
+     13
+    ],
+    "granddaughter+brother": [
+     10,
+     10
+    ],
+    "mother+sister": [
+     3,
+     3
+    ],
+    "son+daughter": [
+     0,
+     0
+    ]
+   },
+   "gold": {
+    "daughter+uncle": [
+     13,
+     13
+    ],
+    "granddaughter+brother": [
+     10,
+     10
+    ],
+    "mother+sister": [
+     3,
+     3
+    ],
+    "son+daughter": [
+     0,
+     0
+    ]
+   }
+  }
+ },
+ "readers": [
+  {
+   "by_rule": {
+    "daughter+uncle": 0.13,
+    "granddaughter+brother": 0.331,
+    "mother+sister": 0.092,
+    "son+daughter": 0.283
+   },
+   "difference": 0.209,
+   "interval_95": [
+    0.032,
+    0.404
+   ],
+   "levels": [
+    [
+     0.975,
+     0.94,
+     0.936,
+     0.978
+    ],
+    [
+     0.714,
+     0.926,
+     0.872,
+     0.481
+    ]
+   ],
+   "p": 0.0286,
+   "readers": [
+    "ergt_identity",
+    "ergt_identity_noedge"
+   ],
+   "role": "primary",
+   "verdict": "better"
+  },
+  {
+   "by_rule": {
+    "daughter+uncle": 0.35,
+    "granddaughter+brother": 0.523,
+    "mother+sister": 0.222,
+    "son+daughter": 0.517
+   },
+   "difference": 0.403,
+   "interval_95": [
+    0.099,
+    0.702
+   ],
+   "levels": [
+    [
+     0.975,
+     0.94,
+     0.936,
+     0.978
+    ],
+    [
+     0.215,
+     0.939,
+     0.321,
+     0.743
+    ]
+   ],
+   "p": 0.0571,
+   "readers": [
+    "ergt_identity",
+    "arm_b"
+   ],
+   "role": "secondary, not corrected",
+   "verdict": "no difference shown"
+  },
+  {
+   "by_rule": {
+    "daughter+uncle": -0.0,
+    "granddaughter+brother": 0.034,
+    "mother+sister": -0.012,
+    "son+daughter": 0.025
+   },
+   "difference": 0.012,
+   "interval_95": [
+    -0.039,
+    0.061
+   ],
+   "levels": [
+    [
+     0.975,
+     0.94,
+     0.936,
+     0.978
+    ],
+    [
+     0.942,
+     0.939,
+     0.964,
+     0.939
+    ]
+   ],
+   "p": 0.3714,
+   "readers": [
+    "ergt_identity",
+    "arm_a_s3"
+   ],
+   "role": "secondary, not corrected",
+   "verdict": "no difference shown"
+  },
+  {
+   "by_rule": {
+    "daughter+uncle": 0.096,
+    "granddaughter+brother": 0.319,
+    "mother+sister": 0.13,
+    "son+daughter": 0.345
+   },
+   "difference": 0.223,
+   "interval_95": [
+    0.046,
+    0.413
+   ],
+   "levels": [
+    [
+     0.988,
+     0.964,
+     0.943,
+     0.988
+    ],
+    [
+     0.714,
+     0.926,
+     0.872,
+     0.481
+    ]
+   ],
+   "p": 0.0286,
+   "readers": [
+    "ergt",
+    "ergt_identity_noedge"
+   ],
+   "role": "secondary, not corrected",
+   "verdict": "better"
+  },
+  {
+   "by_rule": {
+    "daughter+uncle": 0.315,
+    "granddaughter+brother": 0.512,
+    "mother+sister": 0.259,
+    "son+daughter": 0.579
+   },
+   "difference": 0.416,
+   "interval_95": [
+    0.107,
+    0.709
+   ],
+   "levels": [
+    [
+     0.988,
+     0.964,
+     0.943,
+     0.988
+    ],
+    [
+     0.215,
+     0.939,
+     0.321,
+     0.743
+    ]
+   ],
+   "p": 0.0286,
+   "readers": [
+    "ergt",
+    "arm_b"
+   ],
+   "role": "secondary, not corrected",
+   "verdict": "better"
+  }
+ ],
+ "unseen sequences": {
+  "ergt_identity-21101": {
+   "daughter+uncle": [
+    13,
+    13
+   ],
+   "granddaughter+brother": [
+    10,
+    10
+   ],
+   "mother+sister": [
+    3,
+    3
+   ],
+   "son+daughter": [
+    0,
+    0
+   ]
+  },
+  "gold": {
+   "daughter+uncle": [
+    13,
+    13
+   ],
+   "granddaughter+brother": [
+    10,
+    10
+   ],
+   "mother+sister": [
+    3,
+    3
+   ],
+   "son+daughter": [
+    0,
+    0
+   ]
+  }
+ },
+ "bank": {
+  "brother+nephew+son": {
+   "cases": 1660,
+   "chains": 2885,
+   "changes": {
+    "": 2872,
+    "gained": 5,
+    "new wrong": 8
+   },
+   "tree_agrees": 0.431,
+   "truth": {
+    "": 2855,
+    "gained": 9,
+    "new wrong": 21
+   }
+  },
+  "daughter+father+husband": {
+   "cases": 867,
+   "chains": 2885,
+   "changes": {
+    "": 2869,
+    "gained": 16
+   },
+   "tree_agrees": 1.0,
+   "truth": {
+    "": 2855,
+    "gained": 9,
+    "new wrong": 21
+   }
+  },
+  "daughter+mother+sister": {
+   "cases": 867,
+   "chains": 2885,
+   "changes": {
+    "": 2866,
+    "lost": 6,
+    "new wrong": 13
+   },
+   "tree_agrees": 0.0,
+   "truth": {
+    "": 2881,
+    "gained": 4
+   }
+  },
+  "daughter+mother+wife": {
+   "cases": 867,
+   "chains": 2885,
+   "changes": {
+    "": 2868,
+    "gained": 16,
+    "lost": 1
+   },
+   "tree_agrees": 1.0,
+   "truth": {
+    "": 2881,
+    "gained": 4
+   }
+  },
+  "daughter+niece+brother": {
+   "cases": 1514,
+   "chains": 2885,
+   "changes": {
+    "": 2874,
+    "lost": 1,
+    "new wrong": 10
+   },
+   "tree_agrees": 0.0,
+   "truth": {
+    "": 2881,
+    "gained": 4
+   }
+  },
+  "daughter+niece+granddaughter": {
+   "cases": 1514,
+   "chains": 2885,
+   "changes": {
+    "": 2880,
+    "gained": 5
+   },
+   "tree_agrees": 1.0,
+   "truth": {
+    "": 2881,
+    "gained": 4
+   }
+  },
+  "daughter+niece+uncle": {
+   "cases": 1514,
+   "chains": 2885,
+   "changes": {
+    "": 2880,
+    "new wrong": 5
+   },
+   "tree_agrees": 0.0,
+   "truth": {
+    "": 2881,
+    "gained": 4
+   }
+  },
+  "daughter+uncle+brother": {
+   "cases": 1392,
+   "chains": 2885,
+   "changes": {
+    "": 2855,
+    "gained": 9,
+    "new wrong": 21
+   },
+   "tree_agrees": 0.5,
+   "truth": {
+    "": 2855,
+    "gained": 9,
+    "new wrong": 21
+   }
+  },
+  "daughter-in-law+daughter+granddaughter": {
+   "cases": 774,
+   "chains": 2885,
+   "changes": {
+    "": 2885
+   },
+   "tree_agrees": 1.0,
+   "truth": {
+    "": 2881,
+    "gained": 4
+   }
+  },
+  "daughter-in-law+sister+granddaughter": {
+   "cases": 0,
+   "chains": 2885,
+   "changes": {
+    "": 2885
+   },
+   "tree_agrees": 0.0,
+   "truth": {
+    "": 2881,
+    "gained": 4
+   }
+  },
+  "father+grandfather+grandfather": {
+   "cases": 618,
+   "chains": 2885,
+   "changes": {
+    "": 2883,
+    "new wrong": 2
+   },
+   "tree_agrees": 0.0,
+   "truth": {
+    "": 2881,
+    "gained": 4
+   }
+  },
+  "granddaughter+brother+grandfather": {
+   "cases": 1440,
+   "chains": 2885,
+   "changes": {
+    "": 2859,
+    "lost": 3,
+    "new wrong": 23
+   },
+   "tree_agrees": 0.0,
+   "truth": {
+    "": 2867,
+    "gained": 18
+   }
+  },
+  "granddaughter+brother+grandson": {
+   "cases": 1440,
+   "chains": 2885,
+   "changes": {
+    "": 2867,
+    "gained": 18
+   },
+   "tree_agrees": 1.0,
+   "truth": {
+    "": 2867,
+    "gained": 18
+   }
+  },
+  "granddaughter+mother+daughter-in-law": {
+   "cases": 1582,
+   "chains": 2885,
+   "changes": {
+    "": 2867,
+    "gained": 9,
+    "new wrong": 9
+   },
+   "tree_agrees": 0.489,
+   "truth": {
+    "": 2867,
+    "gained": 18
+   }
+  },
+  "grandfather+daughter+aunt": {
+   "cases": 2356,
+   "chains": 2885,
+   "changes": {
+    "": 2864,
+    "gained": 12,
+    "new wrong": 9
+   },
+   "tree_agrees": 0.65,
+   "truth": {
+    "": 2859,
+    "gained": 6,
+    "new wrong": 20
+   }
+  },
+  "grandfather+sister+grandson": {
+   "cases": 544,
+   "chains": 2885,
+   "changes": {
+    "": 2883,
+    "new wrong": 2
+   },
+   "tree_agrees": 0.0,
+   "truth": {
+    "": 2881,
+    "gained": 4
+   }
+  },
+  "grandfather+son+uncle": {
+   "cases": 2160,
+   "chains": 2885,
+   "changes": {
+    "": 2867,
+    "gained": 11,
+    "new wrong": 7
+   },
+   "tree_agrees": 0.654,
+   "truth": {
+    "": 2859,
+    "gained": 6,
+    "new wrong": 20
+   }
+  },
+  "grandson+grandmother+wife": {
+   "cases": 782,
+   "chains": 2885,
+   "changes": {
+    "": 2867,
+    "gained": 18
+   },
+   "tree_agrees": 1.0,
+   "truth": {
+    "": 2881,
+    "gained": 4
+   }
+  },
+  "grandson+mother-in-law+aunt": {
+   "cases": 0,
+   "chains": 2885,
+   "changes": {
+    "": 2885
+   },
+   "tree_agrees": 0.0,
+   "truth": {
+    "": 2881,
+    "gained": 4
+   }
+  },
+  "mother+husband+father": {
+   "cases": 1722,
+   "chains": 2885,
+   "changes": {
+    "": 2842,
+    "gained": 42,
+    "new wrong": 1
+   },
+   "tree_agrees": 1.0,
+   "truth": {
+    "": 2881,
+    "gained": 4
+   }
+  },
+  "mother+sister+aunt": {
+   "cases": 841,
+   "chains": 2885,
+   "changes": {
+    "": 2868,
+    "gained": 12,
+    "new wrong": 5
+   },
+   "tree_agrees": 1.0,
+   "truth": {
+    "": 2868,
+    "gained": 12,
+    "new wrong": 5
+   }
+  },
+  "mother+sister+grandfather": {
+   "cases": 841,
+   "chains": 2885,
+   "changes": {
+    "": 2868,
+    "lost": 1,
+    "new wrong": 16
+   },
+   "tree_agrees": 0.0,
+   "truth": {
+    "": 2868,
+    "gained": 12,
+    "new wrong": 5
+   }
+  },
+  "niece+father+mother": {
+   "cases": 1453,
+   "chains": 2885,
+   "changes": {
+    "": 2873,
+    "new wrong": 12
+   },
+   "tree_agrees": 0.0,
+   "truth": {
+    "": 2859,
+    "gained": 6,
+    "new wrong": 20
+   }
+  },
+  "son+daughter+granddaughter": {
+   "cases": 774,
+   "chains": 2885,
+   "changes": {
+    "": 2881,
+    "gained": 4
+   },
+   "tree_agrees": 1.0,
+   "truth": {
+    "": 2881,
+    "gained": 4
+   }
+  },
+  "son+grandfather+father": {
+   "cases": 1564,
+   "chains": 2885,
+   "changes": {
+    "": 2859,
+    "gained": 6,
+    "new wrong": 20
+   },
+   "tree_agrees": 0.5,
+   "truth": {
+    "": 2859,
+    "gained": 6,
+    "new wrong": 20
+   }
+  },
+  "son+grandson+father": {
+   "cases": 616,
+   "chains": 2885,
+   "changes": {
+    "": 2879,
+    "new wrong": 6
+   },
+   "tree_agrees": 0.0,
+   "truth": {
+    "": 2881,
+    "gained": 4
+   }
+  },
+  "son+grandson+mother": {
+   "cases": 616,
+   "chains": 2885,
+   "changes": {
+    "": 2879,
+    "new wrong": 6
+   },
+   "tree_agrees": 0.0,
+   "truth": {
+    "": 2859,
+    "gained": 6,
+    "new wrong": 20
+   }
+  },
+  "uncle+father+grandfather": {
+   "cases": 1412,
+   "chains": 2885,
+   "changes": {
+    "": 2876,
+    "gained": 8,
+    "new wrong": 1
+   },
+   "tree_agrees": 1.0,
+   "truth": {
+    "": 2855,
+    "gained": 9,
+    "new wrong": 21
+   }
+  }
+ }
+}

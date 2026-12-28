@@ -19,6 +19,8 @@ For each study, declare the prediction, scope, comparison, budget and failure cr
 
 ## What is answered so far
 
+**Start with [what we learned](research/FINDINGS.md):** every lesson of our own experiments, with its certainty and the study behind it. Plans, code and results are in the [experiment records](research/records/README.md).
+
 None of these questions has a held-out answer. The [transfer study](research/benchmarks/v3-transfer-v1/protocol.md) has a frozen design and no data. The [catalogue cases](research/experiments/orchestration/README.md) isolate a new reader and a scoped objection, and cannot establish that links improve learning. The [skill-transfer lab](research/experiments/skill-transfer/lab/STRATEGY_REPLAY.md) shows gains and losses from sharing on planted synthetic tasks, without a language model. The [status page](docs/STATUS.md) lists every measurement with its limit.
 
 ## Later questions

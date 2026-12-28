@@ -1,0 +1,23 @@
+{"what": "kit tests and store root tests", "seconds": 27.5, "cpu": 27.0, "failed": false}
+{"what": "lifecycle on the old branches, old", "seconds": 5.4, "cpu": 3.5, "failed": false}
+{"what": "lifecycle on the old branches, new", "seconds": 5.1, "cpu": 2.7, "failed": false}
+{"what": "lifecycle on the old branches, new", "seconds": 7.6, "cpu": 3.4, "failed": false}
+{"what": "lifecycle on the old branches, new", "seconds": 6.0, "cpu": 2.9, "failed": false}
+{"what": "app tests on the repaired store", "seconds": 120.5, "cpu": null, "failed": false}
+{"what": "store root tests, three runs while fixing", "seconds": 83.0, "cpu": 80.0, "failed": true}
+{"what": "lifecycle on the old branches, new", "seconds": 6.1, "cpu": 2.9, "failed": false}
+{"what": "design: clash rate and fault shape on the spent 01.3 readings", "seconds": 13.5, "cpu": 13.4, "failed": false}
+{"what": "app tests on the repaired store", "seconds": 143.2, "cpu": null, "failed": false}
+{"what": "rehearsal on the spent 01.4 rehearsal panel", "seconds": 82.3, "cpu": 5.3, "failed": false}
+{"what": "rehearsal: scorer and challenge", "seconds": 29.3, "cpu": 27.9, "failed": false}
+{"what": "rehearsal: challenge search", "seconds": 45.8, "cpu": 45.5, "failed": false}
+{"what": "make the panel", "seconds": 102.8, "cpu": 99.4, "failed": false}
+{"what": "read", "seconds": 40.9, "cpu": 49.5, "failed": false}
+{"what": "plans", "seconds": 8.3, "cpu": 6.8, "failed": false}
+{"what": "store, restart and transfer", "seconds": 86.7, "cpu": 0.5, "failed": false}
+{"what": "score the transfer panel", "seconds": 4.3, "cpu": 4.3, "failed": false}
+{"what": "make the natural clash stories", "seconds": 161.9, "cpu": 129.7, "failed": false}
+{"what": "read the natural clash stories", "seconds": 198.2, "cpu": 369.6, "failed": false}
+{"what": "clash study: make", "seconds": 102.6, "cpu": 101.7, "failed": false}
+{"what": "clash study: lock", "seconds": 24.5, "cpu": 24.3, "failed": false}
+{"what": "clash study: score", "seconds": 5.4, "cpu": 5.0, "failed": false}

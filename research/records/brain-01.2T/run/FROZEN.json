@@ -1,0 +1,31 @@
+{
+ "arm_G_code": "eb94b2e6a2fc65d48f8fb926fe17eab7e06bcdedfc8650a2cb9c7e273ad6d359",
+ "engine": "f80be39057d40170de23c165d4e2302362e74654",
+ "files": {
+  "PLAN-12.md": "39d0e35884350736f5e15ece3091058ea107c7300f2ffa94623512034c7a9ecf",
+  "kit/00-START-HERE.md": "8cc8f639ffc54e91eabc548009bff63151360a603ae4e68f40f07556fdc893b5",
+  "kit/01-TRACE-PROTOCOL.md": "5887de6c0dfabc9a61a13d2ffe249651f8b16c34fa5c5458be0d637ab6092ac6",
+  "kit/02-SOURCE-AND-RESULTS.md": "3cc91bfad75ae45b879ceabb9a3da4ae3bf7481c428602dede629719c58a6684",
+  "kit/PASTE-INTO-CLAUDE.txt": "7c946424764e577d051931e92b8cf2ced013e3dc5702e2737608895bf0b1404c",
+  "kit/ask_policy.py": "e064410f6d34440ab5234f4e252b927c06c4fe5af771e73df77b65bb9bbd8df2",
+  "kit/audit_visibility.py": "0e9376c44e5435364e9371c01e77a622e4aec6b368f79ce27342e67d257de839",
+  "kit/check_return.py": "f03b1db53f31f1e8090c2d0aaac1f261db9b6e544ae5af37ff0e4de72bb9ef49",
+  "kit/replay_archive.py": "04906fc459d2dede5b0d8b0dd835d8d928844b99687d3c4ff3abd1b92d9d9fae",
+  "kit/retrospective.json": "0888b46a9458b45d042afa4fdcca11e8022a67d3d562422102d655e079078ef1",
+  "kit/test_policy.py": "4ada3e1d976a93a88951e18a16373f826539a70335f6ea6eaa14503eae615029",
+  "kit/test_probe_extra.py": "739366d39973fa2c41e37ec1e7443dbbcb12dd8d871b546849e8d8ec707d647a",
+  "kit/test_trace.py": "0b8f3dc8ccb3322b7fa6151af005dec27b3a680e3c52a696091963d7b463239e",
+  "kit/trace_nt3.py": "c0b05c2f31939581e886cfdc641f392e6b3064fa9212881bf937d750e6cc6b1d",
+  "kit/trace_reader.py": "37d1d82c63cc6f7450f04b01e8d5fc7366459e706b9d957133b1e54bc882e657",
+  "run/common12.py": "eb21232befc9a84532090a8b97c31fac2224aeed7506dfb4cab8493ec5b92413",
+  "run/freeze.py": "0126bbf5c2dfb63cbe45e8cb613b377eb821e5b53d076d3a6e61c755247c4e1b",
+  "run/items.json": "1ca591e304490cdeac31f6f67640d930996bcea7749fb8b0df9b9ba28d0fddd6",
+  "run/lists12.py": "2ba8e5c914502a8a40e82814e9e28c769b6459523c573c89f387c8991588e47f",
+  "run/make.py": "91c06ecf685059567e14f1cf034402ec86a98b6a8ee23c5d5569193e9ec5c071",
+  "run/read12.py": "ab7f7e93723dcb418d7e27e3802cbfc4fd03fc810f9be8e2e23eeb59ac55f80a",
+  "run/score12.py": "ed2f5ef19e968d0df86a0266778f48914f4dfd3c5342178e8d82c5214ef3df0a",
+  "sealed/labels.json": "c5f16cf13200dad0cd5fa967807482be331b73349d2b9512c1ad69382859eac8"
+ },
+ "kit_zip": "2041b3f5788ddf204d467b0060c5651c741192980fb7746e7ef23e2d18724b9d",
+ "parent_freeze": "a44db3303108c07c182c01dcadd4e27a713fc6da8afcc6aa05727978e35feec7"
+}

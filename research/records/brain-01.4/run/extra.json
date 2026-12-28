@@ -1,0 +1,252 @@
+{
+ "damage": [
+  {
+   "episode": "e7",
+   "extra": 2,
+   "k": 5,
+   "links_read_right": false,
+   "missing": 0,
+   "on_true_links": [
+    true,
+    true
+   ],
+   "other_answers_cost": [
+    [],
+    [
+     4
+    ]
+   ],
+   "right_answer_cost": [
+    5,
+    5
+   ],
+   "role": "unaffected"
+  }
+ ],
+ "episode_3": [
+  {
+   "could_earn": null,
+   "extra": 0,
+   "forecasts": 6,
+   "missing": 0,
+   "role": "prior",
+   "unknown": 0
+  },
+  {
+   "could_earn": [],
+   "extra": 0,
+   "forecasts": 6,
+   "missing": 0,
+   "role": "menu",
+   "unknown": 3
+  },
+  {
+   "could_earn": [
+    1
+   ],
+   "extra": 3,
+   "forecasts": 6,
+   "missing": 0,
+   "role": "menu",
+   "unknown": 0
+  },
+  {
+   "could_earn": [],
+   "extra": 0,
+   "forecasts": 6,
+   "missing": 1,
+   "role": "menu",
+   "unknown": 6
+  },
+  {
+   "could_earn": [],
+   "extra": 0,
+   "forecasts": 6,
+   "missing": 0,
+   "role": "menu",
+   "unknown": 3
+  }
+ ],
+ "full_rules_miss": [
+  {
+   "episode": "e1",
+   "extra": 1,
+   "k": 4,
+   "missing": 1,
+   "outcome": "answered",
+   "role": "slot0"
+  },
+  {
+   "episode": "e1",
+   "extra": 3,
+   "k": 5,
+   "missing": 0,
+   "outcome": "answered",
+   "role": "slot0"
+  },
+  {
+   "episode": "e2",
+   "extra": 0,
+   "k": 5,
+   "missing": 1,
+   "outcome": "no_path",
+   "role": "slot0"
+  },
+  {
+   "episode": "e7",
+   "extra": 2,
+   "k": 5,
+   "missing": 0,
+   "outcome": "answered",
+   "role": "unaffected"
+  }
+ ],
+ "gains_by_key": {
+  "donor key is enough": 37,
+  "needs the inverse partner no donor used": 4
+ },
+ "menu_rules_on_true_links": {
+  "e0": [
+   [],
+   [],
+   [],
+   [
+    0
+   ]
+  ],
+  "e1": [
+   [
+    1
+   ],
+   [],
+   [
+    1
+   ],
+   []
+  ],
+  "e2": [
+   [],
+   [],
+   [],
+   [
+    0
+   ]
+  ],
+  "e3": [
+   [],
+   [
+    1
+   ],
+   [],
+   []
+  ],
+  "e4": [
+   [
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [],
+   []
+  ],
+  "e5": [
+   [
+    0,
+    1
+   ],
+   [
+    0
+   ],
+   [],
+   []
+  ],
+  "e6": [
+   [
+    1
+   ],
+   [],
+   [],
+   [
+    0,
+    1
+   ]
+  ],
+  "e7": [
+   [
+    0
+   ],
+   [],
+   [],
+   [
+    0,
+    1
+   ]
+  ]
+ },
+ "overlap": {
+  "distinct_chains": 136,
+  "same_multiset_of_relation_words_as_a_01_3_story": 5,
+  "stories": 136,
+  "targets_with_a_donor_chain": 0,
+  "wording_used_before": 0
+ },
+ "reading": {
+  "menu": {
+   "exact": 25,
+   "extra": 9,
+   "links": 398,
+   "missing": 3,
+   "stories": 32
+  },
+  "prior": {
+   "exact": 5,
+   "extra": 3,
+   "links": 96,
+   "missing": 2,
+   "stories": 8
+  },
+  "slot0": {
+   "exact": 19,
+   "extra": 12,
+   "links": 362,
+   "missing": 4,
+   "stories": 28
+  },
+  "slot1": {
+   "exact": 27,
+   "extra": 11,
+   "links": 476,
+   "missing": 4,
+   "stories": 36
+  },
+  "unaffected": {
+   "exact": 12,
+   "extra": 6,
+   "links": 198,
+   "missing": 3,
+   "stories": 16
+  },
+  "unsupported": {
+   "exact": 11,
+   "extra": 8,
+   "links": 194,
+   "missing": 2,
+   "stories": 16
+  }
+ },
+ "rivals": {
+  "decisions": 300,
+  "pattern both_needed": 43,
+  "pattern one_sufficient": 131,
+  "pattern other": 126,
+  "status answered": 224,
+  "status no_path": 63,
+  "status tie": 13,
+  "winner: no single proof uses the union": 0,
+  "winner: several masks": 30,
+  "winner: slot pair on no common proof": 0,
+  "with a losing label": 40
+ }
+}

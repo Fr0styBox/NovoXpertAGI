@@ -1,0 +1,413 @@
+{
+ "experiment": "Live Fact 01",
+ "outcomes": {
+  "reference": "pass, 12 of 12 supplied tests",
+  "live_graph": "pass, experimental evidence class",
+  "normal_product_consumer": "blocked, abstains before and after; zero product gain"
+ },
+ "first_unmet_condition": "The evidence does not entail the fact the lesson consumes. lesson/2 needs namespace(role 0) = local_to:role m, which says role 0 identifies a record only inside role m. The surviving keys are {m} and {0,m}; the statement is false for {m}.",
+ "further_unmet_conditions": [
+  "partitioned_upstream(role m) = no is not established by any check",
+  "the answers came from a synthetic oracle, which D3 does not accept as a source of intent",
+  "in H1 all three checks are spent, so any extra adoption check counted in the same budget would not fit"
+ ],
+ "D3_agreement": "With no linking fact the D3 generalise step returns guard_unexplained and the owner is asked. D3 consumes such a fact; it never creates one.",
+ "live_graph_criteria": {
+  "pending_decision_recovered_before_answer": true,
+  "each_charge_one_request_max_three": true,
+  "correct_scoped_candidate": true,
+  "rename_keeps_meaning": true,
+  "wrong_scope_never_active": true,
+  "withdrawal": true,
+  "missing_or_conflicting_evidence_blocks": true
+ },
+ "four_outcomes": [
+  {
+   "seed": 22201,
+   "history": "H1",
+   "checks_spent": 3,
+   "surviving_keys": 2,
+   "d3_rivals": 4,
+   "proposed_missing_role": 1,
+   "experimental_probe": {
+    "rows_differ_only_in_role": 1,
+    "program_keeps": 1,
+    "requirement_keeps": 2
+   },
+   "independent_score": {
+    "probe_correct": true,
+    "role_correct": true,
+    "fresh_pairs": 2
+   },
+   "normal_consumer_before": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "normal_consumer_after": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "controls": {
+    "decisive_answer_withdrawn": {
+     "withdrawn": 1,
+     "replay": "withdrawn",
+     "status": "budget_exhausted",
+     "live": false,
+     "unrelated_kept": true,
+     "spent": 3,
+     "replan": "held_after_withdrawal",
+     "new_candidate": null,
+     "oracle_requests": 3
+    },
+    "matches_clean_rebuild": true,
+    "non_decisive_answer_withdrawn": {
+     "old_record_live": false,
+     "reissued_live": true,
+     "role": 1,
+     "independent_supports": 1
+    },
+    "contradiction": [
+     "conflict",
+     false,
+     "none"
+    ],
+    "reading_withdrawn": [
+     "blocked_reading",
+     false
+    ],
+    "ergt_relation_removed": [
+     "blocked",
+     "blocked_reading"
+    ],
+    "wrong_project": {
+     "live": false
+    },
+    "edited_source": {
+     "live": false
+    },
+    "new_requirement_version": {
+     "live": false
+    },
+    "unknown_mapping": {
+     "live": false
+    },
+    "decisive_answer_withheld": [
+     "ask",
+     false
+    ]
+   }
+  },
+  {
+   "seed": 22201,
+   "history": "H2",
+   "checks_spent": 2,
+   "surviving_keys": 2,
+   "d3_rivals": 4,
+   "proposed_missing_role": 2,
+   "experimental_probe": {
+    "rows_differ_only_in_role": 2,
+    "program_keeps": 1,
+    "requirement_keeps": 2
+   },
+   "independent_score": {
+    "probe_correct": true,
+    "role_correct": true,
+    "fresh_pairs": 2
+   },
+   "normal_consumer_before": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "normal_consumer_after": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "controls": {
+    "decisive_answer_withdrawn": {
+     "withdrawn": 1,
+     "replay": "withdrawn",
+     "status": "ask",
+     "live": false,
+     "unrelated_kept": true,
+     "spent": 2,
+     "replan": "held_after_withdrawal",
+     "new_candidate": null,
+     "oracle_requests": 2
+    },
+    "matches_clean_rebuild": true,
+    "contradiction": [
+     "conflict",
+     false,
+     "none"
+    ],
+    "reading_withdrawn": [
+     "blocked_reading",
+     false
+    ],
+    "ergt_relation_removed": [
+     "blocked",
+     "blocked_reading"
+    ],
+    "wrong_project": {
+     "live": false
+    },
+    "edited_source": {
+     "live": false
+    },
+    "new_requirement_version": {
+     "live": false
+    },
+    "unknown_mapping": {
+     "live": false
+    }
+   }
+  },
+  {
+   "seed": 22202,
+   "history": "H1",
+   "checks_spent": 3,
+   "surviving_keys": 2,
+   "d3_rivals": 4,
+   "proposed_missing_role": 1,
+   "experimental_probe": {
+    "rows_differ_only_in_role": 1,
+    "program_keeps": 1,
+    "requirement_keeps": 2
+   },
+   "independent_score": {
+    "probe_correct": true,
+    "role_correct": true,
+    "fresh_pairs": 2
+   },
+   "normal_consumer_before": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "normal_consumer_after": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "controls": {
+    "decisive_answer_withdrawn": {
+     "withdrawn": 1,
+     "replay": "withdrawn",
+     "status": "budget_exhausted",
+     "live": false,
+     "unrelated_kept": true,
+     "spent": 3,
+     "replan": "held_after_withdrawal",
+     "new_candidate": null,
+     "oracle_requests": 3
+    },
+    "matches_clean_rebuild": true,
+    "non_decisive_answer_withdrawn": {
+     "old_record_live": false,
+     "reissued_live": true,
+     "role": 1,
+     "independent_supports": 1
+    },
+    "contradiction": [
+     "conflict",
+     false,
+     "none"
+    ],
+    "reading_withdrawn": [
+     "blocked_reading",
+     false
+    ],
+    "ergt_relation_removed": [
+     "blocked",
+     "blocked_reading"
+    ],
+    "wrong_project": {
+     "live": false
+    },
+    "edited_source": {
+     "live": false
+    },
+    "new_requirement_version": {
+     "live": false
+    },
+    "unknown_mapping": {
+     "live": false
+    },
+    "decisive_answer_withheld": [
+     "ask",
+     false
+    ]
+   }
+  },
+  {
+   "seed": 22202,
+   "history": "H2",
+   "checks_spent": 2,
+   "surviving_keys": 2,
+   "d3_rivals": 4,
+   "proposed_missing_role": 2,
+   "experimental_probe": {
+    "rows_differ_only_in_role": 2,
+    "program_keeps": 1,
+    "requirement_keeps": 2
+   },
+   "independent_score": {
+    "probe_correct": true,
+    "role_correct": true,
+    "fresh_pairs": 2
+   },
+   "normal_consumer_before": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "normal_consumer_after": {
+    "authorized_facts": 0,
+    "verdict": "abstain",
+    "reason": "unknown_fact",
+    "needs": "fact:namespace",
+    "preview": null
+   },
+   "controls": {
+    "decisive_answer_withdrawn": {
+     "withdrawn": 1,
+     "replay": "withdrawn",
+     "status": "ask",
+     "live": false,
+     "unrelated_kept": true,
+     "spent": 2,
+     "replan": "held_after_withdrawal",
+     "new_candidate": null,
+     "oracle_requests": 2
+    },
+    "matches_clean_rebuild": true,
+    "contradiction": [
+     "conflict",
+     false,
+     "none"
+    ],
+    "reading_withdrawn": [
+     "blocked_reading",
+     false
+    ],
+    "ergt_relation_removed": [
+     "blocked",
+     "blocked_reading"
+    ],
+    "wrong_project": {
+     "live": false
+    },
+    "edited_source": {
+     "live": false
+    },
+    "new_requirement_version": {
+     "live": false
+    },
+    "unknown_mapping": {
+     "live": false
+    }
+   }
+  }
+ ],
+ "renamed_runs": [
+  {
+   "seed": 22201,
+   "history": "H1",
+   "role": 1,
+   "score": {
+    "probe_correct": true,
+    "role_correct": true,
+    "fresh_pairs": 2
+   }
+  },
+  {
+   "seed": 22201,
+   "history": "H2",
+   "role": 2,
+   "score": {
+    "probe_correct": true,
+    "role_correct": true,
+    "fresh_pairs": 2
+   }
+  },
+  {
+   "seed": 22202,
+   "history": "H1",
+   "role": 1,
+   "score": {
+    "probe_correct": true,
+    "role_correct": true,
+    "fresh_pairs": 2
+   }
+  },
+  {
+   "seed": 22202,
+   "history": "H2",
+   "role": 2,
+   "score": {
+    "probe_correct": true,
+    "role_correct": true,
+    "fresh_pairs": 2
+   }
+  }
+ ],
+ "checks": {
+  "requirement_checks_in_four_runs": 10,
+  "simple_rule_same_information": 10,
+  "simple_rule": "after the first failure test context 1 alone; if the answer is no it must be context 2, otherwise test context 2. Derived from the same answers, not run separately.",
+  "scoring_cost": "two fresh pairs per run, after the previews were hashed",
+  "program_executions_for_admission": "three-row behaviour runs per admission; these ask nothing about the requirement"
+ },
+ "policy": "unused checks stay unused; charges are never refunded; after a withdrawal no question is planned until review",
+ "limits": [
+  "Two scenarios under two seeds; one author wrote programs, requirements and harness.",
+  "If a worker stops between the answer and its storage, the same question would be asked again under the same id without a second charge; this gap was not tested.",
+  "The restart was a clean stop after the decision was stored, not a kill in the middle of a write.",
+  "The candidate ties with the simple rule and does not show an ERGT advantage."
+ ],
+ "corrections": [
+  "The first run stopped at admission because the harness named the region differently from the frozen readings. The name was fixed and everything rerun; readings did not change."
+ ],
+ "budget": {
+  "limit_seconds": 1800,
+  "elapsed_seconds": 275,
+  "jobs": [
+   {
+    "label": "livefact01-run",
+    "wall_seconds": 1.718,
+    "returncode": 1,
+    "stopped": null
+   },
+   {
+    "label": "livefact01-run-2",
+    "wall_seconds": 105.622,
+    "returncode": 0,
+    "stopped": null
+   }
+  ],
+  "workers": 1,
+  "threads": 2,
+  "gpu": false,
+  "network": false,
+  "model_calls": 0
+ },
+ "decision": "Use the live candidate to ask the owner one precise question (is role 0 unique only within role m, and can different m reach one call?) and let the owner's statement be the fact. Lesson, schema and gates stay unchanged."
+}

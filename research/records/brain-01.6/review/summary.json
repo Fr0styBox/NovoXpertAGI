@@ -1,0 +1,235 @@
+{
+ "comparisons": 22742,
+ "mismatches": 326,
+ "parts": {
+  "1 forecast answer": {
+   "compared": 480,
+   "mismatches": 0
+  },
+  "1 forecast slots": {
+   "compared": 480,
+   "mismatches": 0
+  },
+  "2 gate rules": {
+   "compared": 181,
+   "mismatches": 0
+  },
+  "2 gate surviving completions": {
+   "compared": 181,
+   "mismatches": 0
+  },
+  "2 grade": {
+   "compared": 181,
+   "mismatches": 0
+  },
+  "2 snapshot id": {
+   "compared": 181,
+   "mismatches": 0
+  },
+  "2 clean receipts are true": {
+   "compared": 40,
+   "mismatches": 0
+  },
+  "2 clean pick": {
+   "compared": 8,
+   "mismatches": 0
+  },
+  "2 false receipts follow one completion": {
+   "compared": 44,
+   "mismatches": 0
+  },
+  "2 snapshot rules": {
+   "compared": 127,
+   "mismatches": 0
+  },
+  "3 bank": {
+   "compared": 160,
+   "mismatches": 0
+  },
+  "3 eligible list, order, expected, separates": {
+   "compared": 160,
+   "mismatches": 0
+  },
+  "3 pick": {
+   "compared": 160,
+   "mismatches": 0
+  },
+  "3 outcome against checker": {
+   "compared": 160,
+   "mismatches": 0
+  },
+  "4 sibling before": {
+   "compared": 768,
+   "mismatches": 0
+  },
+  "4 sibling after, accept": {
+   "compared": 384,
+   "mismatches": 0
+  },
+  "4 move, accept": {
+   "compared": 384,
+   "mismatches": 0
+  },
+  "4 costs": {
+   "compared": 768,
+   "mismatches": 0
+  },
+  "4 reference": {
+   "compared": 768,
+   "mismatches": 0
+  },
+  "4 sibling after, keep": {
+   "compared": 384,
+   "mismatches": 0
+  },
+  "4 move, keep": {
+   "compared": 384,
+   "mismatches": 0
+  },
+  "4 rows left over": {
+   "compared": 1,
+   "mismatches": 0
+  },
+  "6 store ask after": {
+   "compared": 192,
+   "mismatches": 0
+  },
+  "6 store ask before": {
+   "compared": 192,
+   "mismatches": 0
+  },
+  "6 store ask_quarantined after": {
+   "compared": 192,
+   "mismatches": 0
+  },
+  "6 store ask_restored after": {
+   "compared": 192,
+   "mismatches": 0
+  },
+  "6 store ask_withdrawn after": {
+   "compared": 192,
+   "mismatches": 0
+  },
+  "6 store asked every sibling": {
+   "compared": 16,
+   "mismatches": 0
+  },
+  "6 teacher attempts": {
+   "compared": 16,
+   "mismatches": 0
+  },
+  "5 fresh scenarios present": {
+   "compared": 1,
+   "mismatches": 0
+  },
+  "5 index answers and kind": {
+   "compared": 1004,
+   "mismatches": 34
+  },
+  "5 fact option": {
+   "compared": 1004,
+   "mismatches": 27
+  },
+  "5 alert": {
+   "compared": 1004,
+   "mismatches": 2
+  },
+  "5 route": {
+   "compared": 1004,
+   "mismatches": 5
+  },
+  "5 scenario value, no check": {
+   "compared": 2008,
+   "mismatches": 38
+  },
+  "5 scenario value, rule only": {
+   "compared": 2008,
+   "mismatches": 50
+  },
+  "5 scenario value, fact only": {
+   "compared": 2008,
+   "mismatches": 66
+  },
+  "5 scenario value, route": {
+   "compared": 2008,
+   "mismatches": 52
+  },
+  "5 scenario value, rule first": {
+   "compared": 2008,
+   "mismatches": 52
+  },
+  "5 C1 by twin pair": {
+   "compared": 4,
+   "mismatches": 0
+  },
+  "5 C2 coverage by twin pair": {
+   "compared": 10,
+   "mismatches": 0
+  },
+  "5 keep readout totals": {
+   "compared": 16,
+   "mismatches": 0
+  },
+  "5 arm totals": {
+   "compared": 48,
+   "mismatches": 0
+  },
+  "locked retro rows explained by the shared cache": {
+   "compared": 812,
+   "mismatches": 0
+  },
+  "my scoring of the locked retro rows against metrics": {
+   "compared": 30,
+   "mismatches": 0
+  },
+  "7 probe rows": {
+   "compared": 320,
+   "mismatches": 0
+  },
+  "7 holding back totals": {
+   "compared": 40,
+   "mismatches": 0
+  },
+  "7 which snapshots stop": {
+   "compared": 1,
+   "mismatches": 0
+  },
+  "7 stop: rivals separable by another endpoint": {
+   "compared": 7,
+   "mismatches": 0
+  },
+  "7 stop: endpoint counts": {
+   "compared": 7,
+   "mismatches": 0
+  },
+  "7 stop: nothing missing": {
+   "compared": 7,
+   "mismatches": 0
+  },
+  "7 stop: endpoints tried": {
+   "compared": 7,
+   "mismatches": 0
+  }
+ },
+ "mismatch_cause": "34 retrospective index rows; study16.py caches stories[i, rk] without the slot pair. Fresh rows: 0 mismatches.",
+ "retrospective": {
+  "locked_rows": 812,
+  "wrong_rows": 34,
+  "spurious": 29,
+  "missing": 13
+ },
+ "verdicts": {
+  "a": "fair with changes",
+  "b": "fair with changes",
+  "c": "first half fair; second half needs corrected numbers (cache bug)",
+  "d": "fair as logic, narrow evidence",
+  "e": "change: 'costs nothing on clean' was not tested",
+  "f": "fair with context"
+ },
+ "not_recounted": [
+  "ranking that chose the donors after a false prior",
+  "world/ database files themselves",
+  "reader output"
+ ],
+ "compute_seconds": 53
+}

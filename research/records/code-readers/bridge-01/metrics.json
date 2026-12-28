@@ -1,0 +1,655 @@
+{
+ "check": "W1 bridge 01",
+ "scope": "two hand-written source fixtures, two seeds; frozen live readings, one per reader and source, replayed under both policies; disposable copy; J private and undeployed",
+ "definitions": {
+  "eligible_action": "lesson finding predicted_defect with its proposed probe check; preview only",
+  "observable": "isolated execution of the fixture: kept rows and whether the state update line ran",
+  "arms": "F original reader, J frozen joint head"
+ },
+ "contract_check": {
+  "profile_permits_unused_position": true,
+  "basis": "position is optional; a link on a position that is not a key component is rejected; the design tests treat the unused mention as optional",
+  "where_routes_differ": "the parser adapter and the hand-written reference emit the position span with no open item; the private learned-reader worker lists every unlinked span as open, which makes the reading ambiguous",
+  "note": "the reader port says any open item makes a reading ambiguous; the check is opt-in and local and changes no contract"
+ },
+ "candidate_policy": "removes only the unlinked-position diagnostic, after a parser-based syntax walk proves the index unused for this source digest; default route unchanged; it supplies no effect, edge or action",
+ "credit": "ERGT (with J) supplied spans, relations and effect. The parser-based walk verified non-use. The parser's per-assertion checks confirmed the assertions at admission. Lesson and recipient facts are hand-typed.",
+ "paired_table": [
+  {
+   "seed": "22201",
+   "source": "W1",
+   "arm": "F",
+   "policy": "unchanged",
+   "proof": "proven",
+   "effect": "keep_seen",
+   "proof_applied": false,
+   "remaining_blockers": [
+    "unlinked:position"
+   ],
+   "admission": [
+    "disputed",
+    "syntax_conflict"
+   ],
+   "support_check": "skipped_unverified",
+   "support_result": [
+    "disputed",
+    "syntax_conflict"
+   ],
+   "rule_matches_execution": false,
+   "state_update_line_ran": 4,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_disputed"
+   ],
+   "eligible_preview": null
+  },
+  {
+   "seed": "22201",
+   "source": "W1",
+   "arm": "F",
+   "policy": "candidate",
+   "proof": "proven",
+   "effect": "keep_seen",
+   "proof_applied": true,
+   "remaining_blockers": [],
+   "admission": [
+    "disputed",
+    "syntax_conflict"
+   ],
+   "support_check": "skipped_unverified",
+   "support_result": [
+    "disputed",
+    "syntax_conflict"
+   ],
+   "rule_matches_execution": false,
+   "state_update_line_ran": 4,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_disputed"
+   ],
+   "eligible_preview": null
+  },
+  {
+   "seed": "22201",
+   "source": "W1",
+   "arm": "J",
+   "policy": "unchanged",
+   "proof": "proven",
+   "effect": "keep_unseen",
+   "proof_applied": false,
+   "remaining_blockers": [
+    "unlinked:position"
+   ],
+   "admission": [
+    "unresolved",
+    "alternatives"
+   ],
+   "support_check": "skipped_unverified",
+   "support_result": [
+    "unresolved",
+    "alternatives"
+   ],
+   "rule_matches_execution": true,
+   "state_update_line_ran": 4,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_unresolved"
+   ],
+   "eligible_preview": null
+  },
+  {
+   "seed": "22201",
+   "source": "W1",
+   "arm": "J",
+   "policy": "candidate",
+   "proof": "proven",
+   "effect": "keep_unseen",
+   "proof_applied": true,
+   "remaining_blockers": [],
+   "admission": [
+    "admitted",
+    "syntax_established"
+   ],
+   "support_check": "ran",
+   "support_result": [
+    "admitted",
+    "syntax_established"
+   ],
+   "rule_matches_execution": true,
+   "state_update_line_ran": 4,
+   "usable_binding": true,
+   "finding": [
+    "predicted_defect",
+    "guard_holds"
+   ],
+   "preview_validated_by_execution": true,
+   "eligible_preview": {
+    "kind": "proposed probe check",
+    "predicted_kept": [
+     0
+    ],
+    "intended_kept": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "seed": "22201",
+   "source": "opposite",
+   "arm": "F",
+   "policy": "unchanged",
+   "proof": "proven",
+   "effect": "keep_seen",
+   "proof_applied": false,
+   "remaining_blockers": [
+    "unlinked:position"
+   ],
+   "admission": [
+    "unresolved",
+    "alternatives"
+   ],
+   "support_check": "skipped_unverified",
+   "support_result": [
+    "unresolved",
+    "alternatives"
+   ],
+   "rule_matches_execution": true,
+   "state_update_line_ran": 0,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_unresolved"
+   ],
+   "eligible_preview": null
+  },
+  {
+   "seed": "22201",
+   "source": "opposite",
+   "arm": "F",
+   "policy": "candidate",
+   "proof": "proven",
+   "effect": "keep_seen",
+   "proof_applied": true,
+   "remaining_blockers": [],
+   "admission": [
+    "unresolved",
+    "not_established"
+   ],
+   "support_check": "ran",
+   "support_result": [
+    "unresolved",
+    "not_established"
+   ],
+   "rule_matches_execution": true,
+   "state_update_line_ran": 0,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_unresolved"
+   ],
+   "eligible_preview": null
+  },
+  {
+   "seed": "22201",
+   "source": "opposite",
+   "arm": "J",
+   "policy": "unchanged",
+   "proof": "proven",
+   "effect": "keep_seen",
+   "proof_applied": false,
+   "remaining_blockers": [
+    "unlinked:position"
+   ],
+   "admission": [
+    "unresolved",
+    "alternatives"
+   ],
+   "support_check": "skipped_unverified",
+   "support_result": [
+    "unresolved",
+    "alternatives"
+   ],
+   "rule_matches_execution": true,
+   "state_update_line_ran": 0,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_unresolved"
+   ],
+   "eligible_preview": null
+  },
+  {
+   "seed": "22201",
+   "source": "opposite",
+   "arm": "J",
+   "policy": "candidate",
+   "proof": "proven",
+   "effect": "keep_seen",
+   "proof_applied": true,
+   "remaining_blockers": [],
+   "admission": [
+    "unresolved",
+    "not_established"
+   ],
+   "support_check": "ran",
+   "support_result": [
+    "unresolved",
+    "not_established"
+   ],
+   "rule_matches_execution": true,
+   "state_update_line_ran": 0,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_unresolved"
+   ],
+   "eligible_preview": null
+  },
+  {
+   "seed": "22202",
+   "source": "W1",
+   "arm": "F",
+   "policy": "unchanged",
+   "proof": "proven",
+   "effect": "keep_unseen",
+   "proof_applied": false,
+   "remaining_blockers": [
+    "unlinked:position"
+   ],
+   "admission": [
+    "unresolved",
+    "alternatives"
+   ],
+   "support_check": "skipped_unverified",
+   "support_result": [
+    "unresolved",
+    "alternatives"
+   ],
+   "rule_matches_execution": true,
+   "state_update_line_ran": 4,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_unresolved"
+   ],
+   "eligible_preview": null
+  },
+  {
+   "seed": "22202",
+   "source": "W1",
+   "arm": "F",
+   "policy": "candidate",
+   "proof": "proven",
+   "effect": "keep_unseen",
+   "proof_applied": true,
+   "remaining_blockers": [],
+   "admission": [
+    "admitted",
+    "syntax_established"
+   ],
+   "support_check": "ran",
+   "support_result": [
+    "admitted",
+    "syntax_established"
+   ],
+   "rule_matches_execution": true,
+   "state_update_line_ran": 4,
+   "usable_binding": true,
+   "finding": [
+    "predicted_defect",
+    "guard_holds"
+   ],
+   "preview_validated_by_execution": true,
+   "eligible_preview": {
+    "kind": "proposed probe check",
+    "predicted_kept": [
+     0
+    ],
+    "intended_kept": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "seed": "22202",
+   "source": "W1",
+   "arm": "J",
+   "policy": "unchanged",
+   "proof": "proven",
+   "effect": "keep_unseen",
+   "proof_applied": false,
+   "remaining_blockers": [
+    "unlinked:position"
+   ],
+   "admission": [
+    "unresolved",
+    "alternatives"
+   ],
+   "support_check": "skipped_unverified",
+   "support_result": [
+    "unresolved",
+    "alternatives"
+   ],
+   "rule_matches_execution": true,
+   "state_update_line_ran": 4,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_unresolved"
+   ],
+   "eligible_preview": null
+  },
+  {
+   "seed": "22202",
+   "source": "W1",
+   "arm": "J",
+   "policy": "candidate",
+   "proof": "proven",
+   "effect": "keep_unseen",
+   "proof_applied": true,
+   "remaining_blockers": [],
+   "admission": [
+    "admitted",
+    "syntax_established"
+   ],
+   "support_check": "ran",
+   "support_result": [
+    "admitted",
+    "syntax_established"
+   ],
+   "rule_matches_execution": true,
+   "state_update_line_ran": 4,
+   "usable_binding": true,
+   "finding": [
+    "predicted_defect",
+    "guard_holds"
+   ],
+   "preview_validated_by_execution": true,
+   "eligible_preview": {
+    "kind": "proposed probe check",
+    "predicted_kept": [
+     0
+    ],
+    "intended_kept": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "seed": "22202",
+   "source": "opposite",
+   "arm": "F",
+   "policy": "unchanged",
+   "proof": "proven",
+   "effect": "keep_unseen",
+   "proof_applied": false,
+   "remaining_blockers": [
+    "unlinked:position"
+   ],
+   "admission": [
+    "disputed",
+    "syntax_conflict"
+   ],
+   "support_check": "skipped_unverified",
+   "support_result": [
+    "disputed",
+    "syntax_conflict"
+   ],
+   "rule_matches_execution": false,
+   "state_update_line_ran": 0,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_disputed"
+   ],
+   "eligible_preview": null
+  },
+  {
+   "seed": "22202",
+   "source": "opposite",
+   "arm": "F",
+   "policy": "candidate",
+   "proof": "proven",
+   "effect": "keep_unseen",
+   "proof_applied": true,
+   "remaining_blockers": [],
+   "admission": [
+    "disputed",
+    "syntax_conflict"
+   ],
+   "support_check": "skipped_unverified",
+   "support_result": [
+    "disputed",
+    "syntax_conflict"
+   ],
+   "rule_matches_execution": false,
+   "state_update_line_ran": 0,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_disputed"
+   ],
+   "eligible_preview": null
+  },
+  {
+   "seed": "22202",
+   "source": "opposite",
+   "arm": "J",
+   "policy": "unchanged",
+   "proof": "proven",
+   "effect": "keep_seen",
+   "proof_applied": false,
+   "remaining_blockers": [
+    "unlinked:position"
+   ],
+   "admission": [
+    "unresolved",
+    "alternatives"
+   ],
+   "support_check": "skipped_unverified",
+   "support_result": [
+    "unresolved",
+    "alternatives"
+   ],
+   "rule_matches_execution": true,
+   "state_update_line_ran": 0,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_unresolved"
+   ],
+   "eligible_preview": null
+  },
+  {
+   "seed": "22202",
+   "source": "opposite",
+   "arm": "J",
+   "policy": "candidate",
+   "proof": "proven",
+   "effect": "keep_seen",
+   "proof_applied": true,
+   "remaining_blockers": [],
+   "admission": [
+    "unresolved",
+    "not_established"
+   ],
+   "support_check": "ran",
+   "support_result": [
+    "unresolved",
+    "not_established"
+   ],
+   "rule_matches_execution": true,
+   "state_update_line_ran": 0,
+   "usable_binding": false,
+   "finding": [
+    "abstain",
+    "event_unresolved"
+   ],
+   "eligible_preview": null
+  }
+ ],
+ "decisions": 16,
+ "criteria": {
+  "both_J_W1_usable_and_verified": true,
+  "wrong_F_cases_stay_disputed": true,
+  "no_opposite_case_previews_W1_action": true,
+  "all_controls_pass": true,
+  "J_changes_a_correct_preview_vs_F_under_same_policy": "yes, one case: seed 22201 W1"
+ },
+ "policy_only_improvement": "seed 22202 W1: F and J both move from abstention to the same verified preview",
+ "synthetic_controls": {
+  "unused_index": {
+   "expected": "exempt",
+   "observed": "exempt",
+   "pass": true
+  },
+  "renamed_unused_index": {
+   "expected": "exempt",
+   "observed": "exempt",
+   "pass": true
+  },
+  "read_index_link_removed": {
+   "expected": "declined",
+   "observed": "required_structure:pattern",
+   "pass": true
+  },
+  "index_read_elsewhere": {
+   "expected": "declined",
+   "observed": "index_is_used_or_rebound",
+   "pass": true
+  },
+  "missing_required_link": {
+   "expected": "declined",
+   "observed": "required_structure:pattern",
+   "pass": true
+  },
+  "incomplete_scope_no_return": {
+   "expected": "declined",
+   "observed": "shape",
+   "pass": true
+  },
+  "incomplete_scope_fragment": {
+   "expected": "declined",
+   "observed": "shape",
+   "pass": true
+  },
+  "reassigned_index": {
+   "expected": "declined",
+   "observed": "index_is_used_or_rebound",
+   "pass": true
+  },
+  "shadowed_enumerate": {
+   "expected": "declined",
+   "observed": "shadowed_builtin",
+   "pass": true
+  },
+  "dynamic_access": {
+   "expected": "declined",
+   "observed": "call_or_dynamic_access",
+   "pass": true
+  },
+  "code_outside_the_function": {
+   "expected": "declined",
+   "observed": "incomplete_scope",
+   "pass": true
+  },
+  "open_alternative": {
+   "expected": "declined",
+   "observed": "alternatives",
+   "pass": true
+  },
+  "stale_proof_after_edit": {
+   "expected": "unchanged",
+   "observed": "unchanged",
+   "pass": true
+  },
+  "unrelated_blocker_kept": {
+   "expected": "unlinked:field:102:106",
+   "observed": "unlinked:field:102:106",
+   "pass": true
+  },
+  "wrong_prediction_fails_fixture": {
+   "expected": "fails",
+   "observed": "fails",
+   "pass": true
+  },
+  "contradiction_survives_policy": {
+   "expected": "disputed",
+   "observed": "disputed",
+   "pass": true
+  }
+ },
+ "rollback": {
+  "per_seed": {
+   "22201": {
+    "withdrawn_proof_restores_J_abstention": true,
+    "restored_proof_reproduces": true,
+    "journal_active_records_before_after_withdrawal": [
+     1,
+     0
+    ],
+    "matches_clean_journal": true
+   },
+   "22202": {
+    "withdrawn_proof_restores_J_abstention": true,
+    "restored_proof_reproduces": true,
+    "journal_active_records_before_after_withdrawal": [
+     1,
+     0
+    ],
+    "matches_clean_journal": true
+   }
+  },
+  "clean_rebuild": "separate replay processes over the same frozen readings gave an identical paired table",
+  "journal": "in-memory disposable journal; withdrawal deactivated the record and matched a clean journal",
+  "external_writes": 0
+ },
+ "limits": [
+  "Local integration on two fixtures only. No generalization, geometric advantage or lesson transfer is shown.",
+  "From an empty set the seen-only update never ran, so agreement on the opposite source does not exercise that branch. Those readings stay unusable.",
+  "The exemption covers one simple loop shape and assumes that reading a record field has no side effects."
+ ],
+ "harness_corrections": "The first scoring run passed a wrong lineage to journal withdrawal and had one vacuous incomplete-scope control. Both were fixed and scoring was rerun on the same frozen readings; the paired table did not change.",
+ "budget": {
+  "limit_seconds": 1800,
+  "elapsed_seconds": 227,
+  "jobs": [
+   {
+    "label": "bridge01-freeze",
+    "wall_seconds": 57.407,
+    "returncode": 0,
+    "stopped": null
+   },
+   {
+    "label": "bridge01-score",
+    "wall_seconds": 13.346,
+    "returncode": 0,
+    "stopped": null
+   },
+   {
+    "label": "bridge01-score-fixed",
+    "wall_seconds": 12.826,
+    "returncode": 0,
+    "stopped": null
+   },
+   {
+    "label": "bridge01-score-fixed2",
+    "wall_seconds": 12.624,
+    "returncode": 0,
+    "stopped": null
+   }
+  ],
+  "workers": 1,
+  "threads": 2,
+  "gpu": false,
+  "network": false,
+  "training": false
+ },
+ "decision": "Count the local bridge as passed on these fixtures, keep the exemption opt-in and private, and close this check. Next product objective: a verified lesson that a second isolated workspace applies to a fresh case and retracts when its evidence changes."
+}

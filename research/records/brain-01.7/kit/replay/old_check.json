@@ -1,0 +1,191 @@
+{
+  "delta": {
+    "free": {
+      "removed": 29,
+      "added": 13,
+      "changed": 5,
+      "common_unchanged": 778
+    },
+    "decisions": {
+      "removed": 29,
+      "added": 13,
+      "changed": 5,
+      "common_unchanged": 778
+    },
+    "outcomes": {
+      "removed": 609,
+      "added": 273,
+      "changed": 105,
+      "common_unchanged": 16338
+    }
+  },
+  "corrected_distinct_indexes": 287,
+  "old_clashes_015": {
+    "count": 25,
+    "stories": 21,
+    "keep_correct": 13,
+    "replace_correct": 11
+  },
+  "both_options_for_full_bank_only": 89,
+  "old_archive_stories": 452,
+  "corrected_rows_checked": 16716,
+  "fresh_alert_and_both": 0,
+  "superseded": {
+    "stress": {
+      "no check": {
+        "scenarios": 30,
+        "indexes": 19,
+        "snapshots": 9,
+        "episodes": 6,
+        "twin_pairs": 4,
+        "right": 13,
+        "wrong": 17,
+        "open": 0,
+        "sibling_net": 35.0,
+        "sibling_net_once_per_selected_snapshot": 16.0
+      },
+      "route": {
+        "scenarios": 30,
+        "indexes": 19,
+        "snapshots": 9,
+        "episodes": 6,
+        "twin_pairs": 4,
+        "right": 12,
+        "wrong": 7,
+        "open": 11,
+        "sibling_net": 35.0,
+        "sibling_net_once_per_selected_snapshot": 16.0
+      },
+      "rule first": {
+        "scenarios": 30,
+        "indexes": 19,
+        "snapshots": 9,
+        "episodes": 6,
+        "twin_pairs": 4,
+        "right": 9,
+        "wrong": 9,
+        "open": 12,
+        "sibling_net": 118.0,
+        "sibling_net_once_per_selected_snapshot": 46.0
+      }
+    },
+    "clean": {
+      "no check": {
+        "scenarios": 23,
+        "indexes": 18,
+        "snapshots": 5,
+        "episodes": 5,
+        "twin_pairs": 3,
+        "right": 13,
+        "wrong": 10,
+        "open": 0,
+        "sibling_net": 210.0,
+        "sibling_net_once_per_selected_snapshot": 46.0
+      },
+      "route": {
+        "scenarios": 23,
+        "indexes": 18,
+        "snapshots": 5,
+        "episodes": 5,
+        "twin_pairs": 3,
+        "right": 21,
+        "wrong": 1,
+        "open": 1,
+        "sibling_net": 210.0,
+        "sibling_net_once_per_selected_snapshot": 46.0
+      },
+      "rule first": {
+        "scenarios": 23,
+        "indexes": 18,
+        "snapshots": 5,
+        "episodes": 5,
+        "twin_pairs": 3,
+        "right": 13,
+        "wrong": 10,
+        "open": 0,
+        "sibling_net": 210.0,
+        "sibling_net_once_per_selected_snapshot": 46.0
+      }
+    }
+  },
+  "corrected": {
+    "stress": {
+      "no check": {
+        "scenarios": 28,
+        "indexes": 18,
+        "snapshots": 8,
+        "episodes": 5,
+        "twin_pairs": 3,
+        "right": 12,
+        "wrong": 16,
+        "open": 0,
+        "sibling_net": 34.0,
+        "sibling_net_once_per_selected_snapshot": 13.0
+      },
+      "route": {
+        "scenarios": 28,
+        "indexes": 18,
+        "snapshots": 8,
+        "episodes": 5,
+        "twin_pairs": 3,
+        "right": 10,
+        "wrong": 7,
+        "open": 11,
+        "sibling_net": 34.0,
+        "sibling_net_once_per_selected_snapshot": 13.0
+      },
+      "rule first": {
+        "scenarios": 28,
+        "indexes": 18,
+        "snapshots": 8,
+        "episodes": 5,
+        "twin_pairs": 3,
+        "right": 8,
+        "wrong": 9,
+        "open": 11,
+        "sibling_net": 106.0,
+        "sibling_net_once_per_selected_snapshot": 40.0
+      }
+    },
+    "clean": {
+      "no check": {
+        "scenarios": 23,
+        "indexes": 18,
+        "snapshots": 5,
+        "episodes": 5,
+        "twin_pairs": 3,
+        "right": 13,
+        "wrong": 10,
+        "open": 0,
+        "sibling_net": 210.0,
+        "sibling_net_once_per_selected_snapshot": 46.0
+      },
+      "route": {
+        "scenarios": 23,
+        "indexes": 18,
+        "snapshots": 5,
+        "episodes": 5,
+        "twin_pairs": 3,
+        "right": 21,
+        "wrong": 1,
+        "open": 1,
+        "sibling_net": 210.0,
+        "sibling_net_once_per_selected_snapshot": 46.0
+      },
+      "rule first": {
+        "scenarios": 23,
+        "indexes": 18,
+        "snapshots": 5,
+        "episodes": 5,
+        "twin_pairs": 3,
+        "right": 13,
+        "wrong": 10,
+        "open": 0,
+        "sibling_net": 210.0,
+        "sibling_net_once_per_selected_snapshot": 46.0
+      }
+    }
+  },
+  "consistency_failures": {},
+  "limits": "Recounts exported alternatives and labels. No rerun of solver, reader, original cache or archive selection. The snapshot-once score is descriptive for the selected subset."
+}

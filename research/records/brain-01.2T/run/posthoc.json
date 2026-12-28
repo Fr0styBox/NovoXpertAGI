@@ -1,0 +1,366 @@
+{
+ "arms": {
+  "A Q10": {
+   "correct": 377,
+   "false": 140,
+   "open": 15,
+   "wrong": 8,
+   "wrong_pairs": 176
+  },
+  "A Q10 + fill": {
+   "correct": 387,
+   "false": 148,
+   "open": 3,
+   "wrong": 10,
+   "wrong_pairs": 172
+  },
+  "A Q25": {
+   "correct": 378,
+   "false": 115,
+   "open": 15,
+   "wrong": 7,
+   "wrong_pairs": 146
+  },
+  "A Q25 + fill": {
+   "correct": 388,
+   "false": 121,
+   "open": 3,
+   "wrong": 9,
+   "wrong_pairs": 140
+  },
+  "A Q50": {
+   "correct": 387,
+   "false": 91,
+   "open": 7,
+   "wrong": 6,
+   "wrong_pairs": 109
+  },
+  "A Q50 + fill": {
+   "correct": 390,
+   "false": 92,
+   "open": 4,
+   "wrong": 6,
+   "wrong_pairs": 107
+  },
+  "B Q10": {
+   "correct": 376,
+   "false": 165,
+   "open": 15,
+   "wrong": 9,
+   "wrong_pairs": 199
+  },
+  "B Q10 + fill": {
+   "correct": 386,
+   "false": 172,
+   "open": 4,
+   "wrong": 10,
+   "wrong_pairs": 194
+  },
+  "B Q25": {
+   "correct": 377,
+   "false": 139,
+   "open": 15,
+   "wrong": 8,
+   "wrong_pairs": 170
+  },
+  "B Q25 + fill": {
+   "correct": 387,
+   "false": 146,
+   "open": 4,
+   "wrong": 9,
+   "wrong_pairs": 165
+  },
+  "B Q50": {
+   "correct": 384,
+   "false": 102,
+   "open": 10,
+   "wrong": 6,
+   "wrong_pairs": 126
+  },
+  "B Q50 + fill": {
+   "correct": 391,
+   "false": 104,
+   "open": 3,
+   "wrong": 6,
+   "wrong_pairs": 120
+  },
+  "C Q0": {
+   "correct": 371,
+   "false": 182,
+   "open": 16,
+   "wrong": 13,
+   "wrong_pairs": 217
+  },
+  "C Q0 + fill": {
+   "correct": 381,
+   "false": 189,
+   "open": 4,
+   "wrong": 15,
+   "wrong_pairs": 211
+  },
+  "H Q10": {
+   "correct": 375,
+   "false": 161,
+   "open": 15,
+   "wrong": 10,
+   "wrong_pairs": 196
+  },
+  "H Q10 + fill": {
+   "correct": 385,
+   "false": 168,
+   "open": 4,
+   "wrong": 11,
+   "wrong_pairs": 191
+  },
+  "H Q25": {
+   "correct": 378,
+   "false": 127,
+   "open": 15,
+   "wrong": 7,
+   "wrong_pairs": 160
+  },
+  "H Q25 + fill": {
+   "correct": 388,
+   "false": 134,
+   "open": 4,
+   "wrong": 8,
+   "wrong_pairs": 155
+  },
+  "H Q50": {
+   "correct": 382,
+   "false": 72,
+   "open": 15,
+   "wrong": 3,
+   "wrong_pairs": 103
+  },
+  "H Q50 + fill": {
+   "correct": 393,
+   "false": 75,
+   "open": 4,
+   "wrong": 3,
+   "wrong_pairs": 94
+  },
+  "P Q10": {
+   "correct": 389,
+   "false": 166,
+   "open": 8,
+   "wrong": 3,
+   "wrong_pairs": 194
+  },
+  "P Q10 + fill": {
+   "correct": 394,
+   "false": 169,
+   "open": 3,
+   "wrong": 3,
+   "wrong_pairs": 191
+  },
+  "P Q25": {
+   "correct": 397,
+   "false": 144,
+   "open": 1,
+   "wrong": 2,
+   "wrong_pairs": 163
+  },
+  "P Q25 + fill": {
+   "correct": 398,
+   "false": 144,
+   "open": 0,
+   "wrong": 2,
+   "wrong_pairs": 161
+  },
+  "P Q50": {
+   "correct": 398,
+   "false": 92,
+   "open": 2,
+   "wrong": 0,
+   "wrong_pairs": 108
+  },
+  "P Q50 + fill": {
+   "correct": 399,
+   "false": 92,
+   "open": 1,
+   "wrong": 0,
+   "wrong_pairs": 106
+  },
+  "S Q10": {
+   "correct": 389,
+   "false": 166,
+   "open": 8,
+   "wrong": 3,
+   "wrong_pairs": 194
+  },
+  "S Q10 + fill": {
+   "correct": 394,
+   "false": 169,
+   "open": 3,
+   "wrong": 3,
+   "wrong_pairs": 191
+  },
+  "S Q25": {
+   "correct": 395,
+   "false": 137,
+   "open": 3,
+   "wrong": 2,
+   "wrong_pairs": 160
+  },
+  "S Q25 + fill": {
+   "correct": 396,
+   "false": 138,
+   "open": 2,
+   "wrong": 2,
+   "wrong_pairs": 159
+  },
+  "S Q50": {
+   "correct": 395,
+   "false": 81,
+   "open": 5,
+   "wrong": 0,
+   "wrong_pairs": 103
+  },
+  "S Q50 + fill": {
+   "correct": 396,
+   "false": 82,
+   "open": 4,
+   "wrong": 0,
+   "wrong_pairs": 102
+  },
+  "T Q10": {
+   "correct": 388,
+   "false": 166,
+   "open": 9,
+   "wrong": 3,
+   "wrong_pairs": 195
+  },
+  "T Q10 + fill": {
+   "correct": 394,
+   "false": 169,
+   "open": 3,
+   "wrong": 3,
+   "wrong_pairs": 191
+  },
+  "T Q25": {
+   "correct": 394,
+   "false": 141,
+   "open": 4,
+   "wrong": 2,
+   "wrong_pairs": 165
+  },
+  "T Q25 + fill": {
+   "correct": 396,
+   "false": 143,
+   "open": 2,
+   "wrong": 2,
+   "wrong_pairs": 164
+  },
+  "T Q50": {
+   "correct": 393,
+   "false": 85,
+   "open": 6,
+   "wrong": 1,
+   "wrong_pairs": 108
+  },
+  "T Q50 + fill": {
+   "correct": 395,
+   "false": 87,
+   "open": 4,
+   "wrong": 1,
+   "wrong_pairs": 107
+  }
+ },
+ "pairs": {
+  "C+fill - C": {
+   "answers_gained": 10,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 10,
+    "open to wrong": 2
+   },
+   "new_wrong": 2,
+   "p_answers": 0.00195,
+   "p_pairs": 0.22656,
+   "pairs_better": 8,
+   "pairs_worse": 3
+  },
+  "P50+fill - H50+fill": {
+   "answers_gained": 6,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 3,
+    "wrong to correct": 3
+   },
+   "new_wrong": 0,
+   "p_answers": 0.03125,
+   "p_pairs": 0.0357,
+   "pairs_better": 8,
+   "pairs_worse": 20
+  },
+  "T10+fill - H10+fill": {
+   "answers_gained": 10,
+   "answers_lost": 1,
+   "moves": {
+    "correct to wrong": 1,
+    "open to correct": 1,
+    "wrong to correct": 9
+   },
+   "new_wrong": 1,
+   "p_answers": 0.01172,
+   "p_pairs": 0.83181,
+   "pairs_better": 10,
+   "pairs_worse": 12
+  },
+  "T25 - H25+fill": {
+   "answers_gained": 8,
+   "answers_lost": 2,
+   "moves": {
+    "correct to open": 2,
+    "open to correct": 2,
+    "wrong to correct": 6
+   },
+   "new_wrong": 0,
+   "p_answers": 0.10938,
+   "p_pairs": 0.20049,
+   "pairs_better": 11,
+   "pairs_worse": 19
+  },
+  "T25+fill - H25+fill": {
+   "answers_gained": 8,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 2,
+    "wrong to correct": 6
+   },
+   "new_wrong": 0,
+   "p_answers": 0.00781,
+   "p_pairs": 0.18493,
+   "pairs_better": 10,
+   "pairs_worse": 18
+  },
+  "T50 - H50+fill": {
+   "answers_gained": 3,
+   "answers_lost": 3,
+   "moves": {
+    "correct to open": 2,
+    "correct to wrong": 1,
+    "wrong to correct": 3
+   },
+   "new_wrong": 1,
+   "p_answers": 1.0,
+   "p_pairs": 0.0169,
+   "pairs_better": 5,
+   "pairs_worse": 17
+  },
+  "T50+fill - H50+fill": {
+   "answers_gained": 3,
+   "answers_lost": 1,
+   "moves": {
+    "correct to wrong": 1,
+    "wrong to correct": 3
+   },
+   "new_wrong": 1,
+   "p_answers": 0.625,
+   "p_pairs": 0.0266,
+   "pairs_better": 5,
+   "pairs_worse": 16
+  }
+ }
+}

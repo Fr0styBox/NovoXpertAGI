@@ -1,0 +1,341 @@
+{
+ "diagnostic": "XR-CONTROL-01",
+ "scope": "private development data, familiar forms only; forward passes on existing checkpoints; no training or reader change",
+ "verdict": {
+  "first_demonstrated_failure": "The effect head does not fit the training contrast: one constant class on all 768 effect links of the 384 balanced training rows (both seeds).",
+  "mechanism": "UNRESOLVED"
+ },
+ "score_equation": "score(i,r,j) = max over valid (token t, slot s) of [ type_head(h_t + slot_s)[r] + log_softmax_src(t,s,.)[i] + log_softmax_dst(t,s,.)[j] ]; NULL = 0. The pointer does not depend on r, so at a fixed (t,s) the unseen-minus-seen margin is the type-head difference alone; the max is taken separately per relation.",
+ "slot_inputs": "h_t = LayerNorm(psi_t + Linear(psi_{t-3..t+3}) + Linear(edge-weighted sums of psi, out and in, all worlds)); slot state = h_t + slot_s. Input is the lexer token stream (including INDENT, DEDENT, NEWLINE) with identifiers abstracted. Parser block membership and evaluator labels are not given to the reader.",
+ "training_label_matrix": {
+  "columns": "form|branch|target|relation: row count",
+  "cells": {
+   "in|continue|append_record|guards_unseen": 48,
+   "in|continue|insert_key|guards_unseen": 48,
+   "in|direct|append_record|guards_seen": 48,
+   "in|direct|insert_key|guards_seen": 48,
+   "nin|continue|append_record|guards_seen": 48,
+   "nin|continue|insert_key|guards_seen": 48,
+   "nin|direct|append_record|guards_unseen": 48,
+   "nin|direct|insert_key|guards_unseen": 48,
+   "not_in|continue|append_record|guards_seen": 48,
+   "not_in|continue|insert_key|guards_seen": 48,
+   "not_in|direct|append_record|guards_unseen": 48,
+   "not_in|direct|insert_key|guards_unseen": 48,
+   "not_nin|continue|append_record|guards_unseen": 48,
+   "not_nin|continue|insert_key|guards_unseen": 48,
+   "not_nin|direct|append_record|guards_seen": 48,
+   "not_nin|direct|insert_key|guards_seen": 48
+  }
+ },
+ "training_fit": {
+  "22201": {
+   "training_rows": 384,
+   "effect_links_correct": "384/768",
+   "effect_predictions": {
+    "guards_seen": 768
+   },
+   "mean_effect_CE": 0.741,
+   "chance_CE_two_way": 0.693,
+   "other_positive_links_correct": "2048/2048"
+  },
+  "22202": {
+   "training_rows": 384,
+   "effect_links_correct": "384/768",
+   "effect_predictions": {
+    "guards_unseen": 768
+   },
+   "mean_effect_CE": 0.75,
+   "chance_CE_two_way": 0.693,
+   "other_positive_links_correct": "1989/2048"
+  }
+ },
+ "training_pair_loss": {
+  "22201": {
+   "pair_first32": 1.903,
+   "pair_201_232": 0.1051,
+   "pair_last32": 0.1003,
+   "span_last32": 0.0005,
+   "updates": 320
+  },
+  "22202": {
+   "pair_first32": 1.8706,
+   "pair_201_232": 0.1341,
+   "pair_last32": 0.1277,
+   "span_last32": 0.001,
+   "updates": 320
+  }
+ },
+ "loss_arithmetic": "Balanced pair loss gives effect links 0.5*768/(768+2048)=0.136 of the total; 0.136 times their mean CE (0.741, 0.750) is about 0.10, the size of the final pair loss. This is consistent with effect links supplying most of the remaining loss (not separately logged).",
+ "panel": {
+  "cases": 24,
+  "quartets": 6,
+  "overlap_with_training": {
+   "exact_code": 0,
+   "abstracted_sequence": 18
+  },
+  "seeds": {
+   "22201": {
+    "score": {
+     "assigned": 24,
+     "counts": {
+      "both_exact": 12,
+      "branch_pairs_both_exact": 0,
+      "condition_exact": 24,
+      "effect_exact": 12,
+      "equivalent_spelling_pairs_both_exact": 6,
+      "no_effect": 0,
+      "predicate_pairs_both_exact": 0,
+      "quartets_both_exact": 0,
+      "wrong_effect": 12
+     },
+     "limit": "The two endpoints are condition span and control effect only. No graph, admission or behavior claim.",
+     "missing_rows": 0,
+     "pairs_per_axis": 12,
+     "quartets": 6,
+     "raw_effects_by_cell": {
+      "a0b0": {
+       "keep_seen": 6
+      },
+      "a0b1": {
+       "keep_seen": 6
+      },
+      "a1b0": {
+       "keep_seen": 6
+      },
+      "a1b1": {
+       "keep_seen": 6
+      }
+     }
+    },
+    "direction": "12 true keep_unseen read as keep_seen; 0 reverse"
+   },
+   "22202": {
+    "score": {
+     "assigned": 24,
+     "counts": {
+      "both_exact": 12,
+      "branch_pairs_both_exact": 0,
+      "condition_exact": 24,
+      "effect_exact": 12,
+      "equivalent_spelling_pairs_both_exact": 6,
+      "no_effect": 0,
+      "predicate_pairs_both_exact": 0,
+      "quartets_both_exact": 0,
+      "wrong_effect": 12
+     },
+     "limit": "The two endpoints are condition span and control effect only. No graph, admission or behavior claim.",
+     "missing_rows": 0,
+     "pairs_per_axis": 12,
+     "quartets": 6,
+     "raw_effects_by_cell": {
+      "a0b0": {
+       "keep_unseen": 6
+      },
+      "a0b1": {
+       "keep_unseen": 6
+      },
+      "a1b0": {
+       "keep_unseen": 6
+      },
+      "a1b1": {
+       "keep_unseen": 6
+      }
+     }
+    },
+    "direction": "12 true keep_seen read as keep_unseen; 0 reverse"
+   }
+  }
+ },
+ "slot_analysis": {
+  "22201": {
+   "max_margin_min_mean_max_n": {
+    "insert:a0b0": [
+     -0.66,
+     -0.62,
+     -0.6,
+     6
+    ],
+    "insert:a0b1": [
+     -0.65,
+     -0.62,
+     -0.6,
+     6
+    ],
+    "insert:a1b0": [
+     -0.66,
+     -0.62,
+     -0.61,
+     6
+    ],
+    "insert:a1b1": [
+     -0.62,
+     -0.61,
+     -0.58,
+     6
+    ],
+    "append:a0b0": [
+     -0.66,
+     -0.62,
+     -0.6,
+     6
+    ],
+    "append:a0b1": [
+     -0.65,
+     -0.62,
+     -0.6,
+     6
+    ],
+    "append:a1b0": [
+     -0.66,
+     -0.62,
+     -0.61,
+     6
+    ],
+    "append:a1b1": [
+     -0.62,
+     -0.61,
+     -0.59,
+     6
+    ]
+   },
+   "winning_tokens_unseen_seen_sameSlot": {
+    "('insert', '<NEWLINE>', '<NEWLINE>', True)": 24,
+    "('append', '<NEWLINE>', '<NEWLINE>', True)": 24
+   },
+   "fixed_slot_margin_all": [
+    -0.66,
+    0.29,
+    1.0
+   ],
+   "links_below_null": 0,
+   "missing_candidate_rows": 0,
+   "aligned_slot_positions": 802,
+   "abs_main_predicate": {
+    "mean": 0.0185,
+    "max": 0.235
+   },
+   "abs_main_branch": {
+    "mean": 0.0292,
+    "max": 0.303
+   },
+   "abs_interaction": {
+    "mean": 0.012,
+    "max": 0.063
+   },
+   "slot_positions_with_correct_four_cell_sign_pattern": 0
+  },
+  "22202": {
+   "max_margin_min_mean_max_n": {
+    "insert:a0b0": [
+     0.62,
+     0.66,
+     0.76,
+     6
+    ],
+    "insert:a0b1": [
+     0.76,
+     0.81,
+     0.88,
+     6
+    ],
+    "insert:a1b0": [
+     0.59,
+     0.65,
+     0.73,
+     6
+    ],
+    "insert:a1b1": [
+     0.76,
+     0.81,
+     0.88,
+     6
+    ],
+    "append:a0b0": [
+     0.56,
+     0.73,
+     0.88,
+     6
+    ],
+    "append:a0b1": [
+     0.58,
+     0.68,
+     0.85,
+     6
+    ],
+    "append:a1b0": [
+     0.48,
+     0.7,
+     0.85,
+     6
+    ],
+    "append:a1b1": [
+     0.46,
+     0.66,
+     0.84,
+     6
+    ]
+   },
+   "winning_tokens_unseen_seen_sameSlot": {
+    "('insert', '<id>', '<id>', True)": 24,
+    "('append', '<id>', '<id>', False)": 13,
+    "('append', '<id>', '<id>', True)": 11
+   },
+   "fixed_slot_margin_all": [
+    -0.5,
+    0.61,
+    1.64
+   ],
+   "links_below_null": 0,
+   "missing_candidate_rows": 0,
+   "aligned_slot_positions": 802,
+   "abs_main_predicate": {
+    "mean": 0.0272,
+    "max": 0.294
+   },
+   "abs_main_branch": {
+    "mean": 0.0458,
+    "max": 0.378
+   },
+   "abs_interaction": {
+    "mean": 0.0217,
+    "max": 0.127
+   },
+   "slot_positions_with_correct_four_cell_sign_pattern": 0
+  }
+ },
+ "slot_analysis_key": "margin = unseen minus seen; a = predicate sense, b = branch style; correct label is unseen iff a == b.",
+ "acceptance_vs_product": {
+  "reader_rows_refused": 0,
+  "effect_links_accepted_above_null": "all",
+  "cases_with_correct_condition": "24/24 per seed",
+  "cases_with_correct_condition_and_effect": "12/24 per seed (equal to chance)",
+  "usable_control_bindings_demonstrated": 0,
+  "product_events_measured": 0,
+  "integration_milestone": "OPEN"
+ },
+ "reachability": {
+  "abstract_writes_over_two_same_key_records": {
+   "keep_unseen|initially_absent": 1,
+   "keep_seen|initially_absent": 0,
+   "keep_unseen|initially_present": 0,
+   "keep_seen|initially_present": 2
+  },
+  "note": "These forms start with an empty set, so a seen-only update never runs. A static polarity label is not evidence that the branch is reachable."
+ },
+ "missing_evidence": [
+  "Whether a joint head can fit the effect contrast from the frozen token states (needs training).",
+  "Whether max pooling per relation, optimisation or representation causes the underfit.",
+  "Per-group loss was not logged during the original fits.",
+  "Disturbed-edge predictions were produced but not scored for effect.",
+  "No product-path event was measured."
+ ],
+ "recommendation": {
+  "one_intervention": "Paired probe on frozen token states and the same 384 balanced training rows: the original type head against a small joint head conditioned on the pooled condition span and target span. Declare in advance: fit the 768 training effect links first, then 6/6 quartets per seed on this panel. If the joint head cannot fit the training links, the frozen representation is the limit and a minimal context path is next. Credit a truth-table solver given parser facts as a control, not as learned behaviour.",
+  "executed": false,
+  "XL": "separate owner decision"
+ },
+ "elapsed_seconds": 806,
+ "budget_seconds": 1800,
+ "limits": "one serial worker, two CPU threads, no network, no GPU, no training"
+}

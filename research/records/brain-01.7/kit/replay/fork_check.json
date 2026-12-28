@@ -1,0 +1,197 @@
+{
+  "joint": {
+    "counts": {
+      "NO": 9,
+      "extra_ordinary_questions": 6,
+      "at_least_one_active_slot_earned": 6,
+      "slot_values_earned": 7,
+      "changed_slot_values": 5,
+      "distinct_root_pairs_local_simulation": 6,
+      "wrong_values": 0,
+      "all_active_slots_recovered_correctly": 5,
+      "mixed_with_a_value_earned": 2,
+      "earned_with_matching_archived_view": 6,
+      "matched_view_delta_only": 21,
+      "match_transition_0_to_1": 21,
+      "restorations_of_answers_lost_by_bundle_veto": 7,
+      "distinct_pairs": 1,
+      "distinct_episodes": 2,
+      "distinct_improved_cases": 7,
+      "distinct_harmed_cases": 0,
+      "ordered_evidence_pairs": 3,
+      "distinct_family_roots_for_earned": 4
+    },
+    "rows": [
+      [
+        "e1",
+        "wrong",
+        1,
+        false,
+        0,
+        false
+      ],
+      [
+        "e1",
+        "wrong",
+        1,
+        false,
+        0,
+        false
+      ],
+      [
+        "e3",
+        "wrong",
+        1,
+        false,
+        0,
+        false
+      ],
+      [
+        "e4",
+        "mixed",
+        2,
+        true,
+        2,
+        true
+      ],
+      [
+        "e4",
+        "wrong",
+        1,
+        true,
+        1,
+        true
+      ],
+      [
+        "e4",
+        "wrong",
+        1,
+        true,
+        1,
+        true
+      ],
+      [
+        "e5",
+        "mixed",
+        2,
+        true,
+        1,
+        true
+      ],
+      [
+        "e5",
+        "wrong",
+        1,
+        true,
+        1,
+        true
+      ],
+      [
+        "e5",
+        "wrong",
+        1,
+        true,
+        1,
+        true
+      ]
+    ]
+  },
+  "joint_plus_fresh": {
+    "counts": {
+      "NO": 9,
+      "extra_ordinary_questions": 7,
+      "at_least_one_active_slot_earned": 7,
+      "slot_values_earned": 8,
+      "changed_slot_values": 6,
+      "distinct_root_pairs_local_simulation": 7,
+      "wrong_values": 0,
+      "all_active_slots_recovered_correctly": 6,
+      "mixed_with_a_value_earned": 2,
+      "earned_with_matching_archived_view": 7,
+      "matched_view_delta_only": 23,
+      "match_transition_0_to_1": 23,
+      "restorations_of_answers_lost_by_bundle_veto": 7,
+      "distinct_pairs": 2,
+      "distinct_episodes": 3,
+      "distinct_improved_cases": 9,
+      "distinct_harmed_cases": 0,
+      "ordered_evidence_pairs": 4,
+      "distinct_family_roots_for_earned": 6
+    },
+    "rows": [
+      [
+        "e1",
+        "wrong",
+        1,
+        false,
+        0,
+        false
+      ],
+      [
+        "e1",
+        "wrong",
+        1,
+        false,
+        0,
+        false
+      ],
+      [
+        "e3",
+        "wrong",
+        1,
+        true,
+        1,
+        true
+      ],
+      [
+        "e4",
+        "mixed",
+        2,
+        true,
+        2,
+        true
+      ],
+      [
+        "e4",
+        "wrong",
+        1,
+        true,
+        1,
+        true
+      ],
+      [
+        "e4",
+        "wrong",
+        1,
+        true,
+        1,
+        true
+      ],
+      [
+        "e5",
+        "mixed",
+        2,
+        true,
+        1,
+        true
+      ],
+      [
+        "e5",
+        "wrong",
+        1,
+        true,
+        1,
+        true
+      ],
+      [
+        "e5",
+        "wrong",
+        1,
+        true,
+        1,
+        true
+      ]
+    ]
+  },
+  "limits": "Additional simulated labels from archived references. A term is richer than a bit. Shared reader, generator and checker. The positive gate uses two distinct family roots, not two independent authorities. Matching views are descriptive only. No live conflict was resolved and no database was written."
+}

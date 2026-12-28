@@ -1,0 +1,66 @@
+{
+ "arm": "tiling",
+ "piece": "refusals",
+ "threads": 2,
+ "weights": "served",
+ "torch": "2.15.0+cpu",
+ "source": "615ff07cab610bc94b9b6fe0955ed5025344619f37555165cb0177ce3dd891a0",
+ "complete": true,
+ "seconds": 10.8,
+ "rows": {
+  "refused-a3-code": {
+   "refused": [
+    "UnsupportedInputError",
+    "not an A3 problem: expected 'nodes ... ; facts ... query ...'"
+   ]
+  },
+  "refused-a3-empty": {
+   "refused": [
+    "UnsupportedInputError",
+    "not an A3 problem: expected 'nodes ... ; facts ... query ...'"
+   ]
+  },
+  "refused-a3-bad-width": {
+   "refused": [
+    "UnsupportedInputError",
+    "facts must follow the header, nine tokens each"
+   ]
+  },
+  "refused-a3-no-question": {
+   "refused": [
+    "UnsupportedInputError",
+    "not an A3 problem: expected 'nodes ... ; facts ... query ...'"
+   ]
+  },
+  "refused-a3-too-long": {
+   "refused": [
+    "UnsupportedInputError",
+    "773 tokens; the limit is 768"
+   ]
+  },
+  "refused-nt3-no-gender": {
+   "refused": [
+    "UnsupportedInputError",
+    "[Cleo] has no gender entry"
+   ]
+  },
+  "refused-nt3-not-mentioned": {
+   "refused": [
+    "UnsupportedInputError",
+    "every person must be mentioned in the story as [Name]"
+   ]
+  },
+  "refused-nt3-same-person": {
+   "refused": [
+    "UnsupportedInputError",
+    "the question must name two different persons of the story"
+   ]
+  },
+  "refused-nt3-code": {
+   "refused": [
+    "UnsupportedInputError",
+    "every person must be mentioned in the story as [Name]"
+   ]
+  }
+ }
+}

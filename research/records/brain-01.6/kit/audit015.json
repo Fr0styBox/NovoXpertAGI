@@ -1,0 +1,480 @@
+{
+  "inventory": 16,
+  "planned_scores": 6912,
+  "unique_targets": 96,
+  "recorded_study_cost": {
+    "cap": 1500,
+    "kind": "total",
+    "merges": 0,
+    "network_calls": 0,
+    "pushes": 0,
+    "reader_stories": 588,
+    "real_teacher_replies": {
+      "menu": 32,
+      "prior": 8
+    },
+    "seconds": 1310.9,
+    "simulated_fact_checks": "no live checker; every reply is computed from the reference",
+    "training": 0
+  },
+  "trace_supported": {
+    "right>right": 14,
+    "open>right": 37,
+    "open>open": 26,
+    "wrong>wrong": 2,
+    "wrong>right": 1
+  },
+  "trace_all_by_role": {
+    "unaffected_right>right": 14,
+    "designated_open>right": 37,
+    "unsupported_open>open": 16,
+    "designated_open>open": 24,
+    "designated_wrong>wrong": 2,
+    "designated_wrong>right": 1,
+    "unaffected_open>open": 2
+  },
+  "trace_designated_slot_attribution": {
+    "new_resolution": 19,
+    "confirmation": 19
+  },
+  "full_menu": {
+    "score_positive=False,gain=False": 19,
+    "score_positive=True,gain=True": 13
+  },
+  "episodes": {
+    "e0": {
+      "gains": {
+        "q0": 0,
+        "q1": 4,
+        "q2": 4,
+        "q3": 0
+      },
+      "choices": {
+        "uniform": [
+          "q0",
+          "q1",
+          "q2",
+          "q3"
+        ],
+        "positive_forecast": [
+          "q1",
+          "q2"
+        ],
+        "split_best_ties": [
+          "q0"
+        ],
+        "trace_best_ties": [
+          "q1",
+          "q2"
+        ],
+        "actual_trace": [
+          "q2"
+        ],
+        "actual_forecast": [
+          "q2"
+        ],
+        "actual_split": [
+          "q0"
+        ],
+        "R": [
+          "q2"
+        ],
+        "oracle": [
+          "q1"
+        ]
+      }
+    },
+    "e1": {
+      "gains": {
+        "q0": 4,
+        "q1": 0,
+        "q2": 0,
+        "q3": 0
+      },
+      "choices": {
+        "uniform": [
+          "q0",
+          "q1",
+          "q2",
+          "q3"
+        ],
+        "positive_forecast": [
+          "q0"
+        ],
+        "split_best_ties": [
+          "q1",
+          "q3"
+        ],
+        "trace_best_ties": [
+          "q0"
+        ],
+        "actual_trace": [
+          "q0"
+        ],
+        "actual_forecast": [
+          "q0"
+        ],
+        "actual_split": [
+          "q3"
+        ],
+        "R": [
+          "q0"
+        ],
+        "oracle": [
+          "q0"
+        ]
+      }
+    },
+    "e2": {
+      "gains": {
+        "q0": 0,
+        "q1": 4,
+        "q2": 0,
+        "q3": 0
+      },
+      "choices": {
+        "uniform": [
+          "q0",
+          "q1",
+          "q2",
+          "q3"
+        ],
+        "positive_forecast": [
+          "q1"
+        ],
+        "split_best_ties": [
+          "q2"
+        ],
+        "trace_best_ties": [
+          "q1"
+        ],
+        "actual_trace": [
+          "q1"
+        ],
+        "actual_forecast": [
+          "q1"
+        ],
+        "actual_split": [
+          "q2"
+        ],
+        "R": [
+          "q1"
+        ],
+        "oracle": [
+          "q1"
+        ]
+      }
+    },
+    "e3": {
+      "gains": {
+        "q0": 0,
+        "q1": 4,
+        "q2": 0,
+        "q3": 0
+      },
+      "choices": {
+        "uniform": [
+          "q0",
+          "q1",
+          "q2",
+          "q3"
+        ],
+        "positive_forecast": [
+          "q1"
+        ],
+        "split_best_ties": [
+          "q0",
+          "q2"
+        ],
+        "trace_best_ties": [
+          "q1"
+        ],
+        "actual_trace": [
+          "q1"
+        ],
+        "actual_forecast": [
+          "q1"
+        ],
+        "actual_split": [
+          "q2"
+        ],
+        "R": [
+          "q1"
+        ],
+        "oracle": [
+          "q1"
+        ]
+      }
+    },
+    "e4": {
+      "gains": {
+        "q0": 0,
+        "q1": 5,
+        "q2": 5,
+        "q3": 8
+      },
+      "choices": {
+        "uniform": [
+          "q0",
+          "q1",
+          "q2",
+          "q3"
+        ],
+        "positive_forecast": [
+          "q1",
+          "q2",
+          "q3"
+        ],
+        "split_best_ties": [
+          "q1",
+          "q2",
+          "q3"
+        ],
+        "trace_best_ties": [
+          "q3"
+        ],
+        "actual_trace": [
+          "q3"
+        ],
+        "actual_forecast": [
+          "q3"
+        ],
+        "actual_split": [
+          "q2"
+        ],
+        "R": [
+          "q3"
+        ],
+        "oracle": [
+          "q3"
+        ]
+      }
+    },
+    "e5": {
+      "gains": {
+        "q0": 7,
+        "q1": 0,
+        "q2": 4,
+        "q3": 0
+      },
+      "choices": {
+        "uniform": [
+          "q0",
+          "q1",
+          "q2",
+          "q3"
+        ],
+        "positive_forecast": [
+          "q0",
+          "q2"
+        ],
+        "split_best_ties": [
+          "q0",
+          "q2"
+        ],
+        "trace_best_ties": [
+          "q0"
+        ],
+        "actual_trace": [
+          "q0"
+        ],
+        "actual_forecast": [
+          "q0"
+        ],
+        "actual_split": [
+          "q0"
+        ],
+        "R": [
+          "q0"
+        ],
+        "oracle": [
+          "q0"
+        ]
+      }
+    },
+    "e6": {
+      "gains": {
+        "q0": 2,
+        "q1": 6,
+        "q2": 0,
+        "q3": 0
+      },
+      "choices": {
+        "uniform": [
+          "q0",
+          "q1",
+          "q2",
+          "q3"
+        ],
+        "positive_forecast": [
+          "q0",
+          "q1"
+        ],
+        "split_best_ties": [
+          "q1"
+        ],
+        "trace_best_ties": [
+          "q0",
+          "q1"
+        ],
+        "actual_trace": [
+          "q0"
+        ],
+        "actual_forecast": [
+          "q0"
+        ],
+        "actual_split": [
+          "q1"
+        ],
+        "R": [
+          "q1"
+        ],
+        "oracle": [
+          "q1"
+        ]
+      }
+    },
+    "e7": {
+      "gains": {
+        "q0": 0,
+        "q1": 5,
+        "q2": 0,
+        "q3": 0
+      },
+      "choices": {
+        "uniform": [
+          "q0",
+          "q1",
+          "q2",
+          "q3"
+        ],
+        "positive_forecast": [
+          "q1"
+        ],
+        "split_best_ties": [
+          "q3"
+        ],
+        "trace_best_ties": [
+          "q1"
+        ],
+        "actual_trace": [
+          "q1"
+        ],
+        "actual_forecast": [
+          "q1"
+        ],
+        "actual_split": [
+          "q3"
+        ],
+        "R": [
+          "q1"
+        ],
+        "oracle": [
+          "q1"
+        ]
+      }
+    }
+  },
+  "net_by_arm": {
+    "uniform": 15.5,
+    "positive_forecast": 36.5,
+    "split_best_ties": 17.5,
+    "trace_best_ties": 40.0,
+    "actual_trace": 38.0,
+    "actual_forecast": 38.0,
+    "actual_split": 18.0,
+    "R": 42.0,
+    "oracle": 42.0
+  },
+  "lifecycle": {
+    "legacy_before": 16,
+    "legacy_after": 0,
+    "legacy_late": 0,
+    "rebuilds": 48,
+    "withdrawals": 40,
+    "nonempty": 20,
+    "rules_before": 25,
+    "rules_after": 5
+  },
+  "natural": {
+    "transitions": {
+      "open>right": 1587,
+      "wrong>wrong": 1,
+      "right>wrong": 13,
+      "open>wrong": 47,
+      "wrong>right": 11
+    },
+    "clashes": 25,
+    "distinct_IDs": {
+      "open>right": 402,
+      "wrong>wrong": 1,
+      "right>wrong": 12,
+      "open>wrong": 21,
+      "wrong>right": 8
+    },
+    "any_new_error_ids": 23,
+    "clash_correct_and_cost": {
+      "keep": 13.0,
+      "accept": 11.0,
+      "exclusive": 24.0,
+      "exclusive_present": 13.0,
+      "gap2": 18.0,
+      "new_shorter": 25.0,
+      "alert_first_calls": 24.0,
+      "alert_first_right": 18.5,
+      "alert_first_five": 18.31547619047619,
+      "alert_first_flipped": 14.80952380952381,
+      "alert_only_calls": 14.0,
+      "alert_only_right": 17.5,
+      "alert_only_five": 17.275,
+      "alert_only_flipped": 13.0,
+      "difference_calls": 24.0,
+      "difference_right": 18.166666666666668,
+      "difference_five": 17.722559523809522,
+      "difference_flipped": 9.28452380952381
+    }
+  },
+  "challenge": {
+    "transitions": {
+      "right>open": 11,
+      "right>wrong": 12,
+      "wrong>right": 5,
+      "open>wrong": 12,
+      "open>right": 8,
+      "wrong>wrong": 8,
+      "wrong>open": 1
+    },
+    "clashes": 25,
+    "distinct_IDs": {
+      "right>open": 11,
+      "right>wrong": 12,
+      "wrong>right": 5,
+      "open>wrong": 12,
+      "open>right": 8,
+      "wrong>wrong": 8,
+      "wrong>open": 1
+    },
+    "any_new_error_ids": 24,
+    "clash_correct_and_cost": {
+      "keep": 12.0,
+      "accept": 5.0,
+      "exclusive": 13.0,
+      "exclusive_present": 18.0,
+      "gap2": 9.0,
+      "new_shorter": 25.0,
+      "alert_first_calls": 24.0,
+      "alert_first_right": 15.0,
+      "alert_first_five": 14.734166666666667,
+      "alert_first_flipped": 9.683333333333334,
+      "alert_only_calls": 7.0,
+      "alert_only_right": 14.0,
+      "alert_only_five": 13.9,
+      "alert_only_flipped": 12.0,
+      "difference_calls": 24.0,
+      "difference_right": 14.25,
+      "difference_five": 13.905833333333334,
+      "difference_flipped": 7.366666666666666
+    }
+  },
+  "limits": "Opaque alias export only. Ties averaged. Rule comparisons on exposed outcomes are exploratory. Repeated IDs and scopes are dependent. Challenge IDs are not distinct families."
+}

@@ -1,0 +1,132 @@
+{
+ "checks": [
+  {
+   "check": "Transfer: answers per branch and state",
+   "compared": 5616,
+   "mismatches": 0,
+   "note": "own solver; before, after, removed, restored, other scope, withdrawn"
+  },
+  {
+   "check": "Transfer: donor forecasts and two-source elimination",
+   "compared": 192,
+   "mismatches": 0,
+   "note": "40 donors; rules of 48 branches in three states"
+  },
+  {
+   "check": "Transfer: question selection",
+   "compared": 48,
+   "mismatches": 0,
+   "note": "trace, forecast, separation; warm and cold"
+  },
+  {
+   "check": "Transfer: decisions and scored rows",
+   "compared": 15360,
+   "mismatches": 0,
+   "note": ""
+  },
+  {
+   "check": "Transfer: totals",
+   "compared": 449,
+   "mismatches": 0,
+   "note": "trace = forecast: accept +38 net, keep and defer +37, 0 new wrong, 0 when rules are removed; separation over ties 17.5 (15 to 21)"
+  },
+  {
+   "check": "Digests of plans, states, decisions",
+   "compared": 5,
+   "mismatches": 0,
+   "note": "file times also in the planned order; 32 frozen files unchanged"
+  },
+  {
+   "check": "Store: own SQL on 48 main files, 48 copies and 48 clean rebuilds",
+   "compared": 779,
+   "mismatches": 0,
+   "note": "53 of 53 live rules rest on two or more live unrevoked origins; all receipts and wholly dependent rules of the 40 revoked origins are inactive; rebuild equal 48 of 48"
+  },
+  {
+   "check": "Store: counts",
+   "compared": 86,
+   "mismatches": 0,
+   "note": "25 rules before withdrawal, 5 after, all 5 in five-receipt branches; 40 of 40 replays answered withdrawn, revoked, revoked, unresolved"
+  },
+  {
+   "check": "Store: 12 old branches",
+   "compared": 48,
+   "mismatches": 0,
+   "note": "old code 16 rules before and 16 after withdrawal; repaired store 16 and 0"
+  },
+  {
+   "check": "Clashes, natural: changes, rivals, menus, NO answers, hash choice",
+   "compared": 8646,
+   "mismatches": 0,
+   "note": "1,659 changes in 452 stories, 25 clashes in 21 stories"
+  },
+  {
+   "check": "Clashes, natural: truth of every claim and outcome per clash",
+   "compared": 962,
+   "mismatches": 0,
+   "note": ""
+  },
+  {
+   "check": "Clashes, natural: policy totals and differences",
+   "compared": 224,
+   "mismatches": 0,
+   "note": "three checkers, both fallbacks"
+  },
+  {
+   "check": "Clashes, challenge: changes, rivals, menus, NO answers, hash choice",
+   "compared": 636,
+   "mismatches": 0,
+   "note": "57 cases, 25 clashes"
+  },
+  {
+   "check": "Clashes, challenge: truth of every claim and outcome per clash",
+   "compared": 861,
+   "mismatches": 0,
+   "note": ""
+  },
+  {
+   "check": "Clashes, challenge: policy totals and differences",
+   "compared": 722,
+   "mismatches": 0,
+   "note": "three checkers, both fallbacks"
+  },
+  {
+   "check": "Challenge: category, fault type, reference, cells",
+   "compared": 172,
+   "mismatches": 0,
+   "note": ""
+  },
+  {
+   "check": "Natural: reference and reading counts",
+   "compared": 453,
+   "mismatches": 0,
+   "note": "237 exact, 404 right, 24 wrong, 24 open"
+  },
+  {
+   "check": "Main difference, new seed and 20,000 draws",
+   "compared": 2,
+   "mismatches": 0,
+   "note": "right checker +11.0 (2.0 to 22.0); 5 % errors +10.63 (1.93 to 21.01)"
+  }
+ ],
+ "problems": [
+  "No wrong number was found.",
+  "The +11 is a difference of right minus wrong. It equals 5.5 more right answers (18.5 against 13 of 25). It comes from 5 stories that improve, 1 that gets worse and 15 that do not change; an exact sign-flip test over stories gives p = 0.063 with a right checker and 0.040 at 5 % errors. The word 'beats' is stronger than this carries.",
+  "The benefit of the alert order is not shown: with a right checker, alert first exceeds a plain choice from the difference pool by 0.67 (0 to 2), from one story. The plain difference choice also exceeds keep, by 10.33 (1.33 to 21.33).",
+  "With accept as the fallback the difference to keep is +11.12, but the interval is -6.2 to 28.7. The clear interval holds for the keep fallback only.",
+  "The checker knows only links stated in the story. One claim marked false is implied by the true links, and it causes the only loss; counted as true, the main difference is +12.0 (+11.5 at 5 %). Five further claims in alert-first menus, in 5 clashes, cannot be decided from the stated links.",
+  "The gains by rule kind (25 newly settled, 28 confirmed only) add to 53 although the trace arm gained 38: 15 gains in episodes with both kinds are counted twice.",
+  "The 25 constructed clashes are reported as 25 stories but use 18 distinct true graphs. Resampling by graph hardly changes the interval (0 to 12; at 5 % -0.2 to 11.3)."
+ ],
+ "limitations": [
+  "The composition table was taken from the stored partial tables and matches the published one; lexicon, inverse and type list are the project's.",
+  "Only correct rules are restored in the natural set, so the result says nothing about wrongly learned rules. On constructed clashes the same policy gains 6.0 (0 to 12) and at 5 % errors 5.5 (-0.2 to 11.3).",
+  "The interval resamples only the 21 clash stories. Over all 452 stories it is about 1 to 24, and 1.5 to 22.9 at 5 % errors.",
+  "The natural set stopped at 452 of 600 stories by a time limit during drawing, before any reading. All 452 were read. This costs precision; no source of bias was found.",
+  "No policy code receives the reference. Natural stories are kept only if the correct rules give the reference answer on true links; this uses truth, not readings, and restricts the population.",
+  "Natural set and panel share no full wording, household, identifier or relation chain. They share the generator, the reader and 402 masked single sentences from one template pool.",
+  "Replies lay on disk before the plans were locked. Digests, file times and code order agree with the planned order, but files cannot prove that nothing was read early.",
+  "The 8 transfer episodes use 4 rule pairs, each twice, and were chosen so that a rule can be earned."
+ ],
+ "seconds": 36
+}
