@@ -41,6 +41,7 @@ The integration merge `71736e5` joins the core milestones and the editor. Both s
 | Real ERGT reader for code | **Unavailable**. Private readers cover A3 and NT3 kinship text only. NT3 inference also needs PyTorch, absent on the migration host | Private wrapper outside the repository answers `unsupported_task` for code |
 | Rehearsal: receipt case 800 / 900 / 883, relay, revocation, version sets | Done with the fixture provider | [test_v3_service.py](../tests/integration/test_v3_service.py) |
 | World journal sidecar, shadow import, rollback drill | Done on invented data | [test_world.py](../tests/integration/test_world.py) |
+| Withdrawal by origin | In review, invented data. A renamed copy no longer keeps a rule alive when the records are bound to their origins. The commands do not bind yet | [evidence-and-flow.md](specifications/evidence-and-flow.md#withdrawal-by-origin), [test_world_roots.py](../tests/integration/test_world_roots.py) |
 | Data-only exchange and withdrawal | Done in a local journal. No signatures or transport | [test_exchange.py](../tests/integration/test_exchange.py) |
 | 100-record audit | **Open**. 0 reviewed, 100 missing | [V3 study](../research/benchmarks/v3-transfer-v1/protocol.md) |
 | Export approval | **Defect fixed, in review**. The approval digest covered the bytes but not the destination, so an approval could be relabelled. It now binds both, which changes the digest format: approvals made before the change are void | [test_export_approval.py](../tests/privacy/test_export_approval.py) |

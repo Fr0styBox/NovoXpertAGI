@@ -11,7 +11,7 @@ Added on the migration branch beside M0–M3, which are unchanged. They follow t
 | Module | Role |
 |---|---|
 | [reader.py](reader.py) | ReaderPort adapter. `FixtureReader` for rehearsals, `ErgtReader` for a private install via `NOVOX_ERGT_HOME`. No fallback. `check_response` validates every answer, including the non-learned [AST baseline](../../adapters/readers/ast_baseline.py). |
-| [world.py](world.py) | Versioned world journal sidecar, checkpointed shadow import of the M1 journal, withdrawal floors, rollback delta. |
+| [world.py](world.py) | Versioned world journal sidecar, checkpointed shadow import of the M1 journal, withdrawal floors, optional [evidence roots](../../docs/specifications/evidence-and-flow.md#withdrawal-by-origin), rollback delta. |
 | [service.py](service.py) | Check My Fix, Remember This and Continue Elsewhere over the M0 planner and dispatcher. |
 | [learning.py](learning.py) | Diagnosis, local question drafts, an inert scripted teacher reply. |
 | [exchange.py](exchange.py) | Data-only lesson exchange persisted in the world journal. |
