@@ -12,7 +12,7 @@
 | [flow.py](../../adapters/readers/flow.py) | Relate definitions and uses of values in one Python function (`py.flow/1`) |
 | [flow_check.py](../../scripts/flow_check.py) | Compare the flow reader with CPython bytecode |
 
-**Neither reader is ERGT.** Both are ordinary, non-learned programs over Python's `ast` module and report the provider `ast-baseline`. This repository contains no ERGT reader for code. The `pure` and `hybrid` routes in `profile.py` are reserved for one. Without it they give `unavailable`.
+**Neither reader is ERGT.** Both are ordinary, non-learned programs over Python's `ast` module and report the provider `ast-baseline`. No ERGT reader for code exists. The `pure` and `hybrid` routes in `profile.py` are reserved for one. Without it they give `unavailable`.
 
 ## Status of a reading
 

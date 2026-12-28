@@ -20,7 +20,7 @@ Each lane can be developed, tested and reviewed on its own. The dependency rule 
 | Service | [service.py](../core/orchestration/service.py) | Three actions, one route | [test_v3_service.py](../tests/integration/test_v3_service.py) | reader, rehearsal, world, M0 planner and dispatcher |
 | CLI and editor | [v3.py](../applications/cli/v3.py), [applications/vscode](../applications/vscode/README.md) | Same result through both routes | [test_v3_service.py](../tests/integration/test_v3_service.py), Node tests | service |
 | Research | [V3 study](../research/benchmarks/v3-transfer-v1/protocol.md) | Frozen before data | [test_v3_manifest.py](../tests/reproducibility/test_v3_manifest.py) | nothing from the product |
-| Private reader | Outside this repository | ReaderPort | The owner's own checks | not applicable |
+| ERGT reader | The [ERGT repository](https://github.com/jalaljafari2009/ERGT) | ReaderPort | Its own tests | not applicable |
 
 A reader written by anyone, in any language, can plug in through the JSON contract. It does not need this repository's code and this repository does not need its weights.
 
@@ -63,7 +63,7 @@ These map the [twelve worktree lanes](worktrees.md) to first tasks under design 
 | Desktop | Show uncertainty and the next check in the editor. Verify cancellation and parity with the CLI. | Product integration | Rehearsal command, real Windows host |
 | Papers | Reproduce one public case on a clean checkout. Record command, limitation, failure and exact revision. | New contributors | Not started |
 
-The ERGT team owns real geometry construction. Every other lane can run against the labelled fixtures without private code, weights, accounts, model calls or a GPU. A real software reader is still needed to validate reading quality.
+Real geometry construction is developed in the [ERGT repository](https://github.com/jalaljafari2009/ERGT). Every other lane can run against the labelled fixtures without that code, weights, accounts, model calls or a GPU. A real software reader is still needed to validate reading quality.
 
 ## Tracking a task (proposed)
 

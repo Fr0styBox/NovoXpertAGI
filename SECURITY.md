@@ -10,7 +10,7 @@ Use only reviewed, trusted, in-process workers and checkers with invented inputs
 
 ## Boundary of readers and peer lessons
 
-- **Reader.** A private reader is a separate local program that runs with your permissions, a minimal environment and a time limit. The [contract](docs/specifications/reader-port.md) validates its answer. It does not sandbox the program. Point `NOVOX_ERGT_HOME` only at code you trust. Its readings are proposals.
+- **Reader.** A reader such as ERGT is a separate local program that runs with your permissions, a minimal environment and a time limit. The [contract](docs/specifications/reader-port.md) validates its answer. It does not sandbox the program. Point `NOVOX_ERGT_HOME` only at code you trust. Its readings are proposals.
 - **Peer lessons.** The [exchange code](core/orchestration/exchange.py) accepts data only, refuses unknown fields and versions, and keeps a lesson in quarantine until the recipient's own check passes. It does not verify who sent a record. Signatures and transport are proposed. Do not connect it to a live channel.
 - **Local checks.** Design 3.0 calls for disposable isolated workers with no network, no inherited credentials and bounded resources. That isolation is not built. The current checks run on invented data. Treat text from other nodes as untrusted evidence, never as instructions.
 

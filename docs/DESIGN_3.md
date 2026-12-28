@@ -38,7 +38,7 @@ The figure shows the target and marks what runs today. The [architecture page](a
 
 Three things are easy to confuse: constructing a relation, using it in a proof and keeping it for the next request. Success at one says nothing about the other two. Earlier ERGT work tested them separately and led to the design rules below.
 
-> **Private evidence.** ERGT code, weights, data, results and manuscript are private by owner decision. This edition gives only the resulting design rules. The evidence behind them cannot be reproduced from this repository. Treat each rule as a design choice to test here, not as a published finding.
+> **Where the evidence is.** ERGT was private by owner decision until December 2026, so this edition gives only the resulting design rules. The engine is now public in the [ERGT repository](https://github.com/jalaljafari2009/ERGT), with commands to train and evaluate it. Checkpoints and the CLUTRR-derived data (CC BY-NC 4.0) are not included. The evidence behind these rules cannot be reproduced from this repository. Treat each rule as a design choice to test here, not as a published finding.
 
 | Topic | Design rule |
 |---|---|
@@ -123,7 +123,7 @@ In words: read each region, decide what may enter under which scope, then rebuil
 | Connect regions | Propose candidates by typed identifiers, scopes, conditions and optional similarity. Use a bounded joint read of anchors and evidence to establish identity. Keep alternatives apart while identity is uncertain. | An ambiguous binding stays unresolved and leads to a question for the owner ([test](../tests/integration/test_v3_service.py)). **Implemented**. Joint reads across regions are **Proposed**. |
 | Build a working view | Load only the regions a task needs. Carry preconditions, provenance and disputes into planning. Cache only results that can be rebuilt. | [`project_view`](../core/orchestration/projection.py) and [`World.project`](../core/orchestration/world.py) rebuild from records ([tests](../tests/unit/test_projection.py)). **Implemented**. Region loading and a versioned cache are **Proposed**. |
 
-**Who may act as the reader today.** `FixtureReader` is a test double. `ErgtReader` looks for a private local install and reports a precise status when it is absent. It never falls back to the fixture. A [non-learned baseline](../adapters/readers/ast_baseline.py) recognizes one Python duplicate-filter shape ([tests](../tests/unit/test_ast_reader.py)). It is not ERGT and learns nothing. The three-action service does not use it for decisions about code.
+**Who may act as the reader today.** `FixtureReader` is a test double. `ErgtReader` looks for a local ERGT install and reports a precise status when it is absent. It never falls back to the fixture. A [non-learned baseline](../adapters/readers/ast_baseline.py) recognizes one Python duplicate-filter shape ([tests](../tests/unit/test_ast_reader.py)). It is not ERGT and learns nothing. The three-action service does not use it for decisions about code.
 
 When the reader changes, the journal must hold the evidence needed to build new projections, where retention permits. Mark records that cannot be reproduced for review. Never compare raw scores from separately normalized regions as if they shared one scale.
 
@@ -277,7 +277,7 @@ Founder resources would cover source review, the first reader and the seed packa
 | Developer machine | One on-demand CPU worker with a 512 MiB soft target, cancellation, no background training and no routine external traffic. Measure total added memory, including the editor and child processes. |
 | Local checks | Use disposable isolated workers with selected inputs, no network, no inherited credentials and limits on CPU, time, memory, disk and output. Never run an unreviewed peer binary. |
 
-**State.** The editor starts one short-lived worker per request with a time limit, the rehearsal command can be cancelled, and a private reader runs as a separate process with a timeout and a reduced environment ([reader tests](../tests/unit/test_reader.py), [editor tests](../tests/editor/actions.test.cjs)). **Implemented**. Neither is a sandbox. Isolated workers are **Proposed**. The memory of the rehearsal worker with the fixture reader is on the [status page](STATUS.md#measured-so-far-development-evidence-only). It says nothing about a real reader.
+**State.** The editor starts one short-lived worker per request with a time limit, the rehearsal command can be cancelled, and a local reader runs as a separate process with a timeout and a reduced environment ([reader tests](../tests/unit/test_reader.py), [editor tests](../tests/editor/actions.test.cjs)). **Implemented**. Neither is a sandbox. Isolated workers are **Proposed**. The memory of the rehearsal worker with the fixture reader is on the [status page](STATUS.md#measured-so-far-development-evidence-only). It says nothing about a real reader.
 
 Splitting an input into regions can lower memory and still leave the CPU cost high. Small requests could even get slower. Calibrate for the actual reader and device, offer previews first, leave deeper checks to an explicit request and reduce the authorized scope under load.
 
@@ -372,6 +372,6 @@ The long-term ambition is distributed general intelligence under user control. T
 | Can skills compose beyond one domain? | After independent software replication, test a second domain with a different verifier. Freeze the mechanisms for diagnosis, induction and withdrawal. Document the engineering that transfer required. |
 | Can the network stay independent? | Test alternative publishers, incompatible revisions and trust policies chosen by owners. Measure whether more independent contributors increase recipient value after verification and maintenance costs. |
 
-**Evidence register.** The source design cites private ERGT records. They are not listed here because no reader of this repository could check them. No public claim may rest on them. Evidence that anyone can rerun is on the [status page](STATUS.md) and in the [migration record](MIGRATION.md).
+**Evidence register.** The source design cites ERGT records that were private when it was written. They are not listed here, because no reader of this repository could check them. The [ERGT repository](https://github.com/jalaljafari2009/ERGT) is public since December 2026. A record counts as evidence here only when a public link lets anyone check it. No public claim may rest on the others. Evidence that anyone can rerun is on the [status page](STATUS.md) and in the [migration record](MIGRATION.md).
 
 > **Version boundary.** The data plan, budget, comparison margins and timetable are proposals. None shows that the system has achieved autonomous learning or general intelligence.

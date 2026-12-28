@@ -10,7 +10,7 @@
 The editor worker calls handle() with the same request, so both routes share one
 service. "fixture" mode is a rehearsal and says so in every result.
 
-"read" is not a rehearsal. It takes the owner's own text and uses the private reader or
+"read" is not a rehearsal. It takes the owner's own text and uses the local ERGT reader or
 nothing: there is no fixture and no parser on this path, and no option that selects one.
 
   python -B applications/cli/v3.py read kinship_text --text-file story.txt \\
@@ -166,7 +166,7 @@ def _open_world(path):
 
 
 def read(request, environ=None):
-    """One text to the private reader. It has no other provider and no fallback of its own."""
+    """One text to the local ERGT reader. It has no other provider and no fallback of its own."""
     # Imported here because the editor package ships the rehearsal without these modules.
     from adapters.readers.world_bridge import store_reading
     environ = os.environ if environ is None else environ
@@ -481,7 +481,7 @@ def read_main(argv):
     """The read command has its own parser, so no rehearsal option can reach it."""
     parser = argparse.ArgumentParser(
         prog="v3.py read", allow_abbrev=False,
-        description="Send one text to the private ERGT reader. There is no fixture and no fallback.")
+        description="Send one text to the local ERGT reader. There is no fixture and no fallback.")
     parser.add_argument("task", choices=sorted(READ_TASKS))
     text = parser.add_mutually_exclusive_group(required=True)
     text.add_argument("--text")

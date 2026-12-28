@@ -7,10 +7,11 @@ reading itself. Two providers exist:
 * ``FixtureReader`` is an explicit deterministic test double for rehearsals. Every
   result it returns carries ``provider == "fixture"``. It must never be used for
   user inputs, model scores, promotion to a user journal or release evidence.
-* ``ErgtReader`` talks to a private, separately licensed ERGT install that the
-  owner points to with the ``NOVOX_ERGT_HOME`` environment variable. The install
-  is a program that speaks the JSON contract in docs/specifications/reader-port.md.
-  No ERGT code, weights or data live in this repository.
+* ``ErgtReader`` talks to a separate, local ERGT install that the owner points to
+  with the ``NOVOX_ERGT_HOME`` environment variable. The engine is developed in
+  https://github.com/jalaljafari2009/ERGT. The install is a program that speaks
+  the JSON contract in docs/specifications/reader-port.md. No ERGT code, weights
+  or data live in this repository.
 
 ``check_response`` is the single validator of a decoded response. The non-learned
 AST baseline in adapters/readers/ast_baseline.py uses it under its own provider
@@ -196,7 +197,7 @@ class FixtureReader:
 
 
 class ErgtReader:
-    """Locate a private ERGT install via NOVOX_ERGT_HOME and ask it for a reading."""
+    """Locate a local ERGT install via NOVOX_ERGT_HOME and ask it for a reading."""
 
     provider = "ergt"
 

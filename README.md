@@ -20,7 +20,7 @@ The useful result of that work is small: a rule, the conditions under which it h
 
 *Solid teal parts run today in one local rehearsal on invented data. Dashed amber parts are proposed. The next section gives the details.*
 
-- **A reader builds the geometry.** For each new observation, such as a code change or a test result, it works out who did what to which thing and which readings remain possible. In Design 3.0 that reader is ERGT, a separate private project.
+- **A reader builds the geometry.** For each new observation, such as a code change or a test result, it works out who did what to which thing and which readings remain possible. In Design 3.0 that reader is [ERGT](https://github.com/jalaljafari2009/ERGT), a separate open project.
 - **A world model remembers.** It keeps events, supporting and opposing evidence, and the rules that survived a test, each with its scope and version. A correction or withdrawal must reach every decision that relied on the old belief.
 - **The graph picks one useful next action.** It works back from the goal to the missing condition and forward from the evidence to what is possible. It takes one step, looks at the result and decides again. Stopping with a clear reason is a valid choice.
 - **The owner sets the limits.** Goal, budget, permissions and every export belong to a person. The question budget for outside teachers starts at zero.
@@ -36,7 +36,7 @@ Read [the full design](docs/DESIGN_3.md) or its [printable PDF](docs/NovoXpertAG
 
 | Part | Runs today, with tests | Proposed or missing |
 |---|---|---|
-| Reader | The [contract](docs/specifications/reader-port.md), a labelled test double, a small non-learned baseline for code and an adapter for a private ERGT install | **No ERGT reader for code exists.** A request for it stops with a reason and never falls back to the test double |
+| Reader | The [contract](docs/specifications/reader-port.md), a labelled test double, a small non-learned baseline for code and an adapter for a local [ERGT](https://github.com/jalaljafari2009/ERGT) install | **No ERGT reader for code exists.** A request for it stops with a reason and never falls back to the test double |
 | World model | A local [journal](core/orchestration/world.py) with evidence, corrections and withdrawals | Rebuilding views from real readings |
 | Choosing an action | A [planner and dispatcher](core/orchestration/README.md) that take one permitted step and replan | A learned policy for when to reuse, investigate or stop |
 | Learning | Comparison of fixed rival rules, and a question drafted locally | Inducing new rules. No learning gain has been measured |

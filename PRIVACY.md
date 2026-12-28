@@ -14,7 +14,7 @@ A node keeps a private journal, the public seed it chose and the peer lessons it
 | World journal and export | The [library](core/orchestration/world.py) writes one unencrypted local SQLite file where the caller chooses. Approval of an export covers the exact bytes and the destination. Changing either voids it. |
 | Questions to a teacher | The budget is zero and no remote teacher is connected. A missing private fact goes to the owner, never to a teacher. |
 | [Editor reminders](applications/vscode/README.md) | Plain text in the VS Code profile, saved only when you ask. Erase them per file with the Forget command. |
-| Private reader | If the owner sets `NOVOX_ERGT_HOME`, the text to be read goes to that local program. The adapter does not sandbox it. |
+| Local reader | If the owner sets `NOVOX_ERGT_HOME`, the text to be read goes to that local program. The adapter does not sandbox it. |
 
 ## What the orchestration demonstration sees
 

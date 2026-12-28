@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: MIT
 """The ordinary "read" request, from the command line to a stored relation and an answer.
 
-A stub worker written into a temporary folder stands in for the private install. It claims
+A stub worker written into a temporary folder stands in for a local install. It claims
 the family name the command expects and says "contract-stub" in its version. Nothing here
 runs or measures ERGT.
 """
