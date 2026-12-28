@@ -1,0 +1,270 @@
+loaded in 3.2 s
+k=8: 9, 43.6 s
+k=8 done, 46.6 s
+k=4: 9, 62.5 s
+k=4: 19, 72.2 s
+k=4: 29, 81.9 s
+k=4 done, 87.8 s
+{
+ "process": {
+  "stories": 45,
+  "stories_k8": 10,
+  "quiet_replays": 180,
+  "quiet_replay_records_identical": 180,
+  "quiet_live_records_identical": 45,
+  "quiet_live_world_edge_weight_identical": 0,
+  "psi_identical": 45,
+  "live_equals_replay": "45 of 45 (D or E in turn, record and trace)",
+  "F_only_listed_cells": 45,
+  "F_changed_cells": 18464,
+  "events": 672,
+  "sites": 4616,
+  "truncated": 0,
+  "stories_without_a_site": 0,
+  "problems": [
+   [
+    "parity-8-0",
+    "observe",
+    null
+   ],
+   [
+    "parity-8-1",
+    "empty",
+    null
+   ],
+   [
+    "parity-8-2",
+    "no_ticket",
+    null
+   ],
+   [
+    "parity-8-3",
+    "wrong_scope",
+    null
+   ],
+   [
+    "parity-8-4",
+    "observe",
+    null
+   ],
+   [
+    "parity-8-5",
+    "empty",
+    null
+   ],
+   [
+    "parity-8-6",
+    "no_ticket",
+    null
+   ],
+   [
+    "parity-8-7",
+    "wrong_scope",
+    null
+   ],
+   [
+    "parity-8-8",
+    "observe",
+    null
+   ],
+   [
+    "parity-8-9",
+    "empty",
+    null
+   ],
+   [
+    "parity-4-0",
+    "observe",
+    null
+   ],
+   [
+    "parity-4-1",
+    "empty",
+    null
+   ],
+   [
+    "parity-4-2",
+    "no_ticket",
+    null
+   ],
+   [
+    "parity-4-3",
+    "wrong_scope",
+    null
+   ],
+   [
+    "parity-4-4",
+    "observe",
+    null
+   ],
+   [
+    "parity-4-5",
+    "empty",
+    null
+   ],
+   [
+    "parity-4-6",
+    "no_ticket",
+    null
+   ],
+   [
+    "parity-4-7",
+    "wrong_scope",
+    null
+   ],
+   [
+    "parity-4-8",
+    "observe",
+    null
+   ],
+   [
+    "parity-4-9",
+    "empty",
+    null
+   ],
+   [
+    "parity-4-10",
+    "no_ticket",
+    null
+   ],
+   [
+    "parity-4-11",
+    "wrong_scope",
+    null
+   ],
+   [
+    "parity-4-12",
+    "observe",
+    null
+   ],
+   [
+    "parity-4-13",
+    "empty",
+    null
+   ],
+   [
+    "parity-4-14",
+    "no_ticket",
+    null
+   ],
+   [
+    "parity-4-15",
+    "wrong_scope",
+    null
+   ],
+   [
+    "parity-4-16",
+    "observe",
+    null
+   ],
+   [
+    "parity-4-17",
+    "empty",
+    null
+   ],
+   [
+    "parity-4-18",
+    "no_ticket",
+    null
+   ],
+   [
+    "parity-4-19",
+    "wrong_scope",
+    null
+   ],
+   [
+    "parity-4-20",
+    "observe",
+    null
+   ],
+   [
+    "parity-4-21",
+    "empty",
+    null
+   ],
+   [
+    "parity-4-22",
+    "no_ticket",
+    null
+   ],
+   [
+    "parity-4-23",
+    "wrong_scope",
+    null
+   ],
+   [
+    "parity-4-24",
+    "observe",
+    null
+   ],
+   [
+    "parity-4-25",
+    "empty",
+    null
+   ],
+   [
+    "parity-4-26",
+    "no_ticket",
+    null
+   ],
+   [
+    "parity-4-27",
+    "wrong_scope",
+    null
+   ],
+   [
+    "parity-4-28",
+    "observe",
+    null
+   ],
+   [
+    "parity-4-29",
+    "empty",
+    null
+   ],
+   [
+    "parity-4-30",
+    "no_ticket",
+    null
+   ],
+   [
+    "parity-4-31",
+    "wrong_scope",
+    null
+   ],
+   [
+    "parity-4-32",
+    "observe",
+    null
+   ],
+   [
+    "parity-4-33",
+    "empty",
+    null
+   ],
+   [
+    "parity-4-34",
+    "no_ticket",
+    null
+   ]
+  ],
+  "median_ms": {
+   "plain_k8": 331.4,
+   "capture_k8": 433.6,
+   "replay_k8": 157.9,
+   "replay_F_k8": 198.1,
+   "plain_k4": 86.2,
+   "capture_k4": 81.3,
+   "replay_k4": 21.1,
+   "replay_F_k4": 23.8
+  },
+  "seconds": {
+   "load": 3.2,
+   "stories": 87.8
+  }
+ }
+}
+
+real	1m40.574s
+user	0m0.015s
+sys	0m0.045s

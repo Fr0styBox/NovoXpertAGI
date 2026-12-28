@@ -1,0 +1,513 @@
+{
+ "arms": {
+  "C": {
+   "answers": {},
+   "answers_gained": 0,
+   "answers_lost": 0,
+   "correct": 846,
+   "false_added": 0,
+   "false_removed": 0,
+   "harm_ok": true,
+   "p": 1.0,
+   "recovered": 0,
+   "stories_better": 0,
+   "stories_changed": 0,
+   "stories_with_changed_cells": 0,
+   "stories_worse": 0,
+   "true_lost": 0,
+   "wrong": 20
+  },
+  "F": {
+   "answers": {},
+   "answers_gained": 0,
+   "answers_lost": 0,
+   "correct": 846,
+   "false_added": 1,
+   "false_removed": 0,
+   "harm_ok": false,
+   "p": 1.0,
+   "recovered": 0,
+   "stories_better": 0,
+   "stories_changed": 1,
+   "stories_with_changed_cells": 900,
+   "stories_worse": 1,
+   "true_lost": 0,
+   "wrong": 20
+  },
+  "F-down": {
+   "answers": {
+    "correct to abstained": 187,
+    "wrong to abstained": 2
+   },
+   "answers_gained": 0,
+   "answers_lost": 187,
+   "correct": 659,
+   "false_added": 0,
+   "false_removed": 22,
+   "harm_ok": false,
+   "p": 0.0,
+   "recovered": 0,
+   "stories_better": 6,
+   "stories_changed": 503,
+   "stories_with_changed_cells": 0,
+   "stories_worse": 490,
+   "true_lost": 733,
+   "wrong": 18
+  },
+  "F-perm": {
+   "answers": {},
+   "answers_gained": 0,
+   "answers_lost": 0,
+   "correct": 846,
+   "false_added": 0,
+   "false_removed": 0,
+   "harm_ok": true,
+   "p": 1.0,
+   "recovered": 0,
+   "stories_better": 0,
+   "stories_changed": 0,
+   "stories_with_changed_cells": 900,
+   "stories_worse": 0,
+   "true_lost": 0,
+   "wrong": 20
+  },
+  "G": {
+   "answers": {
+    "abstained to correct": 1,
+    "correct to abstained": 1,
+    "correct to wrong": 2,
+    "wrong to correct": 2
+   },
+   "answers_gained": 3,
+   "answers_lost": 3,
+   "correct": 846,
+   "false_added": 6,
+   "false_removed": 83,
+   "harm_ok": true,
+   "p": 0.0,
+   "recovered": 7,
+   "stories_better": 80,
+   "stories_changed": 86,
+   "stories_with_changed_cells": 87,
+   "stories_worse": 6,
+   "true_lost": 0,
+   "wrong": 20
+  },
+  "G-down": {
+   "answers": {
+    "correct to abstained": 23,
+    "wrong to abstained": 6,
+    "wrong to correct": 7
+   },
+   "answers_gained": 7,
+   "answers_lost": 23,
+   "correct": 830,
+   "false_added": 0,
+   "false_removed": 305,
+   "harm_ok": false,
+   "p": 0.0,
+   "recovered": 0,
+   "stories_better": 200,
+   "stories_changed": 281,
+   "stories_with_changed_cells": 0,
+   "stories_worse": 47,
+   "true_lost": 100,
+   "wrong": 7
+  },
+  "G-inv": {
+   "answers": {
+    "abstained to correct": 19,
+    "abstained to wrong": 3,
+    "correct to abstained": 9,
+    "correct to wrong": 21,
+    "wrong to abstained": 3
+   },
+   "answers_gained": 19,
+   "answers_lost": 30,
+   "correct": 835,
+   "false_added": 279,
+   "false_removed": 26,
+   "harm_ok": false,
+   "p": 0.0,
+   "recovered": 74,
+   "stories_better": 47,
+   "stories_changed": 281,
+   "stories_with_changed_cells": 0,
+   "stories_worse": 200,
+   "true_lost": 26,
+   "wrong": 41
+  },
+  "G-rand": {
+   "answers": {},
+   "answers_gained": 0,
+   "answers_lost": 0,
+   "correct": 846,
+   "false_added": 0,
+   "false_removed": 6,
+   "harm_ok": true,
+   "p": 0.01562,
+   "recovered": 1,
+   "stories_better": 7,
+   "stories_changed": 7,
+   "stories_with_changed_cells": 7,
+   "stories_worse": 0,
+   "true_lost": 0,
+   "wrong": 20
+  }
+ },
+ "by_length": {
+  "4": {
+   "C": {
+    "answers": {},
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "correct": 434,
+    "false_added": 0,
+    "false_removed": 0,
+    "harm_ok": true,
+    "p": 1.0,
+    "recovered": 0,
+    "stories_better": 0,
+    "stories_changed": 0,
+    "stories_with_changed_cells": 0,
+    "stories_worse": 0,
+    "true_lost": 0,
+    "wrong": 5
+   },
+   "F": {
+    "answers": {},
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "correct": 434,
+    "false_added": 0,
+    "false_removed": 0,
+    "harm_ok": true,
+    "p": 1.0,
+    "recovered": 0,
+    "stories_better": 0,
+    "stories_changed": 0,
+    "stories_with_changed_cells": 450,
+    "stories_worse": 0,
+    "true_lost": 0,
+    "wrong": 5
+   },
+   "F-down": {
+    "answers": {
+     "correct to abstained": 71
+    },
+    "answers_gained": 0,
+    "answers_lost": 71,
+    "correct": 363,
+    "false_added": 0,
+    "false_removed": 7,
+    "harm_ok": false,
+    "p": 0.0,
+    "recovered": 0,
+    "stories_better": 4,
+    "stories_changed": 198,
+    "stories_with_changed_cells": 0,
+    "stories_worse": 192,
+    "true_lost": 246,
+    "wrong": 5
+   },
+   "F-perm": {
+    "answers": {},
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "correct": 434,
+    "false_added": 0,
+    "false_removed": 0,
+    "harm_ok": true,
+    "p": 1.0,
+    "recovered": 0,
+    "stories_better": 0,
+    "stories_changed": 0,
+    "stories_with_changed_cells": 450,
+    "stories_worse": 0,
+    "true_lost": 0,
+    "wrong": 5
+   },
+   "G": {
+    "answers": {
+     "wrong to correct": 1
+    },
+    "answers_gained": 1,
+    "answers_lost": 0,
+    "correct": 435,
+    "false_added": 2,
+    "false_removed": 26,
+    "harm_ok": true,
+    "p": 2e-05,
+    "recovered": 1,
+    "stories_better": 23,
+    "stories_changed": 25,
+    "stories_with_changed_cells": 25,
+    "stories_worse": 2,
+    "true_lost": 0,
+    "wrong": 4
+   },
+   "G-down": {
+    "answers": {
+     "correct to abstained": 8,
+     "wrong to abstained": 2,
+     "wrong to correct": 2
+    },
+    "answers_gained": 2,
+    "answers_lost": 8,
+    "correct": 428,
+    "false_added": 0,
+    "false_removed": 91,
+    "harm_ok": false,
+    "p": 0.0,
+    "recovered": 0,
+    "stories_better": 66,
+    "stories_changed": 95,
+    "stories_with_changed_cells": 0,
+    "stories_worse": 18,
+    "true_lost": 34,
+    "wrong": 1
+   },
+   "G-inv": {
+    "answers": {
+     "abstained to correct": 7,
+     "abstained to wrong": 1,
+     "correct to abstained": 2,
+     "correct to wrong": 5,
+     "wrong to abstained": 2
+    },
+    "answers_gained": 7,
+    "answers_lost": 7,
+    "correct": 434,
+    "false_added": 83,
+    "false_removed": 8,
+    "harm_ok": false,
+    "p": 0.0,
+    "recovered": 26,
+    "stories_better": 18,
+    "stories_changed": 95,
+    "stories_with_changed_cells": 0,
+    "stories_worse": 66,
+    "true_lost": 8,
+    "wrong": 9
+   },
+   "G-rand": {
+    "answers": {},
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "correct": 434,
+    "false_added": 0,
+    "false_removed": 1,
+    "harm_ok": true,
+    "p": 0.5,
+    "recovered": 1,
+    "stories_better": 2,
+    "stories_changed": 2,
+    "stories_with_changed_cells": 2,
+    "stories_worse": 0,
+    "true_lost": 0,
+    "wrong": 5
+   }
+  },
+  "8": {
+   "C": {
+    "answers": {},
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "correct": 412,
+    "false_added": 0,
+    "false_removed": 0,
+    "harm_ok": true,
+    "p": 1.0,
+    "recovered": 0,
+    "stories_better": 0,
+    "stories_changed": 0,
+    "stories_with_changed_cells": 0,
+    "stories_worse": 0,
+    "true_lost": 0,
+    "wrong": 15
+   },
+   "F": {
+    "answers": {},
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "correct": 412,
+    "false_added": 1,
+    "false_removed": 0,
+    "harm_ok": false,
+    "p": 1.0,
+    "recovered": 0,
+    "stories_better": 0,
+    "stories_changed": 1,
+    "stories_with_changed_cells": 450,
+    "stories_worse": 1,
+    "true_lost": 0,
+    "wrong": 15
+   },
+   "F-down": {
+    "answers": {
+     "correct to abstained": 116,
+     "wrong to abstained": 2
+    },
+    "answers_gained": 0,
+    "answers_lost": 116,
+    "correct": 296,
+    "false_added": 0,
+    "false_removed": 15,
+    "harm_ok": false,
+    "p": 0.0,
+    "recovered": 0,
+    "stories_better": 2,
+    "stories_changed": 305,
+    "stories_with_changed_cells": 0,
+    "stories_worse": 298,
+    "true_lost": 487,
+    "wrong": 13
+   },
+   "F-perm": {
+    "answers": {},
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "correct": 412,
+    "false_added": 0,
+    "false_removed": 0,
+    "harm_ok": true,
+    "p": 1.0,
+    "recovered": 0,
+    "stories_better": 0,
+    "stories_changed": 0,
+    "stories_with_changed_cells": 450,
+    "stories_worse": 0,
+    "true_lost": 0,
+    "wrong": 15
+   },
+   "G": {
+    "answers": {
+     "abstained to correct": 1,
+     "correct to abstained": 1,
+     "correct to wrong": 2,
+     "wrong to correct": 1
+    },
+    "answers_gained": 2,
+    "answers_lost": 3,
+    "correct": 411,
+    "false_added": 4,
+    "false_removed": 57,
+    "harm_ok": false,
+    "p": 0.0,
+    "recovered": 6,
+    "stories_better": 57,
+    "stories_changed": 61,
+    "stories_with_changed_cells": 62,
+    "stories_worse": 4,
+    "true_lost": 0,
+    "wrong": 16
+   },
+   "G-down": {
+    "answers": {
+     "correct to abstained": 15,
+     "wrong to abstained": 4,
+     "wrong to correct": 5
+    },
+    "answers_gained": 5,
+    "answers_lost": 15,
+    "correct": 402,
+    "false_added": 0,
+    "false_removed": 214,
+    "harm_ok": false,
+    "p": 0.0,
+    "recovered": 0,
+    "stories_better": 134,
+    "stories_changed": 186,
+    "stories_with_changed_cells": 0,
+    "stories_worse": 29,
+    "true_lost": 66,
+    "wrong": 6
+   },
+   "G-inv": {
+    "answers": {
+     "abstained to correct": 12,
+     "abstained to wrong": 2,
+     "correct to abstained": 7,
+     "correct to wrong": 16,
+     "wrong to abstained": 1
+    },
+    "answers_gained": 12,
+    "answers_lost": 23,
+    "correct": 401,
+    "false_added": 196,
+    "false_removed": 18,
+    "harm_ok": false,
+    "p": 0.0,
+    "recovered": 48,
+    "stories_better": 29,
+    "stories_changed": 186,
+    "stories_with_changed_cells": 0,
+    "stories_worse": 134,
+    "true_lost": 18,
+    "wrong": 32
+   },
+   "G-rand": {
+    "answers": {},
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "correct": 412,
+    "false_added": 0,
+    "false_removed": 5,
+    "harm_ok": true,
+    "p": 0.0625,
+    "recovered": 0,
+    "stories_better": 5,
+    "stories_changed": 5,
+    "stories_with_changed_cells": 5,
+    "stories_worse": 0,
+    "true_lost": 0,
+    "wrong": 15
+   }
+  }
+ },
+ "flagged_stories": 281,
+ "pairs": {
+  "F against F-down": {
+   "better": 490,
+   "p": 0.0,
+   "worse": 7
+  },
+  "F against F-perm": {
+   "better": 0,
+   "p": 1.0,
+   "worse": 1
+  },
+  "F against G": {
+   "better": 6,
+   "p": 0.0,
+   "worse": 80
+  },
+  "G against G-down": {
+   "better": 56,
+   "p": 0.0,
+   "worse": 146
+  },
+  "G against G-inv": {
+   "better": 203,
+   "p": 0.0,
+   "worse": 47
+  },
+  "G against G-rand": {
+   "better": 77,
+   "p": 0.0,
+   "worse": 8
+  },
+  "G-inv against G-down": {
+   "better": 47,
+   "p": 0.0,
+   "worse": 200
+  }
+ },
+ "raw_false": 469,
+ "raw_missing": 132,
+ "stories": 900,
+ "verdicts": {
+  "F": "contradicted",
+  "G": "graph-suffices"
+ }
+}

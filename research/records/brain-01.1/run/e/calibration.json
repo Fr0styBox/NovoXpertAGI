@@ -1,0 +1,98 @@
+{
+ "errors": {
+  "c1": {
+   "cells": [
+    [
+     0,
+     61,
+     62,
+     0.4559611976146698,
+     0.4559611976146698,
+     "no_consensus",
+     0.0,
+     0.0
+    ]
+   ],
+   "false": 9,
+   "false_at_site": 0,
+   "missing": 0,
+   "pointer_shift": 0.0
+  },
+  "c2": {
+   "cells": [
+    [
+     0,
+     50,
+     51,
+     0.465911328792572,
+     0.46436211466789246,
+     "shifted",
+     -0.05193986100107421,
+     -0.006227184533043433
+    ]
+   ],
+   "false": 0,
+   "false_at_site": 0,
+   "missing": 0,
+   "pointer_shift": 0.08343505859375
+  },
+  "c3": {
+   "cells": [
+    [
+     0,
+     48,
+     49,
+     0.4661105275154114,
+     0.4645373821258545,
+     "shifted",
+     -0.05274035500845401,
+     -0.0063229811355713745
+    ]
+   ],
+   "false": 3,
+   "false_at_site": 0,
+   "missing": 0,
+   "pointer_shift": 0.0840606689453125
+  },
+  "c4": {
+   "cells": [
+    [
+     0,
+     22,
+     23,
+     0.46246206760406494,
+     0.46132710576057434,
+     "shifted",
+     -0.038071610854388184,
+     -0.004566387269401741
+    ]
+   ],
+   "false": 0,
+   "false_at_site": 0,
+   "missing": 0,
+   "pointer_shift": 0.0601806640625
+  }
+ },
+ "locked": "85d9154b3ddfd32cbda961806961668de83de02b3ace4cbe46dba355440c24ed",
+ "permitted": false,
+ "reasons": [
+  "unproven"
+ ],
+ "snapshot": "eligible",
+ "ticket": {
+  "audit": "[\"cli-owner\",\"calibration\",\"novoxpert.calibration/1\",\"brain01.1-calibration\",1]",
+  "ok": true,
+  "status": "imported",
+  "synthetic": false,
+  "ticket": {
+   "coverage_losses": 0,
+   "exposed": 3,
+   "harmed": 0,
+   "record_digest": "66b09865a8b97c358c00d20f6440874a34f110bc9caa3709f3e0e6e8dc7b8ccf",
+   "repaired": 0,
+   "scope_digest": "e84c7365239953590772e830a61e3c64f7e6f85a3f72f9a2eed6befbda373f8d",
+   "status": "unproven"
+  },
+  "u": 0.0
+ }
+}

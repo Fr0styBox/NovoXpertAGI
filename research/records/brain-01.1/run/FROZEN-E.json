@@ -1,0 +1,168 @@
+{
+ "app": "b4a83ab5a7c1c75fb4845e1fc9c8b6f87d54292f",
+ "assigned": [
+  "s1",
+  "s2",
+  "s3",
+  "s4",
+  "s5",
+  "s6"
+ ],
+ "cases": [
+  [
+   "d1",
+   "donor",
+   "family-5e24c614ab42",
+   "d60bd1e0272fa0be",
+   4,
+   "distractors"
+  ],
+  [
+   "d2",
+   "donor",
+   "family-cbd290c18e77",
+   "b0f527433bbd017a",
+   4,
+   "distractors"
+  ],
+  [
+   "d3",
+   "donor",
+   "family-42e78be7ed92",
+   "5c08a8e047a037ee",
+   4,
+   "distractors"
+  ],
+  [
+   "c1",
+   "calibration",
+   "family-ef41b2cdfab9",
+   "9803281870290537",
+   4,
+   "distractors"
+  ],
+  [
+   "c2",
+   "calibration",
+   "family-7d832df0f691",
+   "ca3af2ad743dd435",
+   4,
+   "distractors"
+  ],
+  [
+   "c3",
+   "calibration",
+   "family-bce9f5717d22",
+   "815495b914b611e5",
+   4,
+   "distractors"
+  ],
+  [
+   "c4",
+   "calibration",
+   "family-e6bb472949a5",
+   "c3f3bd72ae9f045e",
+   4,
+   "distractors"
+  ],
+  [
+   "s1",
+   "sealed",
+   "family-0ba03b6451d3",
+   "03cc21e02ce10ce0",
+   4,
+   "distractors"
+  ],
+  [
+   "s2",
+   "sealed",
+   "family-83fa4856248b",
+   "0d8086ca72cacc5c",
+   4,
+   "distractors"
+  ],
+  [
+   "s3",
+   "sealed",
+   "family-d9502a9451fc",
+   "d1a7faf3f3576ea2",
+   4,
+   "distractors"
+  ],
+  [
+   "s4",
+   "sealed",
+   "family-990cf8f651f5",
+   "9932a8d0e81098df",
+   4,
+   "distractors"
+  ],
+  [
+   "s5",
+   "sealed",
+   "family-b4a591dabf81",
+   "16f615a831306c24",
+   8,
+   "distractors"
+  ],
+  [
+   "s6",
+   "sealed",
+   "family-3ee996628065",
+   "86c1cf55a8fb3fba",
+   4,
+   "unanswerable"
+  ],
+  [
+   "f1",
+   "fault",
+   "family-f176f49853a2",
+   "26bb91b987a2e6c4",
+   4,
+   "distractors"
+  ],
+  [
+   "f2",
+   "fault",
+   "family-87898f11a78c",
+   "b18efc4e19e76fc2",
+   4,
+   "distractors"
+  ]
+ ],
+ "engine": "f80be39057d40170de23c165d4e2302362e74654",
+ "files": {
+  "PLAN-11.md": "3e0a096bb5c1eeb65bc048c74bc2a8821f6a6395b6f44036209a056f69447e1e",
+  "home/config.json": "044edf26c3419fa179c1d261b28345aee24de32cfc837f9361e4571c5a9d0e46",
+  "home/ergt_reader.py": "537533903a50addc9b12e05714b440d2219ab3c8bd7469934c6c2a077155c812",
+  "kit11/parent/reference/geometry_contract.py": "42b2e6b1bfabab614f48dbd99cee4d94c4de4ee96d944ccad3b78da022f46212",
+  "kit11/src/guarded_geometry.py": "416867698f32488b33147925635bd0c2e95ae565991d07a473b55997d1c7ab63",
+  "kit11/src/paired_score.py": "7f0f712b79e84f076e2647b3bd1c87d4270a6322784da31606b7fca459174db8",
+  "kit11/src/panel_report.py": "876c77464452cfe8b8e69d8a0cd698270f207ef507bcf2dc01ce32c05e2bd244",
+  "run/common.py": "6b12782076cd1b116b74ebe6a1604f1f1d93115459455e3b2d0232dea85f2706",
+  "run/e-items.json": "874cf743d800b6a17348537daadf8d7eafad320c5f9eec3fcbcdb9950f44bec1",
+  "run/fg.py": "eb94b2e6a2fc65d48f8fb926fe17eab7e06bcdedfc8650a2cb9c7e273ad6d359",
+  "run/prepare_e.py": "d38d95cd961f7699f55da21a25187220404091b3c8768a2b6964420db223d95d",
+  "run/run_e.py": "e8812ad1e247fe9b8aacf8dd1fb3680a79289fd012d5eb7e60bfc22f2797828a",
+  "run/select_key.py": "d70e995aa87d851b2d27c69510e857c97701f4d37519fb0240d73e233c189067",
+  "run/signature.json": "831d1e47c913811882a98d5a46b0da1c3455c18239937d5889b49114eaf856fa",
+  "sealed/e-labels-calibration.json": "785035168dbf7217b949eb3998c50480d34a9bd772b3de79ed98d1a8eb195487",
+  "sealed/e-labels-donor.json": "6007e6e017c059761eb2e2dcd1cd99007a395619501966b5a58f4f71ac10445d",
+  "sealed/e-labels-fault.json": "0973a701c0f720e9f4703f793eff16bc69487bfcc02c52038a21c7e4e5d4385a",
+  "sealed/e-labels-sealed.json": "99fa3f0ac9558991cf0392cf20febab2f76156783a996a8912a3ca7164792186"
+ },
+ "key": {
+  "direction": "anchor_to_mention",
+  "pattern": "5884a355301eff461a1fed73bc605add",
+  "scope": "kinship_text/brain01.1-v1",
+  "world": 0
+ },
+ "order": {
+  "s1": "CDE",
+  "s2": "DEC",
+  "s3": "ECD",
+  "s4": "CDE",
+  "s5": "DEC",
+  "s6": "ECD"
+ }
+}

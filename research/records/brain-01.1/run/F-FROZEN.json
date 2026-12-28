@@ -1,0 +1,19 @@
+{
+ "engine": "f80be39057d40170de23c165d4e2302362e74654",
+ "files": {
+  "ARM-G.md": "f7ee5762757f76289bdec3acf47ce67db0104f7a37e1939a9c6ee8f1bc987334",
+  "NEXT-RULE.md": "7686e39672eae77a44adc5ce145ce3816949666a5fc854b2bbe2b91d1a1e9116",
+  "PLAN-11.md": "3e0a096bb5c1eeb65bc048c74bc2a8821f6a6395b6f44036209a056f69447e1e",
+  "home/config.json": "044edf26c3419fa179c1d261b28345aee24de32cfc837f9361e4571c5a9d0e46",
+  "run/common.py": "6b12782076cd1b116b74ebe6a1604f1f1d93115459455e3b2d0232dea85f2706",
+  "run/dev-part0.json": "5083403917f52e0d1b9fb81108e7ad48f3e6fafc2180f33bb1a1a9f3a5088913",
+  "run/dev-part1.json": "d8ea2ca2cee4b66039869aa7d18ca40a369f470878a38b374ab5c28795215b68",
+  "run/fg-items.json": "f7cdbc9279e43f3e07347de2842e659811b6213de62f91264e35e0a4fe645e87",
+  "run/fg.py": "eb94b2e6a2fc65d48f8fb926fe17eab7e06bcdedfc8650a2cb9c7e273ad6d359",
+  "run/prepare_fg.py": "200fea59ad35b6c27069cb529ce2c929d167f687a9b7034916fc47274f021b40",
+  "sealed/fg-labels-calibration.json": "5f406b224c218695e398420607338577e7f70cc6c09db07cdbcd75b2e52f1373",
+  "sealed/fg-labels-donor.json": "8e7233c295dcd4aa224705a9b443271d2e959e2cdbefae549c0ff3f9327a11f1",
+  "sealed/fg-labels-scored.json": "7e5dd9472eb2bc6d83ca1d512e3c6db5e91b07f2843265bcce88b6aabd2a3104",
+  "sealed/fg-labels.json": "a8315fa9c84583fbce30641281c2a4d09fc47a0463e2cf4e3cf0b13ee8a3c816"
+ }
+}

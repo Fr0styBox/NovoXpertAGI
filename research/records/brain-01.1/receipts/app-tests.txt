@@ -1,0 +1,34 @@
+Brain 01.1 app package. Interpreter <PYTHON> -B. No model loaded, no network.
+before: dbd1dd0, one run of "python -B scripts/check.py", exit 0
+after:  b4a83ab5a7c1c75fb4845e1fc9c8b6f87d54292f, the link check and the same seven suites run as separate commands, at most two at a time
+
+suite            before  after
+unit                103    103
+integration         156    181   (25 new, tests/integration/test_guard.py)
+distributed           1      1
+privacy              15     15
+reproducibility      21     21   (one lane added to the allowed imports of test_v3_modularity.py)
+skill tests          10     10
+skill lab            35     35
+total               341    366   0 failures, 0 errors, 0 tests lost (names compared)
+
+seconds before: integration 125, reproducibility 99, lab 94, unit 21. check.py as one process is about 345.
+seconds after:  integration 150 (over the 2 minute target; it was 125 before the change), reproducibility 73, lab 77, unit 9.
+"python -B scripts/check.py" itself was not run as one command after the change. Its parts were.
+
+--- after, summary lines
+distributed.txt:Ran 1 test in 0.001s
+distributed.txt:OK
+integration.txt:Ran 181 tests in 149.784s
+integration.txt:OK
+lab.txt:Ran 35 tests in 77.185s
+lab.txt:OK
+privacy.txt:Ran 15 tests in 1.984s
+privacy.txt:OK
+repro.txt:Ran 21 tests in 72.506s
+repro.txt:OK
+skill.txt:Ran 10 tests in 2.855s
+skill.txt:OK
+unit.txt:Ran 103 tests in 9.492s
+unit.txt:OK
+Checked 1265 local documentation links.
