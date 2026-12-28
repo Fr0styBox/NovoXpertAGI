@@ -11,6 +11,7 @@ All readers here are new networks built on the geometric substrate of ERGT and t
 | [seed-brain-01](seed-brain-01/README.md) | What does the reader make of real teacher code? | 2 relations on 12 rows, none confirmed, no event admitted |
 | [seed-brain-02](seed-brain-02/README.md) | Is there enough balanced material in that corpus? | 127 groups, almost all one polarity |
 | [seed-brain-03](seed-brain-03/README.md) | Does one more update kind repair the balance? | Balanced, but not a fair test: a rule that ignores the condition matches 219 of 220 |
+| [xr-round-01](xr-round-01/README.md) | Does varied training let the reader handle a new form of condition? | Screen failed in all four cells. A plain parser reads 199 of 200 real functions |
 | [xr-control-01](xr-control-01/README.md) | Why does the reader miss the effect of a condition? | It outputs one constant effect: a failure to fit |
 | [xr-head-01](xr-head-01/README.md) | Can a small readout recover the effect from frozen states? | Fits, 24 of 24 on the panel, but 0 usable bindings |
 | [bridge-01](bridge-01/README.md) | Can a right relation reach a checked action? | Local bridge passed on these fixtures |

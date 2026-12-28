@@ -10,6 +10,8 @@
 
 **Limits.** One served checkpoint, one problem per length, five rounds. Equality on 77 problems is strong evidence and not a proof for every input. The gate ran at two threads only.
 
+Ideas tried before this study, most of them not adopted, are in [EARLIER-PILOTS.md](EARLIER-PILOTS.md).
+
 ## Files
 - [REPORT.md](REPORT.md) and [COMPARISON.md](COMPARISON.md), the two reports. Lines about repository housekeeping were removed. Engine commits named there belong to the ERGT repository.
 - [results/benchmark/](results/benchmark/) and [results/equality/](results/equality/): timing and equality records. `tolerance.json` holds the rule fixed before the run: zero tolerance. `FROZEN.json` holds the hashes of the panel and the rule.
