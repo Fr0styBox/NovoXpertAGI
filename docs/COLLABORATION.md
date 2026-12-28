@@ -14,6 +14,8 @@ Each lane can be developed, tested and reviewed on its own. The dependency rule 
 | World journal | [world.py](../core/orchestration/world.py) | Stable key plus digest, [design 3.0](V3.md) | [test_world.py](../tests/integration/test_world.py) | standard library |
 | Exchange | [exchange.py](../core/orchestration/exchange.py) | Data-only records, withdrawal floors | [test_exchange.py](../tests/integration/test_exchange.py) | world |
 | Learning | [learning.py](../core/orchestration/learning.py) | Diagnose before asking, teacher budget 0 | [test_v3_service.py](../tests/integration/test_v3_service.py) | world |
+| Composition | [composition.py](../core/orchestration/composition.py) | Supported records only, one question from a failed derivation | [test_fact_loop.py](../tests/integration/test_fact_loop.py) | world |
+| Reader bridge | [world_bridge.py](../adapters/readers/world_bridge.py) | One proposed record per relation, provider label kept, code readings only support after admission | [test_fact_loop.py](../tests/integration/test_fact_loop.py), [test_code_admission.py](../tests/integration/test_code_admission.py) | reader, world, profile |
 | Rehearsal fixtures | [rehearsal.py](../core/orchestration/rehearsal.py) | Fixture provider only | [test_v3_service.py](../tests/integration/test_v3_service.py) | reader |
 | Service | [service.py](../core/orchestration/service.py) | Three actions, one route | [test_v3_service.py](../tests/integration/test_v3_service.py) | reader, rehearsal, world, M0 planner and dispatcher |
 | CLI and editor | [v3.py](../applications/cli/v3.py), [applications/vscode](../applications/vscode/README.md) | Same result through both routes | [test_v3_service.py](../tests/integration/test_v3_service.py), Node tests | service |
@@ -40,7 +42,7 @@ A reader written by anyone, in any language, can plug in through the JSON contra
 
 ## Reserved work
 
-Evaluation step 2 (mixed replay, [issue #2](https://github.com/jalaljafari2009/NovoXpertAGI/issues/2)) is the contribution in [PR #29](https://github.com/jalaljafari2009/NovoXpertAGI/pull/29). It is integrated unchanged on the local design 3.0 review branch with its authorship and history, and its replay reproduces byte for byte. Merging into `main` stays the owner's decision. Do not start a second implementation. M4 starts with a reviewed design proposal. Independent evaluation families under [issue #9](https://github.com/jalaljafari2009/NovoXpertAGI/issues/9) must come from someone who did not design the policy.
+Evaluation step 2 (mixed replay, [issue #2](https://github.com/jalaljafari2009/NovoXpertAGI/issues/2)) is the contribution in [PR #29](https://github.com/jalaljafari2009/NovoXpertAGI/pull/29). It is in `main` since 24 December 2026, unchanged and with its authorship and history, and its replay reproduces byte for byte. Do not start a second implementation. M4 starts with a reviewed design proposal. Independent evaluation families under [issue #9](https://github.com/jalaljafari2009/NovoXpertAGI/issues/9) must come from someone who did not design the policy.
 
 ## Twelve contribution routes (proposed)
 

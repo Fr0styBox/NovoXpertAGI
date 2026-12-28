@@ -15,6 +15,8 @@ Added on the migration branch beside M0–M3, which are unchanged. They follow t
 | [service.py](service.py) | Check My Fix, Remember This and Continue Elsewhere over the M0 planner and dispatcher. |
 | [learning.py](learning.py) | Diagnosis, local question drafts, an inert scripted teacher reply. |
 | [exchange.py](exchange.py) | Data-only lesson exchange persisted in the world journal. |
+| [profile.py](profile.py), [lesson.py](lesson.py) | Admission of one code reading and data-only lessons. In review. The reader bridge calls the admission, the service calls neither. See [evidence and flow](../../docs/specifications/evidence-and-flow.md). |
+| [composition.py](composition.py) | Answer a relation question from supported records, or name the one missing rule. Stores a checked rule with the observation it cites. |
 | [rehearsal.py](rehearsal.py) | Fixture-only shop and hand-authored readings. Never user data. |
 
 ```sh

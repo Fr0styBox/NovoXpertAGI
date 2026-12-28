@@ -45,7 +45,7 @@
 | ID | Task | State | Needs first | Done when | Links |
 |---|---|---|---|---|---|
 | T07 | Evaluation step 1: frozen development protocol and manifest | `done` | | `python -B research/benchmarks/skill-transfer-v1/generate.py --check` | [Protocol](../research/benchmarks/skill-transfer-v1/protocol.md) |
-| T08 | Evaluation step 2: mixed replay at equal budget, by its PR #29 author | `in review` | Owner merge of PR #29 | `python -B research/experiments/skill-transfer/lab/mixed_replay.py --check` | [Mixed replay](../research/experiments/skill-transfer/lab/MIXED_REPLAY.md), [PR #29](https://github.com/jalaljafari2009/NovoXpertAGI/pull/29) |
+| T08 | Evaluation step 2: mixed replay at equal budget, by its PR #29 author | `done` | | `python -B research/experiments/skill-transfer/lab/mixed_replay.py --check` | [Mixed replay](../research/experiments/skill-transfer/lab/MIXED_REPLAY.md), [PR #29](https://github.com/jalaljafari2009/NovoXpertAGI/pull/29) |
 | T09 | Second reviewer reruns the step 2 replay on a clean checkout | `ready` | A person other than the author | Byte-identical `--check` and a short report of command, revision and result | [Mixed replay](../research/experiments/skill-transfer/lab/MIXED_REPLAY.md), [automated rerun, not a substitute](../research/reproductions/2026-12-24-b1f1003-t09-t22.md) |
 | T10 | Step 3: family-level paired intervals with a cluster bootstrap | `in review` | | A script with `--check` and a test; one interval per policy and cap on the wrapped suite, counts per family | [Intervals](../research/experiments/skill-transfer/lab/STRATEGY_REPLAY.md), [Issue #6](https://github.com/jalaljafari2009/NovoXpertAGI/issues/6) |
 | T32 | Step 3, second part: intervals for the five frozen mixes, including unrelated tasks | `ready` | | A script with `--check` and a test; the text says how nested mixes and few clusters limit the intervals | [Mixed replay](../research/experiments/skill-transfer/lab/MIXED_REPLAY.md) |
@@ -70,12 +70,13 @@ Each lane already has a rehearsal on invented data. The next useful step is a ne
 | T25 | Agents: revoke authority after planning, zero dispatches, reject a late reply | `in review` | | A failing-then-passing test in the service suite | [test_v3_service.py](../tests/integration/test_v3_service.py) |
 | T26 | Network: withdrawal delivered before its lesson, stale replay after restart | `in review` | | A new case in the exchange tests | [test_exchange.py](../tests/integration/test_exchange.py) |
 | T27 | Privacy: changing bytes or destination voids export approval, in the editor handoff too | `in review` | | A test per route | [test_export_approval.py](../tests/privacy/test_export_approval.py), [actions.test.cjs](../tests/editor/actions.test.cjs) |
-| T28 | A real ERGT reader behind `NOVOX_ERGT_HOME` | `blocked` | The private ERGT team; the current readers read kinship text only | `v3.py check --reader real` gives a labelled reading | [ReaderPort](specifications/reader-port.md) |
+| T33 | Code-reading admission, data-only lessons, value-flow reader, and the commands `read`, `confirm`, `teach`, `ask` and `withdraw` | `in review` | | The seven suites pass, and `python -B scripts/flow_check.py --functions 2000 --seed 1 --strict` on CPython 3.13 | [Evidence and flow](specifications/evidence-and-flow.md), [ReaderPort](specifications/reader-port.md#confirm-teach-ask-and-withdraw) |
+| T28 | A real ERGT reader behind `NOVOX_ERGT_HOME` | `blocked` | The private ERGT team; the current readers read kinship and A3 text only | `v3.py read kinship_text` gives a stored reading with its version and profile | [ReaderPort](specifications/reader-port.md) |
 | T29 | B13 to B20 | `blocked` | A source that names them | Each block mapped by its real title | [Design 3.0](V3.md) |
 
 ## Owner decisions
 
 | ID | Decision | State | Prepared material |
 |---|---|---|---|
-| T30 | Merge PR #29, then the design 3.0 review branch, into `main` | `owner` | [Migration record](MIGRATION.md#integrating-parallel-branches-into-design-30) |
+| T30 | Merge PR #29, then the design 3.0 review branch, into `main`. Both landed on 24 December 2026, in merges `97eab65` (PR #29) and `0624372` (PR #30) | `done` | [Migration record](MIGRATION.md#integrating-parallel-branches-into-design-30) |
 | T31 | Publication, release, collaborators, licensing, media | `owner` | [Status](STATUS.md#decisions-that-stay-with-the-project-owner) |
