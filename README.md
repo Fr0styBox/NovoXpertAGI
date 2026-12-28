@@ -2,11 +2,14 @@
 
 # NovoXpertAGI
 
+> ### 📄 Start with the article: [Distributed Collective Intelligence](research/papers/distributed-collective-intelligence.pdf)
+> The complete design of the brain in one document, about 100 pages: from the first word of an input to a decision, a question, a learned rule and its withdrawal. With formulas, code addresses, results, failures and the evidence that would prove us wrong. The first two pages are written for every reader. [PDF](research/papers/distributed-collective-intelligence.pdf) · [TeX source](research/papers/distributed-collective-intelligence.tex)
+
 ## Today's AI has to be trained again to become stronger. We are building one that grows while it works.
 
 **NovoXpertAGI is an open architecture for the next generation of artificial general intelligence: self-improving, distributed, and owned by the people who use it.** It learns from single checked experiences. It doubts, asks, corrects itself and can give knowledge back.
 
-[**Read the article (PDF)**](research/papers/distributed-collective-intelligence.pdf) · [What we learned](research/FINDINGS.md) · [Experiment records](research/records/README.md) · [The ERGT engine](https://github.com/jalaljafari2009/ERGT) · [Design 3.0](docs/DESIGN_3.md) · [Project status](docs/STATUS.md) · [Task board](docs/TASKS.md) · [Join us](CONTRIBUTING.md)
+[What we learned](research/FINDINGS.md) · [Experiment records](research/records/README.md) · [The ERGT engine](https://github.com/jalaljafari2009/ERGT) · [Design 3.0](docs/DESIGN_3.md) · [Project status](docs/STATUS.md) · [Task board](docs/TASKS.md) · [Join us](CONTRIBUTING.md)
 
 A large language model stores what it knows inside billions of weights. To make it much stronger, its maker trains a new generation on large GPU clusters. We separate two things that such a model mixes: **the skill of reading** and **the knowledge gained**.
 
@@ -22,6 +25,8 @@ A large language model stores what it knows inside billions of weights. To make 
 | What if it does not know? | It often answers anyway | It abstains, and its trace shows what to ask next |
 | Who holds it? | Usually the operator of the model | The person who earned the lesson. Sharing is a choice |
 | What does growth cost? | GPU time for training, on large clusters | A check and an entry in a graph, on the user's own computer |
+
+> **Our claim.** General intelligence does not have to be one ever larger set of weights that nobody can inspect. It can be grown. A fixed reader turns each input into an explicit graph. An exact solver decides over that graph and abstains when the graph does not carry the answer. Every decision leaves a trace, and the trace says which question is worth asking next. Every reply becomes a rule with a named origin, and the rule can be challenged, repaired and withdrawn. Such rules can move between machines without the data that produced them. *From the [article](research/papers/distributed-collective-intelligence.pdf)*
 
 ## What the brain can already do
 
@@ -40,28 +45,39 @@ These results come from our own controlled tests on synthetic tasks. Each link l
 
 > **Where we stand.** This is a research prototype. The abilities above were shown one at a time, mostly on short synthetic family stories, with one reader and simulated teachers. Three proofs come next: a second, independent source of checking, a gain between independent users, and GPU savings measured on real work. General intelligence is the goal. It has not been reached.
 
+### Learning you can see
+
+<p align="center"><img src="docs/assets/brain-transfer.png" width="85%" alt="Two trials with 80 decisions each. Brain 01.4R: before, 18 correct, 1 wrong, 61 open. After, 58 correct, 2 wrong, 20 open. Brain 01.5: before, 14 correct, 3 wrong, 63 open. After, 52 correct, 2 wrong, 26 open."></p>
+
+*Before and after learning, on 80 decisions about other families, after a restart and without the teacher. The reader's weights are the same in every bar. Removing the learned support brings the old totals back. The teacher was simulated, and the episodes were chosen so that a useful question existed. Figure 4 of the [article](research/papers/distributed-collective-intelligence.pdf).*
+
 ## How the brain works
 
-```mermaid
-flowchart LR
-    A[Input] --> B["Reader (ERGT)<br/>builds a geometry<br/>for this input"]
-    B --> C["Facts and rules<br/>in a graph"]
-    C --> D{"Exact solver"}
-    D -->|proof found| E["Answer<br/>with its trace"]
-    D -->|not enough| F["Doubt<br/>what is missing?"]
-    F --> G["One useful question<br/>to a person, a test or a model"]
-    G --> H["Rule with source,<br/>conditions and evidence"]
-    H --> C
-    H -.->|contradicted| I["Challenge, repair<br/>or withdraw"]
-    I -.-> C
-    H -.->|only if the owner agrees| J["Another person's node<br/>tests it again"]
-```
+A fixed reader turns tokens into a directed graph. An exact solver decides over that graph or abstains. The costs and rivals of the decision say which question is worth asking. The reply becomes a rule with a named origin. The rule is stored, challenged, repaired or withdrawn, and the next decision reads the store. **Geometry dies with the input. Records persist.**
+
+<p align="center"><img src="docs/assets/brain-master.png" width="80%" alt="The chain of the brain in ten stations. Recomputed for every input: token, field, geometry with eight views, events. Kept with the decision: answer or abstain, and the trace that says what would have changed it. Persists across restarts: question, rule with two origins, memory with challenge, repair and withdrawal. Then the next decision, where rules enter the solver. Each station names its formulas and its code file."></p>
+
+*The whole chain with its formulas and code files. **D** means demonstrated in our tests, **E** means experimental. The dashed arrow would let memory change a later reading. It was tried and has shown no repair yet. Master figure of the [article](research/papers/distributed-collective-intelligence.pdf), which explains every formula.*
 
 **The engine is new.** [ERGT](https://github.com/jalaljafari2009/ERGT), Executable Relational Geometry and Transport, builds a geometry for every input: directed distances between the words, measured under eight laws at once. Once built, this geometry changes how the input tokens combine and which laws govern them. It decides which tokens may be joined, under which law, and which facts may enter the reasoning. A proposed relation reshapes the distances it was read from. The [formula handbook](https://github.com/jalaljafari2009/ERGT/blob/main/docs/handbook/README.md) gives every formula with its place in the code.
 
 **The memory is a graph of claims, not a pile of text.** Every rule keeps its origin, scope and opposing evidence. Copies of one source count once. Withdrawing a source reaches every rule that rests on it.
 
 **The graph decides what to ask.** Where two explanations predict different answers, one question can settle which of them survives.
+
+### A rule that nobody can remove is a prejudice
+
+A brain must be able to doubt what it learned, replace the bad half and forget what rested on a false witness.
+
+<p align="center"><img src="docs/assets/brain-life.png" width="95%" alt="The life of a rule. A proposed rule answers nothing. A second origin makes it supported, and it may answer. A question can challenge it. A yes supports it for the tested part only. A no makes it disputed, and it is no longer served. Two fresh families can repair it. Otherwise it is withheld. A withdrawn source withdraws the rule. New support starts again as a proposal."></p>
+
+*No arrow leads from a doubt straight back to service without new evidence. The blue boxes are steps of our experiments, the others are states of the public store.*
+
+### The complete design
+
+<p align="center"><img src="docs/assets/brain-system.png" width="85%" alt="The system design. ERGT builds the geometry of an input and feeds a local world model. The system reasons, traces backward and asks whether the result is justified. If not, it chooses the next work: test, reread, ask or stop. If yes, it answers with a record, compares its prediction with the outcome, learns a candidate, challenges it and keeps a scoped, reversible lesson. A lesson can be exported to an independent site, which reproduces or disputes it. New evidence reopens the affected decisions."></p>
+
+*The left loop learns from missing or failed evidence. The right loop lets another person's installation challenge a lesson. Parts have been tested one at a time. The complete flow is a proposal.*
 
 ## How the brain grew
 
