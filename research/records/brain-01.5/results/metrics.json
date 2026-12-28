@@ -1,0 +1,870 @@
+{
+ "arms": {
+  "forecast": {
+   "accept": {
+    "clash": 1,
+    "net": 38,
+    "new_wrong": 0,
+    "open_after": 26,
+    "open_to_right": 37,
+    "open_to_wrong": 0,
+    "right_after": 52,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 0,
+    "wrong_after": 2,
+    "wrong_to_open": 0,
+    "wrong_to_right": 1
+   },
+   "cold": {
+    "clash": 2,
+    "net": 35,
+    "new_wrong": 0,
+    "open_after": 30,
+    "open_to_right": 33,
+    "open_to_wrong": 0,
+    "right_after": 49,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 0,
+    "wrong_after": 1,
+    "wrong_to_open": 0,
+    "wrong_to_right": 2
+   },
+   "defer": {
+    "clash": 0,
+    "net": 37,
+    "new_wrong": 0,
+    "open_after": 27,
+    "open_to_right": 37,
+    "open_to_wrong": 0,
+    "right_after": 51,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 0,
+    "wrong_after": 2,
+    "wrong_to_open": 1,
+    "wrong_to_right": 0
+   },
+   "gate U": {
+    "clash": 1,
+    "net": 38,
+    "new_wrong": 0,
+    "open_after": 26,
+    "open_to_right": 37,
+    "open_to_wrong": 0,
+    "right_after": 52,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 0,
+    "wrong_after": 2,
+    "wrong_to_open": 0,
+    "wrong_to_right": 1
+   },
+   "keep": {
+    "clash": 0,
+    "net": 37,
+    "new_wrong": 0,
+    "open_after": 26,
+    "open_to_right": 37,
+    "open_to_wrong": 0,
+    "right_after": 51,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 0,
+    "wrong_after": 3,
+    "wrong_to_open": 0,
+    "wrong_to_right": 0
+   },
+   "other scope": {
+    "clash": 0,
+    "net": 0,
+    "new_wrong": 11,
+    "open_after": 52,
+    "open_to_right": 0,
+    "open_to_wrong": 11,
+    "right_after": 14,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 1,
+    "wrong_after": 14,
+    "wrong_to_open": 0,
+    "wrong_to_right": 0
+   },
+   "restored": {
+    "clash": 1,
+    "net": 38,
+    "new_wrong": 0,
+    "open_after": 26,
+    "open_to_right": 37,
+    "open_to_wrong": 0,
+    "right_after": 52,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 0,
+    "wrong_after": 2,
+    "wrong_to_open": 0,
+    "wrong_to_right": 1
+   },
+   "rules removed": {
+    "clash": 0,
+    "net": 0,
+    "new_wrong": 0,
+    "open_after": 63,
+    "open_to_right": 0,
+    "open_to_wrong": 0,
+    "right_after": 14,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 0,
+    "wrong_after": 3,
+    "wrong_to_open": 0,
+    "wrong_to_right": 0
+   },
+   "source withdrawn": {
+    "clash": 0,
+    "net": 0,
+    "new_wrong": 0,
+    "open_after": 63,
+    "open_to_right": 0,
+    "open_to_wrong": 0,
+    "right_after": 14,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 0,
+    "wrong_after": 3,
+    "wrong_to_open": 0,
+    "wrong_to_right": 0
+   }
+  },
+  "split": {
+   "accept": {
+    "clash": 0,
+    "net": 18,
+    "new_wrong": 0,
+    "open_after": 45,
+    "open_to_right": 18,
+    "open_to_wrong": 0,
+    "right_after": 32,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 0,
+    "wrong_after": 3,
+    "wrong_to_open": 0,
+    "wrong_to_right": 0
+   },
+   "cold": {
+    "clash": 2,
+    "net": 32,
+    "new_wrong": 0,
+    "open_after": 33,
+    "open_to_right": 30,
+    "open_to_wrong": 0,
+    "right_after": 46,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 0,
+    "wrong_after": 1,
+    "wrong_to_open": 0,
+    "wrong_to_right": 2
+   },
+   "defer": {
+    "clash": 0,
+    "net": 18,
+    "new_wrong": 0,
+    "open_after": 45,
+    "open_to_right": 18,
+    "open_to_wrong": 0,
+    "right_after": 32,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 0,
+    "wrong_after": 3,
+    "wrong_to_open": 0,
+    "wrong_to_right": 0
+   },
+   "gate U": {
+    "clash": 0,
+    "net": 23,
+    "new_wrong": 0,
+    "open_after": 40,
+    "open_to_right": 23,
+    "open_to_wrong": 0,
+    "right_after": 37,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 0,
+    "wrong_after": 3,
+    "wrong_to_open": 0,
+    "wrong_to_right": 0
+   },
+   "keep": {
+    "clash": 0,
+    "net": 18,
+    "new_wrong": 0,
+    "open_after": 45,
+    "open_to_right": 18,
+    "open_to_wrong": 0,
+    "right_after": 32,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 0,
+    "wrong_after": 3,
+    "wrong_to_open": 0,
+    "wrong_to_right": 0
+   },
+   "other scope": {
+    "clash": 0,
+    "net": 0,
+    "new_wrong": 11,
+    "open_after": 52,
+    "open_to_right": 0,
+    "open_to_wrong": 11,
+    "right_after": 14,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 1,
+    "wrong_after": 14,
+    "wrong_to_open": 0,
+    "wrong_to_right": 0
+   },
+   "restored": {
+    "clash": 0,
+    "net": 18,
+    "new_wrong": 0,
+    "open_after": 45,
+    "open_to_right": 18,
+    "open_to_wrong": 0,
+    "right_after": 32,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 0,
+    "wrong_after": 3,
+    "wrong_to_open": 0,
+    "wrong_to_right": 0
+   },
+   "rules removed": {
+    "clash": 0,
+    "net": 0,
+    "new_wrong": 0,
+    "open_after": 63,
+    "open_to_right": 0,
+    "open_to_wrong": 0,
+    "right_after": 14,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 0,
+    "wrong_after": 3,
+    "wrong_to_open": 0,
+    "wrong_to_right": 0
+   },
+   "source withdrawn": {
+    "clash": 0,
+    "net": 0,
+    "new_wrong": 0,
+    "open_after": 63,
+    "open_to_right": 0,
+    "open_to_wrong": 0,
+    "right_after": 14,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 0,
+    "wrong_after": 3,
+    "wrong_to_open": 0,
+    "wrong_to_right": 0
+   }
+  },
+  "trace": {
+   "accept": {
+    "clash": 1,
+    "net": 38,
+    "new_wrong": 0,
+    "open_after": 26,
+    "open_to_right": 37,
+    "open_to_wrong": 0,
+    "right_after": 52,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 0,
+    "wrong_after": 2,
+    "wrong_to_open": 0,
+    "wrong_to_right": 1
+   },
+   "cold": {
+    "clash": 1,
+    "net": 35,
+    "new_wrong": 0,
+    "open_after": 29,
+    "open_to_right": 34,
+    "open_to_wrong": 0,
+    "right_after": 49,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 0,
+    "wrong_after": 2,
+    "wrong_to_open": 0,
+    "wrong_to_right": 1
+   },
+   "defer": {
+    "clash": 0,
+    "net": 37,
+    "new_wrong": 0,
+    "open_after": 27,
+    "open_to_right": 37,
+    "open_to_wrong": 0,
+    "right_after": 51,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 0,
+    "wrong_after": 2,
+    "wrong_to_open": 1,
+    "wrong_to_right": 0
+   },
+   "gate U": {
+    "clash": 1,
+    "net": 38,
+    "new_wrong": 0,
+    "open_after": 26,
+    "open_to_right": 37,
+    "open_to_wrong": 0,
+    "right_after": 52,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 0,
+    "wrong_after": 2,
+    "wrong_to_open": 0,
+    "wrong_to_right": 1
+   },
+   "keep": {
+    "clash": 0,
+    "net": 37,
+    "new_wrong": 0,
+    "open_after": 26,
+    "open_to_right": 37,
+    "open_to_wrong": 0,
+    "right_after": 51,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 0,
+    "wrong_after": 3,
+    "wrong_to_open": 0,
+    "wrong_to_right": 0
+   },
+   "other scope": {
+    "clash": 0,
+    "net": 0,
+    "new_wrong": 11,
+    "open_after": 52,
+    "open_to_right": 0,
+    "open_to_wrong": 11,
+    "right_after": 14,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 1,
+    "wrong_after": 14,
+    "wrong_to_open": 0,
+    "wrong_to_right": 0
+   },
+   "restored": {
+    "clash": 1,
+    "net": 38,
+    "new_wrong": 0,
+    "open_after": 26,
+    "open_to_right": 37,
+    "open_to_wrong": 0,
+    "right_after": 52,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 0,
+    "wrong_after": 2,
+    "wrong_to_open": 0,
+    "wrong_to_right": 1
+   },
+   "rules removed": {
+    "clash": 0,
+    "net": 0,
+    "new_wrong": 0,
+    "open_after": 63,
+    "open_to_right": 0,
+    "open_to_wrong": 0,
+    "right_after": 14,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 0,
+    "wrong_after": 3,
+    "wrong_to_open": 0,
+    "wrong_to_right": 0
+   },
+   "source withdrawn": {
+    "clash": 0,
+    "net": 0,
+    "new_wrong": 0,
+    "open_after": 63,
+    "open_to_right": 0,
+    "open_to_wrong": 0,
+    "right_after": 14,
+    "right_to_open": 0,
+    "right_to_wrong": 0,
+    "unsupported_new": 0,
+    "wrong_after": 3,
+    "wrong_to_open": 0,
+    "wrong_to_right": 0
+   }
+  }
+ },
+ "best_single_question": 42,
+ "ceiling": {
+  "clash": 2,
+  "net": 63,
+  "new_wrong": 0,
+  "open_after": 2,
+  "open_to_right": 61,
+  "open_to_wrong": 0,
+  "right_after": 77,
+  "right_to_open": 0,
+  "right_to_wrong": 0,
+  "unsupported_new": 0,
+  "wrong_after": 1,
+  "wrong_to_open": 0,
+  "wrong_to_right": 2
+ },
+ "episodes": {
+  "e0": {
+   "ceiling": 8,
+   "choices": {
+    "R": 2,
+    "forecast": 2,
+    "split": 0,
+    "trace": 2
+   },
+   "menu": [
+    0,
+    4,
+    4,
+    0
+   ],
+   "menu_can_earn": [
+    [],
+    [
+     0
+    ],
+    [
+     0
+    ],
+    []
+   ],
+   "stratum": "one-slot prior",
+   "trace_net": 4,
+   "trace_rules": {
+    "0": {
+     "kind": "newly settled",
+     "value_right": true
+    }
+   }
+  },
+  "e1": {
+   "ceiling": 8,
+   "choices": {
+    "R": 0,
+    "forecast": 0,
+    "split": 3,
+    "trace": 0
+   },
+   "menu": [
+    4,
+    0,
+    0,
+    0
+   ],
+   "menu_can_earn": [
+    [
+     1
+    ],
+    [],
+    [],
+    []
+   ],
+   "stratum": "one-slot prior",
+   "trace_net": 4,
+   "trace_rules": {
+    "1": {
+     "kind": "confirmed only",
+     "value_right": true
+    }
+   }
+  },
+  "e2": {
+   "ceiling": 8,
+   "choices": {
+    "R": 1,
+    "forecast": 1,
+    "split": 2,
+    "trace": 1
+   },
+   "menu": [
+    0,
+    4,
+    0,
+    0
+   ],
+   "menu_can_earn": [
+    [],
+    [
+     0
+    ],
+    [],
+    []
+   ],
+   "stratum": "one-slot prior",
+   "trace_net": 4,
+   "trace_rules": {
+    "0": {
+     "kind": "newly settled",
+     "value_right": true
+    }
+   }
+  },
+  "e3": {
+   "ceiling": 8,
+   "choices": {
+    "R": 1,
+    "forecast": 1,
+    "split": 2,
+    "trace": 1
+   },
+   "menu": [
+    0,
+    4,
+    0,
+    0
+   ],
+   "menu_can_earn": [
+    [],
+    [
+     1
+    ],
+    [],
+    []
+   ],
+   "stratum": "one-slot prior",
+   "trace_net": 4,
+   "trace_rules": {
+    "1": {
+     "kind": "confirmed only",
+     "value_right": true
+    }
+   }
+  },
+  "e4": {
+   "ceiling": 8,
+   "choices": {
+    "R": 3,
+    "forecast": 3,
+    "split": 2,
+    "trace": 3
+   },
+   "menu": [
+    0,
+    5,
+    5,
+    8
+   ],
+   "menu_can_earn": [
+    [],
+    [
+     1
+    ],
+    [
+     1
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "stratum": "two-slot prior",
+   "trace_net": 8,
+   "trace_rules": {
+    "0": {
+     "kind": "confirmed only",
+     "value_right": true
+    },
+    "1": {
+     "kind": "newly settled",
+     "value_right": true
+    }
+   }
+  },
+  "e5": {
+   "ceiling": 7,
+   "choices": {
+    "R": 0,
+    "forecast": 0,
+    "split": 0,
+    "trace": 0
+   },
+   "menu": [
+    7,
+    0,
+    4,
+    0
+   ],
+   "menu_can_earn": [
+    [
+     0,
+     1
+    ],
+    [],
+    [
+     1
+    ],
+    []
+   ],
+   "stratum": "two-slot prior",
+   "trace_net": 7,
+   "trace_rules": {
+    "0": {
+     "kind": "confirmed only",
+     "value_right": true
+    },
+    "1": {
+     "kind": "newly settled",
+     "value_right": true
+    }
+   }
+  },
+  "e6": {
+   "ceiling": 8,
+   "choices": {
+    "R": 1,
+    "forecast": 0,
+    "split": 1,
+    "trace": 0
+   },
+   "menu": [
+    2,
+    6,
+    0,
+    0
+   ],
+   "menu_can_earn": [
+    [
+     1
+    ],
+    [
+     0
+    ],
+    [],
+    []
+   ],
+   "stratum": "two-slot prior",
+   "trace_net": 2,
+   "trace_rules": {
+    "1": {
+     "kind": "newly settled",
+     "value_right": true
+    }
+   }
+  },
+  "e7": {
+   "ceiling": 8,
+   "choices": {
+    "R": 1,
+    "forecast": 1,
+    "split": 3,
+    "trace": 1
+   },
+   "menu": [
+    0,
+    5,
+    0,
+    0
+   ],
+   "menu_can_earn": [
+    [],
+    [
+     0
+    ],
+    [],
+    [
+     1
+    ]
+   ],
+   "stratum": "two-slot prior",
+   "trace_net": 5,
+   "trace_rules": {
+    "0": {
+     "kind": "confirmed only",
+     "value_right": true
+    }
+   }
+  }
+ },
+ "lifecycle": {
+  "branches": 40,
+  "branches_with_a_rule": 20,
+  "copies_stored": 40,
+  "notes_left": 0,
+  "notes_written": 2,
+  "other_scope_changes_answers": 36,
+  "other_scope_rule_kept": 40,
+  "rebuild_with_rules_left": 4,
+  "removal_undoes_all": true,
+  "replies_to_replay": {
+   "withdrawn|revoked|revoked|unresolved": 40
+  },
+  "restored_same": true,
+  "rules_after_replay_same": 40,
+  "rules_after_withdrawal": 5,
+  "rules_before": 25,
+  "rules_with_other_support_after_gate": 5,
+  "same_as_clean_rebuild": [
+   48,
+   48
+  ],
+  "same_origin_live_in_other_scope": 40,
+  "scope_branches": 48,
+  "served_before_gate": 0,
+  "stale_rules_served": 0,
+  "unrelated_of": 144,
+  "unrelated_rule_kept": 144
+ },
+ "none": {
+  "clash": 0,
+  "net": 0,
+  "new_wrong": 0,
+  "open_after": 63,
+  "open_to_right": 0,
+  "open_to_wrong": 0,
+  "right_after": 14,
+  "right_to_open": 0,
+  "right_to_wrong": 0,
+  "unsupported_new": 0,
+  "wrong_after": 3,
+  "wrong_to_open": 0,
+  "wrong_to_right": 0
+ },
+ "plain_table_same_rules": [
+  32,
+  32
+ ],
+ "selection": {
+  "R_differs_from_trace": 1,
+  "built": 8,
+  "prior_receipts": 8,
+  "questions": {
+   "forecast": 8,
+   "split": 8,
+   "trace": 8
+  },
+  "scheduled": 8,
+  "stops": {
+   "forecast": 0,
+   "split": 0,
+   "trace": 0
+  },
+  "trace_differs_from_forecast": 0
+ },
+ "split_over_ties": {
+  "highest": 21,
+  "lowest": 15,
+  "mean": 17.5,
+  "mean_new_wrong": 0.0,
+  "tied": {
+   "e0": 1,
+   "e1": 2,
+   "e2": 1,
+   "e3": 2,
+   "e4": 3,
+   "e5": 2,
+   "e6": 1,
+   "e7": 1
+  }
+ },
+ "target_teacher_attempts": 0,
+ "trace_gains_by_rule_kind": {
+  "confirmed only": 28,
+  "newly settled": 25
+ },
+ "trace_rules": {
+  "confirmed only, right": 5,
+  "newly settled, right": 5
+ },
+ "uniform": {
+  "accept": {
+   "clash": 0.25,
+   "net": 15.5,
+   "new_wrong": 0.0,
+   "open_after": 47.75,
+   "open_to_right": 15.25,
+   "open_to_wrong": 0.0,
+   "right_after": 29.5,
+   "right_to_open": 0.0,
+   "right_to_wrong": 0.0,
+   "unsupported_new": 0.0,
+   "wrong_after": 2.75,
+   "wrong_to_open": 0.0,
+   "wrong_to_right": 0.25
+  },
+  "cold": {
+   "clash": 0.5,
+   "net": 14.0,
+   "new_wrong": 0.0,
+   "open_after": 49.5,
+   "open_to_right": 13.5,
+   "open_to_wrong": 0.0,
+   "right_after": 28.0,
+   "right_to_open": 0.0,
+   "right_to_wrong": 0.0,
+   "unsupported_new": 0.0,
+   "wrong_after": 2.5,
+   "wrong_to_open": 0.0,
+   "wrong_to_right": 0.5
+  },
+  "defer": {
+   "clash": 0.0,
+   "net": 15.25,
+   "new_wrong": 0.0,
+   "open_after": 48.0,
+   "open_to_right": 15.25,
+   "open_to_wrong": 0.0,
+   "right_after": 29.25,
+   "right_to_open": 0.0,
+   "right_to_wrong": 0.0,
+   "unsupported_new": 0.0,
+   "wrong_after": 2.75,
+   "wrong_to_open": 0.25,
+   "wrong_to_right": 0.0
+  },
+  "gate U": {
+   "clash": 0.25,
+   "net": 21.75,
+   "new_wrong": 0.0,
+   "open_after": 41.5,
+   "open_to_right": 21.5,
+   "open_to_wrong": 0.0,
+   "right_after": 35.75,
+   "right_to_open": 0.0,
+   "right_to_wrong": 0.0,
+   "unsupported_new": 0.0,
+   "wrong_after": 2.75,
+   "wrong_to_open": 0.0,
+   "wrong_to_right": 0.25
+  },
+  "keep": {
+   "clash": 0.0,
+   "net": 15.25,
+   "new_wrong": 0.0,
+   "open_after": 47.75,
+   "open_to_right": 15.25,
+   "open_to_wrong": 0.0,
+   "right_after": 29.25,
+   "right_to_open": 0.0,
+   "right_to_wrong": 0.0,
+   "unsupported_new": 0.0,
+   "wrong_after": 3.0,
+   "wrong_to_open": 0.0,
+   "wrong_to_right": 0.0
+  }
+ }
+}

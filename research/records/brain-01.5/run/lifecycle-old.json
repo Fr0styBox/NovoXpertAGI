@@ -1,0 +1,62 @@
+[
+ {
+  "branch": "e0.q3",
+  "live_after": 1,
+  "live_before": 1
+ },
+ {
+  "branch": "e1.q0",
+  "live_after": 1,
+  "live_before": 1
+ },
+ {
+  "branch": "e1.q2",
+  "live_after": 1,
+  "live_before": 1
+ },
+ {
+  "branch": "e2.q3",
+  "live_after": 1,
+  "live_before": 1
+ },
+ {
+  "branch": "e4.q0",
+  "live_after": 1,
+  "live_before": 1
+ },
+ {
+  "branch": "e4.q1",
+  "live_after": 2,
+  "live_before": 2
+ },
+ {
+  "branch": "e5.q0",
+  "live_after": 2,
+  "live_before": 2
+ },
+ {
+  "branch": "e5.q1",
+  "live_after": 1,
+  "live_before": 1
+ },
+ {
+  "branch": "e6.q0",
+  "live_after": 1,
+  "live_before": 1
+ },
+ {
+  "branch": "e6.q3",
+  "live_after": 2,
+  "live_before": 2
+ },
+ {
+  "branch": "e7.q0",
+  "live_after": 1,
+  "live_before": 1
+ },
+ {
+  "branch": "e7.q3",
+  "live_after": 2,
+  "live_before": 2
+ }
+]
