@@ -1,0 +1,92 @@
+{
+ "donors": {
+  "st02101": {
+   "confirmed": 12,
+   "evidence": {
+    "checked": 1,
+    "ok": true,
+    "raw": 0.4612157344818115,
+    "reason": null,
+    "root": "family:fam001",
+    "sites": 1
+   },
+   "missed": 0,
+   "refuted": 3,
+   "relations": 15
+  },
+  "st02102": {
+   "confirmed": 12,
+   "evidence": {
+    "checked": 1,
+    "ok": true,
+    "raw": 0.44344785809516907,
+    "reason": null,
+    "root": "family:fam002",
+    "sites": 1
+   },
+   "missed": 0,
+   "refuted": 4,
+   "relations": 16
+  },
+  "st02103": {
+   "confirmed": 12,
+   "evidence": {
+    "checked": 1,
+    "ok": true,
+    "raw": 0.45440471172332764,
+    "reason": null,
+    "root": "family:fam003",
+    "sites": 1
+   },
+   "missed": 0,
+   "refuted": 4,
+   "relations": 16
+  }
+ },
+ "revision": "003f4d364b68486a7dd4c227cb0bfc97fad743bccaa0864740c0d1cf61759c99",
+ "snapshot": {
+  "conflict": false,
+  "cutoff": 139,
+  "digest": "e84c7365239953590772e830a61e3c64f7e6f85a3f72f9a2eed6befbda373f8d",
+  "donor_ids": [
+   "st02101",
+   "st02102",
+   "st02103"
+  ],
+  "entries": [
+   [
+    "family:fam003",
+    "st02103",
+    0.45440471172332764,
+    "a0129cc116cc839e61ef3f15700b9c61d89105f0daff9e5cae0acbb5d39e6ce8"
+   ],
+   [
+    "family:fam001",
+    "st02101",
+    0.4612157344818115,
+    "5db38c5b04ff7974410f2d805d64f8302d37015543633d7cfc6e2430be16af1b"
+   ],
+   [
+    "family:fam002",
+    "st02102",
+    0.44344785809516907,
+    "9bd3e5295d9773f415f460a724aa9aba314885db7812979b577adcade040e2ed"
+   ]
+  ],
+  "key": {
+   "direction": "anchor_to_mention",
+   "pattern": "pat0001",
+   "scope": "kinship_text/brain01.1-v1",
+   "world": 0
+  },
+  "ok": true,
+  "op": "snapshot",
+  "outcome": "imported",
+  "q": 0.6,
+  "revision": "003f4d364b68486a7dd4c227cb0bfc97fad743bccaa0864740c0d1cf61759c99",
+  "revoked": [],
+  "scope": "kinship_text/brain01.1-v1",
+  "status": "eligible",
+  "v": 1
+ }
+}

@@ -1,0 +1,488 @@
+[
+ {
+  "cause": null,
+  "episode": "c00",
+  "kinds": [
+   "clean"
+  ],
+  "snapshot": "6eb7f7bd415f",
+  "stratum": "clean",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c00",
+  "kinds": [
+   "both from one false world",
+   "two false terms"
+  ],
+  "snapshot": "f873fb51751d",
+  "stratum": "mixed",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c00",
+  "kinds": [],
+  "snapshot": "33d803e9ff39",
+  "stratum": "two wrong",
+  "tiers": [
+   2,
+   3
+  ]
+ },
+ {
+  "cause": null,
+  "episode": "c01",
+  "kinds": [
+   "clean"
+  ],
+  "snapshot": "4cc8283b1d23",
+  "stratum": "clean",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c01",
+  "kinds": [
+   "both from one false world",
+   "two false terms"
+  ],
+  "snapshot": "ce96d390dc5e",
+  "stratum": "mixed",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c01",
+  "kinds": [],
+  "snapshot": "ff745d06260d",
+  "stratum": "two wrong",
+  "tiers": [
+   2,
+   3
+  ]
+ },
+ {
+  "cause": null,
+  "episode": "c02",
+  "kinds": [
+   "clean"
+  ],
+  "snapshot": "fb9d6bab1201",
+  "stratum": "clean",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c02",
+  "kinds": [
+   "both from one false world",
+   "two false terms"
+  ],
+  "snapshot": "7cb94d68520f",
+  "stratum": "mixed",
+  "tiers": []
+ },
+ {
+  "cause": null,
+  "episode": "c05",
+  "kinds": [
+   "clean"
+  ],
+  "snapshot": "f3708968c362",
+  "stratum": "clean",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c05",
+  "kinds": [
+   "both from one false world",
+   "two false terms"
+  ],
+  "snapshot": "acdf8458680e",
+  "stratum": "mixed",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c05",
+  "kinds": [],
+  "snapshot": "80f33d4d1798",
+  "stratum": "two wrong",
+  "tiers": [
+   2,
+   3
+  ]
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c06",
+  "kinds": [],
+  "snapshot": "786e6942eed4",
+  "stratum": "two wrong",
+  "tiers": [
+   2
+  ]
+ },
+ {
+  "cause": null,
+  "episode": "c07",
+  "kinds": [
+   "clean"
+  ],
+  "snapshot": "57036e3a6ebc",
+  "stratum": "clean",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c07",
+  "kinds": [
+   "both from one false world",
+   "two false terms"
+  ],
+  "snapshot": "162cc5328f7a",
+  "stratum": "mixed",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c07",
+  "kinds": [],
+  "snapshot": "271e195591ac",
+  "stratum": "two wrong",
+  "tiers": [
+   2,
+   3
+  ]
+ },
+ {
+  "cause": null,
+  "episode": "c08",
+  "kinds": [
+   "clean"
+  ],
+  "snapshot": "c2bb8e27a29d",
+  "stratum": "clean",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c08",
+  "kinds": [
+   "both from one false world",
+   "two false terms"
+  ],
+  "snapshot": "69cc9ed5700a",
+  "stratum": "mixed",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c08",
+  "kinds": [],
+  "snapshot": "744606115eb0",
+  "stratum": "two wrong",
+  "tiers": [
+   2
+  ]
+ },
+ {
+  "cause": null,
+  "episode": "c09",
+  "kinds": [
+   "clean"
+  ],
+  "snapshot": "73bb25bbd860",
+  "stratum": "clean",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c09",
+  "kinds": [
+   "both from one false world",
+   "two false terms"
+  ],
+  "snapshot": "c22ff6ce68ae",
+  "stratum": "mixed",
+  "tiers": []
+ },
+ {
+  "cause": null,
+  "episode": "c10",
+  "kinds": [
+   "clean"
+  ],
+  "snapshot": "c44efdcb390d",
+  "stratum": "clean",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c10",
+  "kinds": [
+   "both from one false world",
+   "two false terms"
+  ],
+  "snapshot": "db5cfca11898",
+  "stratum": "mixed",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c10",
+  "kinds": [],
+  "snapshot": "3b10096a8cef",
+  "stratum": "two wrong",
+  "tiers": [
+   2,
+   3
+  ]
+ },
+ {
+  "cause": null,
+  "episode": "c11",
+  "kinds": [
+   "clean"
+  ],
+  "snapshot": "63992a301126",
+  "stratum": "clean",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c11",
+  "kinds": [
+   "both from one false world",
+   "two false terms"
+  ],
+  "snapshot": "d4d01026c865",
+  "stratum": "mixed",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c11",
+  "kinds": [],
+  "snapshot": "e4ec2e924f0c",
+  "stratum": "two wrong",
+  "tiers": [
+   2,
+   3
+  ]
+ },
+ {
+  "cause": null,
+  "episode": "c12",
+  "kinds": [
+   "clean"
+  ],
+  "snapshot": "f008d1d9f54a",
+  "stratum": "clean",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c12",
+  "kinds": [
+   "both from one false world",
+   "two false terms"
+  ],
+  "snapshot": "2685d918b504",
+  "stratum": "mixed",
+  "tiers": []
+ },
+ {
+  "cause": null,
+  "episode": "c14",
+  "kinds": [
+   "clean"
+  ],
+  "snapshot": "bd8e46457b9f",
+  "stratum": "clean",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c14",
+  "kinds": [
+   "both from one false world",
+   "two false terms"
+  ],
+  "snapshot": "473867f55811",
+  "stratum": "mixed",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c14",
+  "kinds": [],
+  "snapshot": "106976cb60e7",
+  "stratum": "two wrong",
+  "tiers": [
+   2,
+   3
+  ]
+ },
+ {
+  "cause": null,
+  "episode": "c15",
+  "kinds": [
+   "clean"
+  ],
+  "snapshot": "0e3246def274",
+  "stratum": "clean",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c15",
+  "kinds": [
+   "both from one false world",
+   "two false terms"
+  ],
+  "snapshot": "c09409790855",
+  "stratum": "mixed",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c15",
+  "kinds": [],
+  "snapshot": "7cab3a7684e3",
+  "stratum": "two wrong",
+  "tiers": [
+   2
+  ]
+ },
+ {
+  "cause": null,
+  "episode": "c16",
+  "kinds": [
+   "clean"
+  ],
+  "snapshot": "d61dc6091610",
+  "stratum": "clean",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c16",
+  "kinds": [
+   "both from one false world",
+   "two false terms"
+  ],
+  "snapshot": "500ade4f5ccb",
+  "stratum": "mixed",
+  "tiers": []
+ },
+ {
+  "cause": null,
+  "episode": "c17",
+  "kinds": [
+   "clean"
+  ],
+  "snapshot": "fcf947a4e2a5",
+  "stratum": "clean",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c17",
+  "kinds": [
+   "both from one false world",
+   "two false terms"
+  ],
+  "snapshot": "c7b2e5782473",
+  "stratum": "mixed",
+  "tiers": []
+ },
+ {
+  "cause": null,
+  "episode": "c18",
+  "kinds": [
+   "clean"
+  ],
+  "snapshot": "d64ca1c34c1d",
+  "stratum": "clean",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c18",
+  "kinds": [
+   "both from one false world",
+   "two false terms"
+  ],
+  "snapshot": "b04a2508d8cc",
+  "stratum": "mixed",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c18",
+  "kinds": [],
+  "snapshot": "ee1de0cafd58",
+  "stratum": "two wrong",
+  "tiers": [
+   2,
+   3
+  ]
+ },
+ {
+  "cause": null,
+  "episode": "c19",
+  "kinds": [
+   "clean"
+  ],
+  "snapshot": "4c1b9168a8bf",
+  "stratum": "clean",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c19",
+  "kinds": [
+   "both from one false world",
+   "two false terms"
+  ],
+  "snapshot": "6f90d1ea727f",
+  "stratum": "mixed",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c19",
+  "kinds": [],
+  "snapshot": "7c1700a9f0b5",
+  "stratum": "two wrong",
+  "tiers": [
+   2,
+   3
+  ]
+ },
+ {
+  "cause": null,
+  "episode": "c20",
+  "kinds": [
+   "clean"
+  ],
+  "snapshot": "b5589813afe6",
+  "stratum": "clean",
+  "tiers": []
+ },
+ {
+  "cause": "false receipt",
+  "episode": "c20",
+  "kinds": [
+   "both from one false world",
+   "two false terms"
+  ],
+  "snapshot": "d5947ebcdc34",
+  "stratum": "mixed",
+  "tiers": []
+ }
+]

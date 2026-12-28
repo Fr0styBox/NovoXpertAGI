@@ -1,0 +1,4992 @@
+{
+ "C": {
+  "4": {
+   "correct": 190,
+   "exact_graphs": 160,
+   "false": 62,
+   "missing": 18,
+   "open": 5,
+   "true_links_lost": 0,
+   "wrong": 5,
+   "wrong_pairs": 74
+  },
+  "8": {
+   "correct": 181,
+   "exact_graphs": 114,
+   "false": 120,
+   "missing": 31,
+   "open": 11,
+   "true_links_lost": 0,
+   "wrong": 8,
+   "wrong_pairs": 143
+  },
+  "all": {
+   "correct": 371,
+   "exact_graphs": 274,
+   "false": 182,
+   "missing": 49,
+   "open": 16,
+   "true_links_lost": 0,
+   "wrong": 13,
+   "wrong_pairs": 217
+  }
+ },
+ "arms": {
+  "A Q0 4": {
+   "against_C": {
+    "answers_gained": 1,
+    "answers_lost": 0,
+    "moves": {
+     "wrong to correct": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 0.07031,
+    "pairs_better": 7,
+    "pairs_worse": 1
+   },
+   "correct": 191,
+   "exact_graphs": 165,
+   "false": 55,
+   "missing": 18,
+   "open": 5,
+   "true_links_lost": 0,
+   "wrong": 4,
+   "wrong_pairs": 67
+  },
+  "A Q0 8": {
+   "against_C": {
+    "answers_gained": 2,
+    "answers_lost": 0,
+    "moves": {
+     "wrong to correct": 2
+    },
+    "new_wrong": 0,
+    "p_answers": 0.5,
+    "p_pairs": 0.00027,
+    "pairs_better": 16,
+    "pairs_worse": 1
+   },
+   "correct": 183,
+   "exact_graphs": 123,
+   "false": 102,
+   "missing": 32,
+   "open": 11,
+   "true_links_lost": 0,
+   "wrong": 6,
+   "wrong_pairs": 126
+  },
+  "A Q0 all": {
+   "against_C": {
+    "answers_gained": 3,
+    "answers_lost": 0,
+    "moves": {
+     "wrong to correct": 3
+    },
+    "new_wrong": 0,
+    "p_answers": 0.25,
+    "p_pairs": 2e-05,
+    "pairs_better": 23,
+    "pairs_worse": 2
+   },
+   "correct": 374,
+   "exact_graphs": 288,
+   "false": 157,
+   "missing": 50,
+   "open": 16,
+   "true_links_lost": 0,
+   "wrong": 10,
+   "wrong_pairs": 193
+  },
+  "A Q10 4": {
+   "against_C": {
+    "answers_gained": 3,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 2,
+     "wrong to correct": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.25,
+    "p_pairs": 0.00098,
+    "pairs_better": 14,
+    "pairs_worse": 1
+   },
+   "correct": 193,
+   "exact_graphs": 172,
+   "false": 48,
+   "missing": 15,
+   "open": 3,
+   "true_links_lost": 0,
+   "wrong": 4,
+   "wrong_pairs": 58
+  },
+  "A Q10 8": {
+   "against_C": {
+    "answers_gained": 3,
+    "answers_lost": 0,
+    "moves": {
+     "wrong to correct": 3,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.25,
+    "p_pairs": 0.0,
+    "pairs_better": 24,
+    "pairs_worse": 1
+   },
+   "correct": 184,
+   "exact_graphs": 128,
+   "false": 92,
+   "missing": 32,
+   "open": 12,
+   "true_links_lost": 0,
+   "wrong": 4,
+   "wrong_pairs": 118
+  },
+  "A Q10 all": {
+   "against_C": {
+    "answers_gained": 6,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 2,
+     "wrong to correct": 4,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.03125,
+    "p_pairs": 0.0,
+    "pairs_better": 38,
+    "pairs_worse": 2
+   },
+   "correct": 377,
+   "exact_graphs": 300,
+   "false": 140,
+   "missing": 47,
+   "open": 15,
+   "true_links_lost": 0,
+   "wrong": 8,
+   "wrong_pairs": 176
+  },
+  "A Q25 4": {
+   "against_C": {
+    "answers_gained": 4,
+    "answers_lost": 1,
+    "moves": {
+     "correct to open": 1,
+     "open to correct": 2,
+     "wrong to correct": 2
+    },
+    "new_wrong": 0,
+    "p_answers": 0.375,
+    "p_pairs": 0.0,
+    "pairs_better": 25,
+    "pairs_worse": 0
+   },
+   "correct": 193,
+   "exact_graphs": 180,
+   "false": 37,
+   "missing": 11,
+   "open": 4,
+   "true_links_lost": 0,
+   "wrong": 3,
+   "wrong_pairs": 43
+  },
+  "A Q25 8": {
+   "against_C": {
+    "answers_gained": 4,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 1,
+     "wrong to correct": 3,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.125,
+    "p_pairs": 0.0,
+    "pairs_better": 38,
+    "pairs_worse": 1
+   },
+   "correct": 185,
+   "exact_graphs": 139,
+   "false": 78,
+   "missing": 31,
+   "open": 11,
+   "true_links_lost": 0,
+   "wrong": 4,
+   "wrong_pairs": 103
+  },
+  "A Q25 all": {
+   "against_C": {
+    "answers_gained": 8,
+    "answers_lost": 1,
+    "moves": {
+     "correct to open": 1,
+     "open to correct": 3,
+     "wrong to correct": 5,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.03906,
+    "p_pairs": 0.0,
+    "pairs_better": 63,
+    "pairs_worse": 1
+   },
+   "correct": 378,
+   "exact_graphs": 319,
+   "false": 115,
+   "missing": 42,
+   "open": 15,
+   "true_links_lost": 0,
+   "wrong": 7,
+   "wrong_pairs": 146
+  },
+  "A Q50 4": {
+   "against_C": {
+    "answers_gained": 8,
+    "answers_lost": 1,
+    "moves": {
+     "correct to open": 1,
+     "open to correct": 5,
+     "wrong to correct": 3
+    },
+    "new_wrong": 0,
+    "p_answers": 0.03906,
+    "p_pairs": 0.0,
+    "pairs_better": 31,
+    "pairs_worse": 0
+   },
+   "correct": 197,
+   "exact_graphs": 186,
+   "false": 29,
+   "missing": 7,
+   "open": 1,
+   "true_links_lost": 0,
+   "wrong": 2,
+   "wrong_pairs": 31
+  },
+  "A Q50 8": {
+   "against_C": {
+    "answers_gained": 9,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 6,
+     "wrong to correct": 3,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.00391,
+    "p_pairs": 0.0,
+    "pairs_better": 55,
+    "pairs_worse": 0
+   },
+   "correct": 190,
+   "exact_graphs": 152,
+   "false": 62,
+   "missing": 22,
+   "open": 6,
+   "true_links_lost": 0,
+   "wrong": 4,
+   "wrong_pairs": 78
+  },
+  "A Q50 all": {
+   "against_C": {
+    "answers_gained": 17,
+    "answers_lost": 1,
+    "moves": {
+     "correct to open": 1,
+     "open to correct": 11,
+     "wrong to correct": 6,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.00014,
+    "p_pairs": 0.0,
+    "pairs_better": 86,
+    "pairs_worse": 0
+   },
+   "correct": 387,
+   "exact_graphs": 338,
+   "false": 91,
+   "missing": 29,
+   "open": 7,
+   "true_links_lost": 0,
+   "wrong": 6,
+   "wrong_pairs": 109
+  },
+  "B Q0 4": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 190,
+   "exact_graphs": 160,
+   "false": 62,
+   "missing": 18,
+   "open": 5,
+   "true_links_lost": 0,
+   "wrong": 5,
+   "wrong_pairs": 74
+  },
+  "B Q0 8": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 181,
+   "exact_graphs": 114,
+   "false": 120,
+   "missing": 31,
+   "open": 11,
+   "true_links_lost": 0,
+   "wrong": 8,
+   "wrong_pairs": 143
+  },
+  "B Q0 all": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 371,
+   "exact_graphs": 274,
+   "false": 182,
+   "missing": 49,
+   "open": 16,
+   "true_links_lost": 0,
+   "wrong": 13,
+   "wrong_pairs": 217
+  },
+  "B Q10 4": {
+   "against_C": {
+    "answers_gained": 2,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 1,
+     "wrong to correct": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.5,
+    "p_pairs": 0.01562,
+    "pairs_better": 7,
+    "pairs_worse": 0
+   },
+   "correct": 192,
+   "exact_graphs": 165,
+   "false": 54,
+   "missing": 16,
+   "open": 4,
+   "true_links_lost": 0,
+   "wrong": 4,
+   "wrong_pairs": 65
+  },
+  "B Q10 8": {
+   "against_C": {
+    "answers_gained": 3,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 1,
+     "wrong to correct": 2,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.25,
+    "p_pairs": 0.00391,
+    "pairs_better": 9,
+    "pairs_worse": 0
+   },
+   "correct": 184,
+   "exact_graphs": 120,
+   "false": 111,
+   "missing": 30,
+   "open": 11,
+   "true_links_lost": 0,
+   "wrong": 5,
+   "wrong_pairs": 134
+  },
+  "B Q10 all": {
+   "against_C": {
+    "answers_gained": 5,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 2,
+     "wrong to correct": 3,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.0625,
+    "p_pairs": 3e-05,
+    "pairs_better": 16,
+    "pairs_worse": 0
+   },
+   "correct": 376,
+   "exact_graphs": 285,
+   "false": 165,
+   "missing": 46,
+   "open": 15,
+   "true_links_lost": 0,
+   "wrong": 9,
+   "wrong_pairs": 199
+  },
+  "B Q25 4": {
+   "against_C": {
+    "answers_gained": 3,
+    "answers_lost": 1,
+    "moves": {
+     "correct to open": 1,
+     "open to correct": 2,
+     "wrong to correct": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.625,
+    "p_pairs": 0.0,
+    "pairs_better": 20,
+    "pairs_worse": 0
+   },
+   "correct": 192,
+   "exact_graphs": 174,
+   "false": 43,
+   "missing": 12,
+   "open": 4,
+   "true_links_lost": 0,
+   "wrong": 4,
+   "wrong_pairs": 50
+  },
+  "B Q25 8": {
+   "against_C": {
+    "answers_gained": 4,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 1,
+     "wrong to correct": 3,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.125,
+    "p_pairs": 0.0,
+    "pairs_better": 19,
+    "pairs_worse": 0
+   },
+   "correct": 185,
+   "exact_graphs": 128,
+   "false": 96,
+   "missing": 30,
+   "open": 11,
+   "true_links_lost": 0,
+   "wrong": 4,
+   "wrong_pairs": 120
+  },
+  "B Q25 all": {
+   "against_C": {
+    "answers_gained": 7,
+    "answers_lost": 1,
+    "moves": {
+     "correct to open": 1,
+     "open to correct": 3,
+     "wrong to correct": 4,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.07031,
+    "p_pairs": 0.0,
+    "pairs_better": 39,
+    "pairs_worse": 0
+   },
+   "correct": 377,
+   "exact_graphs": 302,
+   "false": 139,
+   "missing": 42,
+   "open": 15,
+   "true_links_lost": 0,
+   "wrong": 8,
+   "wrong_pairs": 170
+  },
+  "B Q50 4": {
+   "against_C": {
+    "answers_gained": 8,
+    "answers_lost": 1,
+    "moves": {
+     "correct to open": 1,
+     "open to correct": 5,
+     "wrong to correct": 3
+    },
+    "new_wrong": 0,
+    "p_answers": 0.03906,
+    "p_pairs": 0.0,
+    "pairs_better": 32,
+    "pairs_worse": 0
+   },
+   "correct": 197,
+   "exact_graphs": 187,
+   "false": 29,
+   "missing": 7,
+   "open": 1,
+   "true_links_lost": 0,
+   "wrong": 2,
+   "wrong_pairs": 31
+  },
+  "B Q50 8": {
+   "against_C": {
+    "answers_gained": 6,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 3,
+     "wrong to correct": 3,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.03125,
+    "p_pairs": 0.0,
+    "pairs_better": 42,
+    "pairs_worse": 0
+   },
+   "correct": 187,
+   "exact_graphs": 143,
+   "false": 73,
+   "missing": 28,
+   "open": 9,
+   "true_links_lost": 0,
+   "wrong": 4,
+   "wrong_pairs": 95
+  },
+  "B Q50 all": {
+   "against_C": {
+    "answers_gained": 14,
+    "answers_lost": 1,
+    "moves": {
+     "correct to open": 1,
+     "open to correct": 8,
+     "wrong to correct": 6,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.00098,
+    "p_pairs": 0.0,
+    "pairs_better": 74,
+    "pairs_worse": 0
+   },
+   "correct": 384,
+   "exact_graphs": 330,
+   "false": 102,
+   "missing": 35,
+   "open": 10,
+   "true_links_lost": 0,
+   "wrong": 6,
+   "wrong_pairs": 126
+  },
+  "H Q0 4": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 190,
+   "exact_graphs": 160,
+   "false": 62,
+   "missing": 18,
+   "open": 5,
+   "true_links_lost": 0,
+   "wrong": 5,
+   "wrong_pairs": 74
+  },
+  "H Q0 8": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 181,
+   "exact_graphs": 114,
+   "false": 120,
+   "missing": 31,
+   "open": 11,
+   "true_links_lost": 0,
+   "wrong": 8,
+   "wrong_pairs": 143
+  },
+  "H Q0 all": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 371,
+   "exact_graphs": 274,
+   "false": 182,
+   "missing": 49,
+   "open": 16,
+   "true_links_lost": 0,
+   "wrong": 13,
+   "wrong_pairs": 217
+  },
+  "H Q10 4": {
+   "against_C": {
+    "answers_gained": 2,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 1,
+     "wrong to correct": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.5,
+    "p_pairs": 0.01562,
+    "pairs_better": 7,
+    "pairs_worse": 0
+   },
+   "correct": 192,
+   "exact_graphs": 164,
+   "false": 52,
+   "missing": 17,
+   "open": 4,
+   "true_links_lost": 0,
+   "wrong": 4,
+   "wrong_pairs": 64
+  },
+  "H Q10 8": {
+   "against_C": {
+    "answers_gained": 2,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 1,
+     "wrong to correct": 1,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.5,
+    "p_pairs": 0.00391,
+    "pairs_better": 9,
+    "pairs_worse": 0
+   },
+   "correct": 183,
+   "exact_graphs": 118,
+   "false": 109,
+   "missing": 30,
+   "open": 11,
+   "true_links_lost": 0,
+   "wrong": 6,
+   "wrong_pairs": 132
+  },
+  "H Q10 all": {
+   "against_C": {
+    "answers_gained": 4,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 2,
+     "wrong to correct": 2,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.125,
+    "p_pairs": 3e-05,
+    "pairs_better": 16,
+    "pairs_worse": 0
+   },
+   "correct": 375,
+   "exact_graphs": 282,
+   "false": 161,
+   "missing": 47,
+   "open": 15,
+   "true_links_lost": 0,
+   "wrong": 10,
+   "wrong_pairs": 196
+  },
+  "H Q25 4": {
+   "against_C": {
+    "answers_gained": 4,
+    "answers_lost": 1,
+    "moves": {
+     "correct to open": 1,
+     "open to correct": 2,
+     "wrong to correct": 2
+    },
+    "new_wrong": 0,
+    "p_answers": 0.375,
+    "p_pairs": 0.0,
+    "pairs_better": 19,
+    "pairs_worse": 0
+   },
+   "correct": 193,
+   "exact_graphs": 175,
+   "false": 35,
+   "missing": 14,
+   "open": 4,
+   "true_links_lost": 0,
+   "wrong": 3,
+   "wrong_pairs": 44
+  },
+  "H Q25 8": {
+   "against_C": {
+    "answers_gained": 4,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 1,
+     "wrong to correct": 3,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.125,
+    "p_pairs": 0.0,
+    "pairs_better": 19,
+    "pairs_worse": 0
+   },
+   "correct": 185,
+   "exact_graphs": 125,
+   "false": 92,
+   "missing": 30,
+   "open": 11,
+   "true_links_lost": 0,
+   "wrong": 4,
+   "wrong_pairs": 116
+  },
+  "H Q25 all": {
+   "against_C": {
+    "answers_gained": 8,
+    "answers_lost": 1,
+    "moves": {
+     "correct to open": 1,
+     "open to correct": 3,
+     "wrong to correct": 5,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.03906,
+    "p_pairs": 0.0,
+    "pairs_better": 38,
+    "pairs_worse": 0
+   },
+   "correct": 378,
+   "exact_graphs": 300,
+   "false": 127,
+   "missing": 44,
+   "open": 15,
+   "true_links_lost": 0,
+   "wrong": 7,
+   "wrong_pairs": 160
+  },
+  "H Q50 4": {
+   "against_C": {
+    "answers_gained": 6,
+    "answers_lost": 1,
+    "moves": {
+     "correct to open": 1,
+     "open to correct": 2,
+     "wrong to correct": 4,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.125,
+    "p_pairs": 0.0,
+    "pairs_better": 34,
+    "pairs_worse": 0
+   },
+   "correct": 195,
+   "exact_graphs": 189,
+   "false": 7,
+   "missing": 11,
+   "open": 5,
+   "true_links_lost": 0,
+   "wrong": 0,
+   "wrong_pairs": 15
+  },
+  "H Q50 8": {
+   "against_C": {
+    "answers_gained": 6,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 2,
+     "wrong to correct": 4,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.03125,
+    "p_pairs": 0.0,
+    "pairs_better": 40,
+    "pairs_worse": 0
+   },
+   "correct": 187,
+   "exact_graphs": 142,
+   "false": 65,
+   "missing": 29,
+   "open": 10,
+   "true_links_lost": 0,
+   "wrong": 3,
+   "wrong_pairs": 88
+  },
+  "H Q50 all": {
+   "against_C": {
+    "answers_gained": 12,
+    "answers_lost": 1,
+    "moves": {
+     "correct to open": 1,
+     "open to correct": 4,
+     "wrong to correct": 8,
+     "wrong to open": 2
+    },
+    "new_wrong": 0,
+    "p_answers": 0.00342,
+    "p_pairs": 0.0,
+    "pairs_better": 74,
+    "pairs_worse": 0
+   },
+   "correct": 382,
+   "exact_graphs": 331,
+   "false": 72,
+   "missing": 40,
+   "open": 15,
+   "true_links_lost": 0,
+   "wrong": 3,
+   "wrong_pairs": 103
+  },
+  "L Q0 4": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 190,
+   "exact_graphs": 160,
+   "false": 62,
+   "missing": 18,
+   "open": 5,
+   "true_links_lost": 0,
+   "wrong": 5,
+   "wrong_pairs": 74
+  },
+  "L Q0 8": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 181,
+   "exact_graphs": 114,
+   "false": 120,
+   "missing": 31,
+   "open": 11,
+   "true_links_lost": 0,
+   "wrong": 8,
+   "wrong_pairs": 143
+  },
+  "L Q0 all": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 371,
+   "exact_graphs": 274,
+   "false": 182,
+   "missing": 49,
+   "open": 16,
+   "true_links_lost": 0,
+   "wrong": 13,
+   "wrong_pairs": 217
+  },
+  "L Q10 4": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 0.01562,
+    "pairs_better": 7,
+    "pairs_worse": 0
+   },
+   "correct": 190,
+   "exact_graphs": 166,
+   "false": 52,
+   "missing": 18,
+   "open": 5,
+   "true_links_lost": 0,
+   "wrong": 5,
+   "wrong_pairs": 65
+  },
+  "L Q10 8": {
+   "against_C": {
+    "answers_gained": 2,
+    "answers_lost": 0,
+    "moves": {
+     "wrong to correct": 2,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.5,
+    "p_pairs": 0.00391,
+    "pairs_better": 9,
+    "pairs_worse": 0
+   },
+   "correct": 183,
+   "exact_graphs": 121,
+   "false": 110,
+   "missing": 31,
+   "open": 12,
+   "true_links_lost": 0,
+   "wrong": 5,
+   "wrong_pairs": 134
+  },
+  "L Q10 all": {
+   "against_C": {
+    "answers_gained": 2,
+    "answers_lost": 0,
+    "moves": {
+     "wrong to correct": 2,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.5,
+    "p_pairs": 3e-05,
+    "pairs_better": 16,
+    "pairs_worse": 0
+   },
+   "correct": 373,
+   "exact_graphs": 287,
+   "false": 162,
+   "missing": 49,
+   "open": 17,
+   "true_links_lost": 0,
+   "wrong": 10,
+   "wrong_pairs": 199
+  },
+  "L Q25 4": {
+   "against_C": {
+    "answers_gained": 1,
+    "answers_lost": 1,
+    "moves": {
+     "correct to open": 1,
+     "wrong to correct": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1e-05,
+    "pairs_better": 18,
+    "pairs_worse": 0
+   },
+   "correct": 190,
+   "exact_graphs": 175,
+   "false": 37,
+   "missing": 18,
+   "open": 6,
+   "true_links_lost": 0,
+   "wrong": 4,
+   "wrong_pairs": 50
+  },
+  "L Q25 8": {
+   "against_C": {
+    "answers_gained": 3,
+    "answers_lost": 0,
+    "moves": {
+     "wrong to correct": 3,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.25,
+    "p_pairs": 0.0,
+    "pairs_better": 19,
+    "pairs_worse": 0
+   },
+   "correct": 184,
+   "exact_graphs": 129,
+   "false": 95,
+   "missing": 31,
+   "open": 12,
+   "true_links_lost": 0,
+   "wrong": 4,
+   "wrong_pairs": 120
+  },
+  "L Q25 all": {
+   "against_C": {
+    "answers_gained": 4,
+    "answers_lost": 1,
+    "moves": {
+     "correct to open": 1,
+     "wrong to correct": 4,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.375,
+    "p_pairs": 0.0,
+    "pairs_better": 37,
+    "pairs_worse": 0
+   },
+   "correct": 374,
+   "exact_graphs": 304,
+   "false": 132,
+   "missing": 49,
+   "open": 18,
+   "true_links_lost": 0,
+   "wrong": 8,
+   "wrong_pairs": 170
+  },
+  "L Q50 4": {
+   "against_C": {
+    "answers_gained": 6,
+    "answers_lost": 1,
+    "moves": {
+     "correct to open": 1,
+     "open to correct": 2,
+     "wrong to correct": 4,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.125,
+    "p_pairs": 0.0,
+    "pairs_better": 35,
+    "pairs_worse": 0
+   },
+   "correct": 195,
+   "exact_graphs": 189,
+   "false": 6,
+   "missing": 12,
+   "open": 5,
+   "true_links_lost": 0,
+   "wrong": 0,
+   "wrong_pairs": 15
+  },
+  "L Q50 8": {
+   "against_C": {
+    "answers_gained": 4,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 1,
+     "wrong to correct": 3,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.125,
+    "p_pairs": 0.0,
+    "pairs_better": 42,
+    "pairs_worse": 0
+   },
+   "correct": 185,
+   "exact_graphs": 141,
+   "false": 70,
+   "missing": 31,
+   "open": 11,
+   "true_links_lost": 0,
+   "wrong": 4,
+   "wrong_pairs": 95
+  },
+  "L Q50 all": {
+   "against_C": {
+    "answers_gained": 10,
+    "answers_lost": 1,
+    "moves": {
+     "correct to open": 1,
+     "open to correct": 3,
+     "wrong to correct": 7,
+     "wrong to open": 2
+    },
+    "new_wrong": 0,
+    "p_answers": 0.01172,
+    "p_pairs": 0.0,
+    "pairs_better": 77,
+    "pairs_worse": 0
+   },
+   "correct": 380,
+   "exact_graphs": 330,
+   "false": 76,
+   "missing": 43,
+   "open": 16,
+   "true_links_lost": 0,
+   "wrong": 4,
+   "wrong_pairs": 110
+  },
+  "M Q0 4": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 190,
+   "exact_graphs": 160,
+   "false": 62,
+   "missing": 18,
+   "open": 5,
+   "true_links_lost": 0,
+   "wrong": 5,
+   "wrong_pairs": 74
+  },
+  "M Q0 8": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 181,
+   "exact_graphs": 114,
+   "false": 120,
+   "missing": 31,
+   "open": 11,
+   "true_links_lost": 0,
+   "wrong": 8,
+   "wrong_pairs": 143
+  },
+  "M Q0 all": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 371,
+   "exact_graphs": 274,
+   "false": 182,
+   "missing": 49,
+   "open": 16,
+   "true_links_lost": 0,
+   "wrong": 13,
+   "wrong_pairs": 217
+  },
+  "M Q10 4": {
+   "against_C": {
+    "answers_gained": 1,
+    "answers_lost": 0,
+    "moves": {
+     "wrong to correct": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 0.25,
+    "pairs_better": 3,
+    "pairs_worse": 0
+   },
+   "correct": 191,
+   "exact_graphs": 160,
+   "false": 57,
+   "missing": 18,
+   "open": 5,
+   "true_links_lost": 0,
+   "wrong": 4,
+   "wrong_pairs": 69
+  },
+  "M Q10 8": {
+   "against_C": {
+    "answers_gained": 1,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 1,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 0.0625,
+    "pairs_better": 5,
+    "pairs_worse": 0
+   },
+   "correct": 182,
+   "exact_graphs": 116,
+   "false": 114,
+   "missing": 30,
+   "open": 11,
+   "true_links_lost": 0,
+   "wrong": 7,
+   "wrong_pairs": 137
+  },
+  "M Q10 all": {
+   "against_C": {
+    "answers_gained": 2,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 1,
+     "wrong to correct": 1,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.5,
+    "p_pairs": 0.00781,
+    "pairs_better": 8,
+    "pairs_worse": 0
+   },
+   "correct": 373,
+   "exact_graphs": 276,
+   "false": 171,
+   "missing": 48,
+   "open": 16,
+   "true_links_lost": 0,
+   "wrong": 11,
+   "wrong_pairs": 206
+  },
+  "M Q25 4": {
+   "against_C": {
+    "answers_gained": 1,
+    "answers_lost": 0,
+    "moves": {
+     "wrong to correct": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 0.03125,
+    "pairs_better": 6,
+    "pairs_worse": 0
+   },
+   "correct": 191,
+   "exact_graphs": 162,
+   "false": 51,
+   "missing": 18,
+   "open": 5,
+   "true_links_lost": 0,
+   "wrong": 4,
+   "wrong_pairs": 64
+  },
+  "M Q25 8": {
+   "against_C": {
+    "answers_gained": 3,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 1,
+     "wrong to correct": 2,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.25,
+    "p_pairs": 0.00195,
+    "pairs_better": 10,
+    "pairs_worse": 0
+   },
+   "correct": 184,
+   "exact_graphs": 119,
+   "false": 108,
+   "missing": 30,
+   "open": 11,
+   "true_links_lost": 0,
+   "wrong": 5,
+   "wrong_pairs": 131
+  },
+  "M Q25 all": {
+   "against_C": {
+    "answers_gained": 4,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 1,
+     "wrong to correct": 3,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.125,
+    "p_pairs": 3e-05,
+    "pairs_better": 16,
+    "pairs_worse": 0
+   },
+   "correct": 375,
+   "exact_graphs": 281,
+   "false": 159,
+   "missing": 48,
+   "open": 16,
+   "true_links_lost": 0,
+   "wrong": 9,
+   "wrong_pairs": 195
+  },
+  "M Q50 4": {
+   "against_C": {
+    "answers_gained": 4,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 2,
+     "wrong to correct": 2
+    },
+    "new_wrong": 0,
+    "p_answers": 0.125,
+    "p_pairs": 0.00024,
+    "pairs_better": 13,
+    "pairs_worse": 0
+   },
+   "correct": 194,
+   "exact_graphs": 169,
+   "false": 46,
+   "missing": 15,
+   "open": 3,
+   "true_links_lost": 0,
+   "wrong": 3,
+   "wrong_pairs": 56
+  },
+  "M Q50 8": {
+   "against_C": {
+    "answers_gained": 4,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 1,
+     "wrong to correct": 3,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.125,
+    "p_pairs": 2e-05,
+    "pairs_better": 17,
+    "pairs_worse": 0
+   },
+   "correct": 185,
+   "exact_graphs": 124,
+   "false": 96,
+   "missing": 30,
+   "open": 11,
+   "true_links_lost": 0,
+   "wrong": 4,
+   "wrong_pairs": 120
+  },
+  "M Q50 all": {
+   "against_C": {
+    "answers_gained": 8,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 3,
+     "wrong to correct": 5,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.00781,
+    "p_pairs": 0.0,
+    "pairs_better": 30,
+    "pairs_worse": 0
+   },
+   "correct": 379,
+   "exact_graphs": 293,
+   "false": 142,
+   "missing": 45,
+   "open": 14,
+   "true_links_lost": 0,
+   "wrong": 7,
+   "wrong_pairs": 176
+  },
+  "P Q0 4": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 190,
+   "exact_graphs": 160,
+   "false": 62,
+   "missing": 18,
+   "open": 5,
+   "true_links_lost": 0,
+   "wrong": 5,
+   "wrong_pairs": 74
+  },
+  "P Q0 8": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 181,
+   "exact_graphs": 114,
+   "false": 120,
+   "missing": 31,
+   "open": 11,
+   "true_links_lost": 0,
+   "wrong": 8,
+   "wrong_pairs": 143
+  },
+  "P Q0 all": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 371,
+   "exact_graphs": 274,
+   "false": 182,
+   "missing": 49,
+   "open": 16,
+   "true_links_lost": 0,
+   "wrong": 13,
+   "wrong_pairs": 217
+  },
+  "P Q10 4": {
+   "against_C": {
+    "answers_gained": 8,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 5,
+     "wrong to correct": 3
+    },
+    "new_wrong": 0,
+    "p_answers": 0.00781,
+    "p_pairs": 0.00391,
+    "pairs_better": 9,
+    "pairs_worse": 0
+   },
+   "correct": 198,
+   "exact_graphs": 166,
+   "false": 56,
+   "missing": 13,
+   "open": 0,
+   "true_links_lost": 0,
+   "wrong": 2,
+   "wrong_pairs": 63
+  },
+  "P Q10 8": {
+   "against_C": {
+    "answers_gained": 10,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 3,
+     "wrong to correct": 7
+    },
+    "new_wrong": 0,
+    "p_answers": 0.00195,
+    "p_pairs": 0.00195,
+    "pairs_better": 10,
+    "pairs_worse": 0
+   },
+   "correct": 191,
+   "exact_graphs": 121,
+   "false": 110,
+   "missing": 29,
+   "open": 8,
+   "true_links_lost": 0,
+   "wrong": 1,
+   "wrong_pairs": 131
+  },
+  "P Q10 all": {
+   "against_C": {
+    "answers_gained": 18,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 8,
+     "wrong to correct": 10
+    },
+    "new_wrong": 0,
+    "p_answers": 1e-05,
+    "p_pairs": 0.0,
+    "pairs_better": 19,
+    "pairs_worse": 0
+   },
+   "correct": 389,
+   "exact_graphs": 287,
+   "false": 166,
+   "missing": 42,
+   "open": 8,
+   "true_links_lost": 0,
+   "wrong": 3,
+   "wrong_pairs": 194
+  },
+  "P Q25 4": {
+   "against_C": {
+    "answers_gained": 8,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 5,
+     "wrong to correct": 3
+    },
+    "new_wrong": 0,
+    "p_answers": 0.00781,
+    "p_pairs": 0.0,
+    "pairs_better": 21,
+    "pairs_worse": 0
+   },
+   "correct": 198,
+   "exact_graphs": 175,
+   "false": 39,
+   "missing": 11,
+   "open": 0,
+   "true_links_lost": 0,
+   "wrong": 2,
+   "wrong_pairs": 45
+  },
+  "P Q25 8": {
+   "against_C": {
+    "answers_gained": 18,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 10,
+     "wrong to correct": 8
+    },
+    "new_wrong": 0,
+    "p_answers": 1e-05,
+    "p_pairs": 0.0,
+    "pairs_better": 20,
+    "pairs_worse": 0
+   },
+   "correct": 199,
+   "exact_graphs": 126,
+   "false": 105,
+   "missing": 19,
+   "open": 1,
+   "true_links_lost": 0,
+   "wrong": 0,
+   "wrong_pairs": 118
+  },
+  "P Q25 all": {
+   "against_C": {
+    "answers_gained": 26,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 15,
+     "wrong to correct": 11
+    },
+    "new_wrong": 0,
+    "p_answers": 0.0,
+    "p_pairs": 0.0,
+    "pairs_better": 41,
+    "pairs_worse": 0
+   },
+   "correct": 397,
+   "exact_graphs": 301,
+   "false": 144,
+   "missing": 30,
+   "open": 1,
+   "true_links_lost": 0,
+   "wrong": 2,
+   "wrong_pairs": 163
+  },
+  "P Q50 4": {
+   "against_C": {
+    "answers_gained": 10,
+    "answers_lost": 1,
+    "moves": {
+     "correct to open": 1,
+     "open to correct": 5,
+     "wrong to correct": 5
+    },
+    "new_wrong": 0,
+    "p_answers": 0.01172,
+    "p_pairs": 0.0,
+    "pairs_better": 31,
+    "pairs_worse": 0
+   },
+   "correct": 199,
+   "exact_graphs": 187,
+   "false": 15,
+   "missing": 6,
+   "open": 1,
+   "true_links_lost": 0,
+   "wrong": 0,
+   "wrong_pairs": 18
+  },
+  "P Q50 8": {
+   "against_C": {
+    "answers_gained": 18,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 10,
+     "wrong to correct": 8
+    },
+    "new_wrong": 0,
+    "p_answers": 1e-05,
+    "p_pairs": 0.0,
+    "pairs_better": 39,
+    "pairs_worse": 0
+   },
+   "correct": 199,
+   "exact_graphs": 141,
+   "false": 77,
+   "missing": 19,
+   "open": 1,
+   "true_links_lost": 0,
+   "wrong": 0,
+   "wrong_pairs": 90
+  },
+  "P Q50 all": {
+   "against_C": {
+    "answers_gained": 28,
+    "answers_lost": 1,
+    "moves": {
+     "correct to open": 1,
+     "open to correct": 15,
+     "wrong to correct": 13
+    },
+    "new_wrong": 0,
+    "p_answers": 0.0,
+    "p_pairs": 0.0,
+    "pairs_better": 70,
+    "pairs_worse": 0
+   },
+   "correct": 398,
+   "exact_graphs": 328,
+   "false": 92,
+   "missing": 25,
+   "open": 2,
+   "true_links_lost": 0,
+   "wrong": 0,
+   "wrong_pairs": 108
+  },
+  "Random Q0 4": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 190,
+   "exact_graphs": 160,
+   "false": 62,
+   "missing": 18,
+   "open": 5,
+   "true_links_lost": 0,
+   "wrong": 5,
+   "wrong_pairs": 74
+  },
+  "Random Q0 8": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 181,
+   "exact_graphs": 114,
+   "false": 120,
+   "missing": 31,
+   "open": 11,
+   "true_links_lost": 0,
+   "wrong": 8,
+   "wrong_pairs": 143
+  },
+  "Random Q0 all": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 371,
+   "exact_graphs": 274,
+   "false": 182,
+   "missing": 49,
+   "open": 16,
+   "true_links_lost": 0,
+   "wrong": 13,
+   "wrong_pairs": 217
+  },
+  "Random Q10 4": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 1,
+    "pairs_worse": 0
+   },
+   "correct": 190,
+   "exact_graphs": 160,
+   "false": 62,
+   "missing": 17,
+   "open": 5,
+   "true_links_lost": 0,
+   "wrong": 5,
+   "wrong_pairs": 73
+  },
+  "Random Q10 8": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 181,
+   "exact_graphs": 114,
+   "false": 120,
+   "missing": 31,
+   "open": 11,
+   "true_links_lost": 0,
+   "wrong": 8,
+   "wrong_pairs": 143
+  },
+  "Random Q10 all": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 1,
+    "pairs_worse": 0
+   },
+   "correct": 371,
+   "exact_graphs": 274,
+   "false": 182,
+   "missing": 48,
+   "open": 16,
+   "true_links_lost": 0,
+   "wrong": 13,
+   "wrong_pairs": 216
+  },
+  "Random Q25 4": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 1,
+    "pairs_worse": 0
+   },
+   "correct": 190,
+   "exact_graphs": 160,
+   "false": 61,
+   "missing": 17,
+   "open": 5,
+   "true_links_lost": 0,
+   "wrong": 5,
+   "wrong_pairs": 73
+  },
+  "Random Q25 8": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 1,
+    "pairs_worse": 0
+   },
+   "correct": 181,
+   "exact_graphs": 114,
+   "false": 118,
+   "missing": 31,
+   "open": 11,
+   "true_links_lost": 0,
+   "wrong": 8,
+   "wrong_pairs": 141
+  },
+  "Random Q25 all": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 0.5,
+    "pairs_better": 2,
+    "pairs_worse": 0
+   },
+   "correct": 371,
+   "exact_graphs": 274,
+   "false": 179,
+   "missing": 48,
+   "open": 16,
+   "true_links_lost": 0,
+   "wrong": 13,
+   "wrong_pairs": 214
+  },
+  "Random Q50 4": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 0.25,
+    "pairs_better": 3,
+    "pairs_worse": 0
+   },
+   "correct": 190,
+   "exact_graphs": 160,
+   "false": 59,
+   "missing": 17,
+   "open": 5,
+   "true_links_lost": 0,
+   "wrong": 5,
+   "wrong_pairs": 71
+  },
+  "Random Q50 8": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 1,
+    "pairs_worse": 0
+   },
+   "correct": 181,
+   "exact_graphs": 114,
+   "false": 118,
+   "missing": 31,
+   "open": 11,
+   "true_links_lost": 0,
+   "wrong": 8,
+   "wrong_pairs": 141
+  },
+  "Random Q50 all": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 0.125,
+    "pairs_better": 4,
+    "pairs_worse": 0
+   },
+   "correct": 371,
+   "exact_graphs": 274,
+   "false": 177,
+   "missing": 48,
+   "open": 16,
+   "true_links_lost": 0,
+   "wrong": 13,
+   "wrong_pairs": 212
+  },
+  "S Q0 4": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 190,
+   "exact_graphs": 160,
+   "false": 62,
+   "missing": 18,
+   "open": 5,
+   "true_links_lost": 0,
+   "wrong": 5,
+   "wrong_pairs": 74
+  },
+  "S Q0 8": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 181,
+   "exact_graphs": 114,
+   "false": 120,
+   "missing": 31,
+   "open": 11,
+   "true_links_lost": 0,
+   "wrong": 8,
+   "wrong_pairs": 143
+  },
+  "S Q0 all": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 371,
+   "exact_graphs": 274,
+   "false": 182,
+   "missing": 49,
+   "open": 16,
+   "true_links_lost": 0,
+   "wrong": 13,
+   "wrong_pairs": 217
+  },
+  "S Q10 4": {
+   "against_C": {
+    "answers_gained": 8,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 5,
+     "wrong to correct": 3
+    },
+    "new_wrong": 0,
+    "p_answers": 0.00781,
+    "p_pairs": 0.00391,
+    "pairs_better": 9,
+    "pairs_worse": 0
+   },
+   "correct": 198,
+   "exact_graphs": 166,
+   "false": 56,
+   "missing": 13,
+   "open": 0,
+   "true_links_lost": 0,
+   "wrong": 2,
+   "wrong_pairs": 63
+  },
+  "S Q10 8": {
+   "against_C": {
+    "answers_gained": 10,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 3,
+     "wrong to correct": 7
+    },
+    "new_wrong": 0,
+    "p_answers": 0.00195,
+    "p_pairs": 0.00195,
+    "pairs_better": 10,
+    "pairs_worse": 0
+   },
+   "correct": 191,
+   "exact_graphs": 121,
+   "false": 110,
+   "missing": 29,
+   "open": 8,
+   "true_links_lost": 0,
+   "wrong": 1,
+   "wrong_pairs": 131
+  },
+  "S Q10 all": {
+   "against_C": {
+    "answers_gained": 18,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 8,
+     "wrong to correct": 10
+    },
+    "new_wrong": 0,
+    "p_answers": 1e-05,
+    "p_pairs": 0.0,
+    "pairs_better": 19,
+    "pairs_worse": 0
+   },
+   "correct": 389,
+   "exact_graphs": 287,
+   "false": 166,
+   "missing": 42,
+   "open": 8,
+   "true_links_lost": 0,
+   "wrong": 3,
+   "wrong_pairs": 194
+  },
+  "S Q25 4": {
+   "against_C": {
+    "answers_gained": 8,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 5,
+     "wrong to correct": 3
+    },
+    "new_wrong": 0,
+    "p_answers": 0.00781,
+    "p_pairs": 0.0,
+    "pairs_better": 21,
+    "pairs_worse": 0
+   },
+   "correct": 198,
+   "exact_graphs": 175,
+   "false": 39,
+   "missing": 11,
+   "open": 0,
+   "true_links_lost": 0,
+   "wrong": 2,
+   "wrong_pairs": 45
+  },
+  "S Q25 8": {
+   "against_C": {
+    "answers_gained": 16,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 8,
+     "wrong to correct": 8
+    },
+    "new_wrong": 0,
+    "p_answers": 3e-05,
+    "p_pairs": 0.0,
+    "pairs_better": 24,
+    "pairs_worse": 0
+   },
+   "correct": 197,
+   "exact_graphs": 128,
+   "false": 98,
+   "missing": 23,
+   "open": 3,
+   "true_links_lost": 0,
+   "wrong": 0,
+   "wrong_pairs": 115
+  },
+  "S Q25 all": {
+   "against_C": {
+    "answers_gained": 24,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 13,
+     "wrong to correct": 11
+    },
+    "new_wrong": 0,
+    "p_answers": 0.0,
+    "p_pairs": 0.0,
+    "pairs_better": 45,
+    "pairs_worse": 0
+   },
+   "correct": 395,
+   "exact_graphs": 303,
+   "false": 137,
+   "missing": 34,
+   "open": 3,
+   "true_links_lost": 0,
+   "wrong": 2,
+   "wrong_pairs": 160
+  },
+  "S Q50 4": {
+   "against_C": {
+    "answers_gained": 9,
+    "answers_lost": 1,
+    "moves": {
+     "correct to open": 1,
+     "open to correct": 5,
+     "wrong to correct": 4,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.02148,
+    "p_pairs": 0.0,
+    "pairs_better": 33,
+    "pairs_worse": 0
+   },
+   "correct": 198,
+   "exact_graphs": 190,
+   "false": 11,
+   "missing": 8,
+   "open": 2,
+   "true_links_lost": 0,
+   "wrong": 0,
+   "wrong_pairs": 16
+  },
+  "S Q50 8": {
+   "against_C": {
+    "answers_gained": 16,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 8,
+     "wrong to correct": 8
+    },
+    "new_wrong": 0,
+    "p_answers": 3e-05,
+    "p_pairs": 0.0,
+    "pairs_better": 42,
+    "pairs_worse": 0
+   },
+   "correct": 197,
+   "exact_graphs": 144,
+   "false": 70,
+   "missing": 23,
+   "open": 3,
+   "true_links_lost": 0,
+   "wrong": 0,
+   "wrong_pairs": 87
+  },
+  "S Q50 all": {
+   "against_C": {
+    "answers_gained": 25,
+    "answers_lost": 1,
+    "moves": {
+     "correct to open": 1,
+     "open to correct": 13,
+     "wrong to correct": 12,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.0,
+    "p_pairs": 0.0,
+    "pairs_better": 75,
+    "pairs_worse": 0
+   },
+   "correct": 395,
+   "exact_graphs": 334,
+   "false": 81,
+   "missing": 31,
+   "open": 5,
+   "true_links_lost": 0,
+   "wrong": 0,
+   "wrong_pairs": 103
+  },
+  "T Q0 4": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 190,
+   "exact_graphs": 160,
+   "false": 62,
+   "missing": 18,
+   "open": 5,
+   "true_links_lost": 0,
+   "wrong": 5,
+   "wrong_pairs": 74
+  },
+  "T Q0 8": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 181,
+   "exact_graphs": 114,
+   "false": 120,
+   "missing": 31,
+   "open": 11,
+   "true_links_lost": 0,
+   "wrong": 8,
+   "wrong_pairs": 143
+  },
+  "T Q0 all": {
+   "against_C": {
+    "answers_gained": 0,
+    "answers_lost": 0,
+    "moves": {},
+    "new_wrong": 0,
+    "p_answers": 1.0,
+    "p_pairs": 1.0,
+    "pairs_better": 0,
+    "pairs_worse": 0
+   },
+   "correct": 371,
+   "exact_graphs": 274,
+   "false": 182,
+   "missing": 49,
+   "open": 16,
+   "true_links_lost": 0,
+   "wrong": 13,
+   "wrong_pairs": 217
+  },
+  "T Q10 4": {
+   "against_C": {
+    "answers_gained": 8,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 5,
+     "wrong to correct": 3
+    },
+    "new_wrong": 0,
+    "p_answers": 0.00781,
+    "p_pairs": 0.00391,
+    "pairs_better": 9,
+    "pairs_worse": 0
+   },
+   "correct": 198,
+   "exact_graphs": 166,
+   "false": 56,
+   "missing": 13,
+   "open": 0,
+   "true_links_lost": 0,
+   "wrong": 2,
+   "wrong_pairs": 63
+  },
+  "T Q10 8": {
+   "against_C": {
+    "answers_gained": 9,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 2,
+     "wrong to correct": 7
+    },
+    "new_wrong": 0,
+    "p_answers": 0.00391,
+    "p_pairs": 0.00391,
+    "pairs_better": 9,
+    "pairs_worse": 0
+   },
+   "correct": 190,
+   "exact_graphs": 120,
+   "false": 110,
+   "missing": 30,
+   "open": 9,
+   "true_links_lost": 0,
+   "wrong": 1,
+   "wrong_pairs": 132
+  },
+  "T Q10 all": {
+   "against_C": {
+    "answers_gained": 17,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 7,
+     "wrong to correct": 10
+    },
+    "new_wrong": 0,
+    "p_answers": 2e-05,
+    "p_pairs": 1e-05,
+    "pairs_better": 18,
+    "pairs_worse": 0
+   },
+   "correct": 388,
+   "exact_graphs": 286,
+   "false": 166,
+   "missing": 43,
+   "open": 9,
+   "true_links_lost": 0,
+   "wrong": 3,
+   "wrong_pairs": 195
+  },
+  "T Q25 4": {
+   "against_C": {
+    "answers_gained": 8,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 5,
+     "wrong to correct": 3
+    },
+    "new_wrong": 0,
+    "p_answers": 0.00781,
+    "p_pairs": 0.0,
+    "pairs_better": 21,
+    "pairs_worse": 0
+   },
+   "correct": 198,
+   "exact_graphs": 175,
+   "false": 39,
+   "missing": 11,
+   "open": 0,
+   "true_links_lost": 0,
+   "wrong": 2,
+   "wrong_pairs": 45
+  },
+  "T Q25 8": {
+   "against_C": {
+    "answers_gained": 15,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 8,
+     "wrong to correct": 7,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 6e-05,
+    "p_pairs": 0.0,
+    "pairs_better": 19,
+    "pairs_worse": 0
+   },
+   "correct": 196,
+   "exact_graphs": 127,
+   "false": 102,
+   "missing": 24,
+   "open": 4,
+   "true_links_lost": 0,
+   "wrong": 0,
+   "wrong_pairs": 120
+  },
+  "T Q25 all": {
+   "against_C": {
+    "answers_gained": 23,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 13,
+     "wrong to correct": 10,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.0,
+    "p_pairs": 0.0,
+    "pairs_better": 40,
+    "pairs_worse": 0
+   },
+   "correct": 394,
+   "exact_graphs": 302,
+   "false": 141,
+   "missing": 35,
+   "open": 4,
+   "true_links_lost": 0,
+   "wrong": 2,
+   "wrong_pairs": 165
+  },
+  "T Q50 4": {
+   "against_C": {
+    "answers_gained": 8,
+    "answers_lost": 1,
+    "moves": {
+     "correct to open": 1,
+     "open to correct": 5,
+     "wrong to correct": 3,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 0.03906,
+    "p_pairs": 0.0,
+    "pairs_better": 34,
+    "pairs_worse": 0
+   },
+   "correct": 197,
+   "exact_graphs": 190,
+   "false": 11,
+   "missing": 8,
+   "open": 2,
+   "true_links_lost": 0,
+   "wrong": 1,
+   "wrong_pairs": 16
+  },
+  "T Q50 8": {
+   "against_C": {
+    "answers_gained": 15,
+    "answers_lost": 0,
+    "moves": {
+     "open to correct": 8,
+     "wrong to correct": 7,
+     "wrong to open": 1
+    },
+    "new_wrong": 0,
+    "p_answers": 6e-05,
+    "p_pairs": 0.0,
+    "pairs_better": 37,
+    "pairs_worse": 0
+   },
+   "correct": 196,
+   "exact_graphs": 142,
+   "false": 74,
+   "missing": 24,
+   "open": 4,
+   "true_links_lost": 0,
+   "wrong": 0,
+   "wrong_pairs": 92
+  },
+  "T Q50 all": {
+   "against_C": {
+    "answers_gained": 23,
+    "answers_lost": 1,
+    "moves": {
+     "correct to open": 1,
+     "open to correct": 13,
+     "wrong to correct": 10,
+     "wrong to open": 2
+    },
+    "new_wrong": 0,
+    "p_answers": 0.0,
+    "p_pairs": 0.0,
+    "pairs_better": 71,
+    "pairs_worse": 0
+   },
+   "correct": 393,
+   "exact_graphs": 332,
+   "false": 85,
+   "missing": 32,
+   "open": 6,
+   "true_links_lost": 0,
+   "wrong": 1,
+   "wrong_pairs": 108
+  }
+ },
+ "asked": {
+  "A/4": {
+   "10": {
+    "by_rank": {
+     "None": 10
+    },
+    "confirmed": 3,
+    "proposals": 0,
+    "refuted": 7,
+    "stories": 9
+   },
+   "25": {
+    "by_rank": {
+     "None": 25
+    },
+    "confirmed": 7,
+    "proposals": 0,
+    "refuted": 18,
+    "stories": 21
+   },
+   "50": {
+    "by_rank": {
+     "None": 50
+    },
+    "confirmed": 26,
+    "proposals": 0,
+    "refuted": 24,
+    "stories": 40
+   }
+  },
+  "A/8": {
+   "10": {
+    "by_rank": {
+     "None": 10
+    },
+    "confirmed": 0,
+    "proposals": 0,
+    "refuted": 10,
+    "stories": 10
+   },
+   "25": {
+    "by_rank": {
+     "None": 25
+    },
+    "confirmed": 1,
+    "proposals": 0,
+    "refuted": 24,
+    "stories": 24
+   },
+   "50": {
+    "by_rank": {
+     "None": 50
+    },
+    "confirmed": 10,
+    "proposals": 0,
+    "refuted": 40,
+    "stories": 44
+   }
+  },
+  "B/4": {
+   "10": {
+    "by_rank": {
+     "0": 8,
+     "1": 1,
+     "2": 1
+    },
+    "confirmed": 2,
+    "proposals": 0,
+    "refuted": 8,
+    "stories": 8
+   },
+   "25": {
+    "by_rank": {
+     "0": 22,
+     "1": 2,
+     "2": 1
+    },
+    "confirmed": 6,
+    "proposals": 0,
+    "refuted": 19,
+    "stories": 20
+   },
+   "50": {
+    "by_rank": {
+     "0": 42,
+     "1": 6,
+     "2": 2
+    },
+    "confirmed": 18,
+    "proposals": 0,
+    "refuted": 32,
+    "stories": 39
+   }
+  },
+  "B/8": {
+   "10": {
+    "by_rank": {
+     "0": 7,
+     "1": 1,
+     "2": 2
+    },
+    "confirmed": 1,
+    "proposals": 0,
+    "refuted": 9,
+    "stories": 10
+   },
+   "25": {
+    "by_rank": {
+     "0": 21,
+     "1": 1,
+     "2": 3
+    },
+    "confirmed": 1,
+    "proposals": 0,
+    "refuted": 24,
+    "stories": 21
+   },
+   "50": {
+    "by_rank": {
+     "0": 44,
+     "1": 3,
+     "2": 3
+    },
+    "confirmed": 3,
+    "proposals": 0,
+    "refuted": 47,
+    "stories": 44
+   }
+  },
+  "H/4": {
+   "10": {
+    "by_rank": {
+     "0": 8,
+     "1": 1,
+     "2": 1
+    },
+    "confirmed": 1,
+    "proposals": 0,
+    "refuted": 9,
+    "stories": 8
+   },
+   "25": {
+    "by_rank": {
+     "0": 21,
+     "1": 2,
+     "2": 2
+    },
+    "confirmed": 4,
+    "proposals": 0,
+    "refuted": 21,
+    "stories": 19
+   },
+   "50": {
+    "by_rank": {
+     "0": 44,
+     "1": 3,
+     "2": 3
+    },
+    "confirmed": 7,
+    "proposals": 0,
+    "refuted": 43,
+    "stories": 34
+   }
+  },
+  "H/8": {
+   "10": {
+    "by_rank": {
+     "0": 8,
+     "1": 1,
+     "2": 1
+    },
+    "confirmed": 1,
+    "proposals": 0,
+    "refuted": 9,
+    "stories": 10
+   },
+   "25": {
+    "by_rank": {
+     "0": 21,
+     "1": 1,
+     "2": 3
+    },
+    "confirmed": 1,
+    "proposals": 0,
+    "refuted": 24,
+    "stories": 21
+   },
+   "50": {
+    "by_rank": {
+     "0": 44,
+     "1": 2,
+     "2": 4
+    },
+    "confirmed": 2,
+    "proposals": 0,
+    "refuted": 48,
+    "stories": 42
+   }
+  },
+  "L/4": {
+   "10": {
+    "by_rank": {
+     "0": 10
+    },
+    "confirmed": 0,
+    "proposals": 0,
+    "refuted": 10,
+    "stories": 8
+   },
+   "25": {
+    "by_rank": {
+     "0": 24,
+     "2": 1
+    },
+    "confirmed": 0,
+    "proposals": 0,
+    "refuted": 25,
+    "stories": 19
+   },
+   "50": {
+    "by_rank": {
+     "0": 44,
+     "1": 3,
+     "2": 3
+    },
+    "confirmed": 6,
+    "proposals": 0,
+    "refuted": 44,
+    "stories": 35
+   }
+  },
+  "L/8": {
+   "10": {
+    "by_rank": {
+     "0": 8,
+     "2": 2
+    },
+    "confirmed": 0,
+    "proposals": 0,
+    "refuted": 10,
+    "stories": 10
+   },
+   "25": {
+    "by_rank": {
+     "0": 22,
+     "2": 3
+    },
+    "confirmed": 0,
+    "proposals": 0,
+    "refuted": 25,
+    "stories": 21
+   },
+   "50": {
+    "by_rank": {
+     "0": 45,
+     "1": 2,
+     "2": 3
+    },
+    "confirmed": 0,
+    "proposals": 0,
+    "refuted": 50,
+    "stories": 44
+   }
+  },
+  "M/4": {
+   "10": {
+    "by_rank": {
+     "0": 9,
+     "2": 1
+    },
+    "confirmed": 6,
+    "proposals": 0,
+    "refuted": 4,
+    "stories": 9
+   },
+   "25": {
+    "by_rank": {
+     "0": 24,
+     "2": 1
+    },
+    "confirmed": 16,
+    "proposals": 0,
+    "refuted": 9,
+    "stories": 23
+   },
+   "50": {
+    "by_rank": {
+     "0": 46,
+     "1": 2,
+     "2": 2
+    },
+    "confirmed": 37,
+    "proposals": 0,
+    "refuted": 13,
+    "stories": 41
+   }
+  },
+  "M/8": {
+   "10": {
+    "by_rank": {
+     "0": 9,
+     "1": 1
+    },
+    "confirmed": 5,
+    "proposals": 0,
+    "refuted": 5,
+    "stories": 10
+   },
+   "25": {
+    "by_rank": {
+     "0": 22,
+     "1": 1,
+     "2": 2
+    },
+    "confirmed": 15,
+    "proposals": 0,
+    "refuted": 10,
+    "stories": 24
+   },
+   "50": {
+    "by_rank": {
+     "0": 46,
+     "1": 1,
+     "2": 3
+    },
+    "confirmed": 29,
+    "proposals": 0,
+    "refuted": 21,
+    "stories": 44
+   }
+  },
+  "P/4": {
+   "10": {
+    "by_rank": {
+     "0": 1,
+     "1": 6,
+     "2": 3
+    },
+    "confirmed": 5,
+    "proposals": 0,
+    "refuted": 5,
+    "stories": 9
+   },
+   "25": {
+    "by_rank": {
+     "0": 16,
+     "1": 6,
+     "2": 3
+    },
+    "confirmed": 7,
+    "proposals": 0,
+    "refuted": 18,
+    "stories": 21
+   },
+   "50": {
+    "by_rank": {
+     "0": 36,
+     "0.5": 4,
+     "1": 6,
+     "2": 4
+    },
+    "confirmed": 11,
+    "proposals": 4,
+    "refuted": 39,
+    "stories": 31
+   }
+  },
+  "P/8": {
+   "10": {
+    "by_rank": {
+     "1": 3,
+     "2": 7
+    },
+    "confirmed": 2,
+    "proposals": 0,
+    "refuted": 8,
+    "stories": 10
+   },
+   "25": {
+    "by_rank": {
+     "0": 3,
+     "0.5": 6,
+     "1": 9,
+     "2": 7
+    },
+    "confirmed": 10,
+    "proposals": 6,
+    "refuted": 15,
+    "stories": 21
+   },
+   "50": {
+    "by_rank": {
+     "0": 28,
+     "0.5": 6,
+     "1": 9,
+     "2": 7
+    },
+    "confirmed": 10,
+    "proposals": 6,
+    "refuted": 40,
+    "stories": 40
+   }
+  },
+  "Random/4": {
+   "10": {
+    "by_rank": {
+     "0": 10
+    },
+    "confirmed": 10,
+    "proposals": 0,
+    "refuted": 0,
+    "stories": 10
+   },
+   "25": {
+    "by_rank": {
+     "0": 25
+    },
+    "confirmed": 24,
+    "proposals": 0,
+    "refuted": 1,
+    "stories": 23
+   },
+   "50": {
+    "by_rank": {
+     "0": 50
+    },
+    "confirmed": 47,
+    "proposals": 0,
+    "refuted": 3,
+    "stories": 45
+   }
+  },
+  "Random/8": {
+   "10": {
+    "by_rank": {
+     "0": 10
+    },
+    "confirmed": 10,
+    "proposals": 0,
+    "refuted": 0,
+    "stories": 9
+   },
+   "25": {
+    "by_rank": {
+     "0": 25
+    },
+    "confirmed": 24,
+    "proposals": 0,
+    "refuted": 1,
+    "stories": 23
+   },
+   "50": {
+    "by_rank": {
+     "0": 50
+    },
+    "confirmed": 49,
+    "proposals": 0,
+    "refuted": 1,
+    "stories": 44
+   }
+  },
+  "S/4": {
+   "10": {
+    "by_rank": {
+     "0": 1,
+     "1": 6,
+     "2": 3
+    },
+    "confirmed": 5,
+    "proposals": 0,
+    "refuted": 5,
+    "stories": 9
+   },
+   "25": {
+    "by_rank": {
+     "0": 16,
+     "1": 6,
+     "2": 3
+    },
+    "confirmed": 7,
+    "proposals": 0,
+    "refuted": 18,
+    "stories": 21
+   },
+   "50": {
+    "by_rank": {
+     "0": 40,
+     "1": 6,
+     "2": 4
+    },
+    "confirmed": 10,
+    "proposals": 0,
+    "refuted": 40,
+    "stories": 33
+   }
+  },
+  "S/8": {
+   "10": {
+    "by_rank": {
+     "1": 3,
+     "2": 7
+    },
+    "confirmed": 2,
+    "proposals": 0,
+    "refuted": 8,
+    "stories": 10
+   },
+   "25": {
+    "by_rank": {
+     "0": 9,
+     "1": 9,
+     "2": 7
+    },
+    "confirmed": 8,
+    "proposals": 0,
+    "refuted": 17,
+    "stories": 24
+   },
+   "50": {
+    "by_rank": {
+     "0": 34,
+     "1": 9,
+     "2": 7
+    },
+    "confirmed": 8,
+    "proposals": 0,
+    "refuted": 42,
+    "stories": 42
+   }
+  },
+  "T/4": {
+   "10": {
+    "by_rank": {
+     "0": 1,
+     "1": 6,
+     "2": 3
+    },
+    "confirmed": 5,
+    "proposals": 0,
+    "refuted": 5,
+    "stories": 9
+   },
+   "25": {
+    "by_rank": {
+     "0": 16,
+     "1": 6,
+     "2": 3
+    },
+    "confirmed": 7,
+    "proposals": 0,
+    "refuted": 18,
+    "stories": 21
+   },
+   "50": {
+    "by_rank": {
+     "0": 41,
+     "1": 6,
+     "2": 3
+    },
+    "confirmed": 10,
+    "proposals": 0,
+    "refuted": 40,
+    "stories": 34
+   }
+  },
+  "T/8": {
+   "10": {
+    "by_rank": {
+     "1": 2,
+     "2": 8
+    },
+    "confirmed": 2,
+    "proposals": 0,
+    "refuted": 8,
+    "stories": 9
+   },
+   "25": {
+    "by_rank": {
+     "0": 5,
+     "1": 12,
+     "2": 8
+    },
+    "confirmed": 11,
+    "proposals": 0,
+    "refuted": 14,
+    "stories": 20
+   },
+   "50": {
+    "by_rank": {
+     "0": 30,
+     "1": 12,
+     "2": 8
+    },
+    "confirmed": 11,
+    "proposals": 0,
+    "refuted": 39,
+    "stories": 38
+   }
+  }
+ },
+ "attribution": {
+  "H": {
+   "back_to_C_when_withdrawn": 15,
+   "changed_answers": 15,
+   "needs_several": 1,
+   "one_check_is_enough": 14,
+   "without_the_decisive_check_not_reached": 14
+  },
+  "P": {
+   "back_to_C_when_withdrawn": 29,
+   "changed_answers": 29,
+   "needs_several": 2,
+   "one_check_is_enough": 27,
+   "without_the_decisive_check_not_reached": 27
+  },
+  "S": {
+   "back_to_C_when_withdrawn": 27,
+   "changed_answers": 27,
+   "needs_several": 1,
+   "one_check_is_enough": 26,
+   "without_the_decisive_check_not_reached": 26
+  },
+  "T": {
+   "back_to_C_when_withdrawn": 26,
+   "changed_answers": 26,
+   "needs_several": 0,
+   "one_check_is_enough": 26,
+   "without_the_decisive_check_not_reached": 26
+  }
+ },
+ "behind_answers": {
+  "H": {
+   "correct to open: tier 0 NO": 1,
+   "open to correct: tier 1 NO": 1,
+   "open to correct: tier 1 YES": 3,
+   "wrong to correct: several": 1,
+   "wrong to correct: tier 2 NO": 7,
+   "wrong to open: tier 0 NO": 2
+  },
+  "P": {
+   "correct to open: tier 0 NO": 1,
+   "open to correct: proposal YES": 2,
+   "open to correct: tier 1 NO": 1,
+   "open to correct: tier 1 YES": 12,
+   "wrong to correct: several": 2,
+   "wrong to correct: tier 0 YES": 1,
+   "wrong to correct: tier 2 NO": 10
+  },
+  "S": {
+   "correct to open: tier 0 NO": 1,
+   "open to correct: tier 1 NO": 1,
+   "open to correct: tier 1 YES": 12,
+   "wrong to correct: several": 1,
+   "wrong to correct: tier 0 YES": 1,
+   "wrong to correct: tier 2 NO": 10,
+   "wrong to open: tier 0 NO": 1
+  },
+  "T": {
+   "correct to open: tier 0 NO": 1,
+   "open to correct: tier 1 NO": 1,
+   "open to correct: tier 1 YES": 12,
+   "wrong to correct: tier 2 NO": 10,
+   "wrong to open: tier 0 NO": 2
+  }
+ },
+ "blind_spot": {
+  "stated_pairs_absent_in_C": 4
+ },
+ "curve": {
+  "B": [
+   371,
+   371,
+   372,
+   372,
+   372,
+   373,
+   373,
+   373,
+   375,
+   376,
+   376,
+   376,
+   377,
+   378,
+   378,
+   378,
+   378,
+   377,
+   377,
+   377,
+   377,
+   377,
+   377,
+   377,
+   377,
+   377,
+   377,
+   377,
+   378,
+   378,
+   379,
+   379,
+   379,
+   379,
+   379,
+   379,
+   379,
+   380,
+   381,
+   381,
+   381,
+   382,
+   383,
+   383,
+   383,
+   383,
+   383,
+   383,
+   383,
+   383,
+   384
+  ],
+  "H": [
+   371,
+   371,
+   372,
+   372,
+   372,
+   372,
+   373,
+   373,
+   373,
+   375,
+   375,
+   376,
+   376,
+   376,
+   378,
+   379,
+   379,
+   379,
+   379,
+   379,
+   379,
+   379,
+   378,
+   378,
+   378,
+   378,
+   378,
+   378,
+   378,
+   378,
+   378,
+   378,
+   378,
+   378,
+   379,
+   379,
+   380,
+   380,
+   381,
+   381,
+   381,
+   381,
+   381,
+   381,
+   381,
+   381,
+   381,
+   381,
+   381,
+   381,
+   382
+  ],
+  "M": [
+   371,
+   371,
+   372,
+   372,
+   372,
+   372,
+   372,
+   372,
+   372,
+   372,
+   373,
+   373,
+   373,
+   373,
+   373,
+   373,
+   373,
+   374,
+   374,
+   374,
+   374,
+   374,
+   375,
+   375,
+   375,
+   375,
+   376,
+   376,
+   376,
+   376,
+   376,
+   376,
+   376,
+   377,
+   377,
+   377,
+   377,
+   377,
+   377,
+   377,
+   377,
+   377,
+   377,
+   377,
+   377,
+   378,
+   378,
+   378,
+   378,
+   379,
+   379
+  ],
+  "P": [
+   371,
+   373,
+   375,
+   377,
+   379,
+   381,
+   382,
+   384,
+   386,
+   388,
+   389,
+   390,
+   391,
+   392,
+   393,
+   394,
+   395,
+   395,
+   396,
+   396,
+   396,
+   396,
+   396,
+   396,
+   396,
+   397,
+   397,
+   396,
+   396,
+   396,
+   396,
+   396,
+   396,
+   396,
+   396,
+   396,
+   396,
+   397,
+   397,
+   398,
+   398,
+   398,
+   398,
+   398,
+   398,
+   398,
+   398,
+   398,
+   398,
+   398,
+   398
+  ],
+  "S": [
+   371,
+   373,
+   375,
+   377,
+   379,
+   381,
+   382,
+   384,
+   386,
+   388,
+   389,
+   390,
+   391,
+   392,
+   393,
+   394,
+   394,
+   394,
+   394,
+   395,
+   395,
+   395,
+   395,
+   395,
+   395,
+   395,
+   395,
+   394,
+   394,
+   394,
+   394,
+   394,
+   394,
+   394,
+   395,
+   395,
+   395,
+   395,
+   395,
+   395,
+   395,
+   395,
+   395,
+   395,
+   395,
+   395,
+   395,
+   395,
+   395,
+   395,
+   395
+  ],
+  "T": [
+   371,
+   373,
+   375,
+   377,
+   379,
+   381,
+   382,
+   384,
+   385,
+   387,
+   388,
+   389,
+   390,
+   391,
+   391,
+   392,
+   393,
+   394,
+   394,
+   394,
+   394,
+   394,
+   394,
+   394,
+   394,
+   394,
+   394,
+   393,
+   393,
+   393,
+   393,
+   393,
+   393,
+   393,
+   393,
+   393,
+   393,
+   393,
+   393,
+   393,
+   393,
+   393,
+   393,
+   393,
+   393,
+   393,
+   393,
+   393,
+   393,
+   393,
+   393
+  ]
+ },
+ "different_questions_T_H": {
+  "4 Q10": 7,
+  "4 Q25": 5,
+  "4 Q50": 3,
+  "8 Q10": 8,
+  "8 Q25": 16,
+  "8 Q50": 14
+ },
+ "entailed_charges_T": {
+  "4": 0,
+  "8": 1
+ },
+ "exposed": {
+  "P_absent": 4,
+  "S_multi_step": 5
+ },
+ "hidden_false": {
+  "checked_by": {
+   "B": 2,
+   "H": 39,
+   "L": 26,
+   "M": 12,
+   "P": 34,
+   "Random": 2,
+   "S": 36,
+   "T": 36
+  },
+  "cue_on_unflagged": 62,
+  "marked_by_cue": 62,
+  "total": 75
+ },
+ "left_after_P": {
+  "pairs_wrong": 8,
+  "stories": 2
+ },
+ "pairs": {
+  "A-B Q10 4": {
+   "answers_gained": 1,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 0.07031,
+   "pairs_better": 7,
+   "pairs_worse": 1
+  },
+  "A-B Q10 8": {
+   "answers_gained": 1,
+   "answers_lost": 1,
+   "moves": {
+    "correct to open": 1,
+    "wrong to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 0.00027,
+   "pairs_better": 16,
+   "pairs_worse": 1
+  },
+  "A-B Q10 all": {
+   "answers_gained": 2,
+   "answers_lost": 1,
+   "moves": {
+    "correct to open": 1,
+    "open to correct": 1,
+    "wrong to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 2e-05,
+   "pairs_better": 23,
+   "pairs_worse": 2
+  },
+  "A-B Q25 4": {
+   "answers_gained": 1,
+   "answers_lost": 0,
+   "moves": {
+    "wrong to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 0.03906,
+   "pairs_better": 8,
+   "pairs_worse": 1
+  },
+  "A-B Q25 8": {
+   "answers_gained": 1,
+   "answers_lost": 1,
+   "moves": {
+    "correct to open": 1,
+    "open to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 0.00049,
+   "pairs_better": 20,
+   "pairs_worse": 3
+  },
+  "A-B Q25 all": {
+   "answers_gained": 2,
+   "answers_lost": 1,
+   "moves": {
+    "correct to open": 1,
+    "open to correct": 1,
+    "wrong to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 2e-05,
+   "pairs_better": 28,
+   "pairs_worse": 4
+  },
+  "A-B Q50 4": {
+   "answers_gained": 0,
+   "answers_lost": 0,
+   "moves": {},
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 1,
+   "pairs_worse": 1
+  },
+  "A-B Q50 8": {
+   "answers_gained": 4,
+   "answers_lost": 1,
+   "moves": {
+    "correct to open": 1,
+    "open to correct": 4
+   },
+   "new_wrong": 0,
+   "p_answers": 0.375,
+   "p_pairs": 0.00027,
+   "pairs_better": 16,
+   "pairs_worse": 1
+  },
+  "A-B Q50 all": {
+   "answers_gained": 4,
+   "answers_lost": 1,
+   "moves": {
+    "correct to open": 1,
+    "open to correct": 4
+   },
+   "new_wrong": 0,
+   "p_answers": 0.375,
+   "p_pairs": 0.00073,
+   "pairs_better": 17,
+   "pairs_worse": 2
+  },
+  "B-M Q10 4": {
+   "answers_gained": 1,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 0.125,
+   "pairs_better": 6,
+   "pairs_worse": 1
+  },
+  "B-M Q10 8": {
+   "answers_gained": 2,
+   "answers_lost": 0,
+   "moves": {
+    "wrong to correct": 2
+   },
+   "new_wrong": 0,
+   "p_answers": 0.5,
+   "p_pairs": 0.21875,
+   "pairs_better": 5,
+   "pairs_worse": 1
+  },
+  "B-M Q10 all": {
+   "answers_gained": 3,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 1,
+    "wrong to correct": 2
+   },
+   "new_wrong": 0,
+   "p_answers": 0.25,
+   "p_pairs": 0.02246,
+   "pairs_better": 11,
+   "pairs_worse": 2
+  },
+  "B-M Q25 4": {
+   "answers_gained": 2,
+   "answers_lost": 1,
+   "moves": {
+    "correct to open": 1,
+    "open to correct": 2
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 0.0004,
+   "pairs_better": 18,
+   "pairs_worse": 2
+  },
+  "B-M Q25 8": {
+   "answers_gained": 1,
+   "answers_lost": 0,
+   "moves": {
+    "wrong to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 0.02246,
+   "pairs_better": 11,
+   "pairs_worse": 2
+  },
+  "B-M Q25 all": {
+   "answers_gained": 3,
+   "answers_lost": 1,
+   "moves": {
+    "correct to open": 1,
+    "open to correct": 2,
+    "wrong to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 0.625,
+   "p_pairs": 1e-05,
+   "pairs_better": 29,
+   "pairs_worse": 4
+  },
+  "B-M Q50 4": {
+   "answers_gained": 5,
+   "answers_lost": 2,
+   "moves": {
+    "correct to open": 1,
+    "correct to wrong": 1,
+    "open to correct": 3,
+    "wrong to correct": 2
+   },
+   "new_wrong": 1,
+   "p_answers": 0.45312,
+   "p_pairs": 4e-05,
+   "pairs_better": 22,
+   "pairs_worse": 2
+  },
+  "B-M Q50 8": {
+   "answers_gained": 2,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 2
+   },
+   "new_wrong": 0,
+   "p_answers": 0.5,
+   "p_pairs": 2e-05,
+   "pairs_better": 26,
+   "pairs_worse": 3
+  },
+  "B-M Q50 all": {
+   "answers_gained": 7,
+   "answers_lost": 2,
+   "moves": {
+    "correct to open": 1,
+    "correct to wrong": 1,
+    "open to correct": 5,
+    "wrong to correct": 2
+   },
+   "new_wrong": 1,
+   "p_answers": 0.17969,
+   "p_pairs": 0.0,
+   "pairs_better": 48,
+   "pairs_worse": 5
+  },
+  "H-B Q10 4": {
+   "answers_gained": 0,
+   "answers_lost": 0,
+   "moves": {},
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 1,
+   "pairs_worse": 1
+  },
+  "H-B Q10 8": {
+   "answers_gained": 0,
+   "answers_lost": 1,
+   "moves": {
+    "correct to wrong": 1
+   },
+   "new_wrong": 1,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 2,
+   "pairs_worse": 2
+  },
+  "H-B Q10 all": {
+   "answers_gained": 0,
+   "answers_lost": 1,
+   "moves": {
+    "correct to wrong": 1
+   },
+   "new_wrong": 1,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 3,
+   "pairs_worse": 3
+  },
+  "H-B Q25 4": {
+   "answers_gained": 1,
+   "answers_lost": 0,
+   "moves": {
+    "wrong to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 5,
+   "pairs_worse": 6
+  },
+  "H-B Q25 8": {
+   "answers_gained": 0,
+   "answers_lost": 0,
+   "moves": {},
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 3,
+   "pairs_worse": 3
+  },
+  "H-B Q25 all": {
+   "answers_gained": 1,
+   "answers_lost": 0,
+   "moves": {
+    "wrong to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 8,
+   "pairs_worse": 9
+  },
+  "H-B Q50 4": {
+   "answers_gained": 1,
+   "answers_lost": 3,
+   "moves": {
+    "correct to open": 3,
+    "wrong to correct": 1,
+    "wrong to open": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 0.625,
+   "p_pairs": 0.30176,
+   "pairs_better": 10,
+   "pairs_worse": 5
+  },
+  "H-B Q50 8": {
+   "answers_gained": 1,
+   "answers_lost": 1,
+   "moves": {
+    "correct to open": 1,
+    "wrong to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 6,
+   "pairs_worse": 6
+  },
+  "H-B Q50 all": {
+   "answers_gained": 2,
+   "answers_lost": 4,
+   "moves": {
+    "correct to open": 4,
+    "wrong to correct": 2,
+    "wrong to open": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 0.6875,
+   "p_pairs": 0.44207,
+   "pairs_better": 16,
+   "pairs_worse": 11
+  },
+  "H-M Q10 4": {
+   "answers_gained": 1,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 0.0625,
+   "pairs_better": 5,
+   "pairs_worse": 0
+  },
+  "H-M Q10 8": {
+   "answers_gained": 1,
+   "answers_lost": 0,
+   "moves": {
+    "wrong to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 0.125,
+   "pairs_better": 4,
+   "pairs_worse": 0
+  },
+  "H-M Q10 all": {
+   "answers_gained": 2,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 1,
+    "wrong to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 0.5,
+   "p_pairs": 0.00391,
+   "pairs_better": 9,
+   "pairs_worse": 0
+  },
+  "H-M Q25 4": {
+   "answers_gained": 3,
+   "answers_lost": 1,
+   "moves": {
+    "correct to open": 1,
+    "open to correct": 2,
+    "wrong to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 0.625,
+   "p_pairs": 6e-05,
+   "pairs_better": 15,
+   "pairs_worse": 0
+  },
+  "H-M Q25 8": {
+   "answers_gained": 1,
+   "answers_lost": 0,
+   "moves": {
+    "wrong to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 0.00195,
+   "pairs_better": 10,
+   "pairs_worse": 0
+  },
+  "H-M Q25 all": {
+   "answers_gained": 4,
+   "answers_lost": 1,
+   "moves": {
+    "correct to open": 1,
+    "open to correct": 2,
+    "wrong to correct": 2
+   },
+   "new_wrong": 0,
+   "p_answers": 0.375,
+   "p_pairs": 0.0,
+   "pairs_better": 25,
+   "pairs_worse": 0
+  },
+  "H-M Q50 4": {
+   "answers_gained": 2,
+   "answers_lost": 1,
+   "moves": {
+    "correct to open": 1,
+    "wrong to correct": 2,
+    "wrong to open": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 0.0,
+   "pairs_better": 25,
+   "pairs_worse": 0
+  },
+  "H-M Q50 8": {
+   "answers_gained": 2,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 1,
+    "wrong to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 0.5,
+   "p_pairs": 0.0,
+   "pairs_better": 27,
+   "pairs_worse": 0
+  },
+  "H-M Q50 all": {
+   "answers_gained": 4,
+   "answers_lost": 1,
+   "moves": {
+    "correct to open": 1,
+    "open to correct": 1,
+    "wrong to correct": 3,
+    "wrong to open": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 0.375,
+   "p_pairs": 0.0,
+   "pairs_better": 52,
+   "pairs_worse": 0
+  },
+  "L-B Q10 4": {
+   "answers_gained": 0,
+   "answers_lost": 2,
+   "moves": {
+    "correct to open": 1,
+    "correct to wrong": 1
+   },
+   "new_wrong": 1,
+   "p_answers": 0.5,
+   "p_pairs": 1.0,
+   "pairs_better": 3,
+   "pairs_worse": 3
+  },
+  "L-B Q10 8": {
+   "answers_gained": 0,
+   "answers_lost": 1,
+   "moves": {
+    "correct to open": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 1,
+   "pairs_worse": 1
+  },
+  "L-B Q10 all": {
+   "answers_gained": 0,
+   "answers_lost": 3,
+   "moves": {
+    "correct to open": 2,
+    "correct to wrong": 1
+   },
+   "new_wrong": 1,
+   "p_answers": 0.25,
+   "p_pairs": 1.0,
+   "pairs_better": 4,
+   "pairs_worse": 4
+  },
+  "L-B Q25 4": {
+   "answers_gained": 1,
+   "answers_lost": 3,
+   "moves": {
+    "correct to open": 2,
+    "correct to wrong": 1,
+    "wrong to correct": 1
+   },
+   "new_wrong": 1,
+   "p_answers": 0.625,
+   "p_pairs": 1.0,
+   "pairs_better": 8,
+   "pairs_worse": 7
+  },
+  "L-B Q25 8": {
+   "answers_gained": 0,
+   "answers_lost": 1,
+   "moves": {
+    "correct to open": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 2,
+   "pairs_worse": 2
+  },
+  "L-B Q25 all": {
+   "answers_gained": 1,
+   "answers_lost": 4,
+   "moves": {
+    "correct to open": 3,
+    "correct to wrong": 1,
+    "wrong to correct": 1
+   },
+   "new_wrong": 1,
+   "p_answers": 0.375,
+   "p_pairs": 1.0,
+   "pairs_better": 10,
+   "pairs_worse": 9
+  },
+  "L-B Q50 4": {
+   "answers_gained": 1,
+   "answers_lost": 3,
+   "moves": {
+    "correct to open": 3,
+    "wrong to correct": 1,
+    "wrong to open": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 0.625,
+   "p_pairs": 0.30176,
+   "pairs_better": 10,
+   "pairs_worse": 5
+  },
+  "L-B Q50 8": {
+   "answers_gained": 0,
+   "answers_lost": 2,
+   "moves": {
+    "correct to open": 2
+   },
+   "new_wrong": 0,
+   "p_answers": 0.5,
+   "p_pairs": 1.0,
+   "pairs_better": 5,
+   "pairs_worse": 5
+  },
+  "L-B Q50 all": {
+   "answers_gained": 1,
+   "answers_lost": 5,
+   "moves": {
+    "correct to open": 5,
+    "wrong to correct": 1,
+    "wrong to open": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 0.21875,
+   "p_pairs": 0.42436,
+   "pairs_better": 15,
+   "pairs_worse": 10
+  },
+  "L-H Q10 4": {
+   "answers_gained": 0,
+   "answers_lost": 2,
+   "moves": {
+    "correct to open": 1,
+    "correct to wrong": 1
+   },
+   "new_wrong": 1,
+   "p_answers": 0.5,
+   "p_pairs": 1.0,
+   "pairs_better": 3,
+   "pairs_worse": 3
+  },
+  "L-H Q10 8": {
+   "answers_gained": 1,
+   "answers_lost": 1,
+   "moves": {
+    "correct to open": 1,
+    "wrong to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 3,
+   "pairs_worse": 3
+  },
+  "L-H Q10 all": {
+   "answers_gained": 1,
+   "answers_lost": 3,
+   "moves": {
+    "correct to open": 2,
+    "correct to wrong": 1,
+    "wrong to correct": 1
+   },
+   "new_wrong": 1,
+   "p_answers": 0.625,
+   "p_pairs": 1.0,
+   "pairs_better": 6,
+   "pairs_worse": 6
+  },
+  "L-H Q25 4": {
+   "answers_gained": 1,
+   "answers_lost": 4,
+   "moves": {
+    "correct to open": 2,
+    "correct to wrong": 2,
+    "wrong to correct": 1
+   },
+   "new_wrong": 2,
+   "p_answers": 0.375,
+   "p_pairs": 1.0,
+   "pairs_better": 9,
+   "pairs_worse": 10
+  },
+  "L-H Q25 8": {
+   "answers_gained": 0,
+   "answers_lost": 1,
+   "moves": {
+    "correct to open": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 4,
+   "pairs_worse": 4
+  },
+  "L-H Q25 all": {
+   "answers_gained": 1,
+   "answers_lost": 5,
+   "moves": {
+    "correct to open": 3,
+    "correct to wrong": 2,
+    "wrong to correct": 1
+   },
+   "new_wrong": 2,
+   "p_answers": 0.21875,
+   "p_pairs": 1.0,
+   "pairs_better": 13,
+   "pairs_worse": 14
+  },
+  "L-H Q50 4": {
+   "answers_gained": 0,
+   "answers_lost": 0,
+   "moves": {},
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 2,
+   "pairs_worse": 2
+  },
+  "L-H Q50 8": {
+   "answers_gained": 0,
+   "answers_lost": 2,
+   "moves": {
+    "correct to open": 1,
+    "correct to wrong": 1
+   },
+   "new_wrong": 1,
+   "p_answers": 0.5,
+   "p_pairs": 1.0,
+   "pairs_better": 8,
+   "pairs_worse": 8
+  },
+  "L-H Q50 all": {
+   "answers_gained": 0,
+   "answers_lost": 2,
+   "moves": {
+    "correct to open": 1,
+    "correct to wrong": 1
+   },
+   "new_wrong": 1,
+   "p_answers": 0.5,
+   "p_pairs": 1.0,
+   "pairs_better": 10,
+   "pairs_worse": 10
+  },
+  "L-M Q10 4": {
+   "answers_gained": 0,
+   "answers_lost": 1,
+   "moves": {
+    "correct to wrong": 1
+   },
+   "new_wrong": 1,
+   "p_answers": 1.0,
+   "p_pairs": 0.17969,
+   "pairs_better": 7,
+   "pairs_worse": 2
+  },
+  "L-M Q10 8": {
+   "answers_gained": 2,
+   "answers_lost": 1,
+   "moves": {
+    "correct to open": 1,
+    "wrong to correct": 2
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 0.28906,
+   "pairs_better": 6,
+   "pairs_worse": 2
+  },
+  "L-M Q10 all": {
+   "answers_gained": 2,
+   "answers_lost": 2,
+   "moves": {
+    "correct to open": 1,
+    "correct to wrong": 1,
+    "wrong to correct": 2
+   },
+   "new_wrong": 1,
+   "p_answers": 1.0,
+   "p_pairs": 0.04904,
+   "pairs_better": 13,
+   "pairs_worse": 4
+  },
+  "L-M Q25 4": {
+   "answers_gained": 1,
+   "answers_lost": 2,
+   "moves": {
+    "correct to open": 1,
+    "correct to wrong": 1,
+    "wrong to correct": 1
+   },
+   "new_wrong": 1,
+   "p_answers": 1.0,
+   "p_pairs": 0.00443,
+   "pairs_better": 16,
+   "pairs_worse": 3
+  },
+  "L-M Q25 8": {
+   "answers_gained": 1,
+   "answers_lost": 1,
+   "moves": {
+    "correct to open": 1,
+    "wrong to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 0.03516,
+   "pairs_better": 12,
+   "pairs_worse": 3
+  },
+  "L-M Q25 all": {
+   "answers_gained": 2,
+   "answers_lost": 3,
+   "moves": {
+    "correct to open": 2,
+    "correct to wrong": 1,
+    "wrong to correct": 2
+   },
+   "new_wrong": 1,
+   "p_answers": 1.0,
+   "p_pairs": 0.0002,
+   "pairs_better": 28,
+   "pairs_worse": 6
+  },
+  "L-M Q50 4": {
+   "answers_gained": 2,
+   "answers_lost": 1,
+   "moves": {
+    "correct to open": 1,
+    "wrong to correct": 2,
+    "wrong to open": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 0.0,
+   "pairs_better": 24,
+   "pairs_worse": 0
+  },
+  "L-M Q50 8": {
+   "answers_gained": 1,
+   "answers_lost": 1,
+   "moves": {
+    "correct to open": 1,
+    "open to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 2e-05,
+   "pairs_better": 26,
+   "pairs_worse": 3
+  },
+  "L-M Q50 all": {
+   "answers_gained": 3,
+   "answers_lost": 2,
+   "moves": {
+    "correct to open": 2,
+    "open to correct": 1,
+    "wrong to correct": 2,
+    "wrong to open": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 0.0,
+   "pairs_better": 50,
+   "pairs_worse": 3
+  },
+  "P-H Q10 4": {
+   "answers_gained": 6,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 4,
+    "wrong to correct": 2
+   },
+   "new_wrong": 0,
+   "p_answers": 0.03125,
+   "p_pairs": 1.0,
+   "pairs_better": 6,
+   "pairs_worse": 5
+  },
+  "P-H Q10 8": {
+   "answers_gained": 8,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 2,
+    "open to wrong": 1,
+    "wrong to correct": 6
+   },
+   "new_wrong": 1,
+   "p_answers": 0.00781,
+   "p_pairs": 1.0,
+   "pairs_better": 8,
+   "pairs_worse": 7
+  },
+  "P-H Q10 all": {
+   "answers_gained": 14,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 6,
+    "open to wrong": 1,
+    "wrong to correct": 8
+   },
+   "new_wrong": 1,
+   "p_answers": 0.00012,
+   "p_pairs": 0.84502,
+   "pairs_better": 14,
+   "pairs_worse": 12
+  },
+  "P-H Q25 4": {
+   "answers_gained": 5,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 4,
+    "wrong to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 0.0625,
+   "p_pairs": 1.0,
+   "pairs_better": 4,
+   "pairs_worse": 5
+  },
+  "P-H Q25 8": {
+   "answers_gained": 14,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 10,
+    "wrong to correct": 4
+   },
+   "new_wrong": 0,
+   "p_answers": 0.00012,
+   "p_pairs": 1.0,
+   "pairs_better": 14,
+   "pairs_worse": 15
+  },
+  "P-H Q25 all": {
+   "answers_gained": 19,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 14,
+    "wrong to correct": 5
+   },
+   "new_wrong": 0,
+   "p_answers": 0.0,
+   "p_pairs": 0.87141,
+   "pairs_better": 18,
+   "pairs_worse": 20
+  },
+  "P-H Q50 4": {
+   "answers_gained": 4,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 4
+   },
+   "new_wrong": 0,
+   "p_answers": 0.125,
+   "p_pairs": 0.54883,
+   "pairs_better": 4,
+   "pairs_worse": 7
+  },
+  "P-H Q50 8": {
+   "answers_gained": 12,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 9,
+    "wrong to correct": 3
+   },
+   "new_wrong": 0,
+   "p_answers": 0.00049,
+   "p_pairs": 0.83882,
+   "pairs_better": 11,
+   "pairs_worse": 13
+  },
+  "P-H Q50 all": {
+   "answers_gained": 16,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 13,
+    "wrong to correct": 3
+   },
+   "new_wrong": 0,
+   "p_answers": 3e-05,
+   "p_pairs": 0.49956,
+   "pairs_better": 15,
+   "pairs_worse": 20
+  },
+  "P-S Q10 4": {
+   "answers_gained": 0,
+   "answers_lost": 0,
+   "moves": {},
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 0,
+   "pairs_worse": 0
+  },
+  "P-S Q10 8": {
+   "answers_gained": 0,
+   "answers_lost": 0,
+   "moves": {},
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 0,
+   "pairs_worse": 0
+  },
+  "P-S Q10 all": {
+   "answers_gained": 0,
+   "answers_lost": 0,
+   "moves": {},
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 0,
+   "pairs_worse": 0
+  },
+  "P-S Q25 4": {
+   "answers_gained": 0,
+   "answers_lost": 0,
+   "moves": {},
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 0,
+   "pairs_worse": 0
+  },
+  "P-S Q25 8": {
+   "answers_gained": 2,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 2
+   },
+   "new_wrong": 0,
+   "p_answers": 0.5,
+   "p_pairs": 0.28906,
+   "pairs_better": 2,
+   "pairs_worse": 6
+  },
+  "P-S Q25 all": {
+   "answers_gained": 2,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 2
+   },
+   "new_wrong": 0,
+   "p_answers": 0.5,
+   "p_pairs": 0.28906,
+   "pairs_better": 2,
+   "pairs_worse": 6
+  },
+  "P-S Q50 4": {
+   "answers_gained": 1,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 0.375,
+   "pairs_better": 1,
+   "pairs_worse": 4
+  },
+  "P-S Q50 8": {
+   "answers_gained": 2,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 2
+   },
+   "new_wrong": 0,
+   "p_answers": 0.5,
+   "p_pairs": 0.28906,
+   "pairs_better": 2,
+   "pairs_worse": 6
+  },
+  "P-S Q50 all": {
+   "answers_gained": 3,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 3
+   },
+   "new_wrong": 0,
+   "p_answers": 0.25,
+   "p_pairs": 0.09229,
+   "pairs_better": 3,
+   "pairs_worse": 10
+  },
+  "P-T Q10 4": {
+   "answers_gained": 0,
+   "answers_lost": 0,
+   "moves": {},
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 0,
+   "pairs_worse": 0
+  },
+  "P-T Q10 8": {
+   "answers_gained": 1,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 1,
+   "pairs_worse": 0
+  },
+  "P-T Q10 all": {
+   "answers_gained": 1,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 1,
+   "pairs_worse": 0
+  },
+  "P-T Q25 4": {
+   "answers_gained": 0,
+   "answers_lost": 0,
+   "moves": {},
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 0,
+   "pairs_worse": 0
+  },
+  "P-T Q25 8": {
+   "answers_gained": 3,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 3
+   },
+   "new_wrong": 0,
+   "p_answers": 0.25,
+   "p_pairs": 1.0,
+   "pairs_better": 3,
+   "pairs_worse": 3
+  },
+  "P-T Q25 all": {
+   "answers_gained": 3,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 3
+   },
+   "new_wrong": 0,
+   "p_answers": 0.25,
+   "p_pairs": 1.0,
+   "pairs_better": 3,
+   "pairs_worse": 3
+  },
+  "P-T Q50 4": {
+   "answers_gained": 2,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 1,
+    "wrong to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 0.5,
+   "p_pairs": 0.45312,
+   "pairs_better": 2,
+   "pairs_worse": 5
+  },
+  "P-T Q50 8": {
+   "answers_gained": 3,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 3
+   },
+   "new_wrong": 0,
+   "p_answers": 0.25,
+   "p_pairs": 1.0,
+   "pairs_better": 3,
+   "pairs_worse": 2
+  },
+  "P-T Q50 all": {
+   "answers_gained": 5,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 4,
+    "wrong to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 0.0625,
+   "p_pairs": 0.77441,
+   "pairs_better": 5,
+   "pairs_worse": 7
+  },
+  "S-T Q10 4": {
+   "answers_gained": 0,
+   "answers_lost": 0,
+   "moves": {},
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 0,
+   "pairs_worse": 0
+  },
+  "S-T Q10 8": {
+   "answers_gained": 1,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 1,
+   "pairs_worse": 0
+  },
+  "S-T Q10 all": {
+   "answers_gained": 1,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 1,
+   "pairs_worse": 0
+  },
+  "S-T Q25 4": {
+   "answers_gained": 0,
+   "answers_lost": 0,
+   "moves": {},
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 0,
+   "pairs_worse": 0
+  },
+  "S-T Q25 8": {
+   "answers_gained": 1,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 0.21875,
+   "pairs_better": 5,
+   "pairs_worse": 1
+  },
+  "S-T Q25 all": {
+   "answers_gained": 1,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 0.21875,
+   "pairs_better": 5,
+   "pairs_worse": 1
+  },
+  "S-T Q50 4": {
+   "answers_gained": 1,
+   "answers_lost": 0,
+   "moves": {
+    "wrong to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 1.0,
+   "pairs_better": 1,
+   "pairs_worse": 1
+  },
+  "S-T Q50 8": {
+   "answers_gained": 1,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 1.0,
+   "p_pairs": 0.125,
+   "pairs_better": 6,
+   "pairs_worse": 1
+  },
+  "S-T Q50 all": {
+   "answers_gained": 2,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 1,
+    "wrong to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 0.5,
+   "p_pairs": 0.17969,
+   "pairs_better": 7,
+   "pairs_worse": 2
+  },
+  "T-H Q10 4": {
+   "answers_gained": 6,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 4,
+    "wrong to correct": 2
+   },
+   "new_wrong": 0,
+   "p_answers": 0.03125,
+   "p_pairs": 1.0,
+   "pairs_better": 6,
+   "pairs_worse": 5
+  },
+  "T-H Q10 8": {
+   "answers_gained": 7,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 1,
+    "open to wrong": 1,
+    "wrong to correct": 6
+   },
+   "new_wrong": 1,
+   "p_answers": 0.01562,
+   "p_pairs": 1.0,
+   "pairs_better": 7,
+   "pairs_worse": 7
+  },
+  "T-H Q10 all": {
+   "answers_gained": 13,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 5,
+    "open to wrong": 1,
+    "wrong to correct": 8
+   },
+   "new_wrong": 1,
+   "p_answers": 0.00024,
+   "p_pairs": 1.0,
+   "pairs_better": 13,
+   "pairs_worse": 12
+  },
+  "T-H Q25 4": {
+   "answers_gained": 5,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 4,
+    "wrong to correct": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 0.0625,
+   "p_pairs": 1.0,
+   "pairs_better": 4,
+   "pairs_worse": 5
+  },
+  "T-H Q25 8": {
+   "answers_gained": 11,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 7,
+    "wrong to correct": 4
+   },
+   "new_wrong": 0,
+   "p_answers": 0.00098,
+   "p_pairs": 1.0,
+   "pairs_better": 12,
+   "pairs_worse": 13
+  },
+  "T-H Q25 all": {
+   "answers_gained": 16,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 11,
+    "wrong to correct": 5
+   },
+   "new_wrong": 0,
+   "p_answers": 3e-05,
+   "p_pairs": 0.86417,
+   "pairs_better": 16,
+   "pairs_worse": 18
+  },
+  "T-H Q50 4": {
+   "answers_gained": 3,
+   "answers_lost": 1,
+   "moves": {
+    "correct to wrong": 1,
+    "open to correct": 3
+   },
+   "new_wrong": 1,
+   "p_answers": 0.625,
+   "p_pairs": 1.0,
+   "pairs_better": 3,
+   "pairs_worse": 3
+  },
+  "T-H Q50 8": {
+   "answers_gained": 9,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 6,
+    "wrong to correct": 3
+   },
+   "new_wrong": 0,
+   "p_answers": 0.00391,
+   "p_pairs": 0.52347,
+   "pairs_better": 9,
+   "pairs_worse": 13
+  },
+  "T-H Q50 all": {
+   "answers_gained": 12,
+   "answers_lost": 1,
+   "moves": {
+    "correct to wrong": 1,
+    "open to correct": 9,
+    "wrong to correct": 3
+   },
+   "new_wrong": 1,
+   "p_answers": 0.00342,
+   "p_pairs": 0.57159,
+   "pairs_better": 12,
+   "pairs_worse": 16
+  },
+  "T-M Q10 4": {
+   "answers_gained": 7,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 5,
+    "wrong to correct": 2
+   },
+   "new_wrong": 0,
+   "p_answers": 0.01562,
+   "p_pairs": 0.17969,
+   "pairs_better": 7,
+   "pairs_worse": 2
+  },
+  "T-M Q10 8": {
+   "answers_gained": 8,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 1,
+    "open to wrong": 1,
+    "wrong to correct": 7
+   },
+   "new_wrong": 1,
+   "p_answers": 0.00781,
+   "p_pairs": 0.3877,
+   "pairs_better": 8,
+   "pairs_worse": 4
+  },
+  "T-M Q10 all": {
+   "answers_gained": 15,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 6,
+    "open to wrong": 1,
+    "wrong to correct": 9
+   },
+   "new_wrong": 1,
+   "p_answers": 6e-05,
+   "p_pairs": 0.07835,
+   "pairs_better": 15,
+   "pairs_worse": 6
+  },
+  "T-M Q25 4": {
+   "answers_gained": 7,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 5,
+    "wrong to correct": 2
+   },
+   "new_wrong": 0,
+   "p_answers": 0.01562,
+   "p_pairs": 6e-05,
+   "pairs_better": 15,
+   "pairs_worse": 0
+  },
+  "T-M Q25 8": {
+   "answers_gained": 12,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 7,
+    "wrong to correct": 5
+   },
+   "new_wrong": 0,
+   "p_answers": 0.00049,
+   "p_pairs": 0.02127,
+   "pairs_better": 13,
+   "pairs_worse": 3
+  },
+  "T-M Q25 all": {
+   "answers_gained": 19,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 12,
+    "wrong to correct": 7
+   },
+   "new_wrong": 0,
+   "p_answers": 0.0,
+   "p_pairs": 0.0,
+   "pairs_better": 28,
+   "pairs_worse": 3
+  },
+  "T-M Q50 4": {
+   "answers_gained": 4,
+   "answers_lost": 1,
+   "moves": {
+    "correct to open": 1,
+    "open to correct": 3,
+    "wrong to correct": 1,
+    "wrong to open": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 0.375,
+   "p_pairs": 0.0,
+   "pairs_better": 25,
+   "pairs_worse": 0
+  },
+  "T-M Q50 8": {
+   "answers_gained": 11,
+   "answers_lost": 0,
+   "moves": {
+    "open to correct": 7,
+    "wrong to correct": 4
+   },
+   "new_wrong": 0,
+   "p_answers": 0.00098,
+   "p_pairs": 0.0,
+   "pairs_better": 23,
+   "pairs_worse": 0
+  },
+  "T-M Q50 all": {
+   "answers_gained": 15,
+   "answers_lost": 1,
+   "moves": {
+    "correct to open": 1,
+    "open to correct": 10,
+    "wrong to correct": 5,
+    "wrong to open": 1
+   },
+   "new_wrong": 0,
+   "p_answers": 0.00052,
+   "p_pairs": 0.0,
+   "pairs_better": 48,
+   "pairs_worse": 0
+  }
+ },
+ "solver_seconds": {
+  "P/4": 0.3,
+  "P/8": 5.2,
+  "S/4": 0.3,
+  "S/8": 2.5
+ },
+ "walk_repeats_from_its_replies": {
+  "P/4": true,
+  "P/8": true,
+  "S/4": true,
+  "S/8": true
+ }
+}

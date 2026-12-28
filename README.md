@@ -9,7 +9,7 @@
 
 **NovoXpertAGI is an open architecture for the next generation of artificial general intelligence: self-improving, distributed, and owned by the people who use it.** It learns from single checked experiences. It doubts, asks, corrects itself and can give knowledge back.
 
-[What we learned](research/FINDINGS.md) · [Experiment records](research/records/README.md) · [The ERGT engine](https://github.com/jalaljafari2009/ERGT) · [Design 3.0](docs/DESIGN_3.md) · [Project status](docs/STATUS.md) · [Task board](docs/TASKS.md) · [Join us](CONTRIBUTING.md)
+[What we learned](research/FINDINGS.md) · [Experiment records](research/records/README.md) · [Row data: check our numbers](research/data/README.md) · [The ERGT engine](https://github.com/jalaljafari2009/ERGT) · [Design 3.0](docs/DESIGN_3.md) · [Project status](docs/STATUS.md) · [Task board](docs/TASKS.md) · [Join us](CONTRIBUTING.md)
 
 A large language model stores what it knows inside billions of weights. To make it much stronger, its maker trains a new generation on large GPU clusters. We separate two things that such a model mixes: **the skill of reading** and **the knowledge gained**.
 
@@ -246,4 +246,4 @@ We invite programmers to build interoperable nodes, researchers to test the hypo
 
 [MIT license](LICENSE) · [Article (PDF)](research/papers/distributed-collective-intelligence.pdf) · [First position paper (PDF)](research/papers/global-brain-preprint.pdf) · [Cite this project](CITATION.cff)
 
-The folder `research/data`, where present, is not under MIT and has its own licence, CC BY-NC 4.0.
+The folder [`research/data`](research/data/README.md) is not under MIT and has its own licence, [CC BY-NC 4.0](research/data/NOTICE.md).

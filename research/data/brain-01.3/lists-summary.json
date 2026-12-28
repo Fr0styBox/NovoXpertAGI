@@ -1,0 +1,53 @@
+{
+ "digest": "f331c6fc9af7d8b6cad498473293da1a4d140de594ac57668ac8cb6d1e00a374",
+ "moved_by_fill": {
+  "4": {
+   "0 to 0": 1227,
+   "0 to 2": 8,
+   "1 to 0": 4,
+   "1 to 1": 5,
+   "1 to 2": 1,
+   "2 to 2": 2
+  },
+  "8": {
+   "0 to 0": 2485,
+   "0 to 1": 2,
+   "0 to 2": 18,
+   "1 to 0": 4,
+   "1 to 1": 7,
+   "2 to 2": 13
+  }
+ },
+ "pool": {
+  "4": {
+   "alerted": 56,
+   "answer switch outside the proof": 0,
+   "claims": 1247,
+   "in proof": 786,
+   "in proof and alerted": 19,
+   "no answer, plain": 7,
+   "no answer, view": 3,
+   "priority": 16,
+   "priority and alerted": 6,
+   "priority with a filled hypothetical branch": 13,
+   "stories without a trace": 0
+  },
+  "8": {
+   "alerted": 144,
+   "answer switch outside the proof": 0,
+   "claims": 2529,
+   "in proof": 1502,
+   "in proof and alerted": 37,
+   "no answer, plain": 8,
+   "no answer, view": 4,
+   "priority": 40,
+   "priority and alerted": 21,
+   "priority with a filled hypothetical branch": 26,
+   "stories without a trace": 0
+  }
+ },
+ "seconds": {
+  "4": 1.9,
+  "8": 22.5
+ }
+}

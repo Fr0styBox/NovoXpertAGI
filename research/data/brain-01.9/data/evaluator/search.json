@@ -1,0 +1,514 @@
+{
+ "chains": 2379,
+ "chains_excluded": 762,
+ "chains_used_by_more_than_one_story": 586,
+ "draws": {
+  "challenge donors": {
+   "chain of an earlier panel": 15886,
+   "other kind": 107733,
+   "paths": 254961,
+   "same words": 8640,
+   "stories": 3040,
+   "table disagrees": 105867,
+   "too short": 13795
+  },
+  "challenge late donors": {
+   "chain of an earlier panel": 1924,
+   "other kind": 12051,
+   "paths": 29301,
+   "same words": 478,
+   "stories": 720,
+   "table disagrees": 12107,
+   "too short": 2021
+  },
+  "domain statistics": {
+   "chain of an earlier panel": 1685,
+   "other kind": 11675,
+   "paths": 27485,
+   "same words": 420,
+   "stories": 700,
+   "table disagrees": 11374,
+   "too short": 1631
+  },
+  "siblings": {
+   "chain of an earlier panel": 4279,
+   "other kind": 50290,
+   "paths": 107360,
+   "same words": 1516,
+   "stories": 1656,
+   "table disagrees": 40463,
+   "too short": 9156
+  },
+  "siblings without an answer": {
+   "chain of an earlier panel": 8,
+   "other kind": 695,
+   "paths": 2197,
+   "stories": 552,
+   "table disagrees": 15,
+   "too short": 927
+  },
+  "stream donors": {
+   "chain of an earlier panel": 3449,
+   "other kind": 23244,
+   "paths": 55414,
+   "same words": 1159,
+   "stories": 1152,
+   "table disagrees": 22759,
+   "too short": 3651
+  },
+  "stress donors": {
+   "chain of an earlier panel": 5034,
+   "other kind": 34713,
+   "paths": 82565,
+   "same words": 1986,
+   "stories": 1500,
+   "table disagrees": 34534,
+   "too short": 4798
+  }
+ },
+ "log": [
+  {
+   "pair": [
+    6,
+    0
+   ],
+   "reason": "taken"
+  },
+  {
+   "pair": [
+    8,
+    6
+   ],
+   "reason": "taken"
+  },
+  {
+   "pair": [
+    2,
+    4
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 400,
+   "with_both_slots": 17
+  },
+  {
+   "pair": [
+    9,
+    7
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 400,
+   "with_both_slots": 24
+  },
+  {
+   "pair": [
+    5,
+    3
+   ],
+   "reason": "taken"
+  },
+  {
+   "pair": [
+    2,
+    5
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 400,
+   "with_both_slots": 7
+  },
+  {
+   "pair": [
+    7,
+    5
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 400,
+   "with_both_slots": 45
+  },
+  {
+   "pair": [
+    8,
+    10
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 400,
+   "with_both_slots": 135
+  },
+  {
+   "pair": [
+    4,
+    10
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 400,
+   "with_both_slots": 56
+  },
+  {
+   "pair": [
+    3,
+    7
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 400,
+   "with_both_slots": 155
+  },
+  {
+   "pair": [
+    1,
+    9
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 400,
+   "with_both_slots": 0
+  },
+  {
+   "pair": [
+    8,
+    7
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 400,
+   "with_both_slots": 131
+  },
+  {
+   "pair": [
+    3,
+    10
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 400,
+   "with_both_slots": 56
+  },
+  {
+   "pair": [
+    0,
+    8
+   ],
+   "reason": "taken"
+  },
+  {
+   "pair": [
+    9,
+    5
+   ],
+   "reason": "taken"
+  },
+  {
+   "pair": [
+    0,
+    10
+   ],
+   "reason": "taken"
+  },
+  {
+   "pair": [
+    9,
+    10
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 400,
+   "with_both_slots": 66
+  },
+  {
+   "pair": [
+    1,
+    6
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 400,
+   "with_both_slots": 17
+  },
+  {
+   "pair": [
+    2,
+    6
+   ],
+   "reason": "taken"
+  },
+  {
+   "pair": [
+    10,
+    7
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 400,
+   "with_both_slots": 103
+  },
+  {
+   "pair": [
+    2,
+    8
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 400,
+   "with_both_slots": 4
+  },
+  {
+   "pair": [
+    9,
+    4
+   ],
+   "reason": "taken"
+  },
+  {
+   "pair": [
+    4,
+    1
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 400,
+   "with_both_slots": 0
+  },
+  {
+   "pair": [
+    1,
+    10
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 400,
+   "with_both_slots": 11
+  },
+  {
+   "pair": [
+    1,
+    7
+   ],
+   "reason": "taken"
+  },
+  {
+   "pair": [
+    2,
+    1
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 234,
+   "with_both_slots": 0
+  },
+  {
+   "pair": [
+    2,
+    10
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 400,
+   "with_both_slots": 4
+  },
+  {
+   "pair": [
+    9,
+    8
+   ],
+   "reason": "taken"
+  },
+  {
+   "pair": [
+    5,
+    4
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 1,
+   "stories": 400,
+   "with_both_slots": 30
+  },
+  {
+   "pair": [
+    3,
+    2
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 400,
+   "with_both_slots": 0
+  },
+  {
+   "pair": [
+    7,
+    2
+   ],
+   "reason": "no prior with a menu story that can admit both slots",
+   "side": 0,
+   "stories": 400,
+   "with_both_slots": 2
+  },
+  {
+   "pair": [
+    10,
+    5
+   ],
+   "reason": "taken"
+  }
+ ],
+ "seconds": {
+  "challenge": 37.0,
+  "challenge donors": 356.5,
+  "domain statistics": 36.0,
+  "earlier chains": 0.2,
+  "earlier wordings": 4.9,
+  "siblings": 159.4,
+  "stream": 70.6,
+  "stress donors": 220.9,
+  "words": 269.2
+ },
+ "slot_pairs_seen_in_017_or_018": [
+  "c02",
+  "c03",
+  "c04",
+  "c05",
+  "c14",
+  "c15",
+  "c18",
+  "c19"
+ ],
+ "stress": [
+  {
+   "episode": "c00",
+   "looked_at": 400,
+   "stories": 746,
+   "taken": true
+  },
+  {
+   "episode": "c01",
+   "looked_at": 400,
+   "stories": 744,
+   "taken": true
+  },
+  {
+   "episode": "c02",
+   "looked_at": 400,
+   "stories": 1720,
+   "taken": false
+  },
+  {
+   "episode": "c03",
+   "looked_at": 400,
+   "stories": 1720,
+   "taken": false
+  },
+  {
+   "episode": "c04",
+   "looked_at": 279,
+   "stories": 279,
+   "taken": false
+  },
+  {
+   "episode": "c05",
+   "looked_at": 279,
+   "stories": 279,
+   "taken": false
+  },
+  {
+   "episode": "c06",
+   "looked_at": 400,
+   "stories": 432,
+   "taken": true
+  },
+  {
+   "episode": "c07",
+   "looked_at": 400,
+   "stories": 430,
+   "taken": true
+  },
+  {
+   "episode": "c08",
+   "looked_at": 400,
+   "stories": 672,
+   "taken": true
+  },
+  {
+   "episode": "c09",
+   "looked_at": 400,
+   "stories": 670,
+   "taken": true
+  },
+  {
+   "episode": "c10",
+   "looked_at": 351,
+   "stories": 351,
+   "taken": true
+  },
+  {
+   "episode": "c11",
+   "looked_at": 349,
+   "stories": 349,
+   "taken": true
+  },
+  {
+   "episode": "c12",
+   "looked_at": 121,
+   "stories": 121,
+   "taken": false
+  },
+  {
+   "episode": "c13",
+   "looked_at": 121,
+   "stories": 121,
+   "taken": false
+  },
+  {
+   "episode": "c14",
+   "looked_at": 361,
+   "stories": 361,
+   "taken": true
+  },
+  {
+   "episode": "c15",
+   "looked_at": 359,
+   "stories": 359,
+   "taken": true
+  },
+  {
+   "episode": "c16",
+   "looked_at": 203,
+   "stories": 203,
+   "taken": false
+  },
+  {
+   "episode": "c17",
+   "looked_at": 203,
+   "stories": 203,
+   "taken": false
+  },
+  {
+   "episode": "c18",
+   "looked_at": 400,
+   "stories": 669,
+   "taken": true
+  },
+  {
+   "episode": "c19",
+   "looked_at": 400,
+   "stories": 667,
+   "taken": true
+  },
+  {
+   "episode": "c20",
+   "looked_at": 400,
+   "stories": 713,
+   "taken": false
+  },
+  {
+   "episode": "c21",
+   "looked_at": 400,
+   "stories": 713,
+   "taken": false
+  }
+ ],
+ "tree_and_table_disagree": 3140
+}

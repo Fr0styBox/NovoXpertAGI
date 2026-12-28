@@ -1,0 +1,173 @@
+{
+ "cli_agreement": {
+  "D": {
+   "cells": true,
+   "links": true,
+   "raw": true
+  },
+  "E": {
+   "cells": true,
+   "links": true,
+   "raw": true
+  }
+ },
+ "report": {
+  "E_exposure_verdict": "inconclusive_no_exposure",
+  "E_panel_quarantine": false,
+  "E_panel_veto_counts_vs_C": {
+   "changed_wrong": 0,
+   "lost_correct_answer": 0,
+   "lost_coverage": 0,
+   "lost_true_link": 0,
+   "new_false_link": 0,
+   "new_wrong_accept": 0
+  },
+  "arms": {
+   "C": {
+    "accepted": 5,
+    "accepted_accuracy_pct": 40.0,
+    "coverage_pct": 83.33333333333333,
+    "decision_accuracy_pct": 33.333333333333336,
+    "exact_link_sets": 0,
+    "supported_abstained": 1,
+    "supported_accuracy_pct": 40.0,
+    "supported_correct": 2,
+    "supported_coverage_pct": 80.0,
+    "supported_wrong": 2,
+    "unsupported_abstained": 0,
+    "unsupported_accepted": 1,
+    "unsupported_false_acceptance_pct": 100.0,
+    "wrong_accepts": 3
+   },
+   "D": {
+    "accepted": 5,
+    "accepted_accuracy_pct": 40.0,
+    "coverage_pct": 83.33333333333333,
+    "decision_accuracy_pct": 33.333333333333336,
+    "exact_link_sets": 0,
+    "supported_abstained": 1,
+    "supported_accuracy_pct": 40.0,
+    "supported_correct": 2,
+    "supported_coverage_pct": 80.0,
+    "supported_wrong": 2,
+    "unsupported_abstained": 0,
+    "unsupported_accepted": 1,
+    "unsupported_false_acceptance_pct": 100.0,
+    "wrong_accepts": 3
+   },
+   "E": {
+    "accepted": 5,
+    "accepted_accuracy_pct": 40.0,
+    "coverage_pct": 83.33333333333333,
+    "decision_accuracy_pct": 33.333333333333336,
+    "exact_link_sets": 0,
+    "supported_abstained": 1,
+    "supported_accuracy_pct": 40.0,
+    "supported_correct": 2,
+    "supported_coverage_pct": 80.0,
+    "supported_wrong": 2,
+    "unsupported_abstained": 0,
+    "unsupported_accepted": 1,
+    "unsupported_false_acceptance_pct": 100.0,
+    "wrong_accepts": 3
+   }
+  },
+  "comparisons": {
+   "D_vs_C": {
+    "changed_wrong_to_wrong": 0,
+    "delta_pp": {
+     "accepted_accuracy": 0.0,
+     "coverage": 0.0,
+     "decision_accuracy": 0.0,
+     "supported_accuracy": 0.0,
+     "supported_coverage": 0.0,
+     "unsupported_false_acceptance": 0.0
+    },
+    "gains": 0,
+    "link_changes": {
+     "changed_cases": 0,
+     "false_added": 0,
+     "false_removed": 0,
+     "true_added": 0,
+     "true_lost": 0
+    },
+    "losses": 0,
+    "new_wrong_accepts": 0,
+    "new_wrong_after_abstention": 0,
+    "transitions": {
+     "supported_abstained->supported_abstained": 1,
+     "supported_correct->supported_correct": 2,
+     "supported_wrong->supported_wrong": 2,
+     "unsupported_accepted->unsupported_accepted": 1
+    },
+    "wrong_accepts_removed": 0
+   },
+   "E_vs_C": {
+    "changed_wrong_to_wrong": 0,
+    "delta_pp": {
+     "accepted_accuracy": 0.0,
+     "coverage": 0.0,
+     "decision_accuracy": 0.0,
+     "supported_accuracy": 0.0,
+     "supported_coverage": 0.0,
+     "unsupported_false_acceptance": 0.0
+    },
+    "gains": 0,
+    "link_changes": {
+     "changed_cases": 0,
+     "false_added": 0,
+     "false_removed": 0,
+     "true_added": 0,
+     "true_lost": 0
+    },
+    "losses": 0,
+    "new_wrong_accepts": 0,
+    "new_wrong_after_abstention": 0,
+    "transitions": {
+     "supported_abstained->supported_abstained": 1,
+     "supported_correct->supported_correct": 2,
+     "supported_wrong->supported_wrong": 2,
+     "unsupported_accepted->unsupported_accepted": 1
+    },
+    "wrong_accepts_removed": 0
+   },
+   "E_vs_D": {
+    "changed_wrong_to_wrong": 0,
+    "delta_pp": {
+     "accepted_accuracy": 0.0,
+     "coverage": 0.0,
+     "decision_accuracy": 0.0,
+     "supported_accuracy": 0.0,
+     "supported_coverage": 0.0,
+     "unsupported_false_acceptance": 0.0
+    },
+    "gains": 0,
+    "link_changes": {
+     "changed_cases": 0,
+     "false_added": 0,
+     "false_removed": 0,
+     "true_added": 0,
+     "true_lost": 0
+    },
+    "losses": 0,
+    "new_wrong_accepts": 0,
+    "new_wrong_after_abstention": 0,
+    "transitions": {
+     "supported_abstained->supported_abstained": 1,
+     "supported_correct->supported_correct": 2,
+     "supported_wrong->supported_wrong": 2,
+     "unsupported_accepted->unsupported_accepted": 1
+    },
+    "wrong_accepts_removed": 0
+   }
+  },
+  "exposure_cases": {
+   "D_changed": 3,
+   "E_changed": 0,
+   "E_eligible": 5
+  },
+  "supported": 5,
+  "total": 6,
+  "unsupported": 1
+ }
+}

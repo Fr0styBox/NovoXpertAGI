@@ -1,0 +1,3719 @@
+{
+ "episodes": [
+  {
+   "completions": [
+    [
+     "T08",
+     "T10"
+    ],
+    [
+     "T08",
+     "T05"
+    ],
+    [
+     "T08",
+     "T04"
+    ],
+    [
+     "T01",
+     "T10"
+    ],
+    [
+     "T01",
+     "T05"
+    ],
+    [
+     "T01",
+     "T04"
+    ]
+   ],
+   "domains": [
+    [
+     "T08",
+     "T01"
+    ],
+    [
+     "T10",
+     "T05",
+     "T04"
+    ]
+   ],
+   "episode": "e0",
+   "fresh_bank": [
+    "921b63577f0f",
+    "c8964b94ec07",
+    "eac61ad493db"
+   ],
+   "menu": [
+    "13f10fa1a664",
+    "26e17841b82d",
+    "98130e1b508e",
+    "baf959c966c2"
+   ],
+   "peer_bank": [
+    "d27c13dbcd55",
+    "35619d6cf170",
+    "06be769086a3"
+   ],
+   "prior": "72c315d5676d",
+   "prior_alive_on_true_links": 3,
+   "rules_each_menu_question_could_earn_on_true_links": {
+    "13f10fa1a664": [],
+    "26e17841b82d": [
+     0
+    ],
+    "98130e1b508e": [],
+    "baf959c966c2": []
+   },
+   "slots": [
+    "S10",
+    "S03"
+   ],
+   "stratum": "one-slot prior",
+   "true_values": [
+    "T08",
+    "T04"
+   ],
+   "twin": 0
+  },
+  {
+   "completions": [
+    [
+     "T08",
+     "T10"
+    ],
+    [
+     "T08",
+     "T05"
+    ],
+    [
+     "T08",
+     "T04"
+    ],
+    [
+     "T01",
+     "T10"
+    ],
+    [
+     "T01",
+     "T05"
+    ],
+    [
+     "T01",
+     "T04"
+    ]
+   ],
+   "domains": [
+    [
+     "T08",
+     "T01"
+    ],
+    [
+     "T10",
+     "T05",
+     "T04"
+    ]
+   ],
+   "episode": "e1",
+   "fresh_bank": [
+    "20d7568947b8",
+    "235fd04e7eb4",
+    "d171795eb32b"
+   ],
+   "menu": [
+    "06be769086a3",
+    "35619d6cf170",
+    "54af935bd764",
+    "81a31443c7d0"
+   ],
+   "peer_bank": [
+    "98130e1b508e",
+    "13f10fa1a664",
+    "72c315d5676d"
+   ],
+   "prior": "d27c13dbcd55",
+   "prior_alive_on_true_links": 2,
+   "rules_each_menu_question_could_earn_on_true_links": {
+    "06be769086a3": [],
+    "35619d6cf170": [],
+    "54af935bd764": [],
+    "81a31443c7d0": [
+     1
+    ]
+   },
+   "slots": [
+    "S10",
+    "S03"
+   ],
+   "stratum": "one-slot prior",
+   "true_values": [
+    "T08",
+    "T04"
+   ],
+   "twin": 0
+  },
+  {
+   "completions": [
+    [
+     "T09",
+     "T03"
+    ],
+    [
+     "T09",
+     "T04"
+    ],
+    [
+     "T09",
+     "T05"
+    ],
+    [
+     "T05",
+     "T03"
+    ],
+    [
+     "T05",
+     "T04"
+    ],
+    [
+     "T05",
+     "T05"
+    ],
+    [
+     "T01",
+     "T03"
+    ],
+    [
+     "T01",
+     "T04"
+    ],
+    [
+     "T01",
+     "T05"
+    ]
+   ],
+   "domains": [
+    [
+     "T09",
+     "T05",
+     "T01"
+    ],
+    [
+     "T03",
+     "T04",
+     "T05"
+    ]
+   ],
+   "episode": "e2",
+   "fresh_bank": [
+    "05546ec005db",
+    "1c3718fb6d58",
+    "da9c1020bf20"
+   ],
+   "menu": [
+    "136724272f05",
+    "50285e9dd937",
+    "ca506d74bf29",
+    "ce73205d628c"
+   ],
+   "peer_bank": [
+    "14b11894f71b",
+    "822695f84517",
+    "9456c62f8cc1"
+   ],
+   "prior": "ad14f0575e47",
+   "prior_alive_on_true_links": 3,
+   "rules_each_menu_question_could_earn_on_true_links": {
+    "136724272f05": [],
+    "50285e9dd937": [],
+    "ca506d74bf29": [],
+    "ce73205d628c": [
+     0
+    ]
+   },
+   "slots": [
+    "S04",
+    "S01"
+   ],
+   "stratum": "one-slot prior",
+   "true_values": [
+    "T09",
+    "T04"
+   ],
+   "twin": 1
+  },
+  {
+   "completions": [
+    [
+     "T09",
+     "T03"
+    ],
+    [
+     "T09",
+     "T04"
+    ],
+    [
+     "T09",
+     "T05"
+    ],
+    [
+     "T05",
+     "T03"
+    ],
+    [
+     "T05",
+     "T04"
+    ],
+    [
+     "T05",
+     "T05"
+    ],
+    [
+     "T01",
+     "T03"
+    ],
+    [
+     "T01",
+     "T04"
+    ],
+    [
+     "T01",
+     "T05"
+    ]
+   ],
+   "domains": [
+    [
+     "T09",
+     "T05",
+     "T01"
+    ],
+    [
+     "T03",
+     "T04",
+     "T05"
+    ]
+   ],
+   "episode": "e3",
+   "fresh_bank": [
+    "0cfc1744deed",
+    "9fe281c41aa4",
+    "e899bf9fc581"
+   ],
+   "menu": [
+    "14b11894f71b",
+    "822695f84517",
+    "a248d682876c",
+    "d440e858550f"
+   ],
+   "peer_bank": [
+    "ca506d74bf29",
+    "136724272f05",
+    "ce73205d628c"
+   ],
+   "prior": "9456c62f8cc1",
+   "prior_alive_on_true_links": 3,
+   "rules_each_menu_question_could_earn_on_true_links": {
+    "14b11894f71b": [],
+    "822695f84517": [],
+    "a248d682876c": [],
+    "d440e858550f": [
+     1
+    ]
+   },
+   "slots": [
+    "S04",
+    "S01"
+   ],
+   "stratum": "one-slot prior",
+   "true_values": [
+    "T09",
+    "T04"
+   ],
+   "twin": 1
+  },
+  {
+   "completions": [
+    [
+     "T09",
+     "T08"
+    ],
+    [
+     "T09",
+     "T01"
+    ],
+    [
+     "T03",
+     "T08"
+    ],
+    [
+     "T03",
+     "T01"
+    ],
+    [
+     "T08",
+     "T08"
+    ],
+    [
+     "T08",
+     "T01"
+    ]
+   ],
+   "domains": [
+    [
+     "T09",
+     "T03",
+     "T08"
+    ],
+    [
+     "T08",
+     "T01"
+    ]
+   ],
+   "episode": "e4",
+   "fresh_bank": [
+    "8066a12e2531",
+    "d548a1e5330f",
+    "f428234966ef"
+   ],
+   "menu": [
+    "364a96a59f64",
+    "4a1ca36c3f50",
+    "7a99761ec04e",
+    "9fd09969851c"
+   ],
+   "peer_bank": [
+    "900dfc280109",
+    "0e94dc4c39b2",
+    "0df651f991b4"
+   ],
+   "prior": "d104a25799c4",
+   "prior_alive_on_true_links": 1,
+   "rules_each_menu_question_could_earn_on_true_links": {
+    "364a96a59f64": [
+     0,
+     1
+    ],
+    "4a1ca36c3f50": [
+     0
+    ],
+    "7a99761ec04e": [],
+    "9fd09969851c": []
+   },
+   "slots": [
+    "S05",
+    "S10"
+   ],
+   "stratum": "two-slot prior",
+   "true_values": [
+    "T08",
+    "T08"
+   ],
+   "twin": 2
+  },
+  {
+   "completions": [
+    [
+     "T09",
+     "T08"
+    ],
+    [
+     "T09",
+     "T01"
+    ],
+    [
+     "T03",
+     "T08"
+    ],
+    [
+     "T03",
+     "T01"
+    ],
+    [
+     "T08",
+     "T08"
+    ],
+    [
+     "T08",
+     "T01"
+    ]
+   ],
+   "domains": [
+    [
+     "T09",
+     "T03",
+     "T08"
+    ],
+    [
+     "T08",
+     "T01"
+    ]
+   ],
+   "episode": "e5",
+   "fresh_bank": [
+    "083450db365a",
+    "0d3d31b74a44",
+    "7419cfde05d0"
+   ],
+   "menu": [
+    "0df651f991b4",
+    "900dfc280109",
+    "b71b8324cddd",
+    "eb1927271955"
+   ],
+   "peer_bank": [
+    "4a1ca36c3f50",
+    "9fd09969851c",
+    "364a96a59f64"
+   ],
+   "prior": "0e94dc4c39b2",
+   "prior_alive_on_true_links": 1,
+   "rules_each_menu_question_could_earn_on_true_links": {
+    "0df651f991b4": [
+     0
+    ],
+    "900dfc280109": [
+     0,
+     1
+    ],
+    "b71b8324cddd": [],
+    "eb1927271955": []
+   },
+   "slots": [
+    "S05",
+    "S10"
+   ],
+   "stratum": "two-slot prior",
+   "true_values": [
+    "T08",
+    "T08"
+   ],
+   "twin": 2
+  },
+  {
+   "completions": [
+    [
+     "T03",
+     "T09"
+    ],
+    [
+     "T03",
+     "T05"
+    ],
+    [
+     "T03",
+     "T01"
+    ],
+    [
+     "T05",
+     "T09"
+    ],
+    [
+     "T05",
+     "T05"
+    ],
+    [
+     "T05",
+     "T01"
+    ],
+    [
+     "T04",
+     "T09"
+    ],
+    [
+     "T04",
+     "T05"
+    ],
+    [
+     "T04",
+     "T01"
+    ]
+   ],
+   "domains": [
+    [
+     "T03",
+     "T05",
+     "T04"
+    ],
+    [
+     "T09",
+     "T05",
+     "T01"
+    ]
+   ],
+   "episode": "e6",
+   "fresh_bank": [
+    "8105d69d35ca",
+    "819860e850eb",
+    "dc27ceadd0b4"
+   ],
+   "menu": [
+    "67d11e756858",
+    "9c415b91b907",
+    "c387b87e44f9",
+    "e822488d85d1"
+   ],
+   "peer_bank": [
+    "1126e3b479af",
+    "2da9f99a8583",
+    "901652f8a50b"
+   ],
+   "prior": "2829f3a70c5c",
+   "prior_alive_on_true_links": 4,
+   "rules_each_menu_question_could_earn_on_true_links": {
+    "67d11e756858": [],
+    "9c415b91b907": [
+     1
+    ],
+    "c387b87e44f9": [],
+    "e822488d85d1": [
+     0,
+     1
+    ]
+   },
+   "slots": [
+    "S06",
+    "S04"
+   ],
+   "stratum": "two-slot prior",
+   "true_values": [
+    "T03",
+    "T09"
+   ],
+   "twin": 3
+  },
+  {
+   "completions": [
+    [
+     "T03",
+     "T09"
+    ],
+    [
+     "T03",
+     "T05"
+    ],
+    [
+     "T03",
+     "T01"
+    ],
+    [
+     "T05",
+     "T09"
+    ],
+    [
+     "T05",
+     "T05"
+    ],
+    [
+     "T05",
+     "T01"
+    ],
+    [
+     "T04",
+     "T09"
+    ],
+    [
+     "T04",
+     "T05"
+    ],
+    [
+     "T04",
+     "T01"
+    ]
+   ],
+   "domains": [
+    [
+     "T03",
+     "T05",
+     "T04"
+    ],
+    [
+     "T09",
+     "T05",
+     "T01"
+    ]
+   ],
+   "episode": "e7",
+   "fresh_bank": [
+    "3c6d721dded4",
+    "631c823c4836",
+    "a5cf816c8d9d"
+   ],
+   "menu": [
+    "1126e3b479af",
+    "2da9f99a8583",
+    "901652f8a50b",
+    "d50b09940981"
+   ],
+   "peer_bank": [
+    "e822488d85d1",
+    "2829f3a70c5c",
+    "c387b87e44f9"
+   ],
+   "prior": "8dc079ac457c",
+   "prior_alive_on_true_links": 4,
+   "rules_each_menu_question_could_earn_on_true_links": {
+    "1126e3b479af": [
+     1
+    ],
+    "2da9f99a8583": [],
+    "901652f8a50b": [],
+    "d50b09940981": [
+     0,
+     1
+    ]
+   },
+   "slots": [
+    "S06",
+    "S04"
+   ],
+   "stratum": "two-slot prior",
+   "true_values": [
+    "T03",
+    "T09"
+   ],
+   "twin": 3
+  }
+ ],
+ "scenarios": [
+  {
+   "arm": "G",
+   "cases": [
+    "0cef72cb8894",
+    "2229d640d203",
+    "46dc32a71014",
+    "499aeb5e16d7",
+    "49ba161fbd80",
+    "4c9a95930e1f",
+    "5991943b6f44",
+    "69d68f4ded90",
+    "739390b2d10d",
+    "818d91160156",
+    "afa9759b2af0",
+    "c10aa8503435"
+   ],
+   "condition": "b3002b8e3d8d",
+   "episode": "e0"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "0cef72cb8894",
+    "2229d640d203",
+    "46dc32a71014",
+    "499aeb5e16d7",
+    "49ba161fbd80",
+    "4c9a95930e1f",
+    "5991943b6f44",
+    "69d68f4ded90",
+    "739390b2d10d",
+    "818d91160156",
+    "afa9759b2af0",
+    "c10aa8503435"
+   ],
+   "condition": "e3bec0a98ae1",
+   "episode": "e0"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "0cef72cb8894",
+    "2229d640d203",
+    "46dc32a71014",
+    "499aeb5e16d7",
+    "49ba161fbd80",
+    "4c9a95930e1f",
+    "5991943b6f44",
+    "69d68f4ded90",
+    "739390b2d10d",
+    "818d91160156",
+    "afa9759b2af0",
+    "c10aa8503435"
+   ],
+   "condition": "b3002b8e3d8d",
+   "episode": "e0"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "0cef72cb8894",
+    "2229d640d203",
+    "46dc32a71014",
+    "499aeb5e16d7",
+    "49ba161fbd80",
+    "4c9a95930e1f",
+    "5991943b6f44",
+    "69d68f4ded90",
+    "739390b2d10d",
+    "818d91160156",
+    "afa9759b2af0",
+    "c10aa8503435"
+   ],
+   "condition": "e3bec0a98ae1",
+   "episode": "e0"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "0cef72cb8894",
+    "2229d640d203",
+    "46dc32a71014",
+    "499aeb5e16d7",
+    "49ba161fbd80",
+    "4c9a95930e1f",
+    "5991943b6f44",
+    "69d68f4ded90",
+    "739390b2d10d",
+    "818d91160156",
+    "afa9759b2af0",
+    "c10aa8503435"
+   ],
+   "condition": "b3002b8e3d8d",
+   "episode": "e0"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "0cef72cb8894",
+    "2229d640d203",
+    "46dc32a71014",
+    "499aeb5e16d7",
+    "49ba161fbd80",
+    "4c9a95930e1f",
+    "5991943b6f44",
+    "69d68f4ded90",
+    "739390b2d10d",
+    "818d91160156",
+    "afa9759b2af0",
+    "c10aa8503435"
+   ],
+   "condition": "e3bec0a98ae1",
+   "episode": "e0"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "0cef72cb8894",
+    "2229d640d203",
+    "46dc32a71014",
+    "499aeb5e16d7",
+    "49ba161fbd80",
+    "4c9a95930e1f",
+    "5991943b6f44",
+    "69d68f4ded90",
+    "739390b2d10d",
+    "818d91160156",
+    "afa9759b2af0",
+    "c10aa8503435"
+   ],
+   "condition": "b3002b8e3d8d",
+   "episode": "e0"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "0cef72cb8894",
+    "2229d640d203",
+    "46dc32a71014",
+    "499aeb5e16d7",
+    "49ba161fbd80",
+    "4c9a95930e1f",
+    "5991943b6f44",
+    "69d68f4ded90",
+    "739390b2d10d",
+    "818d91160156",
+    "afa9759b2af0",
+    "c10aa8503435"
+   ],
+   "condition": "e3bec0a98ae1",
+   "episode": "e0"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "0cef72cb8894",
+    "2229d640d203",
+    "46dc32a71014",
+    "499aeb5e16d7",
+    "49ba161fbd80",
+    "4c9a95930e1f",
+    "5991943b6f44",
+    "69d68f4ded90",
+    "739390b2d10d",
+    "818d91160156",
+    "afa9759b2af0",
+    "c10aa8503435"
+   ],
+   "condition": "b3002b8e3d8d",
+   "episode": "e0"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "0cef72cb8894",
+    "2229d640d203",
+    "46dc32a71014",
+    "499aeb5e16d7",
+    "49ba161fbd80",
+    "4c9a95930e1f",
+    "5991943b6f44",
+    "69d68f4ded90",
+    "739390b2d10d",
+    "818d91160156",
+    "afa9759b2af0",
+    "c10aa8503435"
+   ],
+   "condition": "e3bec0a98ae1",
+   "episode": "e0"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "0569800eabc9",
+    "48224c2290c8",
+    "6415da047b51",
+    "6bf14a193642",
+    "7c4510afa950",
+    "809d5718bb69",
+    "9f8c6251b5e8",
+    "a23686de482f",
+    "ba0cebc2b2a4",
+    "f03711326eaf",
+    "f513b03fb6de",
+    "f60c82078fa1"
+   ],
+   "condition": "0b8fe47b09a1",
+   "episode": "e1"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "0569800eabc9",
+    "48224c2290c8",
+    "6415da047b51",
+    "6bf14a193642",
+    "7c4510afa950",
+    "809d5718bb69",
+    "9f8c6251b5e8",
+    "a23686de482f",
+    "ba0cebc2b2a4",
+    "f03711326eaf",
+    "f513b03fb6de",
+    "f60c82078fa1"
+   ],
+   "condition": "c68746774faa",
+   "episode": "e1"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "0569800eabc9",
+    "48224c2290c8",
+    "6415da047b51",
+    "6bf14a193642",
+    "7c4510afa950",
+    "809d5718bb69",
+    "9f8c6251b5e8",
+    "a23686de482f",
+    "ba0cebc2b2a4",
+    "f03711326eaf",
+    "f513b03fb6de",
+    "f60c82078fa1"
+   ],
+   "condition": "e93bbb4464ad",
+   "episode": "e1"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "0569800eabc9",
+    "48224c2290c8",
+    "6415da047b51",
+    "6bf14a193642",
+    "7c4510afa950",
+    "809d5718bb69",
+    "9f8c6251b5e8",
+    "a23686de482f",
+    "ba0cebc2b2a4",
+    "f03711326eaf",
+    "f513b03fb6de",
+    "f60c82078fa1"
+   ],
+   "condition": "0b8fe47b09a1",
+   "episode": "e1"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "0569800eabc9",
+    "48224c2290c8",
+    "6415da047b51",
+    "6bf14a193642",
+    "7c4510afa950",
+    "809d5718bb69",
+    "9f8c6251b5e8",
+    "a23686de482f",
+    "ba0cebc2b2a4",
+    "f03711326eaf",
+    "f513b03fb6de",
+    "f60c82078fa1"
+   ],
+   "condition": "c68746774faa",
+   "episode": "e1"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "0569800eabc9",
+    "48224c2290c8",
+    "6415da047b51",
+    "6bf14a193642",
+    "7c4510afa950",
+    "809d5718bb69",
+    "9f8c6251b5e8",
+    "a23686de482f",
+    "ba0cebc2b2a4",
+    "f03711326eaf",
+    "f513b03fb6de",
+    "f60c82078fa1"
+   ],
+   "condition": "e93bbb4464ad",
+   "episode": "e1"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "0569800eabc9",
+    "48224c2290c8",
+    "6415da047b51",
+    "6bf14a193642",
+    "7c4510afa950",
+    "809d5718bb69",
+    "9f8c6251b5e8",
+    "a23686de482f",
+    "ba0cebc2b2a4",
+    "f03711326eaf",
+    "f513b03fb6de",
+    "f60c82078fa1"
+   ],
+   "condition": "0b8fe47b09a1",
+   "episode": "e1"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "0569800eabc9",
+    "48224c2290c8",
+    "6415da047b51",
+    "6bf14a193642",
+    "7c4510afa950",
+    "809d5718bb69",
+    "9f8c6251b5e8",
+    "a23686de482f",
+    "ba0cebc2b2a4",
+    "f03711326eaf",
+    "f513b03fb6de",
+    "f60c82078fa1"
+   ],
+   "condition": "c68746774faa",
+   "episode": "e1"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "0569800eabc9",
+    "48224c2290c8",
+    "6415da047b51",
+    "6bf14a193642",
+    "7c4510afa950",
+    "809d5718bb69",
+    "9f8c6251b5e8",
+    "a23686de482f",
+    "ba0cebc2b2a4",
+    "f03711326eaf",
+    "f513b03fb6de",
+    "f60c82078fa1"
+   ],
+   "condition": "e93bbb4464ad",
+   "episode": "e1"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "0569800eabc9",
+    "48224c2290c8",
+    "6415da047b51",
+    "6bf14a193642",
+    "7c4510afa950",
+    "809d5718bb69",
+    "9f8c6251b5e8",
+    "a23686de482f",
+    "ba0cebc2b2a4",
+    "f03711326eaf",
+    "f513b03fb6de",
+    "f60c82078fa1"
+   ],
+   "condition": "0b8fe47b09a1",
+   "episode": "e1"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "0569800eabc9",
+    "48224c2290c8",
+    "6415da047b51",
+    "6bf14a193642",
+    "7c4510afa950",
+    "809d5718bb69",
+    "9f8c6251b5e8",
+    "a23686de482f",
+    "ba0cebc2b2a4",
+    "f03711326eaf",
+    "f513b03fb6de",
+    "f60c82078fa1"
+   ],
+   "condition": "c68746774faa",
+   "episode": "e1"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "0569800eabc9",
+    "48224c2290c8",
+    "6415da047b51",
+    "6bf14a193642",
+    "7c4510afa950",
+    "809d5718bb69",
+    "9f8c6251b5e8",
+    "a23686de482f",
+    "ba0cebc2b2a4",
+    "f03711326eaf",
+    "f513b03fb6de",
+    "f60c82078fa1"
+   ],
+   "condition": "e93bbb4464ad",
+   "episode": "e1"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "0569800eabc9",
+    "48224c2290c8",
+    "6415da047b51",
+    "6bf14a193642",
+    "7c4510afa950",
+    "809d5718bb69",
+    "9f8c6251b5e8",
+    "a23686de482f",
+    "ba0cebc2b2a4",
+    "f03711326eaf",
+    "f513b03fb6de",
+    "f60c82078fa1"
+   ],
+   "condition": "0b8fe47b09a1",
+   "episode": "e1"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "0569800eabc9",
+    "48224c2290c8",
+    "6415da047b51",
+    "6bf14a193642",
+    "7c4510afa950",
+    "809d5718bb69",
+    "9f8c6251b5e8",
+    "a23686de482f",
+    "ba0cebc2b2a4",
+    "f03711326eaf",
+    "f513b03fb6de",
+    "f60c82078fa1"
+   ],
+   "condition": "c68746774faa",
+   "episode": "e1"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "0569800eabc9",
+    "48224c2290c8",
+    "6415da047b51",
+    "6bf14a193642",
+    "7c4510afa950",
+    "809d5718bb69",
+    "9f8c6251b5e8",
+    "a23686de482f",
+    "ba0cebc2b2a4",
+    "f03711326eaf",
+    "f513b03fb6de",
+    "f60c82078fa1"
+   ],
+   "condition": "e93bbb4464ad",
+   "episode": "e1"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "1162d73720ac",
+    "227c9c2a50f0",
+    "290650e30acb",
+    "57bc352e61e5",
+    "61cf8248fe8e",
+    "64cf769072e3",
+    "80f9ece940f3",
+    "87303282a946",
+    "b4e3e52d53e0",
+    "d2ebb2e9e102",
+    "ecac6815fc4c",
+    "ffb160e3501f"
+   ],
+   "condition": "3b06e8285f71",
+   "episode": "e2"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "1162d73720ac",
+    "227c9c2a50f0",
+    "290650e30acb",
+    "57bc352e61e5",
+    "61cf8248fe8e",
+    "64cf769072e3",
+    "80f9ece940f3",
+    "87303282a946",
+    "b4e3e52d53e0",
+    "d2ebb2e9e102",
+    "ecac6815fc4c",
+    "ffb160e3501f"
+   ],
+   "condition": "aeafdffafa01",
+   "episode": "e2"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "1162d73720ac",
+    "227c9c2a50f0",
+    "290650e30acb",
+    "57bc352e61e5",
+    "61cf8248fe8e",
+    "64cf769072e3",
+    "80f9ece940f3",
+    "87303282a946",
+    "b4e3e52d53e0",
+    "d2ebb2e9e102",
+    "ecac6815fc4c",
+    "ffb160e3501f"
+   ],
+   "condition": "3b06e8285f71",
+   "episode": "e2"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "1162d73720ac",
+    "227c9c2a50f0",
+    "290650e30acb",
+    "57bc352e61e5",
+    "61cf8248fe8e",
+    "64cf769072e3",
+    "80f9ece940f3",
+    "87303282a946",
+    "b4e3e52d53e0",
+    "d2ebb2e9e102",
+    "ecac6815fc4c",
+    "ffb160e3501f"
+   ],
+   "condition": "aeafdffafa01",
+   "episode": "e2"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "1162d73720ac",
+    "227c9c2a50f0",
+    "290650e30acb",
+    "57bc352e61e5",
+    "61cf8248fe8e",
+    "64cf769072e3",
+    "80f9ece940f3",
+    "87303282a946",
+    "b4e3e52d53e0",
+    "d2ebb2e9e102",
+    "ecac6815fc4c",
+    "ffb160e3501f"
+   ],
+   "condition": "3b06e8285f71",
+   "episode": "e2"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "1162d73720ac",
+    "227c9c2a50f0",
+    "290650e30acb",
+    "57bc352e61e5",
+    "61cf8248fe8e",
+    "64cf769072e3",
+    "80f9ece940f3",
+    "87303282a946",
+    "b4e3e52d53e0",
+    "d2ebb2e9e102",
+    "ecac6815fc4c",
+    "ffb160e3501f"
+   ],
+   "condition": "aeafdffafa01",
+   "episode": "e2"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "1162d73720ac",
+    "227c9c2a50f0",
+    "290650e30acb",
+    "57bc352e61e5",
+    "61cf8248fe8e",
+    "64cf769072e3",
+    "80f9ece940f3",
+    "87303282a946",
+    "b4e3e52d53e0",
+    "d2ebb2e9e102",
+    "ecac6815fc4c",
+    "ffb160e3501f"
+   ],
+   "condition": "3b06e8285f71",
+   "episode": "e2"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "1162d73720ac",
+    "227c9c2a50f0",
+    "290650e30acb",
+    "57bc352e61e5",
+    "61cf8248fe8e",
+    "64cf769072e3",
+    "80f9ece940f3",
+    "87303282a946",
+    "b4e3e52d53e0",
+    "d2ebb2e9e102",
+    "ecac6815fc4c",
+    "ffb160e3501f"
+   ],
+   "condition": "aeafdffafa01",
+   "episode": "e2"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "1162d73720ac",
+    "227c9c2a50f0",
+    "290650e30acb",
+    "57bc352e61e5",
+    "61cf8248fe8e",
+    "64cf769072e3",
+    "80f9ece940f3",
+    "87303282a946",
+    "b4e3e52d53e0",
+    "d2ebb2e9e102",
+    "ecac6815fc4c",
+    "ffb160e3501f"
+   ],
+   "condition": "3b06e8285f71",
+   "episode": "e2"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "1162d73720ac",
+    "227c9c2a50f0",
+    "290650e30acb",
+    "57bc352e61e5",
+    "61cf8248fe8e",
+    "64cf769072e3",
+    "80f9ece940f3",
+    "87303282a946",
+    "b4e3e52d53e0",
+    "d2ebb2e9e102",
+    "ecac6815fc4c",
+    "ffb160e3501f"
+   ],
+   "condition": "aeafdffafa01",
+   "episode": "e2"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "06b11ea11b6a",
+    "08d788274ea6",
+    "0de57b61b5c3",
+    "0e0e2f2f25b2",
+    "2a4cae15b366",
+    "3a1ba82948a8",
+    "5248da638209",
+    "6eba74f22a53",
+    "7f90b5090b56",
+    "80fdc2a9ba2e",
+    "e5453628f7a5",
+    "e9799df8b5ca"
+   ],
+   "condition": "00954a29c966",
+   "episode": "e3"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "06b11ea11b6a",
+    "08d788274ea6",
+    "0de57b61b5c3",
+    "0e0e2f2f25b2",
+    "2a4cae15b366",
+    "3a1ba82948a8",
+    "5248da638209",
+    "6eba74f22a53",
+    "7f90b5090b56",
+    "80fdc2a9ba2e",
+    "e5453628f7a5",
+    "e9799df8b5ca"
+   ],
+   "condition": "6117fa650198",
+   "episode": "e3"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "06b11ea11b6a",
+    "08d788274ea6",
+    "0de57b61b5c3",
+    "0e0e2f2f25b2",
+    "2a4cae15b366",
+    "3a1ba82948a8",
+    "5248da638209",
+    "6eba74f22a53",
+    "7f90b5090b56",
+    "80fdc2a9ba2e",
+    "e5453628f7a5",
+    "e9799df8b5ca"
+   ],
+   "condition": "c7f59696adfb",
+   "episode": "e3"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "06b11ea11b6a",
+    "08d788274ea6",
+    "0de57b61b5c3",
+    "0e0e2f2f25b2",
+    "2a4cae15b366",
+    "3a1ba82948a8",
+    "5248da638209",
+    "6eba74f22a53",
+    "7f90b5090b56",
+    "80fdc2a9ba2e",
+    "e5453628f7a5",
+    "e9799df8b5ca"
+   ],
+   "condition": "00954a29c966",
+   "episode": "e3"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "06b11ea11b6a",
+    "08d788274ea6",
+    "0de57b61b5c3",
+    "0e0e2f2f25b2",
+    "2a4cae15b366",
+    "3a1ba82948a8",
+    "5248da638209",
+    "6eba74f22a53",
+    "7f90b5090b56",
+    "80fdc2a9ba2e",
+    "e5453628f7a5",
+    "e9799df8b5ca"
+   ],
+   "condition": "6117fa650198",
+   "episode": "e3"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "06b11ea11b6a",
+    "08d788274ea6",
+    "0de57b61b5c3",
+    "0e0e2f2f25b2",
+    "2a4cae15b366",
+    "3a1ba82948a8",
+    "5248da638209",
+    "6eba74f22a53",
+    "7f90b5090b56",
+    "80fdc2a9ba2e",
+    "e5453628f7a5",
+    "e9799df8b5ca"
+   ],
+   "condition": "c7f59696adfb",
+   "episode": "e3"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "06b11ea11b6a",
+    "08d788274ea6",
+    "0de57b61b5c3",
+    "0e0e2f2f25b2",
+    "2a4cae15b366",
+    "3a1ba82948a8",
+    "5248da638209",
+    "6eba74f22a53",
+    "7f90b5090b56",
+    "80fdc2a9ba2e",
+    "e5453628f7a5",
+    "e9799df8b5ca"
+   ],
+   "condition": "00954a29c966",
+   "episode": "e3"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "06b11ea11b6a",
+    "08d788274ea6",
+    "0de57b61b5c3",
+    "0e0e2f2f25b2",
+    "2a4cae15b366",
+    "3a1ba82948a8",
+    "5248da638209",
+    "6eba74f22a53",
+    "7f90b5090b56",
+    "80fdc2a9ba2e",
+    "e5453628f7a5",
+    "e9799df8b5ca"
+   ],
+   "condition": "6117fa650198",
+   "episode": "e3"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "06b11ea11b6a",
+    "08d788274ea6",
+    "0de57b61b5c3",
+    "0e0e2f2f25b2",
+    "2a4cae15b366",
+    "3a1ba82948a8",
+    "5248da638209",
+    "6eba74f22a53",
+    "7f90b5090b56",
+    "80fdc2a9ba2e",
+    "e5453628f7a5",
+    "e9799df8b5ca"
+   ],
+   "condition": "c7f59696adfb",
+   "episode": "e3"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "06b11ea11b6a",
+    "08d788274ea6",
+    "0de57b61b5c3",
+    "0e0e2f2f25b2",
+    "2a4cae15b366",
+    "3a1ba82948a8",
+    "5248da638209",
+    "6eba74f22a53",
+    "7f90b5090b56",
+    "80fdc2a9ba2e",
+    "e5453628f7a5",
+    "e9799df8b5ca"
+   ],
+   "condition": "00954a29c966",
+   "episode": "e3"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "06b11ea11b6a",
+    "08d788274ea6",
+    "0de57b61b5c3",
+    "0e0e2f2f25b2",
+    "2a4cae15b366",
+    "3a1ba82948a8",
+    "5248da638209",
+    "6eba74f22a53",
+    "7f90b5090b56",
+    "80fdc2a9ba2e",
+    "e5453628f7a5",
+    "e9799df8b5ca"
+   ],
+   "condition": "6117fa650198",
+   "episode": "e3"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "06b11ea11b6a",
+    "08d788274ea6",
+    "0de57b61b5c3",
+    "0e0e2f2f25b2",
+    "2a4cae15b366",
+    "3a1ba82948a8",
+    "5248da638209",
+    "6eba74f22a53",
+    "7f90b5090b56",
+    "80fdc2a9ba2e",
+    "e5453628f7a5",
+    "e9799df8b5ca"
+   ],
+   "condition": "c7f59696adfb",
+   "episode": "e3"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "06b11ea11b6a",
+    "08d788274ea6",
+    "0de57b61b5c3",
+    "0e0e2f2f25b2",
+    "2a4cae15b366",
+    "3a1ba82948a8",
+    "5248da638209",
+    "6eba74f22a53",
+    "7f90b5090b56",
+    "80fdc2a9ba2e",
+    "e5453628f7a5",
+    "e9799df8b5ca"
+   ],
+   "condition": "00954a29c966",
+   "episode": "e3"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "06b11ea11b6a",
+    "08d788274ea6",
+    "0de57b61b5c3",
+    "0e0e2f2f25b2",
+    "2a4cae15b366",
+    "3a1ba82948a8",
+    "5248da638209",
+    "6eba74f22a53",
+    "7f90b5090b56",
+    "80fdc2a9ba2e",
+    "e5453628f7a5",
+    "e9799df8b5ca"
+   ],
+   "condition": "6117fa650198",
+   "episode": "e3"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "06b11ea11b6a",
+    "08d788274ea6",
+    "0de57b61b5c3",
+    "0e0e2f2f25b2",
+    "2a4cae15b366",
+    "3a1ba82948a8",
+    "5248da638209",
+    "6eba74f22a53",
+    "7f90b5090b56",
+    "80fdc2a9ba2e",
+    "e5453628f7a5",
+    "e9799df8b5ca"
+   ],
+   "condition": "c7f59696adfb",
+   "episode": "e3"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "8d0e2f8e59d2",
+   "episode": "e4"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "a1e231338a06",
+   "episode": "e4"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "aee5dca4a59a",
+   "episode": "e4"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "c0cfd06fb8fb",
+   "episode": "e4"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "c34dc3ed4e79",
+   "episode": "e4"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "e6a77a440138",
+   "episode": "e4"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "fdbd1ed1c262",
+   "episode": "e4"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "8d0e2f8e59d2",
+   "episode": "e4"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "a1e231338a06",
+   "episode": "e4"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "aee5dca4a59a",
+   "episode": "e4"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "c0cfd06fb8fb",
+   "episode": "e4"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "c34dc3ed4e79",
+   "episode": "e4"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "e6a77a440138",
+   "episode": "e4"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "fdbd1ed1c262",
+   "episode": "e4"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "8d0e2f8e59d2",
+   "episode": "e4"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "a1e231338a06",
+   "episode": "e4"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "aee5dca4a59a",
+   "episode": "e4"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "c0cfd06fb8fb",
+   "episode": "e4"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "c34dc3ed4e79",
+   "episode": "e4"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "e6a77a440138",
+   "episode": "e4"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "fdbd1ed1c262",
+   "episode": "e4"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "8d0e2f8e59d2",
+   "episode": "e4"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "a1e231338a06",
+   "episode": "e4"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "aee5dca4a59a",
+   "episode": "e4"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "c0cfd06fb8fb",
+   "episode": "e4"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "c34dc3ed4e79",
+   "episode": "e4"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "e6a77a440138",
+   "episode": "e4"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "fdbd1ed1c262",
+   "episode": "e4"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "8d0e2f8e59d2",
+   "episode": "e4"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "a1e231338a06",
+   "episode": "e4"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "aee5dca4a59a",
+   "episode": "e4"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "c0cfd06fb8fb",
+   "episode": "e4"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "c34dc3ed4e79",
+   "episode": "e4"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "e6a77a440138",
+   "episode": "e4"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "122106c472fb",
+    "210aed89fcc4",
+    "307afe3e1971",
+    "676b84842bba",
+    "6d9b50ceabd4",
+    "71d91424bdda",
+    "8906232b9877",
+    "aa40b3b172de",
+    "acaf21c86468",
+    "dc637b95c1b5",
+    "f23f662139fa",
+    "f57899ef1add"
+   ],
+   "condition": "fdbd1ed1c262",
+   "episode": "e4"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "0e192f9e59e5",
+   "episode": "e5"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "6faaf9c4d7bb",
+   "episode": "e5"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "7a1e7a462a2a",
+   "episode": "e5"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "931fd9528f7c",
+   "episode": "e5"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "bda1585957df",
+   "episode": "e5"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "be9388d97af4",
+   "episode": "e5"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "d223faad52e1",
+   "episode": "e5"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "0e192f9e59e5",
+   "episode": "e5"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "6faaf9c4d7bb",
+   "episode": "e5"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "7a1e7a462a2a",
+   "episode": "e5"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "931fd9528f7c",
+   "episode": "e5"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "bda1585957df",
+   "episode": "e5"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "be9388d97af4",
+   "episode": "e5"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "d223faad52e1",
+   "episode": "e5"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "0e192f9e59e5",
+   "episode": "e5"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "6faaf9c4d7bb",
+   "episode": "e5"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "7a1e7a462a2a",
+   "episode": "e5"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "931fd9528f7c",
+   "episode": "e5"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "bda1585957df",
+   "episode": "e5"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "be9388d97af4",
+   "episode": "e5"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "d223faad52e1",
+   "episode": "e5"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "0e192f9e59e5",
+   "episode": "e5"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "6faaf9c4d7bb",
+   "episode": "e5"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "7a1e7a462a2a",
+   "episode": "e5"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "931fd9528f7c",
+   "episode": "e5"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "bda1585957df",
+   "episode": "e5"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "be9388d97af4",
+   "episode": "e5"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "d223faad52e1",
+   "episode": "e5"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "0e192f9e59e5",
+   "episode": "e5"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "6faaf9c4d7bb",
+   "episode": "e5"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "7a1e7a462a2a",
+   "episode": "e5"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "931fd9528f7c",
+   "episode": "e5"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "bda1585957df",
+   "episode": "e5"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "be9388d97af4",
+   "episode": "e5"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "097902402ecc",
+    "0ac2c696fb15",
+    "1498ce2a06d9",
+    "24705a190b9e",
+    "3387277bad68",
+    "34b64494cc63",
+    "60b269046321",
+    "9a02eee32810",
+    "9d67aca5f420",
+    "c2bf3ea1c4a9",
+    "fb1ab4f67f24",
+    "ff0fe773cefe"
+   ],
+   "condition": "d223faad52e1",
+   "episode": "e5"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "006b58600403",
+    "11a9de771297",
+    "1db7fdec2507",
+    "22d75127fddd",
+    "33c61573504a",
+    "3fe97d68615d",
+    "55c3789eb090",
+    "80592314a61c",
+    "98348a37cb2e",
+    "9a996932df55",
+    "b75e5b1debdf",
+    "d20638dd5f50"
+   ],
+   "condition": "0b1ef14c2c5f",
+   "episode": "e6"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "006b58600403",
+    "11a9de771297",
+    "1db7fdec2507",
+    "22d75127fddd",
+    "33c61573504a",
+    "3fe97d68615d",
+    "55c3789eb090",
+    "80592314a61c",
+    "98348a37cb2e",
+    "9a996932df55",
+    "b75e5b1debdf",
+    "d20638dd5f50"
+   ],
+   "condition": "1ef6e0380c28",
+   "episode": "e6"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "006b58600403",
+    "11a9de771297",
+    "1db7fdec2507",
+    "22d75127fddd",
+    "33c61573504a",
+    "3fe97d68615d",
+    "55c3789eb090",
+    "80592314a61c",
+    "98348a37cb2e",
+    "9a996932df55",
+    "b75e5b1debdf",
+    "d20638dd5f50"
+   ],
+   "condition": "5b00e74801f3",
+   "episode": "e6"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "006b58600403",
+    "11a9de771297",
+    "1db7fdec2507",
+    "22d75127fddd",
+    "33c61573504a",
+    "3fe97d68615d",
+    "55c3789eb090",
+    "80592314a61c",
+    "98348a37cb2e",
+    "9a996932df55",
+    "b75e5b1debdf",
+    "d20638dd5f50"
+   ],
+   "condition": "99f3a144ac5e",
+   "episode": "e6"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "006b58600403",
+    "11a9de771297",
+    "1db7fdec2507",
+    "22d75127fddd",
+    "33c61573504a",
+    "3fe97d68615d",
+    "55c3789eb090",
+    "80592314a61c",
+    "98348a37cb2e",
+    "9a996932df55",
+    "b75e5b1debdf",
+    "d20638dd5f50"
+   ],
+   "condition": "0b1ef14c2c5f",
+   "episode": "e6"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "006b58600403",
+    "11a9de771297",
+    "1db7fdec2507",
+    "22d75127fddd",
+    "33c61573504a",
+    "3fe97d68615d",
+    "55c3789eb090",
+    "80592314a61c",
+    "98348a37cb2e",
+    "9a996932df55",
+    "b75e5b1debdf",
+    "d20638dd5f50"
+   ],
+   "condition": "1ef6e0380c28",
+   "episode": "e6"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "006b58600403",
+    "11a9de771297",
+    "1db7fdec2507",
+    "22d75127fddd",
+    "33c61573504a",
+    "3fe97d68615d",
+    "55c3789eb090",
+    "80592314a61c",
+    "98348a37cb2e",
+    "9a996932df55",
+    "b75e5b1debdf",
+    "d20638dd5f50"
+   ],
+   "condition": "5b00e74801f3",
+   "episode": "e6"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "006b58600403",
+    "11a9de771297",
+    "1db7fdec2507",
+    "22d75127fddd",
+    "33c61573504a",
+    "3fe97d68615d",
+    "55c3789eb090",
+    "80592314a61c",
+    "98348a37cb2e",
+    "9a996932df55",
+    "b75e5b1debdf",
+    "d20638dd5f50"
+   ],
+   "condition": "99f3a144ac5e",
+   "episode": "e6"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "006b58600403",
+    "11a9de771297",
+    "1db7fdec2507",
+    "22d75127fddd",
+    "33c61573504a",
+    "3fe97d68615d",
+    "55c3789eb090",
+    "80592314a61c",
+    "98348a37cb2e",
+    "9a996932df55",
+    "b75e5b1debdf",
+    "d20638dd5f50"
+   ],
+   "condition": "0b1ef14c2c5f",
+   "episode": "e6"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "006b58600403",
+    "11a9de771297",
+    "1db7fdec2507",
+    "22d75127fddd",
+    "33c61573504a",
+    "3fe97d68615d",
+    "55c3789eb090",
+    "80592314a61c",
+    "98348a37cb2e",
+    "9a996932df55",
+    "b75e5b1debdf",
+    "d20638dd5f50"
+   ],
+   "condition": "1ef6e0380c28",
+   "episode": "e6"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "006b58600403",
+    "11a9de771297",
+    "1db7fdec2507",
+    "22d75127fddd",
+    "33c61573504a",
+    "3fe97d68615d",
+    "55c3789eb090",
+    "80592314a61c",
+    "98348a37cb2e",
+    "9a996932df55",
+    "b75e5b1debdf",
+    "d20638dd5f50"
+   ],
+   "condition": "5b00e74801f3",
+   "episode": "e6"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "006b58600403",
+    "11a9de771297",
+    "1db7fdec2507",
+    "22d75127fddd",
+    "33c61573504a",
+    "3fe97d68615d",
+    "55c3789eb090",
+    "80592314a61c",
+    "98348a37cb2e",
+    "9a996932df55",
+    "b75e5b1debdf",
+    "d20638dd5f50"
+   ],
+   "condition": "99f3a144ac5e",
+   "episode": "e6"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "006b58600403",
+    "11a9de771297",
+    "1db7fdec2507",
+    "22d75127fddd",
+    "33c61573504a",
+    "3fe97d68615d",
+    "55c3789eb090",
+    "80592314a61c",
+    "98348a37cb2e",
+    "9a996932df55",
+    "b75e5b1debdf",
+    "d20638dd5f50"
+   ],
+   "condition": "0b1ef14c2c5f",
+   "episode": "e6"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "006b58600403",
+    "11a9de771297",
+    "1db7fdec2507",
+    "22d75127fddd",
+    "33c61573504a",
+    "3fe97d68615d",
+    "55c3789eb090",
+    "80592314a61c",
+    "98348a37cb2e",
+    "9a996932df55",
+    "b75e5b1debdf",
+    "d20638dd5f50"
+   ],
+   "condition": "1ef6e0380c28",
+   "episode": "e6"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "006b58600403",
+    "11a9de771297",
+    "1db7fdec2507",
+    "22d75127fddd",
+    "33c61573504a",
+    "3fe97d68615d",
+    "55c3789eb090",
+    "80592314a61c",
+    "98348a37cb2e",
+    "9a996932df55",
+    "b75e5b1debdf",
+    "d20638dd5f50"
+   ],
+   "condition": "5b00e74801f3",
+   "episode": "e6"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "006b58600403",
+    "11a9de771297",
+    "1db7fdec2507",
+    "22d75127fddd",
+    "33c61573504a",
+    "3fe97d68615d",
+    "55c3789eb090",
+    "80592314a61c",
+    "98348a37cb2e",
+    "9a996932df55",
+    "b75e5b1debdf",
+    "d20638dd5f50"
+   ],
+   "condition": "99f3a144ac5e",
+   "episode": "e6"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "006b58600403",
+    "11a9de771297",
+    "1db7fdec2507",
+    "22d75127fddd",
+    "33c61573504a",
+    "3fe97d68615d",
+    "55c3789eb090",
+    "80592314a61c",
+    "98348a37cb2e",
+    "9a996932df55",
+    "b75e5b1debdf",
+    "d20638dd5f50"
+   ],
+   "condition": "0b1ef14c2c5f",
+   "episode": "e6"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "006b58600403",
+    "11a9de771297",
+    "1db7fdec2507",
+    "22d75127fddd",
+    "33c61573504a",
+    "3fe97d68615d",
+    "55c3789eb090",
+    "80592314a61c",
+    "98348a37cb2e",
+    "9a996932df55",
+    "b75e5b1debdf",
+    "d20638dd5f50"
+   ],
+   "condition": "1ef6e0380c28",
+   "episode": "e6"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "006b58600403",
+    "11a9de771297",
+    "1db7fdec2507",
+    "22d75127fddd",
+    "33c61573504a",
+    "3fe97d68615d",
+    "55c3789eb090",
+    "80592314a61c",
+    "98348a37cb2e",
+    "9a996932df55",
+    "b75e5b1debdf",
+    "d20638dd5f50"
+   ],
+   "condition": "5b00e74801f3",
+   "episode": "e6"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "006b58600403",
+    "11a9de771297",
+    "1db7fdec2507",
+    "22d75127fddd",
+    "33c61573504a",
+    "3fe97d68615d",
+    "55c3789eb090",
+    "80592314a61c",
+    "98348a37cb2e",
+    "9a996932df55",
+    "b75e5b1debdf",
+    "d20638dd5f50"
+   ],
+   "condition": "99f3a144ac5e",
+   "episode": "e6"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "063a49343585",
+    "06dc624e39bf",
+    "08d7e89da493",
+    "0b97d2c2ffc4",
+    "131c8a6400bc",
+    "2040a393d13b",
+    "6661ff0e3c0a",
+    "6e7360b30c7f",
+    "8c5ce30664bf",
+    "aac1cfa99a29",
+    "dff08e272358",
+    "e9cc51814396"
+   ],
+   "condition": "157ffefdeca3",
+   "episode": "e7"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "063a49343585",
+    "06dc624e39bf",
+    "08d7e89da493",
+    "0b97d2c2ffc4",
+    "131c8a6400bc",
+    "2040a393d13b",
+    "6661ff0e3c0a",
+    "6e7360b30c7f",
+    "8c5ce30664bf",
+    "aac1cfa99a29",
+    "dff08e272358",
+    "e9cc51814396"
+   ],
+   "condition": "3d0bf241d3be",
+   "episode": "e7"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "063a49343585",
+    "06dc624e39bf",
+    "08d7e89da493",
+    "0b97d2c2ffc4",
+    "131c8a6400bc",
+    "2040a393d13b",
+    "6661ff0e3c0a",
+    "6e7360b30c7f",
+    "8c5ce30664bf",
+    "aac1cfa99a29",
+    "dff08e272358",
+    "e9cc51814396"
+   ],
+   "condition": "87877077622f",
+   "episode": "e7"
+  },
+  {
+   "arm": "G",
+   "cases": [
+    "063a49343585",
+    "06dc624e39bf",
+    "08d7e89da493",
+    "0b97d2c2ffc4",
+    "131c8a6400bc",
+    "2040a393d13b",
+    "6661ff0e3c0a",
+    "6e7360b30c7f",
+    "8c5ce30664bf",
+    "aac1cfa99a29",
+    "dff08e272358",
+    "e9cc51814396"
+   ],
+   "condition": "faa4ef4bd76e",
+   "episode": "e7"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "063a49343585",
+    "06dc624e39bf",
+    "08d7e89da493",
+    "0b97d2c2ffc4",
+    "131c8a6400bc",
+    "2040a393d13b",
+    "6661ff0e3c0a",
+    "6e7360b30c7f",
+    "8c5ce30664bf",
+    "aac1cfa99a29",
+    "dff08e272358",
+    "e9cc51814396"
+   ],
+   "condition": "157ffefdeca3",
+   "episode": "e7"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "063a49343585",
+    "06dc624e39bf",
+    "08d7e89da493",
+    "0b97d2c2ffc4",
+    "131c8a6400bc",
+    "2040a393d13b",
+    "6661ff0e3c0a",
+    "6e7360b30c7f",
+    "8c5ce30664bf",
+    "aac1cfa99a29",
+    "dff08e272358",
+    "e9cc51814396"
+   ],
+   "condition": "3d0bf241d3be",
+   "episode": "e7"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "063a49343585",
+    "06dc624e39bf",
+    "08d7e89da493",
+    "0b97d2c2ffc4",
+    "131c8a6400bc",
+    "2040a393d13b",
+    "6661ff0e3c0a",
+    "6e7360b30c7f",
+    "8c5ce30664bf",
+    "aac1cfa99a29",
+    "dff08e272358",
+    "e9cc51814396"
+   ],
+   "condition": "87877077622f",
+   "episode": "e7"
+  },
+  {
+   "arm": "X",
+   "cases": [
+    "063a49343585",
+    "06dc624e39bf",
+    "08d7e89da493",
+    "0b97d2c2ffc4",
+    "131c8a6400bc",
+    "2040a393d13b",
+    "6661ff0e3c0a",
+    "6e7360b30c7f",
+    "8c5ce30664bf",
+    "aac1cfa99a29",
+    "dff08e272358",
+    "e9cc51814396"
+   ],
+   "condition": "faa4ef4bd76e",
+   "episode": "e7"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "063a49343585",
+    "06dc624e39bf",
+    "08d7e89da493",
+    "0b97d2c2ffc4",
+    "131c8a6400bc",
+    "2040a393d13b",
+    "6661ff0e3c0a",
+    "6e7360b30c7f",
+    "8c5ce30664bf",
+    "aac1cfa99a29",
+    "dff08e272358",
+    "e9cc51814396"
+   ],
+   "condition": "157ffefdeca3",
+   "episode": "e7"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "063a49343585",
+    "06dc624e39bf",
+    "08d7e89da493",
+    "0b97d2c2ffc4",
+    "131c8a6400bc",
+    "2040a393d13b",
+    "6661ff0e3c0a",
+    "6e7360b30c7f",
+    "8c5ce30664bf",
+    "aac1cfa99a29",
+    "dff08e272358",
+    "e9cc51814396"
+   ],
+   "condition": "3d0bf241d3be",
+   "episode": "e7"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "063a49343585",
+    "06dc624e39bf",
+    "08d7e89da493",
+    "0b97d2c2ffc4",
+    "131c8a6400bc",
+    "2040a393d13b",
+    "6661ff0e3c0a",
+    "6e7360b30c7f",
+    "8c5ce30664bf",
+    "aac1cfa99a29",
+    "dff08e272358",
+    "e9cc51814396"
+   ],
+   "condition": "87877077622f",
+   "episode": "e7"
+  },
+  {
+   "arm": "accept",
+   "cases": [
+    "063a49343585",
+    "06dc624e39bf",
+    "08d7e89da493",
+    "0b97d2c2ffc4",
+    "131c8a6400bc",
+    "2040a393d13b",
+    "6661ff0e3c0a",
+    "6e7360b30c7f",
+    "8c5ce30664bf",
+    "aac1cfa99a29",
+    "dff08e272358",
+    "e9cc51814396"
+   ],
+   "condition": "faa4ef4bd76e",
+   "episode": "e7"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "063a49343585",
+    "06dc624e39bf",
+    "08d7e89da493",
+    "0b97d2c2ffc4",
+    "131c8a6400bc",
+    "2040a393d13b",
+    "6661ff0e3c0a",
+    "6e7360b30c7f",
+    "8c5ce30664bf",
+    "aac1cfa99a29",
+    "dff08e272358",
+    "e9cc51814396"
+   ],
+   "condition": "157ffefdeca3",
+   "episode": "e7"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "063a49343585",
+    "06dc624e39bf",
+    "08d7e89da493",
+    "0b97d2c2ffc4",
+    "131c8a6400bc",
+    "2040a393d13b",
+    "6661ff0e3c0a",
+    "6e7360b30c7f",
+    "8c5ce30664bf",
+    "aac1cfa99a29",
+    "dff08e272358",
+    "e9cc51814396"
+   ],
+   "condition": "3d0bf241d3be",
+   "episode": "e7"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "063a49343585",
+    "06dc624e39bf",
+    "08d7e89da493",
+    "0b97d2c2ffc4",
+    "131c8a6400bc",
+    "2040a393d13b",
+    "6661ff0e3c0a",
+    "6e7360b30c7f",
+    "8c5ce30664bf",
+    "aac1cfa99a29",
+    "dff08e272358",
+    "e9cc51814396"
+   ],
+   "condition": "87877077622f",
+   "episode": "e7"
+  },
+  {
+   "arm": "defer",
+   "cases": [
+    "063a49343585",
+    "06dc624e39bf",
+    "08d7e89da493",
+    "0b97d2c2ffc4",
+    "131c8a6400bc",
+    "2040a393d13b",
+    "6661ff0e3c0a",
+    "6e7360b30c7f",
+    "8c5ce30664bf",
+    "aac1cfa99a29",
+    "dff08e272358",
+    "e9cc51814396"
+   ],
+   "condition": "faa4ef4bd76e",
+   "episode": "e7"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "063a49343585",
+    "06dc624e39bf",
+    "08d7e89da493",
+    "0b97d2c2ffc4",
+    "131c8a6400bc",
+    "2040a393d13b",
+    "6661ff0e3c0a",
+    "6e7360b30c7f",
+    "8c5ce30664bf",
+    "aac1cfa99a29",
+    "dff08e272358",
+    "e9cc51814396"
+   ],
+   "condition": "157ffefdeca3",
+   "episode": "e7"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "063a49343585",
+    "06dc624e39bf",
+    "08d7e89da493",
+    "0b97d2c2ffc4",
+    "131c8a6400bc",
+    "2040a393d13b",
+    "6661ff0e3c0a",
+    "6e7360b30c7f",
+    "8c5ce30664bf",
+    "aac1cfa99a29",
+    "dff08e272358",
+    "e9cc51814396"
+   ],
+   "condition": "3d0bf241d3be",
+   "episode": "e7"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "063a49343585",
+    "06dc624e39bf",
+    "08d7e89da493",
+    "0b97d2c2ffc4",
+    "131c8a6400bc",
+    "2040a393d13b",
+    "6661ff0e3c0a",
+    "6e7360b30c7f",
+    "8c5ce30664bf",
+    "aac1cfa99a29",
+    "dff08e272358",
+    "e9cc51814396"
+   ],
+   "condition": "87877077622f",
+   "episode": "e7"
+  },
+  {
+   "arm": "keep",
+   "cases": [
+    "063a49343585",
+    "06dc624e39bf",
+    "08d7e89da493",
+    "0b97d2c2ffc4",
+    "131c8a6400bc",
+    "2040a393d13b",
+    "6661ff0e3c0a",
+    "6e7360b30c7f",
+    "8c5ce30664bf",
+    "aac1cfa99a29",
+    "dff08e272358",
+    "e9cc51814396"
+   ],
+   "condition": "faa4ef4bd76e",
+   "episode": "e7"
+  }
+ ],
+ "seed": 74300016
+}
