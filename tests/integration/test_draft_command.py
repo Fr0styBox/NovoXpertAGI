@@ -155,6 +155,30 @@ class DraftCommand(unittest.TestCase):
         out = self.draft("Dan", "Gil")
         self.assertEqual((out["status"], "rivals" in out), ("conflict", False))
 
+    def rival(self, *rule, story="same"):
+        """Another result for a pair, from another person and another origin."""
+        self.assertTrue(self.direct("teach", rule=list(rule), story=story, by="Sara")["ok"])
+
+    def test_draft_and_ask_agree_when_two_results_stand_beside_each_other(self):
+        self.story("asked", CHAIN)
+        self.story("same", SAME)
+        self.teach("mother", "father", "grandfather")
+        self.rival("mother", "father", "uncle")
+        self.teach("grandfather", "brother", "great-uncle")    # only one of the two results leads anywhere
+        self.assertEqual(self.direct("ask", question=["Dan", "Gil"])["status"], "conflict")
+        out = self.draft("Dan", "Gil")
+        self.assertEqual((out["status"], "rivals" in out), ("conflict", False))
+
+    def test_no_rule_is_drafted_on_top_of_two_unsettled_results(self):
+        self.story("asked", CHAIN)
+        self.story("same", SAME)
+        self.teach("mother", "father", "grandfather")
+        self.rival("mother", "father", "uncle")
+        out = self.draft("Dan", "Gil")
+        self.assertEqual((out["status"], out["reason"]), ("no_single_rule", "conflicting_rules"))
+        self.teach("grandfather", "brother", "great-uncle")    # and indeed, a further rule gives no answer
+        self.assertEqual(self.direct("ask", question=["Dan", "Gil"])["status"], "conflict")
+
     def test_the_plain_choice_can_differ_from_the_drafted_one(self):
         self.story("asked", [("Dan", "aunt", "Eva"), ("Eva", "brother", "Fred"),
                              ("Dan", "mother", "Gina"), ("Gina", "father", "Fred")])

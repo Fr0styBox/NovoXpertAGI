@@ -175,8 +175,8 @@ python -B applications/cli/v3.py draft --world world.sqlite3 --question Dan Fred
 | `status` | Meaning |
 |---|---|
 | `drafted` | One missing rule can complete the answer |
-| `no_single_rule` | No single rule can. With the reason `several_rules_needed`, `missing_rules` lists the missing pairs, which can also be alternatives to each other. With `no_path`, a relation is missing and not a rule. No rivals are given |
-| `already_answered`, `conflict` | `ask` has an answer, or the rules disagree. Nothing is drafted |
+| `no_single_rule` | No single rule can. With the reason `several_rules_needed`, `missing_rules` lists the missing pairs, which can also be alternatives to each other. With `no_path`, a relation is missing and not a rule. With `conflicting_rules`, one more rule would lead somewhere, but only on top of results that contradict each other, so settle those first. No rivals are given |
+| `already_answered`, `conflict` | `ask` has an answer, or the rules disagree. Both commands use the same decision. Nothing is drafted |
 
 The exit code is 0 for each of these. A reworded copy about other names counts as another story.
 

@@ -15,7 +15,7 @@ from __future__ import annotations
 
 from adapters.readers.origins import root_of, story_roots
 from adapters.readers.world_bridge import relations
-from core.orchestration.composition import MAX_HOPS, answer, question, rules
+from core.orchestration.composition import MAX_HOPS, answer, question, rules, settled_answer
 
 
 def _on_a_path(edges, start, goal):
@@ -70,6 +70,15 @@ def _sentence(pair):
     return f"What is the {second} of {'an' if first[0].lower() in 'aeiou' else 'a'} {first}?"
 
 
+def _why_not_one(edges, table, vocabulary, missing, start, goal):
+    """Why no single new rule can complete the answer."""
+    if not missing:
+        return "no_path"
+    leads = any(answer(edges, {**table, pair: {word: "hypothetical"}}, start, goal).status != "missing"
+                for pair in missing for word in vocabulary)
+    return "conflicting_rules" if leads else "several_rules_needed"
+
+
 def draft(world, owner, scope, request):
     """One result dictionary for one question. ``world`` is read and never written."""
     source, (start, goal) = request.get("source"), request["question"]
@@ -78,7 +87,7 @@ def draft(world, owner, scope, request):
     edges = [e for e in stored if source in (None, records[e[3]]["payload"].get("source"))]
     table = rules(world, owner, scope)
     out = {"ok": True, "question": [start, goal], "source": source}
-    now = answer(edges, table, start, goal)
+    now = settled_answer(edges, table, start, goal)      # the same decision as ``ask``
     if now.status != "missing":
         return dict(out, status="already_answered" if now.status == "answered" else now.status)
 
@@ -97,7 +106,7 @@ def draft(world, owner, scope, request):
              or question(edges, table, vocabulary, start, goal, dict.fromkeys(now.missing)))
     frequent = _most_frequent(now.missing, cases)
     if found is None:
-        return dict(out, status="no_single_rule", reason="several_rules_needed" if now.missing else "no_path",
+        return dict(out, status="no_single_rule", reason=_why_not_one(edges, table, vocabulary, now.missing, start, goal),
                     missing_rules=[list(pair) for pair in now.missing], most_frequent=frequent)
     out.update(status="drafted", missing_rule=list(found["missing"]), ask=_sentence(found["missing"]),
                rivals=[{"result": r, "final_answer": found["predicted_answer"][r]} for r in found["rivals"]],

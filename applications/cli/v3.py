@@ -139,13 +139,8 @@ def _profile_view(result):
 
 
 def _composed(edges, table, ask, basis):
-    from core.orchestration.composition import Answer, answer
-    a = answer(edges, table, *ask)
-    rivals = {k for results in table.values() if len(results) > 1 for k in results.values()}
-    if a.status == "answered" and rivals & set(a.used):
-        # Only one of the rival results led anywhere. That does not settle which one is right.
-        b = answer(edges, {pair: r for pair, r in table.items() if len(r) == 1}, *ask)
-        a = b if b.status == "answered" else Answer("conflict", None, a.used)
+    from core.orchestration.composition import settled_answer
+    a = settled_answer(edges, table, *ask)
     return {"basis": basis, "status": a.status, "relation": a.relation, "used": list(a.used),
             "missing": [list(pair) for pair in a.missing]}
 
