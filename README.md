@@ -182,7 +182,7 @@ A person's history of questions, decisions, failed experiments and discoveries m
 
 ### 2. Protect the freedom to think, investigate and disagree
 
-A single institution controlling the only useful copy of a reasoning system can change the cost and conditions of asking a question. We want people to be able to repeat a disputed experiment offline, reject a ranking, retain contradictory evidence and run an independent branch. That includes the freedom to disagree with this project's founders. Open formats, reproducible tests, independent mirrors and replaceable components are the technical means of exercising that freedom.
+A single institution controlling the only useful copy of a reasoning system can change the cost and conditions of asking a question. We want people to be able to repeat a disputed experiment offline, reject a ranking, retain contradictory evidence and run an independent branch. That includes the freedom to disagree with this project's founder. Open formats, reproducible tests, independent mirrors and replaceable components are the technical means of exercising that freedom.
 
 ### 3. Make accumulated knowledge a public benefit
 
@@ -239,9 +239,12 @@ To try a deliberate exchange, [follow the two-peer exercise](research/experiment
 
 ## The people behind it
 
-| Contributor | What they brought |
+**Founder: Jalal Jafari** ([@jalaljafari2009](https://github.com/jalaljafari2009)), who had the idea, set the goals, created the [ERGT](https://github.com/jalaljafari2009/ERGT) engine and decides on every merge.
+
+**Project collaborators**
+
+| Collaborator | What they brought |
 |---|---|
-| **Jalal Jafari** ([@jalaljafari2009](https://github.com/jalaljafari2009)) | Founder. The idea, the goals, the [ERGT](https://github.com/jalaljafari2009/ERGT) engine and the decision on every merge |
 | **Fatemeh** ([@Fateme-shhmhmdi](https://github.com/Fateme-shhmhmdi)) | Rules that need a [second origin](https://github.com/jalaljafari2009/NovoXpertAGI/pull/45), can be [challenged](https://github.com/jalaljafari2009/NovoXpertAGI/pull/51) and are [taken back only by those who gave them](https://github.com/jalaljafari2009/NovoXpertAGI/pull/53). Also the [equal-budget comparison](https://github.com/jalaljafari2009/NovoXpertAGI/pull/29) and parts of Design 3.0 |
 | **Farhad** ([@Farhad-Valipour](https://github.com/Farhad-Valipour)) | The brain [asks the one question it is missing](https://github.com/jalaljafari2009/NovoXpertAGI/pull/44) and [follows a goal](https://github.com/jalaljafari2009/NovoXpertAGI/pull/52) until it can answer or has to stop |
 | **Nasibeh** ([@NasibehAramideh](https://github.com/NasibehAramideh)) | The [first reader trained on open data](https://github.com/jalaljafari2009/NovoXpertAGI/issues/43), and the discovery of a [counting error](https://github.com/jalaljafari2009/ERGT/pull/2) in our reports |
