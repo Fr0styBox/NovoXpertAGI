@@ -167,7 +167,7 @@ python -B applications/cli/v3.py draft --world world.sqlite3 --question Dan Fred
 }
 ```
 
-- `rivals` lists every relation name of the confirmed relations and live rules in the scope, in alphabetical order, and what each would make of the final answer. `null` means that the question would stay open. None is marked as right. **The right relation may be absent**, because only stored names are listed. `rivals_complete` is therefore always `false`.
+- `rivals` lists every relation name of the confirmed relations and live rules in the scope, in alphabetical order, and what each would make of the final answer. `null` means that it would give no single answer: the question stays open, or two results disagree. None is marked as right. **The right relation may be absent**, because only stored names are listed. `rivals_complete` is therefore always `false`.
 - `could_settle` names another story that holds the same two relations in a row, and the two people to ask about. A person still has to check it. The story in question, its renamed copies and any case that uses one of its relations are not offered. If none is left, it is `null` with the reason `no_story_can_settle`.
 - `most_frequent` is the plain choice: of the rules missing for this question, the one that occurs in most stored stories. It is shown because the clever choice [did not beat frequency](../../research/records/learn02b/README.md). Unlike LEARN02-B, which counts every occurrence, it counts a rule once per story text, so a renamed copy adds nothing.
 - Only confirmed relations count, for the question, the offered story and the frequency.
