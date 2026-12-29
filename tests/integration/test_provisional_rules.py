@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: MIT
 """A rule stays provisional until a second independent origin confirms it (T37).
 
-``cli`` starts a new process for every command, so each step follows a restart. ``direct``
+``cli`` starts a new process for every command, so each step of the table follows a restart. ``direct``
 opens the journal again for every command. A stub worker stands in for a local install.
 Stories, people and rules are invented. Nothing here runs or measures ERGT.
 """
@@ -30,8 +30,7 @@ def origin(by, story=None, reference=None):
 
 
 class ProvisionalRules(unittest.TestCase):
-    setUp, cli, confirm, ask, direct, read, story = (getattr(base.CommandOrigins, name) for name in (
-        "setUp", "cli", "confirm", "ask", "direct", "read", "story"))
+    setUp, cli, ask, direct = (getattr(base.CommandOrigins, name) for name in ("setUp", "cli", "ask", "direct"))
 
     def add(self, name, text=None, edges=ONE):
         """A stored story, without a new process."""
@@ -40,10 +39,13 @@ class ProvisionalRules(unittest.TestCase):
                          "source": name, "world": self.world}, {v3.ENV: str(self.home)})
         self.assertTrue(out["ok"], out)
 
+    def story(self, name, edges, text):
+        self.add(name, text, edges)
+        for edge in edges:
+            self.direct("confirm", relation=list(edge), source=name, by="Mina")
+
     def asked(self):
-        self.add("asked", edges=ASKED)
-        for edge in ASKED:
-            self.direct("confirm", relation=list(edge), by="Mina")
+        self.story("asked", ASKED, "The story in question.")
 
     def teach(self, by, rule=NIECE, ok=True, **where):
         out = self.direct("teach", rule=rule, by=by, **where)
@@ -283,6 +285,13 @@ class ProvisionalRules(unittest.TestCase):
         self.assertEqual(sorted(out["target"]["rules_stopped"]), [COUSIN, NIECE])
 
     def test_an_interrupted_teaching_is_finished_by_the_same_command(self):
+        self.interrupted(lambda: self.teach("Omid", story="one"))
+
+    def test_an_interrupted_teaching_beside_a_rule_from_before_is_finished_too(self):
+        self.interrupted(lambda: self.before("Omid", story="one"))
+
+    def interrupted(self, first):
+        """Stop the second teaching at each of its writes in turn."""
         stopped, done = 0, False
         plain = World._bump
         while not done:
@@ -290,7 +299,7 @@ class ProvisionalRules(unittest.TestCase):
             self.asked()
             for name in ("one", "two"):
                 self.add(name)
-            self.teach("Omid", story="one")
+            first()
             seen = 0
 
             def bump(world):

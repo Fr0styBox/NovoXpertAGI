@@ -131,9 +131,9 @@ python -B applications/cli/v3.py withdraw --world world.sqlite3 --rule brother d
 - `--source` and `--story` take the `source` name that `read` printed. Give each text a name with `read --source`.
 - `confirm` and `withdraw` act on one record. If several match, the command lists them and changes nothing. Choose with `--source` or `--record`.
 - A contested, disputed or unadmitted relation cannot be confirmed.
-- `teach` needs a story that is stored in the same scope, or `--reference TEXT` for a rule that comes from no story. A different rule for the same pair must be withdrawn first.
-- `ask` changes nothing. It names who confirmed each relation it used, and who taught each rule and on which story.
-- `withdraw` restores the earlier answer. A withdrawn relation does not come back when the text is read again. A rule can be taught again by a new command.
+- `teach` needs a story that is stored in the same scope, or `--reference TEXT` for a rule that comes from no story. One teaching makes a rule `provisional`, see [provisional and confirmed](#provisional-and-confirmed).
+- `ask` changes nothing. It names who confirmed each relation it used, and the state and origins of each rule.
+- `withdraw` restores the earlier answer. A withdrawn relation does not come back when the text is read again. `withdraw --rule` removes every result, confirmation and teaching of that pair and lists the results in `rules_stopped`. If it is interrupted, run it again. A rule can be taught again by a new command.
 - `--by` is recorded as given. Nobody checks that name. `--scope` is `kinship_text` unless you set it.
 - Exit code 0 means done, 1 refused with a `reason`, 2 malformed. `ask` exits 0 for `answered`, `missing` and `conflict` alike.
 
@@ -149,9 +149,44 @@ python -B applications/cli/v3.py withdraw --world world.sqlite3 --story story-1 
 - lists the other names in `same_origin` and counts what stopped;
 - is permanent in that scope. A copy that arrives later can be read, but `confirm` and `teach` refuse it with `source_withdrawn`.
 
-`withdraw --reference TEXT` does the same for rules taught from a general reference. A rule keeps the origin of its first teaching. Afterwards it can be taught again on another story.
+`withdraw --reference TEXT` does the same for rules taught from a general reference. A rule stays while another teaching supports it, and it is gone with the last one. Afterwards it can be taught again on another story.
 
 **Limits.** A reworded or translated copy is a different text, so it counts as another origin. `withdraw --relation` still removes one record only, and a rule taught on that story stays. A story stored before December 28, 2026 has no text digest. Its relations, confirmations and rules are bound when the story is withdrawn, but its renamed copies are not recognized. The first `confirm` or `teach` turns the journal into schema `novoxpert.world.v2`, which older code refuses to open.
+
+### Provisional and confirmed
+
+A rule that rests on one origin is `provisional`. `ask` uses it and says so. A second, independent teaching of the same result makes it `confirmed`.
+
+```sh
+python -B applications/cli/v3.py teach --world world.sqlite3 --rule brother daughter niece --story story-1 --by Mina
+python -B applications/cli/v3.py teach --world world.sqlite3 --rule brother daughter niece --story story-2 --by Omid
+```
+
+`ask` then prints for the rule, beside `taught_by`, `story`, `reference` and `use`:
+
+```json
+{"rule": ["brother", "daughter", "niece"],
+ "state": "confirmed",
+ "origins": [{"story": "story-1", "reference": null, "taught_by": "Mina"},
+             {"story": "story-2", "reference": null, "taught_by": "Omid"}]}
+```
+
+| `state` | Meaning |
+|---|---|
+| `provisional` | No two independent teachings support it |
+| `confirmed` | Two teachings with different `--by` names and different origins agree, and at least one comes from a story |
+| `conflict` | Another result is stored for the same pair, and neither is confirmed or both are. `rivals` lists the other results with their origins. An answer that needs this rule has the status `conflict` |
+| `contested` | Printed by `teach` only. The new result stands against one confirmed result, and `ask` does not use it |
+
+- **These do not count as a second origin:** a renamed copy, the same story or reference again, the same person again, a second reference beside a first one, and a story stored before December 28, 2026, which has no text digest.
+- **One other result does not silence a confirmed rule.** `ask` still answers with it and lists the other result in `contested_by`.
+- **Another result** is stored only when it comes from another person and another origin. Otherwise `teach` refuses it with `another_rule_is_stored`. Withdraw the rule first to correct it.
+- **Withdrawing** a story, a reference or the check behind one teaching removes that teaching. A confirmed rule becomes provisional again, and a rule without a teaching is gone.
+- **Rules stored earlier** are `provisional`. A second teaching can confirm them. A rule that another program stored without a label has no origins to show.
+
+The state is never stored as a word. It follows from the support sets and the quorum in the [world journal](evidence-and-flow.md#withdrawal-by-origin), through [teachings.py](../../adapters/readers/teachings.py).
+
+**Limits.** `--by` is only a name. The program cannot prove that two names are two people. It cannot recognize a reworded copy either, so one person with two names and two wordings can confirm a rule. Two people can also be wrong in the same way. A record holds at most 64 support sets. With more, `teach` and `withdraw` choose which ones to keep. If someone withdraws checks through the Python interface instead, a rule with many teachings can show as `provisional`, or be missing, until the next `teach`, `withdraw --story` or `withdraw --reference`.
 
 ### Supplied or transferred
 
@@ -159,8 +194,8 @@ The `use` of a rule tells a supplied answer from a transferred one:
 
 | `use` | Meaning |
 |---|---|
-| `supplied_for_this_story` | The answer rests on a relation of the story that the rule was taught on, or on the same relation under another story name. It shows storage, not transfer |
-| `reused_from_another_story` | None of the relations used belongs to the story that the rule was taught on |
+| `supplied_for_this_story` | The answer rests on a relation of a story that the rule was taught on, or on the same relation under another story name. It shows storage, not transfer |
+| `reused_from_another_story` | None of the relations used belongs to a story that the rule was taught on |
 | `general_reference` | Taught from a reference, not from a story |
 | `unlabelled` | Stored by another program without a label |
 

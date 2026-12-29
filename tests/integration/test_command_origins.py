@@ -12,6 +12,7 @@ from unittest import mock
 
 from adapters.readers.origins import bind_origins
 from applications.cli import v3
+from core.orchestration.composition import learn_rule
 from core.orchestration.world import World
 sys.path.insert(0, str(Path(__file__).parent))
 import test_graph_commands as base  # noqa: E402
@@ -101,8 +102,10 @@ class CommandOrigins(unittest.TestCase):
                            "source": name, "world": self.world}, {v3.ENV: str(self.home)})
                 for edge in ONE:
                     self.direct("confirm", relation=list(edge), source=name, by="Mina")
-            self.direct("teach", rule=NIECE_ROW, story="one", by="Omid")
         with World(self.world) as w:
+            learn_rule(w, v3.OWNER, v3.GRAPH_SCOPE, ("brother", "daughter"), "niece",
+                       {"schema": v3.TAUGHT, "rule": NIECE_ROW, "taught_by": "Omid", "story": "one",
+                        "reference": None, "note": None}, "Omid")
             self.assertFalse(w.rooted)
         self.assertEqual(self.ask("Ava", "Cleo")["relation"], "niece")
         out = self.cli("withdraw", "--story", "one", "--by", "Sara")

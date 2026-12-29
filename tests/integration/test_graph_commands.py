@@ -83,7 +83,8 @@ class GraphCommands(unittest.TestCase):
         self.assertEqual((own["relation"], own["rules"][0]["use"]), ("niece", "supplied_for_this_story"))
         self.assertEqual((transfer["status"], transfer["relation"]), ("answered", "niece"))
         self.assertEqual(transfer["rules"], [{"rule": ["brother", "daughter", "niece"], "taught_by": "Omid",
-                                              "story": "one", "reference": None,
+                                              "story": "one", "reference": None, "state": "provisional",
+                                              "origins": [{"story": "one", "reference": None, "taught_by": "Omid"}],
                                               "use": "reused_from_another_story"}])
         self.assertEqual({(f["source"], *f["confirmed_by"]) for f in transfer["facts"]}, {("two", "Mina")})
         self.assertEqual(self.ask("Dan", "Fred"), before["Dan", "Fred"])                    # unrelated
@@ -96,7 +97,8 @@ class GraphCommands(unittest.TestCase):
         with World(self.world) as w:
             notes = [r["payload"] for r in w.project(v3.OWNER, v3.GRAPH_SCOPE)["records"]
                      if r["kind"] == "objection"]
-        self.assertEqual(sorted((n["withdrawn_by"], n["note"]) for n in notes), [("Omid", None), ("Sara", "wrong")])
+        self.assertEqual({(n["withdrawn_by"], n["note"]) for n in notes}, {("Omid", None), ("Sara", "wrong")})
+        self.assertEqual(len(notes), 4)                                     # each time the rule and its teaching
 
     def test_wrong_scope_changes_nothing(self):
         for name, edges in (("one", ONE), ("two", TWO)):
@@ -158,7 +160,8 @@ class GraphCommands(unittest.TestCase):
         teach = dict(rule=["brother", "daughter", "niece"], story="one", by="Omid")
         self.assertEqual(self.direct("teach", **teach)["status"], "taught")
         again = self.direct("teach", **dict(teach, story="two", by="Sara"))
-        self.assertEqual((again["status"], again["story"], again["taught_by"]), ("already_taught", "one", "Omid"))
+        self.assertEqual((again["status"], again["story"], again["taught_by"]), ("taught", "two", "Sara"))
+        self.assertEqual(self.direct("teach", **teach)["status"], "already_taught")
         other = self.direct("teach", **dict(teach, rule=["brother", "daughter", "nephew"]))
         self.assertEqual((other["ok"], other["reason"], other["stored"]["story"]),
                          (False, "another_rule_is_stored", "one"))
@@ -169,7 +172,7 @@ class GraphCommands(unittest.TestCase):
     def test_an_interrupted_command_can_be_repeated(self):
         self.read("one", ONE)
         ops = (("confirm", dict(relation=list(ONE[0]), by="Mina"), "promote", "confirmed"),
-               ("teach", dict(rule=["brother", "daughter", "niece"], story="one", by="Omid"), "promote", "taught"),
+               ("teach", dict(rule=["brother", "daughter", "niece"], story="one", by="Omid"), "admit_evidence", "taught"),
                ("withdraw", dict(rule=["brother", "daughter"], by="Omid"), "withdraw", "withdrawn"))
         for op, fields, step, status in ops:
             with self.subTest(op=op):
