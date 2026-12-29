@@ -2,7 +2,7 @@
 
 [Status](STATUS.md) · [Task board](TASKS.md) · [What we learned](../research/FINDINGS.md) · [Experiment records](../research/records/README.md) · [Design 3.0](V3.md)
 
-**A result in a study is not a feature.** This page shows, for each ability of the brain, what an experiment found, what the application does today and which task closes the gap. State of 28 December 2026.
+**A result in a study is not a feature.** This page shows, for each ability of the brain, what an experiment found, what the application does today and which task closes the gap. State of 29 December 2026.
 
 *Runs* means that a person can use it with an ordinary command and that a test covers it. The experiments used synthetic stories and simulated checkers. Read their limits before relying on a result.
 
@@ -19,6 +19,8 @@
 | Plan several steps | A script or a person chose the order in most studies | **Partly.** The planner takes one permitted step and replans. `pursue` uses it to follow one question through `ask` and `draft`, one step per call. It never teaches | [T39](TASKS.md) |
 | Start with useful knowledge | Not shown | **Missing** | [T40](TASKS.md) |
 | Share between people | [Not tested between independent people](../research/FINDINGS.md#sharing-between-users) | **Partly.** Data-only exchange between local journals. No signatures and no network | [T14, T15](TASKS.md) |
+| Notice a late copy that claims a new origin | [Only a check outside the store noticed it](../research/records/parallel-01/README.md) | **Missing.** The store accepts the copy | [T47](TASKS.md) |
+| Stay fast with many records | [An index met its targets at 100,000 records](../research/records/parallel-01/README.md), except for changes to a source that most rules rest on | **Missing.** The index exists as a patch against an older commit | [T45, T46](TASKS.md) |
 
 ## Rules for moving a result
 
@@ -30,4 +32,4 @@
 
 ## Questions still under study
 
-Speed with many more records, a starting set of rules, exchange between isolated nodes and a second independent checker have no result yet. They will appear in the [records](../research/records/README.md), whatever the outcome.
+A starting set of rules, exchange between independent people, a second independent checker and more than 100,000 records have no result yet. [Parallel-01](../research/records/parallel-01/README.md) tried exchange and two checkers in simulation only. They will appear in the [records](../research/records/README.md), whatever the outcome.
