@@ -219,6 +219,26 @@ class WithdrawalAuthority(unittest.TestCase):
             w.remove_alias(ME, "peer:alice", "peer:alice/second", 1, by="alice")
             self.assertEqual(shown(w), ["peer:alice/receipt", "rules/rule"])
 
+    def test_an_older_revision_does_not_return_but_the_source_of_another_supplier_does(self):
+        states = set()
+        for order in permutations((supply("alice"), supply("alice", root="B", revision=2), revoke("alice", root="B"))):
+            path, _ = self.run_steps(*order)
+            with World(path) as w:
+                self.assertEqual((shown(w), w.evidence(ME, SCOPE)["revoked"]), ([], ["B"]))   # A was replaced
+                states.add(state(w))
+        self.assertEqual(len(states), 1)
+
+        def over(w):                                 # Mallory writes a newer revision under Alice's name
+            return w.admit_evidence(Key(ME, "peer:alice", "invented/1", "receipt", 2), "observation", SCOPE, {"text": "M"},
+                                    {"provider": "peer", "supplier": "mallory"}, "supported", root="M", content="M").outcome
+        states = set()
+        for order in permutations((supply("alice"), over, rule(["A"]), revoke("mallory", root="M"))):
+            path, _ = self.run_steps(*order)
+            with World(path) as w:
+                self.assertEqual(shown(w), ["peer:alice/receipt", "rules/rule"])
+                states.add(state(w))
+        self.assertEqual(len(states), 1)
+
     # Files and failures -----------------------------------------------------------------------
     def test_old_journals_stay_with_the_owner_and_keep_their_format(self):
         path, _ = self.run_steps(supply(None), rule(["A"]))
