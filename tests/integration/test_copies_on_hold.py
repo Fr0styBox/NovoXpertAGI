@@ -330,11 +330,11 @@ class CopiesInTheCommands(unittest.TestCase):
         self.prepare()
         self.assertEqual(self.receive(text="The  story in\nquestion. "), "imported")
         self.assertEqual(self.short(self.ask("Kim", "Mona")), ("answered", "niece"))
-        view = {"kind": "story", "name": "sent", "origin": "mallory:1", "supplied_by": ["mallory"]}
+        view = {"kind": "story", "names": ["sent"], "origin": "mallory:1", "supplied_by": ["mallory"]}
         out = self.cli("withdraw", "--story", "asked", "--by", "Mina")
         self.assertEqual([{k: c[k] for k in view} for c in out["on_hold"]], [view])
         (same,) = out["on_hold"][0]["same_content_as"]
-        self.assertEqual((same["name"], same["withdrawn_by"]), ("asked", ["Mina"]))
+        self.assertEqual((same["names"], same["withdrawn_by"]), (["asked"], ["Mina"]))
         asked = self.ask("Kim", "Mona")
         self.assertEqual((self.short(asked), asked["on_hold"]), (("missing", None), out["on_hold"]))
         self.assertNotIn("held", asked)                          # that word is for a rule under doubt
@@ -355,7 +355,7 @@ class CopiesInTheCommands(unittest.TestCase):
         self.assertNotIn("on_hold", out)
         self.assertEqual(self.receive(), "on_hold")
         out = self.answer()
-        self.assertEqual((self.short(out), [c["name"] for c in out["on_hold"]]), (("missing", None), ["sent"]))
+        self.assertEqual((self.short(out), [c["names"] for c in out["on_hold"]]), (("missing", None), [["sent"]]))
         self.assertEqual(self.receive("other", "Another text.", "mallory:2"), "imported")
         out = self.answer()
         self.assertEqual(self.short(out), ("answered", "niece"))
@@ -380,12 +380,34 @@ class CopiesInTheCommands(unittest.TestCase):
         self.teach("Omid", story="sent")
         self.assertEqual(self.short(self.answer()), ("answered", "niece"))
         out = self.direct("withdraw", story="s1", by="Mina")
-        self.assertEqual([c["name"] for c in out["on_hold"]], ["sent"])
+        self.assertEqual([c["names"] for c in out["on_hold"]], [["sent"]])
         out = self.answer()
-        self.assertEqual((self.short(out), out["missing"], [c["name"] for c in out["on_hold"]]),
-                         (("missing", None), [PAIR], ["sent"]))
+        self.assertEqual((self.short(out), out["missing"], [c["names"] for c in out["on_hold"]]),
+                         (("missing", None), [PAIR], [["sent"]]))
         self.direct("release", story="sent", by="Mina", note="Both own the book")
         self.assertEqual(self.short(self.answer()), ("answered", "niece"))
+
+    def test_a_release_does_not_bring_back_a_withdrawn_rule(self):
+        self.asked()
+        self.add("s1")
+        self.receive("sent", "Text of s1", edges=ONE)
+        self.teach("Omid", story="sent")
+        self.direct("withdraw", story="s1", by="Mina")
+        self.assertTrue(self.direct("withdraw", rule=PAIR, by="Mina")["ok"])
+        self.direct("release", story="sent", by="Mina", note="Both own the book")
+        self.assertEqual(self.short(self.answer()), ("missing", None))
+
+    def test_a_story_read_after_the_withdrawal_of_a_received_copy_is_on_hold(self):
+        """The owner withdrew the text itself, so a later reading of it waits too."""
+        self.add("s1")
+        self.receive("sent", "Text of s2", edges=ONE)
+        self.direct("withdraw", story="sent", by="Mina")
+        self.add("s2")
+        out = self.direct("confirm", relation=list(ONE[0]), source="s2", by="Sara")
+        self.assertEqual(out["reason"], "source_on_hold")
+        self.assertEqual(self.teach("Sara", story="s2", ok=False)["reason"], "source_on_hold")
+        self.direct("release", story="s2", by="Mina", note="This is my own copy")
+        self.assertEqual(self.teach("Sara", story="s2")["status"], "taught")
 
     def test_what_release_refuses(self):
         self.prepare()
