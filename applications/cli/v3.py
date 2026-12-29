@@ -69,7 +69,8 @@ _TARGET = {"by", "note", "relation", "source", "record"}
 GRAPH_FIELDS = {"confirm": _GRAPH | _TARGET, "withdraw": _GRAPH | _TARGET | {"rule", "story", "reference", "challenge"},
                 "teach": _GRAPH | {"by", "note", "rule", "story", "reference"},
                 "challenge": _GRAPH | {"by", "note", "rule", "story", "reference"},
-                "ask": _GRAPH | {"question", "source"}, "draft": _GRAPH | {"question", "source"}}
+                "ask": _GRAPH | {"question", "source"}, "draft": _GRAPH | {"question", "source"},
+                "install": _GRAPH | {"by", "note", "package", "also"}}
 QUESTIONS = ("ask", "draft")                 # They change nothing, so they take no name.
 
 
@@ -467,8 +468,13 @@ def _draft(world, scope, request):
     return draft(world, OWNER, scope, request)
 
 
+def _install(world, scope, request):
+    from applications.cli.install import install
+    return install(world, OWNER, scope, request, TAUGHT, _teach, _rule_views)
+
+
 def stored_graph(request):
-    """Confirm, teach, challenge, ask, draft or withdraw on one existing world journal. No reader is started."""
+    """Install, confirm, teach, challenge, ask, draft or withdraw on one existing world journal. No reader is started."""
     op = request["op"]
     if set(request) - GRAPH_FIELDS[op]:
         raise ValueError(f"Unknown field in a {op} request")
@@ -486,6 +492,11 @@ def stored_graph(request):
         raise ValueError("Name the story the rule comes from, or a general reference, not both")
     elif op == "withdraw" and len({"rule", "relation", "story", "reference", "challenge"} & set(request)) != 1:
         raise ValueError("Withdraw one rule, one relation, one story, one reference or one challenge")
+    if op == "install":
+        from applications.cli.install import OPTIONAL, load
+        load(_word(request.get("package"), "package"))
+        if request.get("also", OPTIONAL[0]) not in OPTIONAL:
+            raise ValueError("Only this group can be added: " + ", ".join(OPTIONAL))
     if "challenge" in request:
         _words(request["challenge"], 3, "rule")
     if "rule" in request or op in ("teach", "challenge"):
@@ -507,7 +518,7 @@ def stored_graph(request):
     try:
         with world:
             return dict(out, **{"confirm": _confirm, "teach": _teach, "ask": _ask,
-                                "challenge": _challenge, "draft": _draft,
+                                "challenge": _challenge, "draft": _draft, "install": _install,
                                 "withdraw": _withdraw}[op](world, scope, request))
     except (WorldError, sqlite3.Error):
         return dict(out, **_refused("world_unusable"))
@@ -612,6 +623,7 @@ def read_main(argv):
 def graph_main(op, argv):
     """One command on the stored graph. Its own parser, so no rehearsal or reader option applies."""
     about = {"confirm": "Confirm one stored relation.", "teach": "Teach one composition rule.",
+             "install": "Install a package of rules that comes with the program. Every rule is provisional.",
              "challenge": "Say that one stored rule is wrong. It is put under doubt, and nothing is deleted.",
              "ask": "Ask a question of the confirmed relations and taught rules.",
              "draft": "Draft the one missing question when ask finds no answer. Changes nothing.",
@@ -625,6 +637,9 @@ def graph_main(op, argv):
     if op in QUESTIONS:
         parser.add_argument("--question", nargs=2, metavar=("FROM", "TO"), required=True)
         parser.add_argument("--source", help="Use the relations of this one story only")
+    if op == "install":
+        parser.add_argument("--package", required=True, help="Name of the package, for example family-rules-1")
+        parser.add_argument("--also", choices=("usual",), help="Add the rules that fail in some real families")
     if op in ("teach", "challenge"):
         parser.add_argument("--rule", nargs=3, metavar=("FIRST", "SECOND", "RESULT"), required=True)
         origin = parser.add_mutually_exclusive_group(required=True)
