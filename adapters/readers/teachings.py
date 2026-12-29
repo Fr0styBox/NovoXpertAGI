@@ -1,0 +1,196 @@
+# SPDX-License-Identifier: MIT
+"""Keep the teachings of a rule apart, and confirm the rule when two independent ones agree.
+
+A teaching is an original observation with a root of its own (its check), so withdrawing it
+revokes that root. It also names the roots of the story or reference it was taught on. Two
+lessons in the world journal rest on these roots:
+
+* The rule has one support set per teaching: the check and the origin. It lives while one
+  teaching does.
+* The confirmation has one support set per pair of independent teachings, with a quorum of
+  four: two checks and two origins. A live rule without a live confirmation is provisional.
+  That word is stored nowhere, so a withdrawal needs no second step.
+
+Two teachings are independent when their ``--by`` names and their origins differ, at least
+one of them comes from a story, and the text of every story is known. ``--by`` is only a
+name. Nothing here can prove that two names are two people.
+
+A record holds at most MAX_SETS support sets. The surplus is left out. ``settle`` runs with
+every teaching and every withdrawal by command, and then takes in what was left out before.
+"""
+from __future__ import annotations
+
+from itertools import combinations
+import json
+
+from core.orchestration.composition import CONFIRMATION, RULE, confirmed_rules, stored_rules
+from core.orchestration.world import Key, World, digest
+from .origins import open_reference, origin_roots, reference_root, revoked
+
+CHECK = "novoxpert.check/1"
+MAX_SETS = 64              # The world journal refuses a record with more.
+QUORUM = 4                 # Two checks and two origins.
+
+
+def _lineage(key):
+    """A record key without its revision."""
+    return json.loads(key)[:4]
+
+
+def _check_root(key: Key):
+    return "check:" + digest(key.text)
+
+
+def _rule_records(records, pair, result=None):
+    return [r for r in records if r["kind"] == "lesson" and r["payload"].get("compose") == list(pair)
+            and result in (None, r["payload"]["result"])]
+
+
+def teachings(world: World, owner, scope, schema, pair=None) -> list[dict]:
+    """The teachings that still count: the check is live and no origin was withdrawn.
+
+    A teaching from before this module has no root of its own. It counts only while a rule
+    cites it, because the earlier ``withdraw --rule`` removed the rule and left the teaching.
+    """
+    records, dead, out = world.project(owner, scope)["records"], revoked(world, owner, scope), []
+    cited = {k for r in records if "compose" in r["payload"] and r["state"] == "supported"
+             for k in r["payload"].get("depends_on", ())}
+    for r in records:
+        p = r["payload"]
+        if (p.get("schema") != schema or r["kind"] != "observation" or r["state"] != "supported"
+                or (pair is not None and p["rule"][:2] != list(pair))):
+            continue
+        roots, rooted = p.get("origin_roots"), "origin_roots" in p
+        if not rooted:
+            if r["key"] not in cited:
+                continue
+            roots = ([reference_root(p["reference"])] if p.get("story") is None and p.get("reference")
+                     else sorted(origin_roots(world, owner, scope, "story", p.get("story")) - dead))
+        if set(roots) & dead:
+            continue
+        out.append({"key": r["key"], "payload": p, "rule": p["rule"], "by": p["taught_by"], "story": p.get("story"),
+                    "reference": p.get("reference"), "roots": roots, "rooted": rooted})
+    return out
+
+
+def dependent(a, b) -> bool:
+    return a["by"] == b["by"] or bool(set(a["roots"]) & set(b["roots"]))
+
+
+def can_confirm(a, b) -> bool:
+    """Two teachings of one result that together confirm it."""
+    return (not dependent(a, b) and all(t["roots"] for t in (a, b)) and any(t["story"] for t in (a, b))
+            # A region root holds the story name, so a renamed copy would look independent.
+            and not any(root.startswith("region:") for t in (a, b) for root in t["roots"]))
+
+
+def _put(world, key, kind, scope, payload, by, **origins):
+    return world.admit_evidence(key, kind, scope, payload, {"provider": "local-rule", "verifier": by},
+                                "supported", **origins).outcome
+
+
+def _next(world, owner, store, schema, record):
+    return Key(owner, store, schema, record, 1 + world.latest(owner, store, store + "/" + record))
+
+
+def add(world: World, owner, scope, label, roots):
+    """Store one teaching with a root of its own."""
+    if label["reference"] is not None:
+        open_reference(world, owner, scope, label["reference"])
+    store, roots = "verifier:" + label["taught_by"], sorted(roots)
+    key = _next(world, owner, store, CHECK, digest([scope, *label["rule"][:2], roots])[:32])
+    _put(world, key, "observation", scope, dict(label, origin_roots=roots), label["taught_by"], root=_check_root(key))
+
+
+def _ordered(found, known):
+    """In the order of teaching: what the stored rule cites, then the rest."""
+    place = {tuple(_lineage(k)): i for i, k in enumerate(known)}
+    return sorted(found, key=lambda t: (place.get(tuple(_lineage(t["key"])), len(place)), t["key"]))
+
+
+def settle(world: World, owner, scope, schema, rule):
+    """Bring the rule and its confirmation in line with the live teachings. Repeating it changes nothing."""
+    pair, result = tuple(rule[:2]), rule[2]
+    found = [t for t in teachings(world, owner, scope, schema, pair) if t["rule"] == list(rule)]
+    if not found:
+        return
+    records = world.project(owner, scope)["records"]
+    # A rule that another program stored without a label keeps its own record.
+    taught = [_lineage(r["key"]) for r in records if r["payload"].get("schema") == schema]
+    stored = next((r for r in _rule_records(records, pair, result) if r["state"] == "supported"
+                   and any(_lineage(k) in taught for k in r["payload"].get("depends_on", ()))), None)
+    known = stored["payload"]["depends_on"] if stored else []
+    if len(found) > 1:
+        for t in found:
+            if not t["rooted"]:          # The same content once more, now with a root of its own.
+                key = _next(world, *_lineage(t["key"]))
+                _put(world, key, "observation", scope, dict(t["payload"], origin_roots=t["roots"]), t["by"],
+                     root=_check_root(key))
+                t.update(key=key.text, rooted=True)
+    found = _ordered(found, known)
+    checks = {t["key"]: [*t["roots"], _check_root(Key(*json.loads(t["key"])))] for t in found}
+    cited = [t["key"] for t in found[:MAX_SETS]]
+    if not set(cited) <= set(known):
+        store, record = _lineage(stored["key"])[1::2] if stored else (
+            "rules", digest([scope, *rule])[:32])
+        _put(world, _next(world, owner, store, RULE, record), "lesson", scope,
+             {"compose": list(pair), "result": result, "depends_on": cited}, found[0]["by"],
+             clauses=[checks[k] for k in cited])
+    # Pairs among the earliest teachings first, so that the sets kept cover each other well.
+    pairs = [[a["key"], b["key"]] for a, b in sorted(combinations(found, 2), key=lambda p: (
+        found.index(p[1]), found.index(p[0]))) if can_confirm(a, b)][:MAX_SETS]
+    now = next((r["payload"]["pairs"] for r in records if r["payload"].get("schema") == CONFIRMATION
+                and r["payload"]["confirms"] == list(rule)), [])
+    if any(p not in now for p in pairs):
+        _put(world, _next(world, owner, "rules", CONFIRMATION, digest([CONFIRMATION, scope, *rule])[:32]),
+             "lesson", scope, {"schema": CONFIRMATION, "confirms": list(rule), "pairs": pairs}, found[0]["by"],
+             clauses=[checks[a] + checks[b] for a, b in pairs], quorum=QUORUM)
+
+
+def settle_all(world: World, owner, scope, schema):
+    for rule in sorted({tuple(t["rule"]) for t in teachings(world, owner, scope, schema)}):
+        settle(world, owner, scope, schema, rule)
+
+
+def describe(world: World, owner, scope, schema, pair) -> dict:
+    """{result: state, origins and the results against it} for every live rule of one pair."""
+    stored, sure = stored_rules(world, owner, scope).get(tuple(pair), {}), confirmed_rules(world, owner, scope)
+    records, found = world.project(owner, scope)["records"], teachings(world, owner, scope, schema, pair)
+    confirmed = {r for r in stored if (*pair, r) in sure}
+    origins = {}
+    for result in stored:
+        known = [k for r in _rule_records(records, pair, result) for k in r["payload"].get("depends_on", ())]
+        lineages = [_lineage(k) for k in known]
+        origins[result] = [{"story": t["story"], "reference": t["reference"], "taught_by": t["by"]}
+                           for t in _ordered(found, known) if t["rule"][2] == result and _lineage(t["key"]) in lineages]
+    out = {}
+    for result in stored:
+        others = [{"result": r, "origins": origins[r]} for r in sorted(stored) if r != result]
+        view = {"state": "confirmed" if result in confirmed else "provisional", "origins": origins[result]}
+        if others and len(confirmed) != 1:
+            view.update(state="conflict", rivals=others)
+        elif others:
+            view.update(state=view["state"] if result in confirmed else "contested", contested_by=others)
+        out[result] = view
+    return out
+
+
+def withdraw_rule(world: World, owner, scope, schema, pair, by, note) -> list | None:
+    """Withdraw every result, confirmation and teaching of one pair. Return the results, or None.
+
+    The teachings go first. If the process stops in between, whatever is left is still shown
+    and still found, and the same command finishes the work.
+    """
+    records, live = world.project(owner, scope)["records"], teachings(world, owner, scope, schema, pair)
+    lessons = _rule_records(records, pair)
+    if not lessons and not live:
+        return None
+    sure = [r for r in records if r["payload"].get("schema") == CONFIRMATION
+            and r["payload"]["confirms"][:2] == list(pair)]
+    for text in [t["key"] for t in live] + [r["key"] for r in (*lessons, *sure)]:
+        target = Key(*json.loads(text))
+        world.admit(Key(owner, "withdrawal:" + by, "novoxpert.withdrawal/1", digest(text)[:32], 1), "objection",
+                    scope, {"withdrawn": text, "withdrawn_by": by, "note": note},
+                    {"provider": "person", "verifier": by}, "supported")
+        world.withdraw(owner, target.store, target.store + "/" + target.record, target.revision)
+    return sorted({(*pair, r["payload"]["result"]) for r in lessons} | {tuple(t["rule"]) for t in live})
