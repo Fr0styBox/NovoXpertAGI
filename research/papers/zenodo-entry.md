@@ -8,7 +8,6 @@
 
 | Question | Suggestion |
 |---|---|
-| Licence of the article | **Open.** The repository uses MIT, which is made for software. CC BY 4.0 is usual for a text, and Zenodo fills it in by default. So please check this field before you publish. The author decides |
 | ORCID of the author | Add it if there is one. It helps search engines to tell authors apart |
 | One entry or two | One entry for the article now. The software can get its own DOI later, with a release |
 
@@ -22,6 +21,7 @@
 | Publication date | 2026-12-28 |
 | Creator | Jafari, Jalal. Affiliation: NovoXpert |
 | Language | English |
+| Licence | [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0). Decided by the author on 29 December 2026. It covers the PDF and the TeX source of the article only |
 | Version | Edition of 28 December 2026 |
 | Keywords from the article | collective intelligence, online learning, agent orchestration, evidence graphs |
 | More keywords that fit | neuro-symbolic AI, knowledge graph, belief revision, continual learning, provenance, abstention |
