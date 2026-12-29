@@ -26,6 +26,7 @@ from core.orchestration.composition import CONFIRMATION, RULE, confirmed_rules, 
 from core.orchestration.world import Key, World, digest
 from .origins import open_reference, origin_roots, reference_root, revoked
 
+TAUGHT = "novoxpert.taught-rule/1"     # The label of a teaching. v3.py names it too and loads this module late.
 CHECK = "novoxpert.check/1"
 MAX_SETS = 64              # The world journal refuses a record with more.
 QUORUM = 4                 # Two checks and two origins.

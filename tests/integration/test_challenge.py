@@ -11,6 +11,7 @@ import sys
 import unittest
 from unittest import mock
 
+from adapters.readers import teachings
 from adapters.readers.world_bridge import relations
 from applications.cli import v3
 from core.orchestration.composition import answer, held_rules, rules, stored_rules
@@ -328,8 +329,49 @@ class Challenge(unittest.TestCase):
         self.teach("Omid", ["niece", "son", "grandnephew"], reference="a table")
         self.assertEqual(self.direct("ask", question=["Kim", "Nils"])["status"], "held")
 
+    # The question that draft prepares ----------------------------------------------------------------
+    def draft(self, *people):
+        before = Path(self.world).read_bytes()
+        out = self.cli("draft", "--question", *people)
+        self.assertEqual(Path(self.world).read_bytes(), before)            # it only reads
+        return out
+
+    def test_draft_says_that_the_rule_it_asks_for_is_under_doubt(self):
+        self.prepare()
+        self.challenge("Reza", story="s3", note="a counterexample")
+        out = self.draft("Kim", "Mona")
+        self.assertEqual((out["status"], out["missing_rule"]), ("drafted", PAIR))
+        self.assertEqual(out["held"], self.ask("Kim", "Mona")["held"])     # the same words as in ask
+        (held,) = out["held"]
+        self.assertEqual((held["rule"], held["challenged_by"]), (NIECE, [against("Reza", "s3", note="a counterexample")]))
+        self.assertIn({"result": "niece", "final_answer": "niece"}, out["rivals"])     # one rival among the others
+        self.teach("Sara", story="s2")
+        self.assertEqual(self.draft("Kim", "Mona")["status"], "already_answered")
+
+    def test_draft_lists_a_held_rule_when_another_one_is_missing_too(self):
+        self.prepare()
+        self.story("more", [("Mona", "son", "Nils")], "One more relation.")
+        self.challenge("Reza", story="s3")
+        out = self.draft("Kim", "Nils")
+        self.assertEqual((out["status"], [h["rule"] for h in out["held"]]), ("no_single_rule", [NIECE]))
+        self.assertIn(PAIR, out["missing_rules"])
+
+    def test_draft_and_ask_agree_when_a_held_rule_has_a_rival(self):
+        self.prepare()
+        self.teach("Reza", COUSIN, story="s3")
+        self.challenge("Reza", story="s3")
+        self.assertEqual((self.draft("Kim", "Mona")["status"], self.answer()["status"]), ("conflict", "conflict"))
+
+    def test_draft_does_not_mention_doubt_without_a_challenge(self):
+        self.prepare()
+        self.direct("withdraw", rule=PAIR, by="Mina")
+        out = self.draft("Kim", "Mona")
+        self.assertEqual(out["status"], "drafted")
+        self.assertNotIn("held", out)
+
     # Other code ----------------------------------------------------------------------------------------
     def test_other_code_sees_a_held_rule_as_absent_and_can_ask_for_it(self):
+        self.assertEqual(teachings.TAUGHT, v3.TAUGHT)                      # one label, named in two files
         self.prepare()
         with World(self.world) as w:
             key = stored_rules(w, v3.OWNER, v3.GRAPH_SCOPE)[tuple(PAIR)]

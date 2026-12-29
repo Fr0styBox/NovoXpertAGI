@@ -22,7 +22,7 @@ MAX_HOPS = 4
 
 @dataclass(frozen=True)
 class Answer:
-    status: str                      # answered, missing, conflict; ``decide`` also gives held
+    status: str                      # answered, missing, conflict; ``settled_answer`` also gives held
     relation: str | None = None
     used: tuple[str, ...] = ()       # record keys that the answer depends on
     missing: tuple[tuple[str, str], ...] = ()
@@ -87,7 +87,7 @@ def rules(world: World, owner, scope) -> dict:
 
     One confirmed result that is not held outweighs the others for the same pair. Otherwise
     a pair keeps all its results, held ones too: doubt about one does not make its rival right.
-    Use ``decide``, which takes no answer from a pair with several results.
+    Use ``settled_answer``, which takes no answer from a pair with several results.
     """
     table, sure, held = stored_rules(world, owner, scope), confirmed_rules(world, owner, scope), held_rules(
         world, owner, scope)
@@ -141,34 +141,32 @@ def answer(edges, table, start, goal) -> Answer:
     return Answer("missing", None, (), tuple(sorted(missing)))
 
 
-def _without_rivals(edges, table, start, goal) -> Answer:
-    """``answer``, except that nothing may rest on a pair with several results."""
-    a = answer(edges, table, start, goal)
-    rivals = {k for results in table.values() if len(results) > 1 for k in results.values()}
-    if a.status == "answered" and rivals & set(a.used):
-        # Only one of the rival results led anywhere. That does not settle which one is right.
-        b = answer(edges, {pair: r for pair, r in table.items() if len(r) == 1}, start, goal)
-        return b if b.status == "answered" else Answer("conflict", None, a.used)
-    return a
+def settled_answer(edges, table, start, goal, held=None) -> Answer:
+    """The one decision behind ``ask``, ``read``, ``draft`` and ``question``.
 
+    It is ``answer``, but never on one of several results that stand beside each other for a
+    pair. Only one of them may lead anywhere. That does not settle which one is right.
 
-def decide(edges, table, held, start, goal) -> Answer:
-    """Answer from ``rules`` and ``held_rules``, and say when only a held rule would answer.
-
-    An answer that needs no held rule is given. Two results against each other are a
-    ``conflict``. An answer that needs a held rule is ``held`` and names no relation.
+    held: the rules under doubt, from ``held_rules``. An answer that needs none of them is
+    given. If only they would answer, the status is ``held`` and no relation is named, or
+    ``conflict`` when two results stand against each other. Without ``held`` a rule under
+    doubt counts as missing.
     """
-    a = _without_rivals(edges, table, start, goal)
-    doubtful = {pair: results for pair, results in held.items() if pair not in table}
-    if a.status != "missing" or not set(doubtful) & set(a.missing):
-        return a
-    b = _without_rivals(edges, {**table, **doubtful}, start, goal)
+    now = answer(edges, table, start, goal)
+    rivals = {k for results in table.values() if len(results) > 1 for k in results.values()}
+    if now.status == "answered" and rivals & set(now.used):
+        sure = answer(edges, {pair: r for pair, r in table.items() if len(r) == 1}, start, goal)
+        return sure if sure.status == "answered" else Answer("conflict", None, now.used)
+    doubtful = {pair: results for pair, results in (held or {}).items() if pair not in table}
+    if now.status != "missing" or not set(doubtful) & set(now.missing):
+        return now
     names = {key: (*pair, result) for pair, results in doubtful.items() for result, key in results.items()}
-    if b.status == "missing":
-        return Answer("missing", None, (), b.missing, tuple(sorted(
-            name for name in names.values() if name[:2] in a.missing)))
-    return Answer("held" if b.status == "answered" else "conflict", None, tuple(k for k in b.used if k not in names),
-                  (), tuple(sorted(names[k] for k in b.used if k in names)))
+    then = settled_answer(edges, {**table, **doubtful}, start, goal)
+    if then.status == "missing":
+        return Answer("missing", None, (), then.missing, tuple(sorted(
+            name for name in names.values() if name[:2] in now.missing)))
+    return Answer("held" if then.status == "answered" else "conflict", None,
+                  tuple(k for k in then.used if k not in names), (), tuple(sorted(names[k] for k in then.used if k in names)))
 
 
 def question(edges, table, vocabulary, start, goal, checkable):
@@ -178,7 +176,7 @@ def question(edges, table, vocabulary, start, goal, checkable):
     checkable: (first, second) -> a case name that a local verifier can inspect, other
     than the case under question. Returns None when nothing follows or can be checked.
     """
-    now = answer(edges, table, start, goal)
+    now = settled_answer(edges, table, start, goal)
     if now.status != "missing":
         return None
     options = []
@@ -188,7 +186,7 @@ def question(edges, table, vocabulary, start, goal, checkable):
         predicted = {}
         for rival in sorted(vocabulary):
             trial = {**table, pair: {rival: "hypothetical"}}
-            predicted[rival] = answer(edges, trial, start, goal).relation
+            predicted[rival] = settled_answer(edges, trial, start, goal).relation
         if any(predicted.values()):
             options.append((-len({v for v in predicted.values() if v}), pair, predicted))
     if not options:

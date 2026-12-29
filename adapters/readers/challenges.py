@@ -16,7 +16,7 @@ import json
 
 from core.orchestration.composition import CHALLENGE, REFUTATION, live_challenges
 from core.orchestration.world import World
-from .teachings import observe, settle_pairs
+from .teachings import describe, observe, settle_pairs
 
 
 def challenges(world: World, owner, scope, rule=None) -> list[dict]:
@@ -36,6 +36,20 @@ def view(challenge) -> dict:
 
 def record_view(challenge) -> dict:
     return dict(view(challenge), rule=challenge["rule"], record=json.loads(challenge["key"])[3])
+
+
+def rule_views(world: World, owner, scope, schema, pair) -> dict:
+    """{result: everything a person should see} for one pair, with the challenges.
+
+    The single fields ``taught_by``, ``story`` and ``reference`` name the first teaching that still counts.
+    """
+    empty, out = {"taught_by": None, "story": None, "reference": None}, {}
+    for result, seen in describe(world, owner, scope, schema, pair).items():
+        out[result] = {"rule": [*pair, result], **(seen["origins"] or [empty])[0], **seen}
+        doubts = [view(c) for c in challenges(world, owner, scope, [*pair, result])]
+        if doubts:
+            out[result]["challenged_by"] = doubts
+    return out
 
 
 def add(world: World, owner, scope, rule, roots, by, story, reference, note):
