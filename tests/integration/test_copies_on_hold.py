@@ -488,6 +488,22 @@ class CopiesInTheCommands(unittest.TestCase):
         self.add("s3")
         self.assertEqual(self.teach("Sara", story="s3")["state"], "confirmed")
 
+    def test_a_hold_can_also_silence_what_speaks_against_a_rule(self):
+        """The other half of the price: with one side of a conflict on hold, the other side answers."""
+        self.prepare()
+        self.receive("sent", "Alice's story.", "alice:1", "alice", ONE)
+        self.assertEqual(self.teach("Sara", rule=base.COUSIN, story="sent")["state"], "conflict")
+        self.assertEqual(self.short(self.answer()), ("conflict", None))
+        self.receive("copy", "Alice's story.", "mallory:1", "mallory", ())
+        with World(self.world) as w:
+            w.revoke_root(v3.OWNER, v3.GRAPH_SCOPE, "mallory:1", by="mallory")
+        out = self.answer()
+        self.assertEqual((self.short(out), out["rules"][0]["state"]), (("answered", "niece"), "provisional"))
+        self.assertEqual([(c["names"], c["same_content_as"][0]["withdrawn_by"]) for c in out["on_hold"]],
+                         [(["sent"], ["mallory"])])                  # ask still names the source and the cause
+        self.direct("release", story="sent", by="Mina", note="Alice told it first")
+        self.assertEqual(self.short(self.answer()), ("conflict", None))
+
     def test_a_relation_on_hold_is_no_supported_relation(self):
         self.prepare()
         self.receive()

@@ -642,8 +642,10 @@ class World:
                 self._settle(key.owner, scope, generation)
             admitted = self._unless_taken_back(admitted, key.owner)
             if admitted.outcome == "imported" and kind == "observation":
-                self._mark_holds(key.owner)
-                if {r for c in self.bound_to(key.text) for r in c} & set(self._held(key.owner, scope)):
+                held = self._held(key.owner, scope)           # Nothing outside this scope has changed.
+                if held:
+                    self._enable(HELD_SCHEMA)
+                if {r for c in self.bound_to(key.text) for r in c} & set(held):
                     return Admitted("on_hold", key.text)
             return admitted
 
