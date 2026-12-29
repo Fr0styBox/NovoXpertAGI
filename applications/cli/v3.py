@@ -21,13 +21,14 @@ It exits 0 for a stored, usable reading, 1 for any other outcome and 2 for a mal
 command. The reason is always in the output. It needs NOVOX_ERGT_HOME, and
 NOVOX_ERGT_PYTHON when the reader needs another interpreter.
 
-Six commands work on the relations that "read" stored. They start no reader:
+Seven commands work on the relations that "read" stored. They start no reader:
 
   v3.py confirm  --world W --source S --relation Ava brother Ben --by NAME
   v3.py teach    --world W --rule brother daughter niece --story S --by NAME
   v3.py ask      --world W --question Ava Cleo [--source S]
   v3.py challenge --world W --rule brother daughter niece --story S --by NAME
   v3.py draft    --world W --question Ava Cleo [--source S]
+  v3.py pursue   --world W --question Ava Cleo --budget 2 [--source S]
   v3.py withdraw --world W --rule brother daughter --by NAME
 
 Nothing is confirmed or taught unless a person runs the command. The name given with --by
@@ -69,8 +70,9 @@ _TARGET = {"by", "note", "relation", "source", "record"}
 GRAPH_FIELDS = {"confirm": _GRAPH | _TARGET, "withdraw": _GRAPH | _TARGET | {"rule", "story", "reference", "challenge"},
                 "teach": _GRAPH | {"by", "note", "rule", "story", "reference"},
                 "challenge": _GRAPH | {"by", "note", "rule", "story", "reference"},
-                "ask": _GRAPH | {"question", "source"}, "draft": _GRAPH | {"question", "source"}}
-QUESTIONS = ("ask", "draft")                 # They change nothing, so they take no name.
+                "ask": _GRAPH | {"question", "source"}, "draft": _GRAPH | {"question", "source"},
+                "pursue": _GRAPH | {"question", "source", "budget"}}
+QUESTIONS = ("ask", "draft", "pursue")       # They confirm and teach nothing, so they take no name.
 
 
 def _orders(raw):
@@ -467,8 +469,13 @@ def _draft(world, scope, request):
     return draft(world, OWNER, scope, request)
 
 
+def _pursue(world, scope, request):
+    from applications.cli.pursue import pursue
+    return pursue(world, OWNER, scope, request, _ask(world, scope, request))
+
+
 def stored_graph(request):
-    """Confirm, teach, challenge, ask, draft or withdraw on one existing world journal. No reader is started."""
+    """Confirm, teach, challenge, ask, draft, pursue or withdraw on one existing world journal. No reader is started."""
     op = request["op"]
     if set(request) - GRAPH_FIELDS[op]:
         raise ValueError(f"Unknown field in a {op} request")
@@ -482,6 +489,8 @@ def stored_graph(request):
     if op in QUESTIONS:
         if len(set(_words(request.get("question"), 2, "question"))) != 2:
             raise ValueError("A question names two different people")
+        if op == "pursue" and (type(request.get("budget")) is not int or request["budget"] < 0):
+            raise ValueError("The budget is a whole number of questions, 0 or more")
     elif op in ("teach", "challenge") and ("story" in request) == ("reference" in request):
         raise ValueError("Name the story the rule comes from, or a general reference, not both")
     elif op == "withdraw" and len({"rule", "relation", "story", "reference", "challenge"} & set(request)) != 1:
@@ -507,7 +516,7 @@ def stored_graph(request):
     try:
         with world:
             return dict(out, **{"confirm": _confirm, "teach": _teach, "ask": _ask,
-                                "challenge": _challenge, "draft": _draft,
+                                "challenge": _challenge, "draft": _draft, "pursue": _pursue,
                                 "withdraw": _withdraw}[op](world, scope, request))
     except (WorldError, sqlite3.Error):
         return dict(out, **_refused("world_unusable"))
@@ -615,6 +624,7 @@ def graph_main(op, argv):
              "challenge": "Say that one stored rule is wrong. It is put under doubt, and nothing is deleted.",
              "ask": "Ask a question of the confirmed relations and taught rules.",
              "draft": "Draft the one missing question when ask finds no answer. Changes nothing.",
+             "pursue": "Take one step towards an answer: answer, ask, wait or stop. Stores the goal only.",
              "withdraw": "Withdraw one rule, one relation, one challenge, or one story or reference with all that rests on it."}
     parser = argparse.ArgumentParser(prog="v3.py " + op, allow_abbrev=False, description=about[op])
     parser.add_argument("--world", required=True, help="Existing world journal file")
@@ -625,6 +635,8 @@ def graph_main(op, argv):
     if op in QUESTIONS:
         parser.add_argument("--question", nargs=2, metavar=("FROM", "TO"), required=True)
         parser.add_argument("--source", help="Use the relations of this one story only")
+    if op == "pursue":
+        parser.add_argument("--budget", type=int, required=True, help="Questions that this goal may ask in total")
     if op in ("teach", "challenge"):
         parser.add_argument("--rule", nargs=3, metavar=("FIRST", "SECOND", "RESULT"), required=True)
         origin = parser.add_mutually_exclusive_group(required=True)
