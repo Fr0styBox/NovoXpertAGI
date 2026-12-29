@@ -21,11 +21,12 @@ It exits 0 for a stored, usable reading, 1 for any other outcome and 2 for a mal
 command. The reason is always in the output. It needs NOVOX_ERGT_HOME, and
 NOVOX_ERGT_PYTHON when the reader needs another interpreter.
 
-Four commands work on the relations that "read" stored. They start no reader:
+Five commands work on the relations that "read" stored. They start no reader:
 
   v3.py confirm  --world W --source S --relation Ava brother Ben --by NAME
   v3.py teach    --world W --rule brother daughter niece --story S --by NAME
   v3.py ask      --world W --question Ava Cleo [--source S]
+  v3.py draft    --world W --question Ava Cleo [--source S]
   v3.py withdraw --world W --rule brother daughter --by NAME
 
 Nothing is confirmed or taught unless a person runs the command. The name given with --by
@@ -66,7 +67,8 @@ _GRAPH = {"v", "op", "world", "scope"}
 _TARGET = {"by", "note", "relation", "source", "record"}
 GRAPH_FIELDS = {"confirm": _GRAPH | _TARGET, "withdraw": _GRAPH | _TARGET | {"rule", "story", "reference"},
                 "teach": _GRAPH | {"by", "note", "rule", "story", "reference"},
-                "ask": _GRAPH | {"question", "source"}}
+                "ask": _GRAPH | {"question", "source"}, "draft": _GRAPH | {"question", "source"}}
+QUESTIONS = ("ask", "draft")                 # They change nothing, so they take no name.
 
 
 def _orders(raw):
@@ -137,13 +139,8 @@ def _profile_view(result):
 
 
 def _composed(edges, table, ask, basis):
-    from core.orchestration.composition import Answer, answer
-    a = answer(edges, table, *ask)
-    rivals = {k for results in table.values() if len(results) > 1 for k in results.values()}
-    if a.status == "answered" and rivals & set(a.used):
-        # Only one of the rival results led anywhere. That does not settle which one is right.
-        b = answer(edges, {pair: r for pair, r in table.items() if len(r) == 1}, *ask)
-        a = b if b.status == "answered" else Answer("conflict", None, a.used)
+    from core.orchestration.composition import settled_answer
+    a = settled_answer(edges, table, *ask)
     return {"basis": basis, "status": a.status, "relation": a.relation, "used": list(a.used),
             "missing": [list(pair) for pair in a.missing]}
 
@@ -413,8 +410,13 @@ def _withdraw(world, scope, request):
     return {"ok": True, "status": "withdrawn", "withdrawn_by": by, "target": view}
 
 
+def _draft(world, scope, request):
+    from applications.cli.draft import draft
+    return draft(world, OWNER, scope, request)
+
+
 def stored_graph(request):
-    """Confirm, teach, ask or withdraw on one existing world journal. No reader is started."""
+    """Confirm, teach, ask, draft or withdraw on one existing world journal. No reader is started."""
     op = request["op"]
     if set(request) - GRAPH_FIELDS[op]:
         raise ValueError(f"Unknown field in a {op} request")
@@ -423,9 +425,9 @@ def stored_graph(request):
     for name, limit in (("source", 200), ("record", 200), ("story", 200), ("reference", 500), ("note", 500)):
         if name in request:
             _word(request[name], name, limit)
-    if op != "ask":
+    if op not in QUESTIONS:
         _word(request.get("by"), "name of the person")
-    if op == "ask":
+    if op in QUESTIONS:
         if len(set(_words(request.get("question"), 2, "question"))) != 2:
             raise ValueError("A question names two different people")
     elif op == "teach" and ("story" in request) == ("reference" in request):
@@ -450,7 +452,7 @@ def stored_graph(request):
         return dict(out, **_refused("world_unusable"))
     try:
         with world:
-            return dict(out, **{"confirm": _confirm, "teach": _teach, "ask": _ask,
+            return dict(out, **{"confirm": _confirm, "teach": _teach, "ask": _ask, "draft": _draft,
                                 "withdraw": _withdraw}[op](world, scope, request))
     except (WorldError, sqlite3.Error):
         return dict(out, **_refused("world_unusable"))
@@ -556,14 +558,15 @@ def graph_main(op, argv):
     """One command on the stored graph. Its own parser, so no rehearsal or reader option applies."""
     about = {"confirm": "Confirm one stored relation.", "teach": "Teach one composition rule.",
              "ask": "Ask a question of the confirmed relations and taught rules.",
+             "draft": "Draft the one missing question when ask finds no answer. Changes nothing.",
              "withdraw": "Withdraw one rule, one relation, or one story or reference with all that rests on it."}
     parser = argparse.ArgumentParser(prog="v3.py " + op, allow_abbrev=False, description=about[op])
     parser.add_argument("--world", required=True, help="Existing world journal file")
     parser.add_argument("--scope", help=f"Scope of the records. Default: {GRAPH_SCOPE}")
-    if op != "ask":
+    if op not in QUESTIONS:
         parser.add_argument("--by", required=True, metavar="NAME", help="Who supplies this. Recorded, not verified")
         parser.add_argument("--note", help="A short reason, recorded with the name")
-    if op == "ask":
+    if op in QUESTIONS:
         parser.add_argument("--question", nargs=2, metavar=("FROM", "TO"), required=True)
         parser.add_argument("--source", help="Use the relations of this one story only")
     if op == "teach":
