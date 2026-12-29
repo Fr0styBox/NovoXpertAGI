@@ -237,6 +237,17 @@ To try a deliberate exchange, [follow the two-peer exercise](research/experiment
 | Evaluation | [Research](RESEARCH.md) · [What we learned](research/FINDINGS.md) · [Experiment records](research/records/README.md) · [Roadmap](ROADMAP.md) | Measure negative transfer on a new workload |
 | Parallel development | [Collaboration guide](docs/COLLABORATION.md) · [Twelve worktrees](docs/worktrees.md) | Choose a scoped task and its acceptance test |
 
+## The people behind it
+
+| Contributor | What they brought |
+|---|---|
+| **Jalal Jafari** ([@jalaljafari2009](https://github.com/jalaljafari2009)) | Founder. The idea, the goals, the [ERGT](https://github.com/jalaljafari2009/ERGT) engine and the decision on every merge |
+| **Fatemeh** ([@Fateme-shhmhmdi](https://github.com/Fateme-shhmhmdi)) | Rules that need a [second origin](https://github.com/jalaljafari2009/NovoXpertAGI/pull/45), can be [challenged](https://github.com/jalaljafari2009/NovoXpertAGI/pull/51) and are [taken back only by those who gave them](https://github.com/jalaljafari2009/NovoXpertAGI/pull/53). Also the [equal-budget comparison](https://github.com/jalaljafari2009/NovoXpertAGI/pull/29) and parts of Design 3.0 |
+| **Farhad** ([@Farhad-Valipour](https://github.com/Farhad-Valipour)) | The brain [asks the one question it is missing](https://github.com/jalaljafari2009/NovoXpertAGI/pull/44) and [follows a goal](https://github.com/jalaljafari2009/NovoXpertAGI/pull/52) until it can answer or has to stop |
+| **Nasibeh** ([@NasibehAramideh](https://github.com/NasibehAramideh)) | The [first reader trained on open data](https://github.com/jalaljafari2009/NovoXpertAGI/issues/43), and the discovery of a [counting error](https://github.com/jalaljafari2009/ERGT/pull/2) in our reports |
+
+AI assistants help to write code, tests and text. People decide what is accepted. Everyone whose first result is accepted is added here, under the name they choose. [Join us](CONTRIBUTING.md).
+
 ## An open invitation to humanity
 
 **Bring one problem from a part of the world this graph cannot yet understand.** Write down the expected outcome, the conditions that matter and one way your explanation could be wrong. Use invented data. Community translations are welcome. Use English in the canonical repository and invented examples for other scripts.
