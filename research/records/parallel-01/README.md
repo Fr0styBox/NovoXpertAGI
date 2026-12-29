@@ -39,7 +39,7 @@ A slot is a hidden rule. All blocks are built from nine slots, so the slot inter
 |---|---|
 | This folder | reports, plans, corrections, designs, code of the lanes, replay code, main result files, time and memory logs. 239 files of the package |
 | [`research/data/parallel-01`](../../data/README.md) | the smaller rows of all lanes, compressed, under CC BY-NC 4.0 |
-| Release `data-parallel-01`, **planned and not yet published** | six zips with the complete package, among them 13 large panels with the reader scores, up to 94 MB each. Names, sizes and digests are in [RELEASE-ASSETS.md](../../data/RELEASE-ASSETS.md#parallel-01) |
+| [Release `data-parallel-01`](https://github.com/jalaljafari2009/NovoXpertAGI/releases/tag/data-parallel-01) | six zips with the package, among them 13 large panels with the reader scores, up to 94 MB each. Names, sizes and digests are in [RELEASE-ASSETS.md](../../data/RELEASE-ASSETS.md#parallel-01) |
 
 ## Check it
 

@@ -26,11 +26,11 @@ The digests are of the compressed files. The uncompressed content has the digest
 
 ## Parallel-01
 
-Six zips, proposed tag `data-parallel-01`. **They are not released at the time of this commit.** Together they are the complete return package of the study. The replay needs them: what is in Git is not enough, because the panels below are only in the zips.
+Six zips in the release [`data-parallel-01`](https://github.com/jalaljafari2009/NovoXpertAGI/releases/tag/data-parallel-01), under CC BY-NC 4.0 like all data here. Together they are the package of the study. The core zip is a public copy: the programs that made the package and a cover message are left out, and its manifest says so. The replay needs them: what is in Git is not enough, because the panels below are only in the zips.
 
 | File | Bytes | SHA-256 | Content |
 |---|---:|---|---|
-| `NovoXpertAGI-Parallel-01-Return-P01-20261229-core.zip` | 659,950 | `ab89c92c2ddddffa2304e7fbb3f3d262b095f65970b39bf572d570f129e105cf` | reports, code, replay, plans, manifest. Open it first |
+| `NovoXpertAGI-Parallel-01-Return-P01-20261229-core-public.zip` | 621,286 | `b4c4db53e0f1ec8ef5dd1241fecda695f71724e2a6c2be3a747100c7644366fd` | reports, code, replay, plans, manifest. Open it first |
 | `NovoXpertAGI-Parallel-01-Return-P01-20261229-seed.zip` | 73,825,596 | `0a0f5b0b154efb7700600fb2073a5f7d7a00abf8832e9f104b076dd0e8c69e5c` | rows of the seed lane |
 | `NovoXpertAGI-Parallel-01-Return-P01-20261229-v110.zip` | 46,764,575 | `3e1e09e36dd61f46417d674c36d28935ce65c01b6baf26e0f23b0ff74d2d8bc6` | rows of Brain 01.10 |
 | `NovoXpertAGI-Parallel-01-Return-P01-20261229-coll.zip` | 45,446,147 | `976aab1c6afd167afb5c5ebb0c89183e9315ae6a5598b0698ef5b21d172c3929` | rows of the collective lane |
