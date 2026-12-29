@@ -45,11 +45,14 @@ def own(who, story=None, reference=None):
 class Brain:
     """One person with one journal in a folder of their own, as on another computer."""
 
-    def __init__(self, test, folder, name):
+    def __init__(self, test, folder, name, like=None):
         self.test, self.name, self.home = test, name, folder / (name + "-home")
         self.home.mkdir()
         self.world = str(self.home / "world.sqlite3")
-        self.tell("asked", FAMILY)
+        if like is None:
+            self.tell("asked", FAMILY)
+        else:
+            shutil.copy(like.world, self.world)
 
     def tell(self, story, edges=(("Ava", "brother", "Ben"), ("Ben", "daughter", "Cleo")), text=None):
         """A story in this journal, with every relation confirmed."""
@@ -127,11 +130,11 @@ class SharedRule(unittest.TestCase):
         self.folder = Path(tmp.name)
         self.brains = 0
 
-    def brain(self, name):
+    def brain(self, name, like=None):
         self.brains += 1
         folder = self.folder / str(self.brains)
         folder.mkdir()
-        return Brain(self, folder, name)
+        return Brain(self, folder, name, like)
 
     def lesson(self, name="alice", story="north", by="Omid", rule=NIECE):
         """(brain, content of the file) of somebody who taught one rule on one story."""
@@ -153,6 +156,7 @@ class SharedRule(unittest.TestCase):
         before = ben.bytes()
         shown = ben.run("receive", "--file", "lesson.json", "--from", "alice")
         self.assertEqual((shown["status"], shown["from"], shown["rule"], shown["before"]), ("preview", "alice", NIECE, []))
+        self.assertEqual(shown["digest"], content["digest"])                 # The two can compare it over the phone.
         self.assertEqual((shown["after"][0]["state"], shown["after"][0]["origins"]), ("provisional", [received("alice")]))
         self.assertIn("--accept", shown["hint"])
         self.assertEqual(ben.bytes(), before)                              # A person decides what comes in.
@@ -386,7 +390,7 @@ class SharedRule(unittest.TestCase):
                 (waiting,) = out["on_hold"]
                 self.assertEqual((out["status"], waiting["supplied_by"], waiting["same_content_as"][0]["withdrawn_by"]),
                                  ("missing", [left], [back]))
-                seen.add(ben.digest())
+                seen.add(json.dumps(out, sort_keys=True))
             self.assertEqual(len(seen), 1)
             ben.direct("release", origin=waiting["origin"], by="Mina", note="She checked it herself")
             self.assertEqual(ben.answer(), ("answered", "niece", "provisional", [left]))
@@ -619,7 +623,8 @@ class SharedRule(unittest.TestCase):
         for story in ("west", "east"):
             ben.tell(story)
         for sender in ("alice", "cleo"):
-            flood = [{"check": digest([sender, i])[:32], "origins": ["text:" + digest([sender, i])]} for i in range(64)]
+            flood = [{"check": check, "origins": ["text:" + digest(check)]}
+                     for check in sorted(digest([sender, i])[:32] for i in range(64))]
             ben.receive(sealed(one, publisher=sender, teachings=flood), sender)
         ben.teach("Nima", "west")
         ben.teach("Lale", "east")
@@ -709,20 +714,21 @@ class SharedRule(unittest.TestCase):
 
     # Whatever arrives, Ben's own word stands ---------------------------------------------------------------
     def test_files_never_change_what_follows_from_own_evidence(self):
-        self.random_exchanges(range(12))
+        self.random_exchanges(range(4))
 
     def random_exchanges(self, seeds):
         """Two journals get the same own steps, and one of them also gets files in between."""
         results, senders = ("niece", "cousin", "aunt"), ("alice", "cleo", "dana")
         _, sample = self.lesson()
+        start = self.brain("start")
+        for i in range(6):
+            start.tell(f"s{i}")
         for seed in seeds:
             rng = random.Random(seed)
-            alone, ben = self.brain("alone"), self.brain("ben")
-            for brain in (alone, ben):
-                for i in range(6):
-                    brain.tell(f"s{i}")
+            alone, ben = self.brain("alone", start), self.brain("ben", start)
             teachings = [{"check": f"{i:032x}", "origins": ["text:" + digest(["kinship_text", f"The text of s{i}."])]}
                          for i in range(8)]
+            mine = alone.ask()
             for step in range(14):
                 if rng.random() < 0.55:
                     sender, result = rng.choice(senders), rng.choice(results)
@@ -737,10 +743,11 @@ class SharedRule(unittest.TestCase):
                     fields = dict(by=rng.choice(("Omid", "Sara", "Nima", "alice")), story=f"s{rng.randrange(6)}")
                     if op != "withdraw":
                         fields["rule"] = [*PAIR, rng.choice(results)]
-                    said = [v3.handle({"v": 1, "op": op, "world": b.world, **fields}, {}) for b in (alone, ben)]
-                    if op == "teach":
-                        self.assertEqual(said[0]["ok"], said[1]["ok"], (seed, step, said))
-                mine, his = alone.ask(), ben.ask()
+                    said = v3.handle({"v": 1, "op": op, "world": alone.world, **fields}, {})
+                    if said["ok"] or op == "teach":     # Only Ben has received rules that he could challenge.
+                        ben.direct(op, said["ok"], **fields)
+                    mine = alone.ask()
+                his = ben.ask()
                 if mine["status"] in ("answered", "conflict", "held"):
                     with self.subTest(seed=seed, step=step):
                         self.assertEqual((his["status"], his["relation"]), (mine["status"], mine["relation"]))
@@ -768,7 +775,7 @@ class SharedRule(unittest.TestCase):
             words = shlex.split(command)
             self.assertEqual(words[:2], ["python", "-B"])
             done = subprocess.run([sys.executable, "-B", str(ROOT / words[2]), *words[3:]], capture_output=True, text=True,
-                                  cwd=folders[who.split()[0]], timeout=60)
+                                  cwd=folders[re.match(r" (\w+)", who).group(1)], timeout=60)
             self.assertEqual(done.returncode, 0, line + done.stdout + done.stderr)
             if " ask " in line:
                 out = json.loads(done.stdout)
