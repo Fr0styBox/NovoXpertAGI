@@ -137,6 +137,49 @@ python -B applications/cli/v3.py withdraw --world world.sqlite3 --rule brother d
 - `--by` is recorded as given. Nobody checks that name. `--scope` is `kinship_text` unless you set it.
 - Exit code 0 means done, 1 refused with a `reason`, 2 malformed. `ask` exits 0 for `answered`, `missing` and `conflict` alike.
 
+### Draft the missing question
+
+When `ask` says `missing`, `draft` prepares one question for a person. It takes the same options as `ask` and changes nothing. Example with an invented family: Dan's mother is Eva, Eva's father is Fred, and no rule joins `mother` and `father`.
+
+```sh
+python -B applications/cli/v3.py draft --world world.sqlite3 --question Dan Fred
+```
+
+```json
+{
+  "ask": "What is the father of a mother?",
+  "could_settle": {"people": ["Lena", "Omar"], "story": "story-7"},
+  "missing_rule": ["mother", "father"],
+  "most_frequent": {"missing_rule": ["mother", "father"], "stories": 5},
+  "ok": true,
+  "op": "draft",
+  "question": ["Dan", "Fred"],
+  "rivals": [
+    {"final_answer": "father", "result": "father"},
+    {"final_answer": "grandfather", "result": "grandfather"},
+    {"final_answer": "mother", "result": "mother"}
+  ],
+  "rivals_complete": false,
+  "scope": "kinship_text",
+  "source": null,
+  "status": "drafted",
+  "v": 1
+}
+```
+
+- `rivals` lists every relation name of the confirmed relations and live rules in the scope, in alphabetical order, and what each would make of the final answer. `null` means that it would give no single answer: the question stays open, or two results disagree. None is marked as right. **The right relation may be absent**, because only stored names are listed. `rivals_complete` is therefore always `false`.
+- `could_settle` names another story that holds the same two relations in a row, and the two people to ask about. A person still has to check it. The story in question, its renamed copies and any case that uses one of its relations are not offered. If none is left, it is `null` with the reason `no_story_can_settle`.
+- `most_frequent` is the plain choice: of the rules missing for this question, the one that occurs in most stored stories. It is shown because the clever choice [did not beat frequency](../../research/records/learn02b/README.md). Unlike LEARN02-B, which counts every occurrence, it counts a rule once per story text, so a renamed copy adds nothing.
+- Only confirmed relations count, for the question, the offered story and the frequency.
+
+| `status` | Meaning |
+|---|---|
+| `drafted` | One missing rule can complete the answer |
+| `no_single_rule` | No single rule can. With the reason `several_rules_needed`, `missing_rules` lists the missing pairs, which can also be alternatives to each other. With `no_path`, a relation is missing and not a rule. With `conflicting_rules`, one more rule would lead somewhere, but only on top of results that contradict each other, so settle those first. No rivals are given |
+| `already_answered`, `conflict` | `ask` has an answer, or the rules disagree. Both commands use the same decision. Nothing is drafted |
+
+The exit code is 0 for each of these. A reworded copy about other names counts as another story.
+
 ### Withdraw a story or a reference
 
 ```sh

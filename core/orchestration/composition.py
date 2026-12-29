@@ -104,6 +104,19 @@ def answer(edges, table, start, goal) -> Answer:
     return Answer("missing", None, (), tuple(sorted(missing)))
 
 
+def settled_answer(edges, table, start, goal) -> Answer:
+    """``answer``, but never on one of several results that stand beside each other for a pair.
+
+    Only one of them may lead anywhere. That does not settle which one is right.
+    """
+    now = answer(edges, table, start, goal)
+    rivals = {k for results in table.values() if len(results) > 1 for k in results.values()}
+    if now.status == "answered" and rivals & set(now.used):
+        sure = answer(edges, {pair: r for pair, r in table.items() if len(r) == 1}, start, goal)
+        return sure if sure.status == "answered" else Answer("conflict", None, now.used)
+    return now
+
+
 def question(edges, table, vocabulary, start, goal, checkable):
     """Choose one missing rule from the failed derivation and a case that can settle it.
 
@@ -111,7 +124,7 @@ def question(edges, table, vocabulary, start, goal, checkable):
     checkable: (first, second) -> a case name that a local verifier can inspect, other
     than the case under question. Returns None when nothing follows or can be checked.
     """
-    now = answer(edges, table, start, goal)
+    now = settled_answer(edges, table, start, goal)
     if now.status != "missing":
         return None
     options = []
@@ -121,7 +134,7 @@ def question(edges, table, vocabulary, start, goal, checkable):
         predicted = {}
         for rival in sorted(vocabulary):
             trial = {**table, pair: {rival: "hypothetical"}}
-            predicted[rival] = answer(edges, trial, start, goal).relation
+            predicted[rival] = settled_answer(edges, trial, start, goal).relation
         if any(predicted.values()):
             options.append((-len({v for v in predicted.values() if v}), pair, predicted))
     if not options:
