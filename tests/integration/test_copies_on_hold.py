@@ -133,6 +133,14 @@ class CopiesInTheJournal(unittest.TestCase):
                                rule(["B"], ["C"]), revoke("A", by="alice"), look=states)
         self.assertEqual((shown["rules/rule"], shown["peer:mallory/story"]), ("supported", "on_hold"))
 
+    def test_a_rule_with_another_support_set_does_not_wait_for_a_withdrawn_origin(self):
+        """The rule also stands on C. It used to stay in quarantine when it came after the withdrawal of A."""
+        steps = [supply("alice", "A"), supply("bob", "C", "Other."), rule(["A"], ["C"])]
+        self.assertEqual(self.every_order(*steps, revoke("A", by="alice"), look=states),
+                         {"peer:bob/story": "supported", "rules/rule": "supported"})
+        self.assertEqual(self.every_order(*steps, supply("alice", "A2", "A better text.", revision=2), look=states),
+                         {"peer:alice/story": "supported", "peer:bob/story": "supported", "rules/rule": "supported"})
+
     # Who withdrew ----------------------------------------------------------------------------
     def test_who_withdraws_decides_what_is_held(self):
         table = {(None, "mallory"): True, (None, None): True, (None, "alice"): True,

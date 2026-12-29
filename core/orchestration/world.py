@@ -581,14 +581,15 @@ class World:
                 raise WorldError("Too many support sets")
             content = contents[0] if len(contents) == 1 else None
             return [list(c) for c in sorted(joined)], False, content, quorum
-        known = self._present(owner, scope)
+        # Known once it has arrived, also when it was withdrawn or replaced since. Whether it counts is decided later.
+        known = {*self._present(owner, scope), *(root for _, _, sc, root in self._originals(owner) if sc == scope)}
         found = {tuple(sorted(set(c))) for c in clauses}
         if len(found) > _MAX_CLAUSES:
             raise WorldError("Too many support sets")
         for c in found:
             if len(c) < quorum:
                 raise WorldError("A support set has fewer independent origins than the quorum")
-            if not set(c) <= set(known):
+            if not set(c) <= known:
                 return None
         return [list(c) for c in sorted(found)], False, None, quorum
 
