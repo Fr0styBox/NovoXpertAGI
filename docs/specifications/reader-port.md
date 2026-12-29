@@ -135,7 +135,7 @@ python -B applications/cli/v3.py withdraw --world world.sqlite3 --rule brother d
 - `ask` changes nothing. It names who confirmed each relation it used, and the state and origins of each rule.
 - `withdraw` restores the earlier answer. A withdrawn relation does not come back when the text is read again. `withdraw --rule` removes every result, confirmation and teaching of that pair and lists the results in `rules_stopped`. If it is interrupted, run it again. A rule can be taught again by a new command.
 - `--by` is recorded as given. Nobody checks that name. `--scope` is `kinship_text` unless you set it.
-- Exit code 0 means done, 1 refused with a `reason`, 2 malformed. `ask` exits 0 for `answered`, `missing` and `conflict` alike.
+- Exit code 0 means done, 1 refused with a `reason`, 2 malformed. `ask` exits 0 for `answered`, `missing`, `conflict` and `held` alike.
 
 ### Draft the missing question
 
@@ -167,10 +167,11 @@ python -B applications/cli/v3.py draft --world world.sqlite3 --question Dan Fred
 }
 ```
 
-- `rivals` lists every relation name of the confirmed relations and live rules in the scope, in alphabetical order, and what each would make of the final answer. `null` means that it would give no single answer: the question stays open, or two results disagree. None is marked as right. **The right relation may be absent**, because only stored names are listed. `rivals_complete` is therefore always `false`.
+- `rivals` lists every relation name of the confirmed relations and stored rules in the scope, held ones too, in alphabetical order, and what each would make of the final answer. `null` means that it would give no single answer: the question stays open, or two results disagree. None is marked as right. **The right relation may be absent**, because only stored names are listed. `rivals_complete` is therefore always `false`.
 - `could_settle` names another story that holds the same two relations in a row, and the two people to ask about. A person still has to check it. The story in question, its renamed copies and any case that uses one of its relations are not offered. If none is left, it is `null` with the reason `no_story_can_settle`.
 - `most_frequent` is the plain choice: of the rules missing for this question, the one that occurs in most stored stories. It is shown because the clever choice [did not beat frequency](../../research/records/learn02b/README.md). Unlike LEARN02-B, which counts every occurrence, it counts a rule once per story text, so a renamed copy adds nothing.
 - Only confirmed relations count, for the question, the offered story and the frequency.
+- `held` appears only when a rule that stands in the way is [under doubt](#challenge-a-rule). `draft` treats such a rule as missing, so it may ask for it. The field shows the rule and who challenged it, in the same form as in `ask`. The status does not change. Repeating the doubted rule is no answer to the question.
 
 | `status` | Meaning |
 |---|---|
@@ -230,6 +231,50 @@ python -B applications/cli/v3.py teach --world world.sqlite3 --rule brother daug
 The state is never stored as a word. It follows from the support sets and the quorum in the [world journal](evidence-and-flow.md#withdrawal-by-origin), through [teachings.py](../../adapters/readers/teachings.py).
 
 **Limits.** `--by` is only a name. The program cannot prove that two names are two people. It cannot recognize a reworded copy either, so one person with two names and two wordings can confirm a rule. Two people can also be wrong in the same way. A record holds at most 64 support sets. With more, `teach` and `withdraw` choose which ones to keep. If someone withdraws checks through the Python interface instead, a rule with many teachings can show as `provisional`, or be missing, until the next `teach`, `withdraw --story` or `withdraw --reference`.
+
+### Challenge a rule
+
+`challenge` says that one stored rule is wrong. It puts the rule under doubt and deletes nothing.
+
+```sh
+python -B applications/cli/v3.py challenge --world world.sqlite3 --rule brother daughter niece --story story-3 --by Reza --note "a counterexample"
+python -B applications/cli/v3.py withdraw --world world.sqlite3 --challenge brother daughter niece --by Reza
+```
+
+| Rule | One challenge | Two independent challenges |
+|---|---|---|
+| `provisional` | Held | Held |
+| `confirmed` | Still answers and lists the challenge in `challenged_by` | Held |
+
+Two challenges are independent under the same conditions as two teachings. No answer rests on a held rule. When only a held rule would answer, `ask` gives no relation:
+
+```json
+{"status": "held", "relation": null,
+ "held": [{"rule": ["brother", "daughter", "niece"], "state": "provisional", "held": true,
+           "origins": [{"story": "story-1", "reference": null, "taught_by": "Mina"}],
+           "challenged_by": [{"story": "story-3", "reference": null, "by": "Reza", "note": "a counterexample"}]}]}
+```
+
+The entry also has the fields `taught_by`, `story` and `reference` of the first teaching.
+
+**Which status wins**
+
+1. An answer that needs no held rule is given, for example over another path.
+2. Two results against each other are a `conflict`, also when one of them is held. Doubt about one result does not make its rival right. Only a confirmed result that is not held answers beside a rival.
+3. Otherwise the status is `held`. If another rule is missing on the same path too, it is `missing`, and `held` names the rule under doubt.
+
+**What lifts a hold**
+
+- Withdrawing the challenge restores the state from before. `withdraw --challenge` lists the challenges if there are several. Choose with `--record`. `withdraw --story` and `withdraw --reference` take the challenges that rest on that origin with them.
+- A new independent teaching confirms a held `provisional` rule, which then answers again.
+- More teachings do not lift the hold on a `confirmed` rule. A vote between names is not evidence.
+- Teaching the rule again does not help, not even after `withdraw --rule`. The challenge belongs to the rule and its result and is remembered.
+
+**Refused with `not_independent`:** a challenge by a person or on an origin that taught the rule, which should use `withdraw` instead, and a teaching by a person or on an origin with a live challenge against the same rule.
+
+`rules()` in [composition.py](../../core/orchestration/composition.py) leaves a held rule out, and `held_rules()` returns it. When a result has a rival, `rules()` keeps both. `settled_answer()` takes no answer from such a pair. `ask`, `read`, `draft` and `question` all decide with it.
+
+**Limits.** One false name can hold every provisional rule. Two false names can silence a confirmed rule until someone withdraws a challenge. In the test with one false checker, simulated and on invented rules, 4 of 8 answers were lost: all 4 from provisional rules and none from confirmed ones. No answer became wrong and no rule changed.
 
 ### Supplied or transferred
 

@@ -8,14 +8,19 @@ another stored story that a person could check to settle it. Beside it stands th
 choice: the missing rule that occurs in most stored stories. LEARN02-B did not find the
 clever choice better than frequency, so both are shown.
 
+A rule that is held under a challenge counts as missing here, so the draft may ask for it. The
+field ``held`` then shows that rule and who doubts it, as ``ask`` does. Repeating it is no help.
+
 It never says which rival is right, and it only reads the journal. Only confirmed relations
 count, as for ``ask``.
 """
 from __future__ import annotations
 
+from adapters.readers.challenges import rule_views
 from adapters.readers.origins import root_of, story_roots
+from adapters.readers.teachings import TAUGHT
 from adapters.readers.world_bridge import relations
-from core.orchestration.composition import MAX_HOPS, answer, question, rules, settled_answer
+from core.orchestration.composition import MAX_HOPS, answer, held_rules, question, rules, settled_answer
 
 
 def _on_a_path(edges, start, goal):
@@ -85,11 +90,14 @@ def draft(world, owner, scope, request):
     records = {r["key"]: r for r in world.project(owner, scope)["records"]}
     stored = relations(world, owner, scope)                 # confirmed relations only
     edges = [e for e in stored if source in (None, records[e[3]]["payload"].get("source"))]
-    table = rules(world, owner, scope)
+    table, held = rules(world, owner, scope), held_rules(world, owner, scope)
     out = {"ok": True, "question": [start, goal], "source": source}
-    now = settled_answer(edges, table, start, goal)      # the same decision as ``ask``
-    if now.status != "missing":
-        return dict(out, status="already_answered" if now.status == "answered" else now.status)
+    now = settled_answer(edges, table, start, goal, held)      # the same decision as ``ask``
+    if now.held:
+        out["held"] = [rule_views(world, owner, scope, TAUGHT, rule[:2])[rule[2]] for rule in now.held]
+    if now.status in ("answered", "conflict"):
+        return dict(out, status="already_answered" if now.status == "answered" else "conflict")
+    now = settled_answer(edges, table, start, goal)            # a held rule is missing for the question
 
     # A record without any digest has no known text, so its story name has to do.
     roots = {e[3]: root_of(world, records[e[3]]) or "name:" + records[e[3]]["payload"]["source"] for e in stored}
@@ -100,6 +108,7 @@ def draft(world, owner, scope, request):
         own_roots |= story_roots(world, owner, scope, story)
     settling = _settling(cases, own_roots, {e[:3] for e in own})
     vocabulary = {e[1] for e in stored} | {w for pair, results in table.items() for w in (*pair, *results)}
+    vocabulary |= {result for results in held.values() for result in results}
 
     # ``question`` returns None for two reasons. The second call tells them apart.
     found = (question(edges, table, vocabulary, start, goal, settling)
