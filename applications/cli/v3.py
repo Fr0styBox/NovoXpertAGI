@@ -30,7 +30,8 @@ Five commands work on the relations that "read" stored. They start no reader:
   v3.py withdraw --world W --rule brother daughter --by NAME
 
 Nothing is confirmed or taught unless a person runs the command. The name given with --by
-is recorded, not verified. They exit 0 when done, 1 when refused and 2 when malformed.
+is recorded, not verified. A rule is provisional until a second person teaches the same result
+from an independent origin. They exit 0 when done, 1 when refused and 2 when malformed.
 """
 from __future__ import annotations
 
@@ -138,8 +139,13 @@ def _profile_view(result):
 
 
 def _composed(edges, table, ask, basis):
-    from core.orchestration.composition import answer
+    from core.orchestration.composition import Answer, answer
     a = answer(edges, table, *ask)
+    rivals = {k for results in table.values() if len(results) > 1 for k in results.values()}
+    if a.status == "answered" and rivals & set(a.used):
+        # Only one of the rival results led anywhere. That does not settle which one is right.
+        b = answer(edges, {pair: r for pair, r in table.items() if len(r) == 1}, *ask)
+        a = b if b.status == "answered" else Answer("conflict", None, a.used)
     return {"basis": basis, "status": a.status, "relation": a.relation, "used": list(a.used),
             "missing": [list(pair) for pair in a.missing]}
 
@@ -280,19 +286,12 @@ def _find_relation(world, scope, request):
                                 candidates=[_relation_view(r) for r, _ in rows])
 
 
-def _live_rule(world, scope, pair):
-    record = f"{scope}/{pair[0]}/{pair[1]}"
-    return next((r for r in world.project(OWNER, scope)["records"]
-                 if r["origin"] == "rules" and json.loads(r["key"])[3] == record), None)
-
-
-def _rule_view(records, rule):
-    """Who taught a rule and from which story, taken from the evidence that the rule cites."""
-    p = rule["payload"]
-    cited = [records[k] for k in p.get("depends_on", ()) if k in records]
-    label = next((c["payload"] for c in cited if c["payload"].get("schema") == TAUGHT), {})
-    return {"rule": [*p["compose"], p["result"]], "taught_by": label.get("taught_by"),
-            "story": label.get("story"), "reference": label.get("reference")}
+def _rule_views(world, scope, pair):
+    """{result: view} for one pair. The single fields name the first teaching that still counts."""
+    from adapters.readers.teachings import describe
+    empty = {"taught_by": None, "story": None, "reference": None}
+    return {result: {"rule": [*pair, result], **(view["origins"] or [empty])[0], **view}
+            for result, view in describe(world, OWNER, scope, TAUGHT, pair).items()}
 
 
 def _confirm(world, scope, request):
@@ -322,9 +321,10 @@ def _confirm(world, scope, request):
 
 def _teach(world, scope, request):
     from adapters.readers.origins import bind_origins, reference_root, revoked, story_roots
+    from adapters.readers.teachings import add, dependent, settle, teachings
     from adapters.readers.world_bridge import graph
-    from core.orchestration.composition import learn_rule, rules
-    by, story, (first, second, result) = request["by"], request.get("story"), request["rule"]
+    by, story, rule = request["by"], request.get("story"), request["rule"]
+    pair, result = rule[:2], rule[2]
     if story is not None and story not in {r["payload"].get("source") for r, _ in graph(world, OWNER, scope)}:
         return _refused("unknown_story")          # A misspelled story would look like a reused rule.
     roots = story_roots(world, OWNER, scope, story) if story is not None else {
@@ -332,23 +332,24 @@ def _teach(world, scope, request):
     if roots & revoked(world, OWNER, scope):
         return _refused("source_withdrawn")
     bind_origins(world, OWNER, scope, TAUGHT)
-    live = _live_rule(world, scope, (first, second))
-    if live is not None and live["state"] != "proposed":
-        records = {r["key"]: r for r in world.project(OWNER, scope)["records"]}
-        same = live["state"] == "supported" and live["payload"]["result"] == result
-        view = _rule_view(records, live)          # The first label stays. Withdraw to replace it.
-        return {"ok": True, "status": "already_taught", **view} if same else _refused(
-            "another_rule_is_stored", stored=view)
-    record = f"{scope}/{first}/{second}"
-    revision = 1 + max(world.latest(OWNER, store, store + "/" + record) for store in ("rules", "verifier:" + by))
-    label = {"schema": TAUGHT, "rule": [first, second, result], "taught_by": by, "story": story,
-             "reference": request.get("reference"), "note": request.get("note")}
-    key = learn_rule(world, OWNER, scope, (first, second), result, label, by, revision=revision)
-    if rules(world, OWNER, scope).get((first, second)) != {result: key.text}:
+    known, this = teachings(world, OWNER, scope, TAUGHT, pair), {"by": by, "roots": roots}
+    # Another result is stored beside the first one only when it comes from someone and somewhere else.
+    for other, view in _rule_views(world, scope, pair).items():
+        rivals = [t for t in known if t["rule"][2] == other]
+        if other != result and (not rivals or any(dependent(this, t) for t in rivals)):
+            return _refused("another_rule_is_stored", stored=view)
+    repeated = any(t["rule"] == rule and t["by"] == by and set(t["roots"]) == roots for t in known)
+    if not repeated:
+        add(world, OWNER, scope, {"schema": TAUGHT, "rule": rule, "taught_by": by, "story": story,
+                                  "reference": request.get("reference"), "note": request.get("note")}, roots)
+    settle(world, OWNER, scope, TAUGHT, rule)     # Also completes a command that was interrupted here.
+    view = _rule_views(world, scope, pair).get(result)
+    if view is None:
         return _refused("conflicting_record")
-    bind_origins(world, OWNER, scope, TAUGHT)
-    return {"ok": True, "status": "taught", "rule": label["rule"], "taught_by": by, "story": story,
-            "reference": label["reference"]}
+    if repeated:
+        return {"ok": True, "status": "already_taught", **view}
+    return {"ok": True, "status": "taught", **view, "taught_by": by, "story": story,
+            "reference": request.get("reference")}
 
 
 def _ask(world, scope, request):
@@ -365,18 +366,19 @@ def _ask(world, scope, request):
     def triple(r):
         return tuple(r["payload"][k] for k in ("head", "relation", "tail"))
 
-    def use(story, reference):
-        """Reused only when nothing the answer rests on also belongs to the rule's own story."""
-        if story is None:
-            return "general_reference" if reference else "unlabelled"
-        own = {triple(r) for r, _ in graph(world, OWNER, scope) if r["payload"].get("source") == story}
-        return ("supplied_for_this_story" if any(r["payload"].get("source") == story or triple(r) in own
+    def use(origins):
+        """Reused only when nothing the answer rests on also belongs to a story the rule was taught on."""
+        stories = {o["story"] for o in origins} - {None}
+        if not stories:
+            return "general_reference" if origins else "unlabelled"
+        own = {triple(r) for r, _ in graph(world, OWNER, scope) if r["payload"].get("source") in stories}
+        return ("supplied_for_this_story" if any(r["payload"].get("source") in stories or triple(r) in own
                                                  for r in facts) else "reused_from_another_story")
     out["facts"] = [dict(_relation_view(r), confirmed_by=sorted({
         c["payload"].get("confirmed_by") or c["origin"] for c in records.values()
         if c["kind"] == "observation" and c["payload"].get("confirmed") == r["key"]})) for r in facts]
-    out["rules"] = [dict(v, use=use(v["story"], v["reference"]))
-                    for v in (_rule_view(records, r) for r in taught)]
+    views = [_rule_views(world, scope, p["compose"])[p["result"]] for p in (r["payload"] for r in taught)]
+    out["rules"] = [dict(v, use=use(v["origins"])) for v in views]
     return dict(out, ok=True, question=request["question"], source=source)
 
 
@@ -385,19 +387,25 @@ def _withdraw(world, scope, request):
     for kind in ("story", "reference"):
         if request.get(kind) is not None:         # The origin goes, and everything that rests on it.
             from adapters.readers.origins import withdraw_origin
+            from adapters.readers.teachings import settle_all
             view = withdraw_origin(world, OWNER, scope, kind, request[kind], by, request.get("note"), TAUGHT)
+            settle_all(world, OWNER, scope, TAUGHT)
             return _refused("not_found") if view is None else {
                 "ok": True, "status": "withdrawn", "withdrawn_by": by, "target": view}
     if request.get("rule") is not None:
-        record = _live_rule(world, scope, request["rule"])
-        if record is None:
+        from adapters.readers.teachings import withdraw_rule
+        views = _rule_views(world, scope, request["rule"])
+        stopped = withdraw_rule(world, OWNER, scope, TAUGHT, request["rule"], by, request.get("note"))
+        if stopped is None:
             return _refused("not_found")
-        view = _rule_view({r["key"]: r for r in world.project(OWNER, scope)["records"]}, record)
-    else:
-        record, _, refusal = _find_relation(world, scope, request)
-        if refusal:
-            return refusal
-        view = _relation_view(record)
+        view = next((v for v in views.values() if v["state"] == "confirmed"), None) or next(
+            iter(views.values()), {"rule": list(stopped[0])})
+        return {"ok": True, "status": "withdrawn", "withdrawn_by": by,
+                "target": dict(view, rules_stopped=[list(r) for r in stopped])}
+    record, _, refusal = _find_relation(world, scope, request)
+    if refusal:
+        return refusal
+    view = _relation_view(record)
     # The note goes first. If the process stops in between, the same command finishes the work.
     target = Key(*json.loads(record["key"]))
     world.admit(Key(OWNER, "withdrawal:" + by, "novoxpert.withdrawal/1", digest(target.text)[:32], 1),

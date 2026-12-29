@@ -56,6 +56,16 @@ def story_roots(world: World, owner, scope, story) -> set:
             and (root := root_of(world, r))}
 
 
+def origin_roots(world: World, owner, scope, kind, name) -> set:
+    """The roots that were opened under one story or reference name."""
+    return {o["payload"]["root"] for o in _origins(world, owner, scope)
+            if (o["payload"]["kind"], o["payload"]["name"]) == (kind, name)}
+
+
+def open_reference(world: World, owner, scope, text):
+    _open_origin(world, owner, scope, reference_root(text), text, "reference")
+
+
 def revoked(world: World, owner, scope) -> set:
     return set(world.evidence(owner, scope)["revoked"])
 

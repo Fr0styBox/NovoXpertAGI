@@ -14,6 +14,7 @@ from dataclasses import dataclass
 from .world import Key, World
 
 RULE = "novoxpert.composition-rule/1"
+CONFIRMATION = "novoxpert.rule-confirmation/1"   # It has no field "compose", so it is never read as a rule.
 MAX_HOPS = 4
 
 
@@ -25,13 +26,40 @@ class Answer:
     missing: tuple[tuple[str, str], ...] = ()
 
 
-def rules(world: World, owner, scope) -> dict:
-    """Supported, live composition rules of one scope: {(first, second): {result: key}}."""
-    table = {}
-    for r in world.project(owner, scope)["records"]:
+def stored_rules(world: World, owner, scope) -> dict:
+    """Every supported, live composition rule of one scope: {(first, second): {result: key}}.
+
+    A rule stored before its teachings had roots of their own stays in the journal when the
+    record it cites is withdrawn. It is left out here once none of the cited records is live.
+    """
+    table, records = {}, world.project(owner, scope)["records"]
+    live = {r["key"].rpartition(",")[0] for r in records}          # any revision of the cited record
+    for r in records:
         if r["kind"] == "lesson" and r["state"] == "supported" and "compose" in r["payload"]:
+            cited = r["payload"].get("depends_on")
+            if cited and not any(k.rpartition(",")[0] in live for k in cited):
+                continue
             first, second = r["payload"]["compose"]
             table.setdefault((first, second), {})[r["payload"]["result"]] = r["key"]
+    return table
+
+
+def confirmed_rules(world: World, owner, scope) -> set:
+    """(first, second, result) of every live confirmation. The world journal checks its quorum."""
+    return {tuple(r["payload"]["confirms"]) for r in world.project(owner, scope)["records"]
+            if r["kind"] == "lesson" and r["state"] == "supported" and r["payload"].get("schema") == CONFIRMATION}
+
+
+def rules(world: World, owner, scope) -> dict:
+    """The rules to answer with. One confirmed result outweighs unconfirmed ones for the same pair.
+
+    A pair keeps several results when none of them is confirmed, or more than one is.
+    """
+    table, sure = stored_rules(world, owner, scope), confirmed_rules(world, owner, scope)
+    for pair, results in table.items():
+        confirmed = {r: k for r, k in results.items() if (*pair, r) in sure}
+        if len(confirmed) == 1:
+            table[pair] = confirmed
     return table
 
 
