@@ -14,16 +14,19 @@ from dataclasses import dataclass
 from .world import Key, World
 
 RULE = "novoxpert.composition-rule/1"
+CHALLENGE = "novoxpert.rule-challenge/1"
+REFUTATION = "novoxpert.rule-refutation/1"
 CONFIRMATION = "novoxpert.rule-confirmation/1"   # It has no field "compose", so it is never read as a rule.
 MAX_HOPS = 4
 
 
 @dataclass(frozen=True)
 class Answer:
-    status: str                      # answered, missing, conflict
+    status: str                      # answered, missing, conflict; ``settled_answer`` also gives held
     relation: str | None = None
     used: tuple[str, ...] = ()       # record keys that the answer depends on
     missing: tuple[tuple[str, str], ...] = ()
+    held: tuple[tuple[str, str, str], ...] = ()   # rules under doubt that stand in the way
 
 
 def stored_rules(world: World, owner, scope) -> dict:
@@ -44,22 +47,56 @@ def stored_rules(world: World, owner, scope) -> dict:
     return table
 
 
+def _paired(world, owner, scope, schema, field) -> set:
+    """Rules named by a live lesson on independent pairs. The world journal checks its quorum."""
+    return {tuple(r["payload"][field]) for r in world.project(owner, scope)["records"]
+            if r["kind"] == "lesson" and r["state"] == "supported" and r["payload"].get("schema") == schema}
+
+
 def confirmed_rules(world: World, owner, scope) -> set:
-    """(first, second, result) of every live confirmation. The world journal checks its quorum."""
-    return {tuple(r["payload"]["confirms"]) for r in world.project(owner, scope)["records"]
-            if r["kind"] == "lesson" and r["state"] == "supported" and r["payload"].get("schema") == CONFIRMATION}
+    """(first, second, result) of every live confirmation."""
+    return _paired(world, owner, scope, CONFIRMATION, "confirms")
+
+
+def live_challenges(world: World, owner, scope) -> list:
+    """The records of challenges whose check and origin still stand."""
+    revoked = set(world.evidence(owner, scope)["revoked"])
+    return [r for r in world.project(owner, scope)["records"]
+            if r["kind"] == "observation" and r["state"] == "supported"
+            and r["payload"].get("schema") == CHALLENGE and not revoked & set(r["payload"]["origin_roots"])]
+
+
+def held_rules(world: World, owner, scope) -> dict:
+    """The stored rules under doubt, in the form of ``stored_rules``. Nothing may rest on them.
+
+    One challenge holds a provisional rule. A confirmed one needs a refutation, which is two
+    independent challenges.
+    """
+    sure, out = confirmed_rules(world, owner, scope), {}
+    refuted = _paired(world, owner, scope, REFUTATION, "refutes")
+    challenged = {tuple(r["payload"]["refutes"]) for r in live_challenges(world, owner, scope)}
+    for pair, results in stored_rules(world, owner, scope).items():
+        for result, key in results.items():
+            if (*pair, result) in (refuted if (*pair, result) in sure else challenged):
+                out.setdefault(pair, {})[result] = key
+    return out
 
 
 def rules(world: World, owner, scope) -> dict:
-    """The rules to answer with. One confirmed result outweighs unconfirmed ones for the same pair.
+    """The rules to answer with. A held rule is left out, and ``held_rules`` gives it.
 
-    A pair keeps several results when none of them is confirmed, or more than one is.
+    One confirmed result that is not held outweighs the others for the same pair. Otherwise
+    a pair keeps all its results, held ones too: doubt about one does not make its rival right.
+    Use ``settled_answer``, which takes no answer from a pair with several results.
     """
-    table, sure = stored_rules(world, owner, scope), confirmed_rules(world, owner, scope)
-    for pair, results in table.items():
-        confirmed = {r: k for r, k in results.items() if (*pair, r) in sure}
-        if len(confirmed) == 1:
-            table[pair] = confirmed
+    table, sure, held = stored_rules(world, owner, scope), confirmed_rules(world, owner, scope), held_rules(
+        world, owner, scope)
+    for pair, results in list(table.items()):
+        firm = {r: k for r, k in results.items() if (*pair, r) in sure and r not in held.get(pair, {})}
+        if len(firm) == 1:
+            table[pair] = firm
+        elif len(results) == 1 and pair in held:
+            del table[pair]
     return table
 
 
@@ -104,17 +141,32 @@ def answer(edges, table, start, goal) -> Answer:
     return Answer("missing", None, (), tuple(sorted(missing)))
 
 
-def settled_answer(edges, table, start, goal) -> Answer:
-    """``answer``, but never on one of several results that stand beside each other for a pair.
+def settled_answer(edges, table, start, goal, held=None) -> Answer:
+    """The one decision behind ``ask``, ``read``, ``draft`` and ``question``.
 
-    Only one of them may lead anywhere. That does not settle which one is right.
+    It is ``answer``, but never on one of several results that stand beside each other for a
+    pair. Only one of them may lead anywhere. That does not settle which one is right.
+
+    held: the rules under doubt, from ``held_rules``. An answer that needs none of them is
+    given. If only they would answer, the status is ``held`` and no relation is named, or
+    ``conflict`` when two results stand against each other. Without ``held`` a rule under
+    doubt counts as missing.
     """
     now = answer(edges, table, start, goal)
     rivals = {k for results in table.values() if len(results) > 1 for k in results.values()}
     if now.status == "answered" and rivals & set(now.used):
         sure = answer(edges, {pair: r for pair, r in table.items() if len(r) == 1}, start, goal)
         return sure if sure.status == "answered" else Answer("conflict", None, now.used)
-    return now
+    doubtful = {pair: results for pair, results in (held or {}).items() if pair not in table}
+    if now.status != "missing" or not set(doubtful) & set(now.missing):
+        return now
+    names = {key: (*pair, result) for pair, results in doubtful.items() for result, key in results.items()}
+    then = settled_answer(edges, {**table, **doubtful}, start, goal)
+    if then.status == "missing":
+        return Answer("missing", None, (), then.missing, tuple(sorted(
+            name for name in names.values() if name[:2] in now.missing)))
+    return Answer("held" if then.status == "answered" else "conflict", None,
+                  tuple(k for k in then.used if k not in names), (), tuple(sorted(names[k] for k in then.used if k in names)))
 
 
 def question(edges, table, vocabulary, start, goal, checkable):

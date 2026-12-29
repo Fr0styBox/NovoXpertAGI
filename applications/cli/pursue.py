@@ -81,7 +81,7 @@ def pursue(world, owner, scope, request, answered):
     still_open = [pair for pair in last["open"] if tuple(pair) not in table]
     drafted = draft(world, owner, scope, request, [tuple(p) for p in still_open])
     changed = dict(out, ok=False, status="refused", reason="goal_changed_meanwhile", spent=last["spent"])
-    if answered["status"] == "missing" and drafted["status"] not in ("drafted", "no_single_rule"):
+    if answered["status"] in ("missing", "held") and drafted["status"] not in ("drafted", "no_single_rule"):
         return changed                                      # The graph moved between the two readings.
     pair = drafted.get("missing_rule")
     status, reason, units = _plan(answered, drafted, pair in still_open, budget - last["spent"])
@@ -116,7 +116,7 @@ def pursue(world, owner, scope, request, answered):
     if status in ("asked", "waiting"):
         return {**drafted, **out}
     out["reason"] = reason
-    return dict(out, **{k: drafted[k] for k in ("missing_rule", "missing_rules") if k in drafted})
+    return dict(out, **{k: drafted[k] for k in ("missing_rule", "missing_rules", "held") if k in drafted})
 
 
 def _still_told(fallen, now, last):

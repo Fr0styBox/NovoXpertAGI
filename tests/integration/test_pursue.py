@@ -124,6 +124,33 @@ class Pursue(unittest.TestCase):
         out = self.pursue()
         self.assertEqual((out["status"], out["ask"], out["spent"]), ("waiting", QUESTION, 1))
 
+    def test_a_rule_under_doubt_is_asked_for_once_and_shown(self):
+        self.story("asked", ASKED)
+        self.story("same", SAME)
+        self.teach(*PAIR, "grandfather")
+        self.assertEqual(self.pursue()["status"], "done")
+        doubt = self.direct("challenge", rule=[*PAIR, "grandfather"], story="same", by="Reza", note="not so")
+        self.assertTrue(doubt["ok"] and doubt["held"], doubt)
+        ask = self.direct("ask", question=["Dan", "Fred"])
+        self.assertEqual(ask["status"], "held")
+        stopped = self.pursue(budget=0)
+        self.assertEqual(self.brief(stopped), ("stopped", "budget_spent", 0))
+        self.assertEqual(stopped["held"], ask["held"])
+        out = self.pursue()
+        self.assertEqual((out["status"], out["missing_rule"], out["ask"], out["spent"]), ("asked", PAIR, QUESTION, 1))
+        self.assertEqual(out["held"], ask["held"])
+        self.assertEqual(out["held"][0]["challenged_by"][0]["by"], "Reza")
+        self.assertEqual(out["no_longer_supported"], {"relation": "grandfather", "lost": [[*PAIR, "grandfather"]]})
+        self.assertNotIn("relation", out)                      # the doubted answer is not given
+        self.assertEqual(self.unchanged(), dict(out, status="waiting"))
+        self.teach(*PAIR, "grandfather", by="Omid", reference="a table")       # a repetition is no answer
+        self.assertEqual(self.unchanged(), dict(out, status="waiting"))
+        self.story("third", [("Kim", "mother", "Lea"), ("Lea", "father", "Max")])
+        self.teach(*PAIR, "grandfather", by="Sara", story="third")
+        done = self.pursue()
+        self.assertEqual((done["status"], done["relation"], done["spent"]), ("done", "grandfather", 1))
+        self.assertNotIn("held", done)
+
     def test_it_stops_with_a_reason(self):
         self.story("asked", CHAIN)
         self.story("same", SAME)
