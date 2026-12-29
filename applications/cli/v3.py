@@ -21,13 +21,14 @@ It exits 0 for a stored, usable reading, 1 for any other outcome and 2 for a mal
 command. The reason is always in the output. It needs NOVOX_ERGT_HOME, and
 NOVOX_ERGT_PYTHON when the reader needs another interpreter.
 
-Six commands work on the relations that "read" stored. They start no reader:
+Seven commands work on the relations that "read" stored. They start no reader:
 
   v3.py confirm  --world W --source S --relation Ava brother Ben --by NAME
   v3.py teach    --world W --rule brother daughter niece --story S --by NAME
   v3.py ask      --world W --question Ava Cleo [--source S]
   v3.py challenge --world W --rule brother daughter niece --story S --by NAME
   v3.py draft    --world W --question Ava Cleo [--source S]
+  v3.py install  --world W --package family-rules-1 --by NAME [--also usual]
   v3.py withdraw --world W --rule brother daughter --by NAME
 
 Nothing is confirmed or taught unless a person runs the command. The name given with --by

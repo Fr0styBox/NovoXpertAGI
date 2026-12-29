@@ -17,7 +17,7 @@
 | Repair a wrong lesson | [Helps while replies are true](../research/records/brain-01.9/README.md), and harms when one wrong checker gives every reply | **Partly.** A person can [challenge](specifications/reader-port.md#challenge-a-rule) a rule. It is held, the challenge is remembered and nothing is overwritten. The application proposes no better rule | [T38](TASKS.md) |
 | Withdraw by origin | [0 of 16 rules survived, against 16 of 16 by name](../research/records/brain-01.5/README.md) | **Runs.** `withdraw --story` and `withdraw --reference` take renamed copies and taught rules with them. A reworded copy is not recognized | |
 | Plan several steps | A script or a person chose the order in most studies | **Partly.** The planner takes one permitted step and replans. It does not use `ask` or `teach` | [T39](TASKS.md) |
-| Start with useful knowledge | Not shown | **Missing** | [T40](TASKS.md) |
+| Start with useful knowledge | [Measured on invented families](../research/benchmarks/family-rules-1/README.md): the default rules gave no wrong answer and answered 129 of 3,000 questions. The optional group answers more and is wrong in some blended families | **Partly.** `install` adds [a package of family rules](specifications/reader-port.md#install-a-package-of-rules). There is no package for another field | [T40](TASKS.md) |
 | Share between people | [Not tested between independent people](../research/FINDINGS.md#sharing-between-users) | **Partly.** Data-only exchange between local journals. No signatures and no network | [T14, T15](TASKS.md) |
 
 ## Rules for moving a result
