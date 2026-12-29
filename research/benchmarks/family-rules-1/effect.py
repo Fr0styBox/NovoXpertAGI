@@ -57,11 +57,23 @@ def reply(table, path):
     return now.relation or now.status
 
 
+def long_enough(relations):
+    """Whether some path of the greatest length visits different people. Tiny families have none."""
+    def walk(seen):
+        return len(seen) > max(LENGTHS) or any(
+            walk([*seen, p]) for near in relations[seen[-1]].values() for p in near if p not in seen)
+    return any(walk([p]) for p in relations)
+
+
 def questions(kind):
-    out = []
-    for number in range(FAMILIES):
+    out, number, families = [], -1, 0
+    while families < FAMILIES:
+        number += 1
         rnd = random.Random(f"{SEED}/{kind}/{number}")
         relations = Family(f"{SEED}/{number}", kind).relations()
+        if not long_enough(relations):
+            continue
+        families += 1
         for length in LENGTHS:
             while True:
                 people, path = [rnd.randrange(len(relations))], []
