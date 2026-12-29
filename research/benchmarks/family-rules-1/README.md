@@ -2,6 +2,15 @@
 
 [Install a package of rules](../../../docs/specifications/reader-port.md#install-a-package-of-rules) · [Package file](../../../applications/cli/data/family-rules-1.json) · [Task board](../../../docs/TASKS.md)
 
+**Result.** Three journals answered the same 3,000 questions about new invented families, 1,500 of each kind. The empty journal answered none.
+
+| Installed | Ordinary families | Blended families | Questions answered |
+|---|---|---|---:|
+| `always`, 38 rules | 71 right, 0 wrong | 58 right, 0 wrong | 4 % |
+| `always` and `usual`, 100 rules | 419 right, 0 wrong | 458 right, **46 wrong** | 31 % |
+
+The safe rules answer little. The larger set answers more and is wrong in some blended families. A package is a start and does not replace rules learned from checked cases.
+
 The package holds rules such as `brother + daughter = niece`. Nobody wrote a list. [build.py](build.py) tries all 400 pairs of the 20 relation words on [invented families](families.py) and sorts what it finds:
 
 | Group | Rules | Meaning | Installed |
