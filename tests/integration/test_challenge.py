@@ -83,7 +83,7 @@ class Challenge(unittest.TestCase):
         self.prepare(confirmed=True)
         self.run_challenge("Reza", "s3")
         self.assertEqual(self.run_challenge("Nima", "s4")["held"], True)
-        self.assertEqual(self.seen(), ("held", None, ["Reza", "Nima"], True))
+        self.assertEqual(self.seen(), ("held", None, ["Nima", "Reza"], True))
         self.assertEqual(self.ask("Kim", "Mona")["held"][0]["state"], "confirmed")
 
     def test_two_dependent_challenges_do_not_hold_a_confirmed_rule(self):
@@ -113,12 +113,14 @@ class Challenge(unittest.TestCase):
             self.assertEqual(w.state_digest(v3.OWNER), before)
 
     def test_teaching_a_held_rule_again_does_not_lift_the_hold(self):
-        self.prepare()
-        self.run_challenge("Reza", "s3")
         for by, story in (("Omid", "s1"), ("Omid", "s5"), ("Sara", "s1")):
-            out = self.cli("teach", "--rule", *NIECE, "--story", story, "--by", by)
-            self.assertEqual((out["state"], out["held"]), ("provisional", True))
-            self.assertEqual(self.seen(), ("held", None, ["Reza"], True))
+            with self.subTest(by=by, story=story):
+                self.setUp()
+                self.prepare()
+                self.run_challenge("Reza", "s3")
+                out = self.cli("teach", "--rule", *NIECE, "--story", story, "--by", by)
+                self.assertEqual((out["state"], out["held"]), ("provisional", True))
+                self.assertEqual(self.seen(), ("held", None, ["Reza"], True))
         self.cli("withdraw", "--rule", *PAIR, "--by", "Mina")
         self.assertEqual(self.ask("Kim", "Mona")["status"], "missing")
         self.assertTrue(self.cli("teach", "--rule", *NIECE, "--story", "s1", "--by", "Omid")["held"])
@@ -136,8 +138,8 @@ class Challenge(unittest.TestCase):
                     self.run_challenge("Nima", "s4")
                     several = self.cli("withdraw", "--challenge", *NIECE, "--by", "Mina", code=1)
                     self.assertEqual((several["reason"], [c["by"] for c in several["candidates"]]),
-                                     ("several_records", ["Reza", "Nima"]))
-                    self.cli("withdraw", "--challenge", *NIECE, "--record", several["candidates"][1]["record"],
+                                     ("several_records", ["Nima", "Reza"]))
+                    self.cli("withdraw", "--challenge", *NIECE, "--record", several["candidates"][0]["record"],
                              "--by", "Mina")
                     self.assertEqual(self.ask("Kim", "Mona"), once)
                 out = self.cli("withdraw", "--challenge", *NIECE, "--by", "Mina")
@@ -232,12 +234,12 @@ class Challenge(unittest.TestCase):
         # Between the two writes the challenge is already listed, and the rule still answers.
         self.setUp()
         two()
-        with mock.patch("adapters.readers.teachings.settle_pairs", side_effect=KeyboardInterrupt), \
+        with mock.patch("adapters.readers.challenges.settle_pairs", side_effect=KeyboardInterrupt), \
                 self.assertRaises(KeyboardInterrupt):
             second()
-        self.assertEqual(self.seen(), ("answered", "niece", ["Reza", "Nima"], False))
+        self.assertEqual(self.seen(), ("answered", "niece", ["Nima", "Reza"], False))
         self.assertEqual(second()["status"], "already_challenged")
-        self.assertEqual(self.seen(), ("held", None, ["Reza", "Nima"], True))
+        self.assertEqual(self.seen(), ("held", None, ["Nima", "Reza"], True))
 
     def test_a_stop_while_a_challenge_is_withdrawn(self):
         def held():
@@ -267,7 +269,8 @@ class Challenge(unittest.TestCase):
         self.challenge("Reza", story="s3")
         self.direct("withdraw", story="s3", by="Mina")
         self.assertEqual(self.answer(), before)
-        self.assertEqual(self.challenge("Reza", ok=False, story="s3")["reason"], "source_withdrawn")
+        self.add("late copy", "Text of s3")
+        self.assertEqual(self.challenge("Reza", ok=False, story="late copy")["reason"], "source_withdrawn")
 
     def test_a_confirmed_rule_that_loses_a_teaching_is_held_by_the_challenge_left(self):
         self.prepare(confirmed=True)

@@ -20,10 +20,9 @@ every teaching and every withdrawal by command, and then takes in what was left 
 """
 from __future__ import annotations
 
-from itertools import combinations
 import json
 
-from core.orchestration.composition import CONFIRMATION, RULE, confirmed_rules, stored_rules
+from core.orchestration.composition import CONFIRMATION, RULE, confirmed_rules, held_rules, stored_rules
 from core.orchestration.world import Key, World, digest
 from .origins import open_reference, origin_roots, reference_root, revoked
 
@@ -93,13 +92,38 @@ def _next(world, owner, store, schema, record):
     return Key(owner, store, schema, record, 1 + world.latest(owner, store, store + "/" + record))
 
 
+def observe(world: World, owner, scope, store, schema, about, payload, roots, by):
+    """Store what one person says on one origin, with a root of its own."""
+    if payload["reference"] is not None:
+        open_reference(world, owner, scope, payload["reference"])
+    roots = sorted(roots)
+    key = _next(world, owner, store, schema, digest([*about, roots])[:32])
+    _put(world, key, "observation", scope, dict(payload, origin_roots=roots), by, root=_check_root(key))
+
+
 def add(world: World, owner, scope, label, roots):
-    """Store one teaching with a root of its own."""
-    if label["reference"] is not None:
-        open_reference(world, owner, scope, label["reference"])
-    store, roots = "verifier:" + label["taught_by"], sorted(roots)
-    key = _next(world, owner, store, CHECK, digest([scope, *label["rule"][:2], roots])[:32])
-    _put(world, key, "observation", scope, dict(label, origin_roots=roots), label["taught_by"], root=_check_root(key))
+    """Store one teaching."""
+    observe(world, owner, scope, "verifier:" + label["taught_by"], CHECK, [scope, *label["rule"][:2]], label, roots,
+            label["taught_by"])
+
+
+def _support(found) -> dict:
+    """{key: roots} with the origins of a teaching or challenge and its check."""
+    return {t["key"]: [*t["roots"], _check_root(Key(*json.loads(t["key"])))] for t in found}
+
+
+def settle_pairs(world: World, owner, scope, schema, field, rule, found):
+    """Store the lesson that rests on every independent pair of ``found``, unless it is there."""
+    # Pairs among the earliest ones first, so that the sets kept cover each other well.
+    pairs = [[found[i]["key"], found[j]["key"]] for j in range(len(found)) for i in range(j)
+             if can_confirm(found[i], found[j])][:MAX_SETS]
+    now = next((r["payload"]["pairs"] for r in world.project(owner, scope)["records"]
+                if r["payload"].get("schema") == schema and r["payload"][field] == list(rule)), [])
+    if any(p not in now for p in pairs):
+        support = _support(found)
+        _put(world, _next(world, owner, "rules", schema, digest([schema, scope, *rule])[:32]), "lesson", scope,
+             {"schema": schema, field: list(rule), "pairs": pairs}, found[0]["by"],
+             clauses=[support[a] + support[b] for a, b in pairs], quorum=QUORUM)
 
 
 def _ordered(found, known):
@@ -128,23 +152,15 @@ def settle(world: World, owner, scope, schema, rule):
                      root=_check_root(key))
                 t.update(key=key.text, rooted=True)
     found = _ordered(found, known)
-    checks = {t["key"]: [*t["roots"], _check_root(Key(*json.loads(t["key"])))] for t in found}
+    support = _support(found)
     cited = [t["key"] for t in found[:MAX_SETS]]
     if not set(cited) <= set(known):
         store, record = _lineage(stored["key"])[1::2] if stored else (
             "rules", digest([scope, *rule])[:32])
         _put(world, _next(world, owner, store, RULE, record), "lesson", scope,
              {"compose": list(pair), "result": result, "depends_on": cited}, found[0]["by"],
-             clauses=[checks[k] for k in cited])
-    # Pairs among the earliest teachings first, so that the sets kept cover each other well.
-    pairs = [[a["key"], b["key"]] for a, b in sorted(combinations(found, 2), key=lambda p: (
-        found.index(p[1]), found.index(p[0]))) if can_confirm(a, b)][:MAX_SETS]
-    now = next((r["payload"]["pairs"] for r in records if r["payload"].get("schema") == CONFIRMATION
-                and r["payload"]["confirms"] == list(rule)), [])
-    if any(p not in now for p in pairs):
-        _put(world, _next(world, owner, "rules", CONFIRMATION, digest([CONFIRMATION, scope, *rule])[:32]),
-             "lesson", scope, {"schema": CONFIRMATION, "confirms": list(rule), "pairs": pairs}, found[0]["by"],
-             clauses=[checks[a] + checks[b] for a, b in pairs], quorum=QUORUM)
+             clauses=[support[k] for k in cited])
+    settle_pairs(world, owner, scope, CONFIRMATION, "confirms", rule, found)
 
 
 def settle_all(world: World, owner, scope, schema):
@@ -156,7 +172,8 @@ def describe(world: World, owner, scope, schema, pair) -> dict:
     """{result: state, origins and the results against it} for every live rule of one pair."""
     stored, sure = stored_rules(world, owner, scope).get(tuple(pair), {}), confirmed_rules(world, owner, scope)
     records, found = world.project(owner, scope)["records"], teachings(world, owner, scope, schema, pair)
-    confirmed = {r for r in stored if (*pair, r) in sure}
+    confirmed, held = {r for r in stored if (*pair, r) in sure}, held_rules(world, owner, scope).get(tuple(pair), {})
+    firm = confirmed - set(held)
     origins = {}
     for result in stored:
         known = [k for r in _rule_records(records, pair, result) for k in r["payload"].get("depends_on", ())]
@@ -165,12 +182,15 @@ def describe(world: World, owner, scope, schema, pair) -> dict:
                            for t in _ordered(found, known) if t["rule"][2] == result and _lineage(t["key"]) in lineages]
     out = {}
     for result in stored:
-        others = [{"result": r, "origins": origins[r]} for r in sorted(stored) if r != result]
+        others = [{"result": r, "origins": origins[r], **({"held": True} if r in held else {})}
+                  for r in sorted(stored) if r != result]
         view = {"state": "confirmed" if result in confirmed else "provisional", "origins": origins[result]}
-        if others and len(confirmed) != 1:
+        if result in held:
+            view["held"] = True
+        if others and len(firm) != 1:
             view.update(state="conflict", rivals=others)
         elif others:
-            view.update(state=view["state"] if result in confirmed else "contested", contested_by=others)
+            view.update(state=view["state"] if result in firm else "contested", contested_by=others)
         out[result] = view
     return out
 
