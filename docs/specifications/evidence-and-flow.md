@@ -45,7 +45,7 @@ A plain record is withdrawn by its name. If the same receipt was stored a second
 | Record | Bound with | Falls when |
 |---|---|---|
 | Original observation | `root`, one canonical origin named by trusted local provenance | It is withdrawn, or its root is revoked |
-| Copy or other derivative | `upstream`, the records it was made from, in the same scope | One of the roots it inherits is revoked |
+| Copy or other derivative | `upstream`, the records it was made from, in the same scope | One of the roots it inherits is revoked, or all its suppliers took it back |
 | Lesson | `clauses`, complete sets of roots, each at least as large as `quorum` | No complete set is left |
 
 - `admit_evidence` stores a record with its origins. `bind` adds them to an older record once. A binding never changes.
@@ -66,7 +66,7 @@ A record can name its `supplier` in its provenance. The local program that admit
 - **Result.** A participant gets a `TakenBack` with the status `withdrawn`, or `waiting` when nothing has arrived yet. `still_supplied_by` names everybody else behind the same origin. `None` stands for a record without a supplier.
 - **Refusal.** If only others supplied the target, the call raises `WithdrawalRefused`. The attempt is noted in `quarantine`, and nothing of theirs changes.
 - **Order.** Each withdrawal is remembered for the participant that sent it, also after a refusal and before the source arrives. The same messages therefore give the same state in every order. What arrives after its own withdrawal gets the outcome `withdrawn`.
-- **Copies.** An origin counts while one supplier stands behind it. Several suppliers of one origin are still one origin, so a copy does not help to confirm a rule. The local owner can withdraw the whole origin.
+- **Copies.** An origin counts while one supplier stands behind it. Several suppliers of one origin are still one origin, so a copy does not help to confirm a rule. What was made from the source, such as a relation that a reader found in it, does not count as a supplier: it falls with the origin, whoever made it. The local owner can withdraw the whole origin.
 - **Files.** Records from before name no supplier, so only the local owner can withdraw them. The first withdrawal by a participant, also a refused one, makes the file `novoxpert.world.v3`. Older code refuses it.
 
 **What this protects against:** a participant that asks to remove what another one supplied, when the receiving program passes the right name.

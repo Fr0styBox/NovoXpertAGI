@@ -531,8 +531,12 @@ class World:
 
         replaced: with the older revisions that the same supplier had put a withdrawn one over.
         """
+        return self._withdrawn_by_suppliers(owner, replaced)[0]
+
+    def _withdrawn_by_suppliers(self, owner, replaced=True) -> tuple[set, set]:
+        """The keys of ``_taken_back``, and the (scope, origin) pairs that every one of their suppliers took back."""
         if self._schema() not in (SUPPLIED_SCHEMA, HELD_SCHEMA):
-            return set()
+            return set(), set()
         floors = {(who, target): revision for who, target, revision in self._db.execute(
             "SELECT supplier, target, revision FROM supplier_floors WHERE owner=?", (owner,))}
         out, named, newest = set(), set(), {}
@@ -549,14 +553,16 @@ class World:
         roots = {(who, scope, root) for key, who, scope, root in originals
                  if key in named or (who, canonical(["root", scope, root])) in floors}
         out |= {key for key, who, scope, root in originals if (who, scope, root) in roots}
+        left = {(scope, root) for _, scope, root in roots} - {
+            (scope, root) for _, who, scope, root in originals if (who, scope, root) not in roots}
         if not replaced:
-            return out
+            return out, left
         for key, origin, lineage, revision, who in rows:
             if key in out:
                 newest[origin, lineage, who] = max(revision, newest.get((origin, lineage, who), -1))
         # A revision that the same participant had already replaced does not return.
         return out | {key for key, origin, lineage, revision, who in rows
-                      if revision < newest.get((origin, lineage, who), -1)}
+                      if revision < newest.get((origin, lineage, who), -1)}, left
 
     def _clauses(self, owner, scope, kind, root, upstream, clauses, quorum):
         """Resolve the support sets of one record, or None when its origin is unknown."""
@@ -716,10 +722,13 @@ class World:
             "SELECT root FROM root_floors WHERE owner=? AND scope=?", (owner, scope))}
 
     def _present(self, owner, scope):
-        """{root: set of contents} over the current observations, each made from one origin."""
+        """{root: set of contents} over the current observations, each made from one origin.
+
+        What was made from an origin does not keep it alive after all its suppliers took it back.
+        """
         floors = {(o, l): r for o, l, r in self._db.execute(
             "SELECT origin, lineage, revision FROM floors WHERE owner=?", (owner,))}
-        newest, gone = {}, self._taken_back(owner)
+        newest, (gone, left) = {}, self._withdrawn_by_suppliers(owner)
         for key, origin, lineage, revision, clauses, content in self._db.execute(
                 "SELECT r.key, r.origin, r.lineage, r.revision, b.clauses, b.content FROM records r JOIN bindings b "
                 "ON b.key=r.key WHERE r.owner=? AND r.scope=? AND r.kind='observation'", (owner, scope)):
@@ -727,7 +736,7 @@ class World:
                 newest[lineage] = revision, json.loads(clauses), content
         out = {}
         for _, clauses, content in newest.values():
-            if len(clauses) == 1 and len(clauses[0]) == 1:
+            if len(clauses) == 1 and len(clauses[0]) == 1 and (scope, clauses[0][0]) not in left:
                 out.setdefault(clauses[0][0], set()).add(content)
         return out
 
