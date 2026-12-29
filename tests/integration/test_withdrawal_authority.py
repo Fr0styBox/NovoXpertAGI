@@ -128,6 +128,21 @@ class WithdrawalAuthority(unittest.TestCase):
                     states.add(state(w))
             self.assertEqual(len(states), 1)
 
+    def test_what_was_made_from_an_older_text_of_the_origin_does_not_count(self):
+        """Alice corrects her story. The origin and its rules stay. What was read in the old text is shown and not used."""
+        states = set()
+        for order in permutations((supply("alice"), made_from(), supply("alice", content="corrected", revision=2))):
+            path, _ = self.run_steps(*order, rule(["A"]))
+            with World(path) as w:
+                found = {json.loads(r["key"])[1]: r["state"] for r in w.project(ME, SCOPE)["records"]}
+                self.assertEqual(found, {"peer:alice": "supported", "reader:alice": "disputed", "rules": "supported"})
+                self.assertEqual((list(w.evidence(ME, SCOPE)["active"]), w.evidence(ME, SCOPE)["disputed"]), (["A"], []))
+                states.add(state(w))
+        self.assertEqual(len(states), 1)
+        path, _ = self.run_steps(supply("alice"), made_from(), supply("alice", revision=2))
+        with World(path) as w:                                          # The same text again: nothing changes.
+            self.assertEqual({r["state"] for r in w.project(ME, SCOPE)["records"]}, {"supported"})
+
     def test_a_record_made_from_two_names_of_one_origin_puts_nothing_in_dispute(self):
         both = [Key(ME, f"peer:{who}", "invented/1", "receipt", 1) for who in ("alice", "mallory")]
 

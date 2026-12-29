@@ -590,7 +590,8 @@ class World:
             joined = {tuple(sorted(set().union(*choice))) for choice in product(*parts)}
             if len(joined) > _MAX_CLAUSES:
                 raise WorldError("Too many support sets")
-            content = contents[0] if len(contents) == 1 else None
+            one = len(joined) == 1 and len(next(iter(joined))) == 1            # Several names of one origin.
+            content = contents[0] if len(contents) == 1 or one and len(set(contents)) == 1 else None
             return [list(c) for c in sorted(joined)], False, content, quorum
         # Known once it has arrived, also when it was withdrawn or replaced since. Whether it counts is decided later.
         known = {*self._present(owner, scope), *(root for _, _, sc, root in self._originals(owner) if sc == scope)}
@@ -805,9 +806,10 @@ class World:
         """Drop bound records without a live support set. A superseded revision never returns.
 
         A record that would stand if its origins were not on hold stays visible as ``on_hold``.
+        What was made from an older text of its origin does not stand. An observation is then ``disputed``.
         """
-        bindings = {k: (q, json.loads(c)) for k, q, c in self._db.execute(
-            "SELECT key, quorum, clauses FROM bindings")}
+        bindings = {k: (q, json.loads(c), content) for k, q, c, content in self._db.execute(
+            "SELECT key, quorum, clauses, content FROM bindings")}
         states = {}
         for lineage, item in list(best.items()):
             if item["key"] not in bindings:
@@ -816,12 +818,14 @@ class World:
             if scope not in states:
                 present, revoked = self._present(owner, scope), self._revoked(owner, scope)
                 sound = {r for r, c in present.items() if len(c) == 1} - revoked
-                states[scope] = sound - set(self._held(owner, scope, present)), sound, set(present) - revoked
-            active, sound, unrevoked = states[scope]
-            quorum, clauses = bindings[item["key"]]
-            if any(len(c) >= quorum and set(c) <= active for c in clauses):
+                states[scope] = sound - set(self._held(owner, scope, present)), sound, set(present) - revoked, present
+            active, sound, unrevoked, present = states[scope]
+            quorum, clauses, content = bindings[item["key"]]
+            older = content is not None and len(clauses) == 1 and len(clauses[0]) == 1 and (
+                content not in present.get(clauses[0][0], (content,)))
+            if not older and any(len(c) >= quorum and set(c) <= active for c in clauses):
                 continue
-            if any(len(c) >= quorum and set(c) <= sound for c in clauses):
+            if not older and any(len(c) >= quorum and set(c) <= sound for c in clauses):
                 item["state"] = "on_hold"
             elif item["kind"] == "observation" and any(set(c) <= unrevoked for c in clauses):
                 item["state"] = "disputed"                  # shown, never counted as evidence
