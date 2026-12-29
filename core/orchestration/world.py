@@ -534,7 +534,7 @@ class World:
         return self._withdrawn_by_suppliers(owner, replaced)[0]
 
     def _withdrawn_by_suppliers(self, owner, replaced=True) -> tuple[set, set]:
-        """The keys of ``_taken_back``, and the (scope, origin) pairs that every one of their suppliers took back."""
+        """The keys of ``_taken_back``, and those of them that are originals taken back as a source, not only by name."""
         if self._schema() not in (SUPPLIED_SCHEMA, HELD_SCHEMA):
             return set(), set()
         floors = {(who, target): revision for who, target, revision in self._db.execute(
@@ -552,17 +552,16 @@ class World:
         # A withdrawn source takes the other names that this participant gave it.
         roots = {(who, scope, root) for key, who, scope, root in originals
                  if key in named or (who, canonical(["root", scope, root])) in floors}
-        out |= {key for key, who, scope, root in originals if (who, scope, root) in roots}
-        left = {(scope, root) for _, scope, root in roots} - {
-            (scope, root) for _, who, scope, root in originals if (who, scope, root) not in roots}
+        sources = {key for key, who, scope, root in originals if (who, scope, root) in roots}
+        out |= sources
         if not replaced:
-            return out, left
+            return out, sources
         for key, origin, lineage, revision, who in rows:
             if key in out:
                 newest[origin, lineage, who] = max(revision, newest.get((origin, lineage, who), -1))
         # A revision that the same participant had already replaced does not return.
         return out | {key for key, origin, lineage, revision, who in rows
-                      if revision < newest.get((origin, lineage, who), -1)}, left
+                      if revision < newest.get((origin, lineage, who), -1)}, sources
 
     def _clauses(self, owner, scope, kind, root, upstream, clauses, quorum):
         """Resolve the support sets of one record, or None when its origin is unknown."""
@@ -722,23 +721,36 @@ class World:
             "SELECT root FROM root_floors WHERE owner=? AND scope=?", (owner, scope))}
 
     def _present(self, owner, scope):
-        """{root: set of contents} over the current observations, each made from one origin.
+        """{root: set of contents} over the current originals.
 
-        What was made from an origin does not keep it alive after all its suppliers took it back.
+        Only an original says that its origin is there and what it contains. What was made from it says
+        neither, so it falls with the origin. One exception: when an original has only lost its name
+        (``remove_alias``), what was made from it still stands for the origin.
         """
         floors = {(o, l): r for o, l, r in self._db.execute(
             "SELECT origin, lineage, revision FROM floors WHERE owner=?", (owner,))}
-        newest, (gone, left) = {}, self._withdrawn_by_suppliers(owner)
-        for key, origin, lineage, revision, clauses, content in self._db.execute(
-                "SELECT r.key, r.origin, r.lineage, r.revision, b.clauses, b.content FROM records r JOIN bindings b "
-                "ON b.key=r.key WHERE r.owner=? AND r.scope=? AND r.kind='observation'", (owner, scope)):
+        newest, last, (gone, sources) = {}, {}, self._withdrawn_by_suppliers(owner)
+        rows = [(key, origin, lineage, revision, json.loads(clauses), content, original)
+                for key, origin, lineage, revision, clauses, content, original in self._db.execute(
+                "SELECT r.key, r.origin, r.lineage, r.revision, b.clauses, b.content, b.original FROM records r JOIN bindings b "
+                "ON b.key=r.key WHERE r.owner=? AND r.scope=? AND r.kind='observation'", (owner, scope))]
+        for key, origin, lineage, revision, clauses, content, original in rows:
             if key not in gone and revision > floors.get((origin, lineage), -1) and revision >= newest.get(lineage, (-1,))[0]:
-                newest[lineage] = revision, json.loads(clauses), content
-        out = {}
-        for _, clauses, content in newest.values():
-            if len(clauses) == 1 and len(clauses[0]) == 1 and (scope, clauses[0][0]) not in left:
+                newest[lineage] = revision, clauses, content, original
+            if revision >= last.get(lineage, (-1,))[0]:
+                last[lineage] = revision, clauses
+        out, made, nameless = {}, set(), {}
+        for _, clauses, content, original in newest.values():
+            if original:
                 out.setdefault(clauses[0][0], set()).add(content)
-        return out
+            elif len(clauses) == 1 and len(clauses[0]) == 1:
+                made.add(clauses[0][0])
+        if made - set(out):
+            for key, origin, lineage, revision, clauses, content, original in rows:
+                # Neither taken back as a source nor replaced by a revision with another origin.
+                if original and clauses[0][0] in made and key not in sources and last[lineage][1] == clauses:
+                    nameless.setdefault(clauses[0][0], set()).add(content)
+        return {**nameless, **out}
 
     def evidence(self, owner, scope) -> dict:
         """Active, disputed, revoked and held origins of one scope, and records without a known origin.

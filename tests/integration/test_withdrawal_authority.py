@@ -117,6 +117,33 @@ class WithdrawalAuthority(unittest.TestCase):
         left, _ = self.after(supply("alice"), made_from(), revoke("mallory"))
         self.assertEqual(left, ["peer:alice/receipt", relation])
 
+    def test_what_was_made_from_a_source_falls_when_its_supplier_replaces_it(self):
+        """The same as for a rule on that origin when nothing was made from it."""
+        for made in ((), (made_from(),), (made_from(by=None),)):
+            states = set()
+            for order in permutations((supply("alice"), *made, supply("alice", root="B", revision=2))):
+                path, _ = self.run_steps(*order, rule(["A"]), rule(["B"], name="new"))
+                with World(path) as w:
+                    self.assertEqual((shown(w), list(w.evidence(ME, SCOPE)["active"])), (["peer:alice/receipt", "rules/new"], ["B"]))
+                    states.add(state(w))
+            self.assertEqual(len(states), 1)
+
+    def test_a_record_made_from_two_names_of_one_origin_puts_nothing_in_dispute(self):
+        both = [Key(ME, f"peer:{who}", "invented/1", "receipt", 1) for who in ("alice", "mallory")]
+
+        def summary(w):
+            return w.admit_evidence(Key(ME, "reader:bob", "invented/1", "summary", 1), "observation", SCOPE, {"text": "read in both"},
+                                    {"provider": "reader", "supplier": "bob"}, "supported", upstream=both).outcome
+        everything = ["peer:alice/receipt", "peer:mallory/receipt", "reader:bob/summary", "rules/rule"]
+        for order in permutations((supply("alice"), supply("mallory"), summary)):
+            path, _ = self.run_steps(*order, rule(["A"]))
+            with World(path) as w:
+                self.assertEqual((shown(w), w.evidence(ME, SCOPE)["disputed"]), (everything, []))
+                self.assertEqual({r["state"] for r in w.project(ME, SCOPE)["records"]}, {"supported"})
+        path, _ = self.run_steps(supply("alice"), supply("mallory", content="something else"), summary, rule(["A"]))
+        with World(path) as w:                                          # Two suppliers who really disagree.
+            self.assertEqual(w.evidence(ME, SCOPE)["disputed"], ["A"])
+
     def test_removing_a_name_still_leaves_what_was_made_from_the_source(self):
         for by in ("alice", None):
             left, _ = self.after(supply("alice"), made_from(), rule(["A"]),
